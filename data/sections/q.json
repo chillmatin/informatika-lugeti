@@ -1,0 +1,574 @@
+[
+ {
+  "id": "qa",
+  "term": "Q&A",
+  "expansion": "Question & Answer – sual və cavab",
+  "body": "<b>1</b>. 1980 və 1990-cı illərdə fərdi kompüterlərdə istifadə olunan verilənlər bazası və mətn redaktoru proqramı. <b>2.</b> Suallar və cavablardan ibarət veb-sayt. İstifadəçilər orada axtarış apara və əlavələr edə bilərlər. <i>Bax</i>: <sc>FAQ</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAQ",
+    "id": "faq"
+   }
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "Q&A (Question & Answer – sual və cavab)"
+ },
+ {
+  "id": "qam",
+  "term": "QAM",
+  "body": "<i>Bax</i>: <sc>QUEUED ACCESS METHOD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QUEUED ACCESS METHOD",
+    "id": "queued-access-method"
+   }
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "QAM"
+ },
+ {
+  "id": "qbasic",
+  "term": "Qbasic",
+  "body": "BASIC proqramlaşdırma dilinin dialekti. Microsoft şirkəti tərəfindən işlənib hazırlanıb; MS-DOS əməliyyat sisteminin 5.0 və daha yüksək versiyalarının, o cümlədən Windows 95-dək Windows əməliyyat sisteminin tərkibinə daxil edilib. <i>Qbasic</i> ondan əvvəl mövcud olan QuickBASIC 4.5 proqramlaşdırma dilinə əsaslanır, ancaq ondan fərqli olaraq kompilyatora (<sc>COMPILER</sc>) və bağlayıcıya (<sc>LINKER</sc>) malik deyil. <i>Qbasic</i> mürəkkəb olmayan hesablamalar üçün əlverişlidir. Pascal diliylə yanaşı, <i>QBasic</i> dili proqramlaşdırmanı öyrətmək üçün populyar dillərdəndir. Komanda sətrindən <i>QBasic-</i>i başladan zaman titul ekranı açılmazdan öncə eyni zamanda &lt;LeftCtrl+LeftShift+LeftAlt&gt; və &lt;RightCtrl+RightShift+RightAlt&gt; klavişlər kombinasiyasını basdıqda proqramın hazırlanmasında iştirak edən proqramçıların siyahısı açılır (<i>Bax</i>: <sc>EASTER EGG</sc>). <i>Bax</i>: <sc>COMPILER, GW-BASIC, LINKER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EASTER EGG",
+    "id": "easter-egg"
+   },
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "GW-BASIC"
+   },
+   {
+    "type": "see",
+    "text": "LINKER",
+    "id": "linker"
+   }
+  ],
+  "figures": [
+   "Q-01"
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "Qbasic"
+ },
+ {
+  "id": "qbe",
+  "term": "QBE",
+  "body": "<i>Bax</i>: <sc>QUERY BY EXAMPLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QUERY BY EXAMPLE",
+    "id": "query-by-example"
+   }
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "QBE"
+ },
+ {
+  "id": "qbf",
+  "term": "QBF",
+  "body": "<i>Bax</i>: <sc>QUERY-BY-FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QUERY-BY-FORM"
+   }
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "QBF"
+ },
+ {
+  "id": "qr-code",
+  "term": "QR code",
+  "ru": "QR-код",
+  "tr": "QR kodu",
+  "az": "QR kodu",
+  "body": "“Quick Response” (“tez cavab”) sözlərinin abreviaturası; 1994-cü ildə Yaponiyanın “Denso-Wave” şirkəti tərəfindən işlənib hazırlanmış və təqdim olunmuş matrisli kod (ikiölçülü barkod). Yaponiyada böyük populyarlıq qazanmış barkodun (<sc>BAR CODE</sc>) getdikcə tələbatı ödəməməsi, yəni onun vasitəsilə kodlaşdırılan informasiyanın həcminin məhdud olması səbəbindən yaranıb. Bir <i>QR koduna</i> 7089 rəqəm, 4296 işarə (rəqəm və hərf), 1817 heroqlif yerləşdirmək mümkündür. <i>Tut</i>: <sc>BAR CODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BAR CODE",
+    "id": "bar-code"
+   }
+  ],
+  "figures": [
+   "Q-02"
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "QR code ~ QR-код ~ QR kodu ~ QR kodu"
+ },
+ {
+  "id": "qt",
+  "term": "QT",
+  "body": "(<i>slenq</i>) “cutie” (“qəşəng, çox gözəl”) sözünün onlayn qısaltması. Xüsusən cazibədar qız və ya qadın haqqında işlədilir .",
+  "page": 612,
+  "pdf_page": 613,
+  "head": "QT"
+ },
+ {
+  "id": "qualifier",
+  "term": "qualifier",
+  "ru": "спецификатор, уточнитель",
+  "tr": "niteleyici",
+  "az": "dəqiqləşdirici",
+  "body": "verilmiş dəyişənin fəaliyyət sahəsinin yerləşdiyi modulun və ya obyektin adını dəqiqləşdirmək üçün dəyişənin adına əlavə olunan önşəkilçi. Adların toqquşmasının (üst-üstə düşməsinin) qarşısını alır və proqramın oxunaqlığını yüksəldir. <i>Bax</i>: <sc>SCOPE, VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCOPE",
+    "id": "scope"
+   },
+   {
+    "type": "see",
+    "text": "VARIABLE",
+    "id": "variable"
+   }
+  ],
+  "page": 612,
+  "pdf_page": 613,
+  "head": "qualifier ~ спецификатор, уточнитель ~ niteleyici ~ dəqiqləşdirici"
+ },
+ {
+  "id": "quantity",
+  "term": "quantity",
+  "ru": "количество",
+  "tr": "miktar",
+  "az": "miqdar",
+  "body": "elementlərin ümumi sayını göstərən müsbət və ya mənfi, tam və ya kəsr ədəd.",
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quantity ~ количество ~ miktar ~ miqdar"
+ },
+ {
+  "id": "quantize",
+  "term": "quantize",
+  "ru": "квантовать",
+  "tr": "nicemlemek",
+  "az": "kvantlama",
+  "body": "elementin ayrı-ayrı vahidlərə (hissələrə) bölünməsi və hər bir vahidin kəmiyyətinin müəyyənləşdirilməsi. <i>Kvantlamadan</i> rabitə vasitələrində və CD-ROM texnologiyasında analoq siqnalların (danışıq və musiqi) diskret siqnallara (ikilik qiymətlərə) ayrılması üçün istifadə olunur. <i>Bax</i>: <sc>DIGITIZE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITIZE",
+    "id": "digitize"
+   }
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quantize ~ квантовать ~ nicemlemek ~ kvantlama"
+ },
+ {
+  "id": "quantum",
+  "term": "quantum",
+  "ru": "квант",
+  "tr": "nicem, kuvantum",
+  "az": "kvant",
+  "body": "<b>1.</b> Rabitə sistemlərində: siqnalın kvantlamaqla bölünməsi zamanı yaranan element. <b>2.</b> Zaman paylaşımı (<sc>TIME-SHARING</sc>) sistemlərində: ən kiçik zaman vahidi – <i>kvant</i> zamanı (<sc>TIME SLICE</sc>). <b>3.</b> Ümumi anlamda: nəyinsə miqdarı; fizikada: şüalanma enerjisi vahidi.",
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quantum ~ квант ~ nicem, kuvantum ~ kvant"
+ },
+ {
+  "id": "quantum-computer",
+  "term": "quantum computer",
+  "ru": "квантовый компьютер",
+  "tr": "kuantum bilgisayarı",
+  "az": "kvant kompüteri",
+  "body": "kvant mexanikası əsasında işləyən hesablama qurğusu. <i>Kvant kompüteri</i> klassik mexanikaya əsaslanan klassik kompüterlərdən prinsip etibarilə fərqlənir. Tam miqyaslı <i>kvant kompüteri</i> hələlik hipotetik qurğudur. Onun qurulması kvant mexanikasının çoxlu zərrəciklər sahəsində ciddi inkişafı və mürəkkəb eksperimentlərlə bağlıdır. Məhdud (128 kubit'ədək) <i>kvant kompüterləri</i> artıq qurulub. <i>Kvant kompüterinin</i> yaradılması ideyasını 1980-ci ildə sovet riyaziyyatçısı Y.İ.Manin “Вычислимое и невычислимое” kitabında irəli sürmüşdür. Bioloji sistemlərə bənzər mürəkkəb çoxzərrəcikli sistemləri fizika metodları ilə tədqiq etmək istədikdə <i>kvant kompüterlərinə</i> zərurət yaranır. Belə sistemlərin kvant vəziyyətlərinin fəzası onu təşkil edən real zərrəciklərin <i>n</i> miqdarının eksponenti kimi artır. Bu da hətta <i>n</i> = 10 halında həmin sistemlərin davranışını klassik kompüterlərdə modelləşdirməyi mümkünsüz edir. Ona görə də Nobel mükafatı laureatı R.Feynman <i>kvant kompüteri</i> yaratmağı təklif edib. <i>Kvant kompüteri</i> hesablamalar üçün adi (klassik) alqoritmlərdən deyil, kvant alqoritmləri adlandırılan alqoritmlərdən istifadə edir. <i>Bax</i>: <sc>COMPUTER, QUBIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER",
+    "id": "computer"
+   },
+   {
+    "type": "see",
+    "text": "QUBIT",
+    "id": "qubit"
+   }
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quantum computer ~ квантовый компьютер ~ kuantum bilgisayarı ~ kvant kompüteri"
+ },
+ {
+  "id": "quantum-cryptography",
+  "term": "quantum cryptography",
+  "ru": "квантовая криптография",
+  "tr": "kuantum şifreleme",
+  "az": "kvant kriptoqrafiyası",
+  "body": "kriptoqrafiyanın gələcək inkişafı nəzərdə tutan istiqaməti. Heyzenberqin qeyri-müəyyənlik prinsipinə (Heisenberg uncertainty principle) görə, <i>kvant kriptoqrafiyası</i> sındırılması mümkün olmayan kodlar yaratmağa imkan verir. <i>Bax</i>: <sc>CRYPTOGRAPHY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRYPTOGRAPHY",
+    "id": "cryptography"
+   }
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quantum cryptography ~ квантовая криптография ~ kuantum şifreleme ~ kvant kriptoqrafiyası"
+ },
+ {
+  "id": "quasi-language",
+  "term": "quasi-language",
+  "ru": "квазиязык, псевдоязык",
+  "tr": "yarı-dil",
+  "az": "kvazi-dil",
+  "body": "ciddi iş üçün yararsız olan qeyri-mükəmməl proqramlaşdırma dilinin alçaldıcı adı.",
+  "figures": [
+   "p614-2"
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "quasi-language ~ квазиязык, псевдоязык ~ yarı-dil ~ kvazi-dil"
+ },
+ {
+  "id": "qubit",
+  "term": "qubit",
+  "pron": "kü-bit",
+  "expansion": "quantum bit – kvant biti",
+  "body": "adi yaddaş mərtəbəsindən eyni zamanda iki vəziyyətdə ola bilməsi, yəni 0 və 1-i eyni zamanda saxlaya bilməsi ilə fərqlənir. <i>Bax</i>: <sc>QUANTUM COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QUANTUM COMPUTER",
+    "id": "quantum-computer"
+   }
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "qubit <kü-bit> (quantum bit – kvant biti)"
+ },
+ {
+  "id": "query",
+  "term": "query",
+  "ru": "запрос",
+  "tr": "sorgu",
+  "az": "sorğu",
+  "body": "verilənlər bazasının idarəolunması sistemində: bazadan obyektlərin axtarışı üçün meyarlar. <i>Sorğudan</i> çox zaman verilənlər bazasında tələb olunan informasiyanı aramaq üçün istifadə edilir; məsələn, <code>Last Name</code> sahəsində soyadı “Günəşli” olan bütün yazıları tapmaq gərəkdirsə, <i>sorğu</i> belə verilməlidir:\n<code>Last Name = “Günəşli”</code> Verilənlər bazası <i>sorğunu</i> alan kimi axtardığı yazını tapanadək bütün yazıları “gözdən keçirir”. Çox zaman verilənlər bazalarına <i>sorğular</i> daha mürəkkəb və dolaşıq ifadə şəklində olur, məsələn:\n<code>Last Name = “Günəşli” or ( Age &gt;</code>\n<code>18 and Age &lt; 35 )</code>\n<i>Bax</i>: <sc>DATABASE, QUERY LANGUAGE, SQL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATABASE",
+    "id": "database"
+   },
+   {
+    "type": "see",
+    "text": "QUERY LANGUAGE",
+    "id": "query-language"
+   },
+   {
+    "type": "see",
+    "text": "SQL",
+    "id": "sql"
+   }
+  ],
+  "figures": [
+   "p614-3"
+  ],
+  "page": 613,
+  "pdf_page": 614,
+  "head": "query ~ запрос ~ sorgu ~ sorğu"
+ },
+ {
+  "id": "query-by-example",
+  "term": "query by example",
+  "expansion": "QBE",
+  "ru": "запрос по образцу",
+  "tr": "örnekle sorgulama",
+  "az": "örnəyə görə sorğu",
+  "body": "relyasiyalı verilənlər bazasının idarəolunması sistemində: sadə sorğu dili. 1975-ci ildə IBM şirkətində işlənib hazırlanıb. <i>Örnəyə görə sorğudan</i> istifadə etməklə istifadəçi seçimin aparılacağı sahələri, cədvəllərarası əlaqələri və arama meyarlarını birbaşa verilənlər bazasının cədvəllərinin və yazılarının strukturunun əyani göstərildiyi ekran formalarında müəyyənləşdirir. Beləliklə, istifadəçi baxımından sorğunun qurulması, sadəcə, ekrandakı formada lazım olan elementlərin qeyd edilməsindən ibarət olur. <i>Bax</i>: <sc>DBMS, RDBMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "RDBMS",
+    "id": "rdbms"
+   }
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "query by example (QBE) ~ запрос по образцу ~ örnekle sorgulama ~ örnəyə görə sorğu"
+ },
+ {
+  "id": "query-language",
+  "term": "query language",
+  "ru": "язык запросов",
+  "tr": "sorgulama dili",
+  "az": "sorğu dili",
+  "body": "verilənlər bazasında informasiyanın axtarılması və əks etdirilməsi üçün verilənlərlə manipulyasiya dilinin altçoxluğu. <i>Bax</i>: <sc>DATA MANIPULATION LANGUAGE, DBMS, PROGRAMMING LANGUAGE, QUERY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA MANIPULATION LANGUAGE",
+    "id": "data-manipulation-language"
+   },
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMING LANGUAGE",
+    "id": "programming-language"
+   },
+   {
+    "type": "see",
+    "text": "QUERY",
+    "id": "query"
+   }
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "query language ~ язык запросов ~ sorgulama dili ~ sorğu dili"
+ },
+ {
+  "id": "question-mark",
+  "term": "question mark",
+  "expansion": "?",
+  "ru": "вопросительный знак",
+  "tr": "soru işareti",
+  "az": "sual işarəsi",
+  "body": "<b>1.</b> Bəzi əməliyyat sistemlərində və tətbiqi proqramlarda: istənilən bir simvolu göstərmək üçün istifadə olunan xüsusi işarə; məsələn, MS-DOS əməliyyat sistemində faylın adının B?G.DOC təsviri BAG.DOC, BIG.DOC, BOG.DOC, BUG.DOC ola bilər. <i>Tut</i>: <sc>ASTERISK (2)</sc>. <b>2.</b> BASIC proqramlaşdırma dilində: PRINT komandasının qısa forması.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ASTERISK (2)",
+    "id": "asterisk"
+   }
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "question mark (?) ~ вопросительный знак ~ soru işareti ~ sual işarəsi"
+ },
+ {
+  "id": "queue",
+  "term": "queue",
+  "ru": "очередь",
+  "tr": "kuyruk",
+  "az": "növbə",
+  "body": "elementləri yalnız daxil edildikləri ardıcıllıqla uzaqlaşdırıla bilən (“birinci girdi – birinci çıxdı” şərtinə uyğun olaraq) verilənlər strukturu. <i>Növbədə</i> iki əsas əməliyyat bunlardır: enqueue (artırma) – <i>növbəyə</i> yeni element əlavə olunur və dequeue (uzaqlaşdırma) – ən əski element <i>növbədən</i> çıxarılır. Çeşidli <i>növbə</i> növləri də vardır ki, onlardan elementin uzaqlaşdırılması daxilolma ardıcıllığına deyil, başqa faktorlara əsaslanır; məsələn, öncəlikli <i>növbədə</i> (<sc>PRIORITY QUEUE</sc>) elementlər onların hər birinə verilmiş üstünlük (prioritet) qiymətinə uyğun olaraq uzaqlaşdırılır. <i>Tut</i>: <sc>STACK</sc>; <i>Bax</i>: <sc>DEQUE, DEQUEUE, ELEMENT, ENQUEUE, FIFO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "STACK",
+    "id": "stack"
+   },
+   {
+    "type": "see",
+    "text": "DEQUE",
+    "id": "deque"
+   },
+   {
+    "type": "see",
+    "text": "DEQUEUE",
+    "id": "dequeue"
+   },
+   {
+    "type": "see",
+    "text": "ELEMENT",
+    "id": "element"
+   },
+   {
+    "type": "see",
+    "text": "ENQUEUE",
+    "id": "enqueue"
+   },
+   {
+    "type": "see",
+    "text": "FIFO",
+    "id": "fifo"
+   }
+  ],
+  "figures": [
+   "Q-03"
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "queue ~ очередь ~ kuyruk ~ növbə"
+ },
+ {
+  "id": "queued-access-method",
+  "term": "queued access method",
+  "expansion": "QAM",
+  "ru": "метод доступа с очередями",
+  "tr": "kuyruklu erişim yöntemi",
+  "az": "növbəli erişim üsulu",
+  "body": "informasiyanın proqram və kompüterin giriş-çıxış qurğuları arasında ötürülməsini sinxronlaşdırmaq yoluyla giriş-çıxış əməliyyatındakı gecikmələri mümkün qədər azaldan (minimallaşdıran) proqramlaşdırma üsulu.",
+  "page": 614,
+  "pdf_page": 615,
+  "head": "queued access method (QAM) ~ метод доступа с очередями ~ kuyruklu erişim yöntemi ~ növbəli erişim üsulu"
+ },
+ {
+  "id": "quickbasic",
+  "term": "QuickBASIC",
+  "body": "<i>Bax</i>: <sc>QBASIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QBASIC",
+    "id": "qbasic"
+   }
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "QuickBASIC"
+ },
+ {
+  "id": "quick-reference-card",
+  "term": "quick reference card",
+  "body": "(“tez tanışlıq kartı”, “tez xatırlama kartı”) tətbiqi proqramda iş zamanı istifadə olunan önəmli və gərəkli komandaların siyahısından ibarət olan və adətən, bir neçə dəfə qatlanmış böyük olmayan kağız vərəqi (Q-04).",
+  "figures": [
+   "Q-04"
+  ],
+  "page": 614,
+  "pdf_page": 615,
+  "head": "quick reference card"
+ },
+ {
+  "id": "quick-sort",
+  "term": "quick sort",
+  "ru": "быстрая сортировка",
+  "tr": "hızlı sıralama",
+  "az": "sürətli çeşidləmə",
+  "body": "başlıca strategiyası “ayır-buyur” prinsipi olan səmərəli çeşidləmə alqoritmi. <i>Sürətli çeşidləmə</i> siyahıda orta qiymətin, yəni mərkəzi elementin müəyyənləşdirilməsindən başlayır, sonra median siyahının ən sonuna yerləşdirilir. Daha sonra qiymətləri mərkəzi elementdən kiçik olan elementlərin hamısı siyahının bir yarısına, qalanlar isə o biri yarısına sürüşdürülür. Bundan sonra oxşaq prosedur siyahının hər bir hissəsi üçün yerinə yetirilir və bu, sonadək davam etdirilir. <i>Sürətli çeşidləmə</i> alqoritmi 1960-cı ildə ingilis informatiki Toni Hoar (Tony Hoare) tərəfindən tələbəykən Moskva Dövlət Universitetində ezamiyyətdə olarkən işlənib hazırlanıb. O zaman Toni maşın tərcüməsi layihəsində çalışırdı. O elə alqoritm işləyib hazırladı ki, tərcümə olunası sözlər maqnit lentində saxlanan rusca-ingiliscə lüğətə uyğun düzülsün. <i>Bax</i>: <sc>BUBBLE SORT, INSERTION SORT, MERGE SORT, SORT ALGORITHM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUBBLE SORT",
+    "id": "bubble-sort"
+   },
+   {
+    "type": "see",
+    "text": "INSERTION SORT",
+    "id": "insertion-sort"
+   },
+   {
+    "type": "see",
+    "text": "MERGE SORT",
+    "id": "merge-sort"
+   },
+   {
+    "type": "see",
+    "text": "SORT ALGORITHM",
+    "id": "sort-algorithm"
+   }
+  ],
+  "figures": [
+   "Q-05",
+   "p616-3"
+  ],
+  "page": 615,
+  "pdf_page": 616,
+  "head": "quick sort ~ быстрая сортировка ~ hızlı sıralama ~ sürətli çeşidləmə"
+ },
+ {
+  "id": "quicktime",
+  "term": "QuickTime",
+  "body": "müxtəlif formatlı rəqəmsal video, səs, mətn, animasiya, musiqi və panoramlı görüntüləri canlandırmaq üçün multimedia texnologiyası. 1991-ci ildə Apple şirkəti tərəfindən işlənib hazırlanıb. <i>QuickTime</i> həm də başqa proqramların istifadə edə biləcəyi multimedia freymvorkdur. Öz multimedia məsələlərini həll etmək üçün bəzi proqramlar, məsələn, Apple şirkətinin istehsalı olan iTunes, iMovie və Final Cut Pro, eləcə də başqa istehsalçıların proqram məhsulları (Adobe Photoshop CS4, Ulead Video Studio) <i>QuickTime-</i>dan istifadə edir. <i>Bax</i>: <sc>MULTIMEDIA FRAMEWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTIMEDIA FRAMEWORK"
+   }
+  ],
+  "page": 615,
+  "pdf_page": 616,
+  "head": "QuickTime"
+ },
+ {
+  "id": "quit",
+  "term": "quit",
+  "ru": "выход из системы",
+  "tr": "bitirmek, ayrılmak",
+  "az": "bitirmək, sistemdən çıxış",
+  "body": "proqramın yerinə yetirilməsinin “səliqəli” dayandırılması. <i>Sistemdən çıxış</i> proqramın işini normal kəsib idarəetməni əməliyyat sisteminə vermək məqsədilə aparılır. <i>Bax</i>: <sc>ABORT, BOMB, CRASH, EXIT, HANG, TERMINATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ABORT",
+    "id": "abort"
+   },
+   {
+    "type": "see",
+    "text": "BOMB",
+    "id": "bomb"
+   },
+   {
+    "type": "see",
+    "text": "CRASH",
+    "id": "crash"
+   },
+   {
+    "type": "see",
+    "text": "EXIT",
+    "id": "exit"
+   },
+   {
+    "type": "see",
+    "text": "HANG",
+    "id": "hang"
+   },
+   {
+    "type": "see",
+    "text": "TERMINATE",
+    "id": "terminate"
+   }
+  ],
+  "page": 615,
+  "pdf_page": 616,
+  "head": "quit ~ выход из системы ~ bitirmek, ayrılmak ~ bitirmək, sistemdən çıxış"
+ },
+ {
+  "id": "qwerty-keyboard",
+  "term": "QWERTY keyboard",
+  "ru": "клавиатура QWERTY, стандартная клавиатура",
+  "tr": "QWERTY klavyesi",
+  "az": "QWERTY klaviaturası",
+  "body": "mətn klavişlərinin standart amerikan düzülüşünə uyğun düzüldüyü klaviatura; onun adı klaviaturanın üçüncü sırasındakı ilk altı klavişdən yaranıb. Alternativ düzülüş – Dvorak klaviaturası daha əlverişli hesab olunsa da, <i>QWERTY klaviaturası</i> çoxdan öz mövqeyini möhkəmlədib və daha geniş yayılıb. <i>Bax</i>: <sc>KEYBOARD</sc>; <i>Tut</i>: <sc>AZERTY, DVORAK KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   },
+   {
+    "type": "compare",
+    "text": "AZERTY",
+    "id": "azerty"
+   },
+   {
+    "type": "compare",
+    "text": "DVORAK KEYBOARD",
+    "id": "dvorak-keyboard"
+   }
+  ],
+  "figures": [
+   "Q-06"
+  ],
+  "page": 615,
+  "pdf_page": 616,
+  "head": "QWERTY keyboard ~ клавиатура QWERTY, стандартная клавиатура ~ QWERTY klavyesi ~ QWERTY klaviaturası"
+ }
+]

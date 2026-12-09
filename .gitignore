@@ -1,0 +1,7 @@
+# pipeline intermediates (~700 MB); regenerate with the steps in README.md
+build/
+__pycache__/
+*.pyc
+
+# source PDF (22 MB): input to the pipeline, not needed to serve the site
+*.pdf

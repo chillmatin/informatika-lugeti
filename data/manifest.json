@@ -1,0 +1,143 @@
+{
+ "title": "İnformatika terminlərinin izahlı lüğəti",
+ "source": "Informasiya_terminlerinin_izahli_lugeti.pdf (İsmayıl Calallı, 2017)",
+ "sections": [
+  {
+   "key": "0",
+   "file": "sections/0.json",
+   "count": 64
+  },
+  {
+   "key": "a",
+   "file": "sections/a.json",
+   "count": 362
+  },
+  {
+   "key": "b",
+   "file": "sections/b.json",
+   "count": 335
+  },
+  {
+   "key": "c",
+   "file": "sections/c.json",
+   "count": 581
+  },
+  {
+   "key": "d",
+   "file": "sections/d.json",
+   "count": 499
+  },
+  {
+   "key": "e",
+   "file": "sections/e.json",
+   "count": 270
+  },
+  {
+   "key": "f",
+   "file": "sections/f.json",
+   "count": 283
+  },
+  {
+   "key": "g",
+   "file": "sections/g.json",
+   "count": 149
+  },
+  {
+   "key": "h",
+   "file": "sections/h.json",
+   "count": 197
+  },
+  {
+   "key": "i",
+   "file": "sections/i.json",
+   "count": 351
+  },
+  {
+   "key": "j",
+   "file": "sections/j.json",
+   "count": 38
+  },
+  {
+   "key": "k",
+   "file": "sections/k.json",
+   "count": 71
+  },
+  {
+   "key": "l",
+   "file": "sections/l.json",
+   "count": 248
+  },
+  {
+   "key": "m",
+   "file": "sections/m.json",
+   "count": 360
+  },
+  {
+   "key": "n",
+   "file": "sections/n.json",
+   "count": 144
+  },
+  {
+   "key": "o",
+   "file": "sections/o.json",
+   "count": 140
+  },
+  {
+   "key": "p",
+   "file": "sections/p.json",
+   "count": 357
+  },
+  {
+   "key": "q",
+   "file": "sections/q.json",
+   "count": 27
+  },
+  {
+   "key": "r",
+   "file": "sections/r.json",
+   "count": 297
+  },
+  {
+   "key": "s",
+   "file": "sections/s.json",
+   "count": 599
+  },
+  {
+   "key": "t",
+   "file": "sections/t.json",
+   "count": 264
+  },
+  {
+   "key": "u",
+   "file": "sections/u.json",
+   "count": 98
+  },
+  {
+   "key": "v",
+   "file": "sections/v.json",
+   "count": 153
+  },
+  {
+   "key": "w",
+   "file": "sections/w.json",
+   "count": 148
+  },
+  {
+   "key": "x",
+   "file": "sections/x.json",
+   "count": 36
+  },
+  {
+   "key": "y",
+   "file": "sections/y.json",
+   "count": 19
+  },
+  {
+   "key": "z",
+   "file": "sections/z.json",
+   "count": 22
+  }
+ ],
+ "entries": 6112,
+ "figures": 1282
+}

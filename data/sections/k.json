@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "k-k",
+  "term": "k, K",
+  "body": "<sc>KILOBYTE</sc> (bəzən <i>kiloom</i>, yaxud başqa metrik vahidlər) üçün abreviatura. Şərti olaraq qəbul olunub ki, böyük <i>K</i> hərfi 1024 vuruğunu, kiçik <i>k</i> isə, metrik sistemdə olduğu kimi (kiloqram, kilo-metr və s.), 1000 vuruğunu ifadə edir. <i>Bax</i>: <sc>BYTE, MEGABYTE, MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BYTE",
+    "id": "byte"
+   },
+   {
+    "type": "see",
+    "text": "MEGABYTE",
+    "id": "megabyte"
+   },
+   {
+    "type": "see",
+    "text": "MEMORY",
+    "id": "memory"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "k, K"
+ },
+ {
+  "id": "kr",
+  "term": "K&R",
+  "expansion": "Kernighan and Ritchie",
+  "body": "C dilinin de-fakto standartı kimi qəbul olunan kitabın (The C Programming Language, Prentice-Hall, 1978) müəlliflərinin soyadlarına (Kerniqan və Riçi) istinad. <i>Bax</i>: <sc>C</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "C",
+    "id": "c"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "K&R (Kernighan and Ritchie)"
+ },
+ {
+  "id": "krc",
+  "term": "K&RC",
+  "body": "C proqramlaşdırma dilinin Brayan V.Kerniqan (Brain W.Kernighan) və Dennis M.Riçi (Dennis M.Ritchie) tərəfindən hazırlanmış versiyası. ANSI komitəsi C dilinin daha formal standartını istəyib hazırlayanadək <i>K&amp;RC</i> qeyri-rəsmi standart idi. <i>Bax</i>: <sc>ANSIC, C</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANSIC"
+   },
+   {
+    "type": "see",
+    "text": "C",
+    "id": "c"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "K&RC"
+ },
+ {
+  "id": "kb",
+  "term": "k/b",
+  "body": "<i>Bax</i>: <sc>KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   }
+  ],
+  "figures": [
+   "p433-2"
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "k/b"
+ },
+ {
+  "id": "k6",
+  "term": "K6",
+  "expansion": "AMD K6",
+  "body": "Intel şirkətinin Pentium II prosessoruna analoqu olan, AMD firmasının istehsal etdiyi mikroprosessorlar ailəsi. 1997-ci ildə təqdim olunub. <i>K6</i> prosessoru kompüter bazarına əhəmiyyətli təsir göstərib və Intel prosessorları ilə ciddi rəqabət aparıb. <i>Bax</i>: <sc>CPU</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CPU",
+    "id": "central-processing-unit"
+   }
+  ],
+  "figures": [
+   "K-01"
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "K6 (AMD K6)"
+ },
+ {
+  "id": "karaoke",
+  "term": "Karaoke",
+  "ru": "караоке",
+  "tr": "karaoke",
+  "az": "karaoke",
+  "body": "mahnıların kompüterdə musiqili müşayiəti (akkompanementi). \"Karaoke CD\" termininə də rast gəlinir. Yaponca <b>kara</b> 空 \" boş, yox\" və <b>ōke</b>sutora オーケストラ \"orkestr\" sözlərinin birləşməsindən yaranıb, “orkestrin yoxluğu”, “solistsiz orkestr” anlamını verir.",
+  "page": 432,
+  "pdf_page": 433,
+  "head": "Karaoke ~ караоке ~ karaoke ~ karaoke"
+ },
+ {
+  "id": "kb-2",
+  "term": "Kb",
+  "body": "<i>Bax</i>: <sc>KILOBIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBIT",
+    "id": "kilobit"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "Kb"
+ },
+ {
+  "id": "kb-3",
+  "term": "KB",
+  "body": "<i>Bax</i>: <sc>KILOBYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBYTE",
+    "id": "kilobyte"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "KB"
+ },
+ {
+  "id": "kbit",
+  "term": "Kbit",
+  "body": "<i>Bax</i>: <sc>KILOBIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBIT",
+    "id": "kilobit"
+   }
+  ],
+  "page": 432,
+  "pdf_page": 433,
+  "head": "Kbit"
+ },
+ {
+  "id": "kbps",
+  "term": "KBps",
+  "body": "<b>k</b>ilo<b>B</b>ytes <b>p</b>er <b>s</b>econd. <i>Bax</i>: <sc>BAUD, KILOBYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BAUD",
+    "id": "baud"
+   },
+   {
+    "type": "see",
+    "text": "KILOBYTE",
+    "id": "kilobyte"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "KBps"
+ },
+ {
+  "id": "kbps-2",
+  "term": "Kbps",
+  "body": "<i>Bax</i>: <sc>KILOBITS PER SECOND</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBITS PER SECOND",
+    "id": "kilobits-per-second"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "Kbps"
+ },
+ {
+  "id": "kbyte",
+  "term": "Kbyte",
+  "body": "<i>Bax</i>: <sc>KILOBYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBYTE",
+    "id": "kilobyte"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "Kbyte"
+ },
+ {
+  "id": "kc",
+  "term": "Kc",
+  "body": "<i>Bax</i>: <sc>KILOCYCLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOCYCLE"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "Kc"
+ },
+ {
+  "id": "kde-software-compilation",
+  "term": "KDE Software Compilation",
+  "expansion": "KDE SC",
+  "body": "sərbəst iş masası mühiti və proqramlar yığını. 2000-ci ilədək <b>KDE</b> (“K Desktop Enviroment”) kimi tanınırdı. Əsası 1996-cı ildə Tübingen Universitetinin (Almaniya) tələbəsi Mattias Ettrix (Matthias Ettrich) tərəfindən qoyulub. Çarpaz platformalı gəlişdirmə alətləri olan Qt əsasında qurulub. Başlıca olaraq X Window System və Wayland qrafik altsistemlərindən istifadə edən UNIX-əbənzər əməliyyat sistemləri altında işləyir. KDE 4 texnologiyasının yeni nəsli qismən Microsoft Windows və Mac OS X əməliyyat sistemlərində işləyir. <i>KDE SC</i> tərkibinə gündəlik işləri yerinə yetirmək üçün bir-biri ilə sıx inteqrasiya olunmuş proqramlar toplusu daxildir. <i>KDE</i> layihəsi çərçivəsində Kdevelop inteqrasiyalı gəlişdirmə mühiti, Calligra Suite ofis paketi, Amarok musiqi pleyeri və başqa proqramlar işlənib hazırlanır. Bu proqramlar <i>KDE SC</i> tərkibinə daxil deyil.",
+  "figures": [
+   "K-02",
+   "p434-2"
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "KDE Software Compilation (KDE SC)"
+ },
+ {
+  "id": "kerberos",
+  "term": "Kerberos",
+  "body": "açıq açarla autentifikasiya və şifrləmə texnologiyasının adı. 1980-ci illərin ortasında Massaçusets Texnologiya İnstitutunda (<sc>MIT</sc>) DES standartının bazasında yaradılıb. Qədim yunan mifologiyasında yeraltı aləmin girişini qoruyan üçbaşlı köpək <i>Kerberos</i> adlanırdı. <i>Bax</i>: <sc>AUTHENTICATION, KDC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AUTHENTICATION",
+    "id": "authentication"
+   },
+   {
+    "type": "see",
+    "text": "KDC"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "Kerberos"
+ },
+ {
+  "id": "kermit",
+  "term": "Kermit",
+  "body": "faylların ötürülməsi üçün asinxron rabitədə istifadə olunan protokol. 1981-ci ildə Kolumbiya Universitetində (ABŞ) Frank da Kruzo tərəfindən işlənib hazırlanıb. Başlıca olaraq informasiyanın mikrokompüterlər arasında ötürülməsi vasitəsi kimi nəzərdə tutulub. <i>Kermit</i> protokolundan telefon xətləri ilə rabitə üçün nəzərdə tutulmuş bir çox proqram paketlərində istifadə olunur. İnformasiya dəyişən uzunluqlu (adətən, 96 bayta kimi) bloklarla (paketlərlə) ötürülür və hər bir paket veriliş xətasına görə yoxlanılır. İdarəedici simvollar ASCII-nin standart çap simvollarına (32-dən 126-dək onluq kodlar) çevrilir və bu şəkildə adresat tərəfindən düzgün oxunacaq riski olmadan göndərilə bilər. <i>Tut</i>: <sc>XMODEM, YMODEM, ZMODEM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "XMODEM",
+    "id": "xmodem"
+   },
+   {
+    "type": "compare",
+    "text": "YMODEM",
+    "id": "ymodem"
+   },
+   {
+    "type": "compare",
+    "text": "ZMODEM",
+    "id": "zmodem"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "Kermit"
+ },
+ {
+  "id": "kern",
+  "term": "kern",
+  "body": "<i>Bax</i>: <sc>KERNING</sc><b>.</b>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KERNING",
+    "id": "kerning"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "kern"
+ },
+ {
+  "id": "kernel",
+  "term": "kernel",
+  "ru": "ядро",
+  "tr": "çekirdek",
+  "az": "nüvə",
+  "body": "əməliyyat sisteminin, adətən, rezident olaraq operativ yaddaşda yerləşən hissəsi. <i>Nüvə</i> təhlükəsizlik, zaman və tarixə nəzarət, operaiv yaddaşın və sistemin resurslarının bölüşdürülməsinin idarəolunması kimi ən vacib əməliyyatları yerinə yetirir. <i>Bax</i>: <sc>MICROKERNEL, OPERATING SYSTEM, UNIX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROKERNEL"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "UNIX",
+    "id": "unix"
+   }
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "kernel ~ ядро ~ çekirdek ~ nüvə"
+ },
+ {
+  "id": "kerning",
+  "term": "kerning",
+  "ru": "кернинг",
+  "tr": "kerning",
+  "az": "kerninq",
+  "body": "çap mətninin estetik qavranılmasını yaxşılaşdırmaq üçün müəyyən simvol cütlükləri (məsələn, AV, VA, YA və s. kimi cütlüklərin) arasında məsafənin (boşluğun, aproşun) tənzimlənməsi (adətən, kiçildilməsi). Həm əl ilə (<sc>MANUAL KERNING</sc>), həm də <i>kerninq</i> cütləri cədvəli əsasında nəşr sistemi tərəfindən avtomatik qoyulur. <i>Tut</i>: <sc>TRACKING</sc> (2); <i>Bax</i>: <sc>KERNING TABLE, CHARACTER, CHARACTER SPACING, FONT, LEADING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TRACKING (2)",
+    "id": "letter-spacing"
+   },
+   {
+    "type": "see",
+    "text": "KERNING TABLE"
+   },
+   {
+    "type": "see",
+    "text": "CHARACTER",
+    "id": "character"
+   },
+   {
+    "type": "see",
+    "text": "CHARACTER SPACING"
+   },
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   },
+   {
+    "type": "see",
+    "text": "LEADING",
+    "id": "leading"
+   }
+  ],
+  "figures": [
+   "K-03"
+  ],
+  "page": 433,
+  "pdf_page": 434,
+  "head": "kerning ~ кернинг ~ kerning ~ kerninq"
+ },
+ {
+  "id": "key",
+  "term": "key",
+  "ru": "Клавиша",
+  "tr": "tuş",
+  "az": "klaviş",
+  "head_sense": 1,
+  "body": "klaviaturanın üzərində simvollar yazılmış elementi. <i>Bax</i>: <sc>KEYBOARD</sc>. <b>2. Ключ</b> ~ <b>anahtar</b> ~ <b>açar</b> – verilənlər bazalarının idarəolunmasında: verilənlər faylında yazı və ya yazılar qrupunun identifikatoru. Çox zaman <i>açar</i> ayrıca bir sahə kimi təyin olunur; belə sahə açar sahəsi, yaxud indeks sahəsi adlanır. Verilənlər bazalarının idarəolunması sistemlərinin əksəriyyətində <i>açarlar</i> (tək və ya mürəkkəb açar sahələri) <i>açar</i> cədvəllərində saxlanır və lazım olan yazının axtarışını tezləşdirmək üçün onlar xüsusi qaydada indekslənir. Verilənlər bazasının idarəolunması sistemlərinin bir çoxunda bu <i>açar</i> cədvəllərinə indeks faylları (<sc>INDEX FILES</sc>) deyilir. <i>Bax</i>: <sc>B-TREE, HASHING, INDEX, INVERTED LIST</sc>. <b>3. Ключ</b> ~ <b>anahtar</b> ~ <b>açar</b> – kompüteri icazəsiz müdaxilədən qorumaq üçün mexaniki kilidin adi açarı. <b>4. Ключ</b> ~ <b>anahtar</b> ~ <b>açar</b> – kodlaşdırılmış verilənlərin şifrinin açılması üçün kod. <i>Bax</i>: <sc>ENCRYPTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   },
+   {
+    "type": "see",
+    "text": "B-TREE",
+    "id": "b-tree"
+   },
+   {
+    "type": "see",
+    "text": "HASHING",
+    "id": "hashing"
+   },
+   {
+    "type": "see",
+    "text": "INDEX",
+    "id": "index"
+   },
+   {
+    "type": "see",
+    "text": "INVERTED LIST",
+    "id": "inverted-list"
+   },
+   {
+    "type": "see",
+    "text": "ENCRYPTION",
+    "id": "encryption"
+   }
+  ],
+  "figures": [
+   "K-04"
+  ],
+  "page": 434,
+  "pdf_page": 435,
+  "head": "key ~ 1. Клавиша ~ tuş ~ klaviş"
+ },
+ {
+  "id": "keyboard",
+  "term": "keyboard",
+  "ru": "клавиатура",
+  "tr": "klavye",
+  "az": "klaviatura",
+  "body": "kompüter sisteminin əsas qurğularından biri. Yazı makinasında olduğu kimi, <i>klaviatura</i> yalnız giriş qurğusudur, çünki informasiya axını ondan bir istiqamətə – <i>klaviaturadan</i> kompüterə doğru hərəkət edir. Mikrokompüterlərdən qabaq yaranmış minikompüterlər və meynfreymlərdən başlayaraq <i>klaviatura</i> və displeyin kombinasiyasına kompüterin konsolu (<sc>CONSOLE</sc>) deyilib. CON adı (işarəsi) MS-DOS əməliyyat sisteminin sintaksisində mövcuddur, məsələn, bu qurğulardan hər hansı birinə və ya hər ikisinə müraciət etmək üçün istifadə edilir. Kompüter <i>klaviaturalarının</i> hamısında çap simvollarının standart yığını olur və onlar şərti olaraq QWERTY (klavişlərin yuxarı sətrində soldakı hərflərə görə) adlandırılan ardıcıllıqla yerləşir (yazı makinalarının əksəriyyətində olduğu kimi). <i>Klaviaturaların</i> əksəriyyətində kalkulyatora bənzər yardımçı rəqəm <i>klaviaturası</i> da olur. <i>Klaviaturaların</i> hamısında bir sıra xüsusi klavişlər CTRL, ALT və SHIFT, Apple Macintosh <i>klaviaturalarında</i> isə Command, Option klavişləri olur; bu xüsusi klavişlərdən başqa klavişlərin mənasını dəyişmək üçün istifadə edilir. <i>Bax</i>: <sc>AT KEYBOARD, CHARACTER CODE, CONTROL KEY, DVORAK KEYBOARD, ENHANCED KEYBOARD, ERGONOMIC KEYBOARD, FUNCTION KEY, KEYBOARD CONTROLLER, KEYBOARD ENHANCER, KEY CAP, KEY CODE, NUMERIC KEY PAD, PC/XT KEYBOARD, QWERTY KEYBOARD, SCAN CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AT KEYBOARD",
+    "id": "at-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "CHARACTER CODE",
+    "id": "character-code"
+   },
+   {
+    "type": "see",
+    "text": "CONTROL KEY",
+    "id": "control-key"
+   },
+   {
+    "type": "see",
+    "text": "DVORAK KEYBOARD",
+    "id": "dvorak-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "ENHANCED KEYBOARD",
+    "id": "enhanced-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "ERGONOMIC KEYBOARD",
+    "id": "ergonomic-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "FUNCTION KEY",
+    "match": "fuzzy",
+    "id": "function-keys"
+   },
+   {
+    "type": "see",
+    "text": "KEYBOARD CONTROLLER",
+    "id": "keyboard-controller"
+   },
+   {
+    "type": "see",
+    "text": "KEYBOARD ENHANCER",
+    "id": "keyboard-enhancer"
+   },
+   {
+    "type": "see",
+    "text": "KEY CAP"
+   },
+   {
+    "type": "see",
+    "text": "KEY CODE",
+    "id": "key-code"
+   },
+   {
+    "type": "see",
+    "text": "NUMERIC KEY PAD"
+   },
+   {
+    "type": "see",
+    "text": "PC/XT KEYBOARD",
+    "id": "pcxt-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "QWERTY KEYBOARD",
+    "id": "qwerty-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "SCAN CODE",
+    "id": "scan-code"
+   }
+  ],
+  "page": 434,
+  "pdf_page": 435,
+  "head": "keyboard ~ клавиатура ~ klavye ~ klaviatura"
+ },
+ {
+  "id": "keyboard-buffer",
+  "term": "keyboard buffer",
+  "aliases": [
+   "type-ahead buffer"
+  ],
+  "ru": "буфер клавиатуры",
+  "tr": "klavye arabelleği",
+  "az": "klaviatura buferi",
+  "body": "klaviaturadan daxil edilmiş, ancaq hələ emal olunmamış son simvolları saxlamaq üçün sistemdə kiçik yaddaş sahəsi. Bəzi xidməti proqramların əlavə <i>klaviatura buferi</i> olur ki, bu da son daxil edilmiş simvolları redaktə və çoxlu sayda istifadə etməyə imkan verir.",
+  "page": 434,
+  "pdf_page": 435,
+  "head": "keyboard buffer (= type-ahead buffer) ~ буфер клавиатуры ~ klavye arabelleği ~ klaviatura buferi"
+ },
+ {
+  "id": "keyboard-controller",
+  "term": "keyboard controller",
+  "ru": "контроллер клавиатуры",
+  "tr": "klavye denetleyicisi",
+  "az": "klaviatura kontrolleri",
+  "body": "klaviaturada quraşdırılmış və klavişlərin basılmasını emal etmək üçün nəzərdə tutulmuş mikroprosessor. <i>Klaviatura kontrolleri</i> və onunla bağlı olan mikrosxem mərkəzi mikroprosessorun yerinə yetirəcəyi bəzi məsələləri həll etməklə kompüter sisteminin ümumi səmərəliliyini yüksəldir. <i>Bax</i>: <sc>CONTROLLER, KEY CODE, KEYBOARD.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONTROLLER",
+    "id": "controller"
+   },
+   {
+    "type": "see",
+    "text": "KEY CODE",
+    "id": "key-code"
+   },
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   }
+  ],
+  "page": 434,
+  "pdf_page": 435,
+  "head": "keyboard controller ~ контроллер клавиатуры ~ klavye denetleyicisi ~ klaviatura kontrolleri"
+ },
+ {
+  "id": "keyboard-enhancer",
+  "term": "keyboard enhancer",
+  "ru": "расширитель клавиатуры",
+  "tr": "klavye geliştiricisi",
+  "az": "klaviatura genişləndiricisi",
+  "body": "klavişlərin basılma siqnalları daxil olduqca onları emal edən və bəzi klavişlərin və ya onların kombinasiyasının mənasını yenidən təyin edən proqram; klaviatura utiliti (<sc>KEYBOARD UTILITY</sc>), makroproqram (<sc>MACRO PROGRAM</sc>) və ya makroutilit (<sc>MACRO UTILITY</sc>) kimi də tanınır. Bu proqramlardan makrosların – klavişlər kombinasiyalarının, siçanın hərəkətlərinin, menyu komandaları və ya müəyyən klavişlərə bağlanmış komandalar ardıcıllıqlarının yaradılması və saxlanması üçün də istifadə olunur.",
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboard enhancer ~ расширитель клавиатуры ~ klavye geliştiricisi ~ klaviatura genişləndiricisi"
+ },
+ {
+  "id": "keyboarding",
+  "term": "keyboarding",
+  "ru": "набор на клавиатуре",
+  "tr": "klavye ile yazma",
+  "az": "klaviaturada yazma",
+  "body": "verilənlərin klaviatura vasitəsilə daxil edilməsi. <i>Bax</i>: <sc>KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboarding ~ набор на клавиатуре ~ klavye ile yazma ~ klaviaturada yazma"
+ },
+ {
+  "id": "keyboard-processor",
+  "term": "keyboard processor",
+  "body": "<i>Bax</i>: <sc>KEYBOARD CONTROLLER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD CONTROLLER",
+    "id": "keyboard-controller"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboard processor"
+ },
+ {
+  "id": "keyboard-repeat",
+  "term": "keyboard repeat",
+  "body": "<i>Bax</i>: <sc>TYPEMATIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TYPEMATIC"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboard repeat"
+ },
+ {
+  "id": "keyboard-shortcut",
+  "term": "keyboard shortcut",
+  "body": "<i>Bax</i>: <sc>SHORTCUT (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SHORTCUT (1)",
+    "id": "shortcut"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboard shortcut"
+ },
+ {
+  "id": "keyboard-template",
+  "term": "keyboard template",
+  "ru": "шаблон клавиатуры",
+  "tr": "klavye şablonu",
+  "az": "klaviatura şablonu",
+  "body": "klaviaturanın üzərinə (adətən, funksional klavişlərin ətrafına) qoyulan və klavişlərin təyinatı göstərilmiş plastik və ya qalın kağız vərəqi. Adətən, konkret tətbiqi proqramda müəyyən klavişlərə mənimsədilən komanda funksiyaları haqqında xatırlatma üçün nəzərdə tutulub.",
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keyboard template ~ шаблон клавиатуры ~ klavye şablonu ~ klaviatura şablonu"
+ },
+ {
+  "id": "keycap",
+  "term": "keycap",
+  "ru": "клавишный колпачок",
+  "tr": "tuş kapağı",
+  "az": "klaviş qalpağı",
+  "body": "klaviaturada: klavişi tanıdan (identifikasiya edən) plastik element. <i>Bax</i>: <sc>KEY (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEY (1)",
+    "id": "key"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "keycap ~ клавишный колпачок ~ tuş kapağı ~ klaviş qalpağı"
+ },
+ {
+  "id": "key-code",
+  "term": "key code",
+  "ru": "код клавиши",
+  "tr": "tuş kodu",
+  "az": "klaviş kodu",
+  "body": "klaviaturada konkret klavişə mənimsədilən və onun basıldığını tanımaq üçün istifadə olunan unikal ədədi kod. <i>Klaviş kodu</i> klavişin üzərində olan nə hərf, nə rəqəm, nə simvoldur, nə də klavişi basdıqda generasiya olunan kod cədvəlinin elementidir; bu klavişin özünün xüsusi identifikatorudur. <i>Klaviş kodu</i> termini ən çox Apple Macintosh kompüterlərində istifadə olunur. <i>Tut</i>: <sc>CHARACTER CODE, KEYBOARD CONTROLLER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CHARACTER CODE",
+    "id": "character-code"
+   },
+   {
+    "type": "compare",
+    "text": "KEYBOARD CONTROLLER",
+    "id": "keyboard-controller"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "key code ~ код клавиши ~ tuş kodu ~ klaviş kodu"
+ },
+ {
+  "id": "key-disk",
+  "term": "key disk",
+  "ru": "ключевой диск",
+  "tr": "anahtar disk",
+  "az": "açar disk",
+  "body": "qoruyucu disket; üzü çıxarıla bilməyən və proqramın aktivləşdirilməsi zamanı disksürənə qoyulması vacib olan disket. <i>Tut</i>: <sc>DONGLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DONGLE",
+    "id": "dongle"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "key disk ~ ключевой диск ~ anahtar disk ~ açar disk"
+ },
+ {
+  "id": "key-field",
+  "term": "key field",
+  "ru": "ключевое поле",
+  "tr": "anahtar alanı",
+  "az": "açar sahəsi",
+  "body": "yazı strukturunda açarın bir hissəsi kimi göstərilən sahə və ya relyasiyalı cədvəlin atributu. Sahə ona görə <i>açar</i> (və ya indekslənmiş) kimi təyin olunur ki, axtarış əməliyyatı tezləşdirilsin və ya asanlaşdırılsın. <i>Bax</i>: <sc>ATTRIBUTE, FIELD, PRIMERY KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ATTRIBUTE",
+    "id": "attribute"
+   },
+   {
+    "type": "see",
+    "text": "FIELD",
+    "id": "field"
+   },
+   {
+    "type": "see",
+    "text": "PRIMERY KEY",
+    "match": "fuzzy",
+    "id": "primary-key"
+   }
+  ],
+  "page": 435,
+  "pdf_page": 436,
+  "head": "key field ~ ключевое поле ~ anahtar alanı ~ açar sahəsi"
+ },
+ {
+  "id": "key-frame",
+  "term": "key frame",
+  "aliases": [
+   "keyframe"
+  ],
+  "ru": "ключевой кадр",
+  "tr": "anahtar kare",
+  "az": "açar kadr",
+  "body": "rəqəmsal videofilm faylında: tam görüntüdən ibarət olan və sıxılması yalnız kadrın içindəki artıq informasiyanın uzaqlaşdırılması yolu ilə həyata keçirilən kadr. Animasiya və ya hərəkət effektlərində: atributun dəyişilməsi zamanı onun yeni durumunu (məsələn, lazım olan hərəkət trayektoriyasının başlanğıcını və ya sonunu, materialın dəyişməsini və s.) qeydə almaq üçün yaradılan kadr.",
+  "page": 435,
+  "pdf_page": 436,
+  "head": "key frame (= keyframe) ~ ключевой кадр ~ anahtar kare ~ açar kadr"
+ },
+ {
+  "id": "key-in",
+  "term": "key in",
+  "ru": "нажатие клавиши",
+  "tr": "tuşa basma",
+  "az": "klavişin basılması",
+  "body": "kompüterə simvolu, komandanı və s.-ni daxil etmək üçün müvafiq klavişə (yüngülcə) vurma. <i>Sin</i>: <sc>KEYSTROKE.</sc>",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "KEYSTROKE",
+    "id": "keystroke"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "key in ~ нажатие клавиши ~ tuşa basma ~ klavişin basılması"
+ },
+ {
+  "id": "keypad",
+  "term": "keypad",
+  "body": "<i>Bax</i>: <sc>NUMERIC KEYPAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NUMERIC KEYPAD",
+    "id": "numeric-keypad"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "keypad"
+ },
+ {
+  "id": "keypunch",
+  "term": "keypunch",
+  "ru": "клавишный перфоратор",
+  "tr": "kart zımbası, delgi makinesi",
+  "az": "klavişli perforator",
+  "body": "ilk elektron hesablama maşınlarında proqramları və verilənləri daxil etmək üçün istifadə olunan xüsusi kağız kartlarda müəyyən mövqelərdə deşiklər açmaq üçün klaviaturalı qurğu. XX əsrin başlanğıcından 1970-ci illərin ortalarına qədər verilənlərin emalında əsas qurğulardan biri olan <i>perforatorlarda</i>, adətən, 80 sütunlu kartlardan istifadə edilirdi (45, 90 və 96 sütunlu kartlar da tətbiq olunub). 1964-cü ildə informasiyanın klaviaturadan daxiletmə qurğuları və 1970-ci illərin başlanğıcında isə diskə yazma meydana çıxdıqdan sonra <i>perforatorlar</i> yavaş-yavaş əhəmiyyətini itirməyə başladı. Simvolları, ştrixli kadrları (<sc>BAR CODE</sc>) oxuyan müasir optik qurğular, eləcə də interaktiv kompüterlər <i>perforatorları</i> faktik olaraq tarixi maraq predmetinə çevirib. <i>Bax</i>: <sc>CARD, PUNCHED CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARD",
+    "id": "card"
+   },
+   {
+    "type": "see",
+    "text": "PUNCHED CARD",
+    "id": "punched-card"
+   }
+  ],
+  "figures": [
+   "K-05"
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "keypunch ~ клавишный перфоратор ~ kart zımbası, delgi makinesi ~ klavişli perforator"
+ },
+ {
+  "id": "key-sort",
+  "term": "key sort",
+  "body": "<i>Bax</i>: <sc>TAG SORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TAG SORT"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "key sort"
+ },
+ {
+  "id": "keystroke",
+  "term": "keystroke",
+  "ru": "нажатие клавиши",
+  "tr": "tuş vuruşu",
+  "az": "klavişin basılması",
+  "body": "simvolu daxil etmək, yaxud komandanı (proqramı) başlatmaq üçün klaviaturada klavişin fiziki olaraq basılması. <i>Sin</i>: <sc>KEY IN;</sc> <i>Bax</i>: <sc>KEYBOARD, KEYSTROKE LOGGER, MEMBRANE KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "KEY IN",
+    "id": "key-in"
+   },
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   },
+   {
+    "type": "see",
+    "text": "KEYSTROKE LOGGER",
+    "id": "keystroke-logger"
+   },
+   {
+    "type": "see",
+    "text": "MEMBRANE KEYBOARD",
+    "id": "membrane-keyboard"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "keystroke ~ нажатие клавиши ~ tuş vuruşu ~ klavişin basılması"
+ },
+ {
+  "id": "keystroke-logger",
+  "term": "keystroke logger",
+  "ru": "регистратор клавиатуры",
+  "tr": "tuş kaydedici",
+  "az": "klaviş qeydedicisi",
+  "body": "kompüterin klaviaturasında klavişlərin hər bir basılmasını qeydə alan proqram, yaxud qurğu. Bu növ qurğu klaviaturanı sistem bloku ilə birləşdirən kabelin içərisində gizlədilir və nəzarət edilən kompüterdə proqram təminatı gərəkli olmur. İş yerlərində qulluqçuların hərəkətlərinə nəzarət etmək üçün tətbiq olunur. <i>Bax</i>: <sc>KEYSTROKE, SPYWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYSTROKE",
+    "id": "keystroke"
+   },
+   {
+    "type": "see",
+    "text": "SPYWARE",
+    "id": "spyware"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "keystroke logger ~ регистратор клавиатуры ~ tuş kaydedici ~ klaviş qeydedicisi"
+ },
+ {
+  "id": "keyword",
+  "term": "keyword",
+  "ru": "ключевое слово",
+  "tr": "anahtar sözcük",
+  "az": "açar söz",
+  "body": "<b>1.</b> Proqramlaşdırma dillərində: qabaqcadan müəyyən olunmuş hərəkəti, yerləşik funksiyanı (<sc>BUILTIN FUNCTION</sc>), yaxud əməli tanıdan söz; məsələn, Basic dilində “print” və ya Pascal dilində “begin” belə sözlərdəndir. Bu sözlər dilin öz ehtiyacları üçün ayrılır və proqramçılar onlardan dəyişənlərin, funksiyaların, prosedurların və metodların adları kimi istifadə edə bilməzlər. Buna görə də bu sözləri çox zaman “ehtiyat sözlər” adlandırırlar. <i>Bax</i>: <sc>KEYWORD PARAMETER, RESERVED WORD</sc>. <b>2.</b> Verilənlər bazasının idarəolunması sistemlərində: hər hansı yazıların, yaxud sənədlərin axtarışını aparmaq üçün istifadə olunan söz. <b>3.</b> Sənədin başlığında, yaxud mətnində olan və onun məzmunu haqqında daha çox informasiya daşıyan söz. Əsasən, sənədlərin indekslənməsi üçün istifadə olunur. <b>4.</b> İnternetdə veb-səhifələrin məzmununu axtarış sistemləri üçün təsvir edən söz.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYWORD PARAMETER"
+   },
+   {
+    "type": "see",
+    "text": "RESERVED WORD",
+    "id": "reserved-word"
+   }
+  ],
+  "page": 436,
+  "pdf_page": 437,
+  "head": "keyword ~ ключевое слово ~ anahtar sözcük ~ açar söz"
+ },
+ {
+  "id": "khornerstone",
+  "term": "Khornerstone",
+  "body": "UNIX sisteminin işçi stansiyalarını yoxlamaq üçün istifadə olunan sürüşkən nöqtəli hesablamaların səmərəliliyinin etalon sınağının adı. <i>Bax</i>: <sc>BENCHMARK, DHRYSTONE, WHETSTONE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BENCHMARK",
+    "id": "benchmark"
+   },
+   {
+    "type": "see",
+    "text": "DHRYSTONE",
+    "id": "dhrystone"
+   },
+   {
+    "type": "see",
+    "text": "WHETSTONE",
+    "id": "whetstone"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "Khornerstone"
+ },
+ {
+  "id": "khz",
+  "term": "KHz",
+  "body": "<i>Bax</i>: <sc>KILOHERTZ</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOHERTZ",
+    "id": "kilohertz"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "KHz"
+ },
+ {
+  "id": "kibi",
+  "term": "kibi-",
+  "body": "2<sup>10</sup> qiymətini bildirmək üçün təklif olunmuş metrik önşəkilçi; <i>kilo-</i> önşəkilçisinin ikilik analoqu. <i>Bax</i>: <sc>KILO-</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILO-",
+    "id": "kilo"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kibi-"
+ },
+ {
+  "id": "kibibyte",
+  "term": "kibibyte",
+  "body": "1024 bayt. <i>Bax</i>: <sc>KILOBYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILOBYTE",
+    "id": "kilobyte"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kibibyte"
+ },
+ {
+  "id": "kill",
+  "term": "kill",
+  "ru": "аннулировать, уничтожать",
+  "tr": "mahvetmek",
+  "az": "yox etmək",
+  "body": "çoxprosessorlu emalda prosesi saxlayan və törəmə prosesi ləğv etməklə idarəetməni onu yaradan (törədən) proqrama qaytaran komanda. Faylların idarəolunmasında <i>yox etmək</i> faylın geri qaytarılması mümkün olmayan silinməsini bildirir.",
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kill ~ аннулировать, уничтожать ~ mahvetmek ~ yox etmək"
+ },
+ {
+  "id": "killer-app",
+  "term": "killer app",
+  "ru": "прикладная программа “приманка”",
+  "tr": "katil uygulama",
+  "az": "tələ-proqram",
+  "body": "nəzərdə tutulduğu aparat vasitələrinin və / və ya əməliyyat sistemlərinin satışına təkan verən məşhur və geniş standartlaşdırmaya malik tətbiqi proqram; məsələn, VisiCalc elektron cədvəli Apple II kompüteri üçün, Lotus 1-2-3 proqramı isə ilk IBM PC kompüterləri üçün <i>“tələ”</i> hesab olunurdu. <i>Bax</i>: <sc>APPLICATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION",
+    "id": "application"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "killer app ~ прикладная программа “приманка” ~ katil uygulama ~ tələ-proqram"
+ },
+ {
+  "id": "killer-application",
+  "term": "killer application",
+  "body": "<i>Bax</i>: <sc>KILLER APP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILLER APP",
+    "id": "killer-app"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "killer application"
+ },
+ {
+  "id": "kill-file",
+  "term": "kill file",
+  "aliases": [
+   "killfile",
+   "bozo bin",
+   "twit list"
+  ],
+  "body": "şəbəkənin cəzalandırılmış istifadəçilərinin “qara siyahı”sı. <i>Bax</i>: <sc>BOZO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOZO",
+    "id": "bozo"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kill file (= killfile, bozo bin, twit list)"
+ },
+ {
+  "id": "kilo",
+  "term": "kilo-",
+  "ru": "кило-",
+  "tr": "kilo-",
+  "az": "kilo-",
+  "body": "metrik sistemdə 1000-i bildirən önşəkilçi. Hesablama texnikasında hesablamalar 2-nin qüvvətlərinə əsaslanır, buna görə də <i>kilo</i> çox zaman 1024 (2<sup>10</sup>) ədədini işarə etmək üçün istifadə olunur. Konkret mənanı dəqiq müəyyənləşdirmək məqsədilə, adətən, kiçik “k” hərfindən 1000-i, böyük “K” hərfindən isə 1024-ü işarələmək üçün istifadə olunur; məsələn, “km” 1000 metri, K və ya Kbayt isə 1024 baytı bildirir. <i>Tut</i>: <sc>MEGA</sc>; <i>Bax</i>: <sc>KIBI-</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MEGA",
+    "id": "mega"
+   },
+   {
+    "type": "see",
+    "text": "KIBI-",
+    "id": "kibi"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilo- ~ кило- ~ kilo- ~ kilo-"
+ },
+ {
+  "id": "kilobaud",
+  "term": "kilobaud",
+  "ru": "килобод",
+  "tr": "kilobaud",
+  "az": "kilobod",
+  "body": "bir min bod; rabitə kanalının buraxılış (daşıma) qabiliyyətinin ölçüsü. <i>Bax</i>: <sc>BOUD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOUD"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilobaud ~ килобод ~ kilobaud ~ kilobod"
+ },
+ {
+  "id": "kilobit",
+  "term": "kilobit",
+  "expansion": "K, Kbit",
+  "ru": "килобит",
+  "tr": "kilobit",
+  "az": "kilobit",
+  "body": "bir min iyirmi dörd (1024) bit. <i>Bax</i>: <sc>KILO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILO",
+    "id": "kilo"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilobit (K, Kbit) ~ килобит ~ kilobit ~ kilobit"
+ },
+ {
+  "id": "kilobits-per-second",
+  "term": "kilobits per second",
+  "expansion": "Kbps",
+  "ru": "килобит/с",
+  "tr": "kilobit/saniye",
+  "az": "kilobit/saniyə",
+  "body": "verilənlərin (şəbəkədə) ötürülməsinin, 1024 bit/san kəmiyyətinin misilləri ilə ölçülən sürəti; məsələn, Apple Talk lokal hesablama şəbəkəsində ən yüksək ötürülmə sürəti təxminən 230 <i>Kbps</i> və ya 235520 bit/san olur.",
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilobits per second (Kbps) ~ килобит/с ~ kilobit/saniye ~ kilobit/saniyə"
+ },
+ {
+  "id": "kilobyte",
+  "term": "kilobyte",
+  "expansion": "KB, K, Kbyte",
+  "ru": "килобайт, Кбайт, Кб",
+  "tr": "kilobayt (Kb)",
+  "az": "kilobayt (Kb)",
+  "body": "1024 bayt. <i>Bax</i>: <sc>KILO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILO",
+    "id": "kilo"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilobyte (KB, K, Kbyte) ~ килобайт, Кбайт, Кб ~ kilobayt (Kb) ~ kilobayt (Kb)"
+ },
+ {
+  "id": "kilohertz",
+  "term": "kilohertz",
+  "expansion": "kHz",
+  "ru": "килогерц (кГц)",
+  "tr": "kilohertz (kHz)",
+  "az": "kilohers (kHs)",
+  "body": "rəqs tezliyinin ölçüsü; 1000 hersə və ya 1 saniyədə 1000 dövrəyə ekvivalentdir. <i>Bax</i>: <sc>HERTZ</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HERTZ",
+    "id": "hertz"
+   }
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilohertz (kHz) ~ килогерц (кГц) ~ kilohertz (kHz) ~ kilohers (kHs)"
+ },
+ {
+  "id": "kilowatt-hour",
+  "term": "kilowatt-hour",
+  "ru": "киловатт-час",
+  "tr": "kilovat saat",
+  "az": "kilovat-saat",
+  "body": "elektrik enerjisinin vahidi; 1000 vatt-saata bərabərdir.",
+  "page": 437,
+  "pdf_page": 438,
+  "head": "kilowatt-hour ~ киловатт-час ~ kilovat saat ~ kilovat-saat"
+ },
+ {
+  "id": "kinesis-ergonomic-keyboard",
+  "term": "Kinesis ergonomic keyboard",
+  "ru": "эргономичная клавиатура Kinesis",
+  "tr": "Kinesis ergonomik klavyesi",
+  "az": "Kinesis erqonomik klaviaturası",
+  "body": "işdə rahatlıq yaratmaq məqsədilə (məsələn, təkrarlanan rahat olmayan hərəkətləri aradan qaldırmaqla) layihələndirilmiş klaviatura. Belə klaviaturanı proqramlaşdırmaq olar: əməliyyat sisteminin və ya tətbiqi proqramların imkanlarından istifadə etmədən klavişlərin təyinatını dəyişdirmək və onlara makros mənimsətməklə klaviaturanın öz yaddaşında saxlamaq olar.",
+  "figures": [
+   "K-06"
+  ],
+  "page": 437,
+  "pdf_page": 438,
+  "head": "Kinesis ergonomic keyboard ~ эргономичная клавиатура Kinesis ~ Kinesis ergonomik klavyesi ~ Kinesis erqonomik klaviaturası"
+ },
+ {
+  "id": "kiosk",
+  "term": "kiosk",
+  "ru": "киоск",
+  "tr": "köşk",
+  "az": "köşk",
+  "body": "xırda ticarət və ya xidmət göstərmək üçün nəzərdə tutulmuş, ölçüləri çox da böyük olmayan tikili. “Kiosk” sözü Avropa dillərinə türk dilindən keçmişdir. Bank terminalı, ödəniş terminalı, yaxud informasiya terminalı da <i>köşk</i> şəklində hazırlana bilər. İnformasiya vermək və informasiya almaq üçün nəzərdə tutulmuş <i>informasiya köşkləri</i> sensor ekranlı kompüter terminalı şəklində olur.",
+  "figures": [
+   "K-07"
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "kiosk ~ киоск ~ köşk ~ köşk"
+ },
+ {
+  "id": "kiss",
+  "term": "KISS",
+  "body": "“<b>K</b>eep <b>i</b>t <b>s</b>imple, <b>s</b>tupid” (“Sadə ol, axmaq”). Elektron poçtda və gap-forumlarda qəbul olunmuş qısaltma. Bu məşhur ifadənin çoxlu yozumları var. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "KISS"
+ },
+ {
+  "id": "kludge",
+  "term": "kludge",
+  "ru": "“клудж”, ляп",
+  "tr": "kludge",
+  "az": "“kluc”, başdansovma",
+  "body": "aparat vasitələrinin və ya proqram təminatının əsasən düzgün işləyən, ancaq konstruksiyası və ya dizaynı qəşəng olmayan, yaxud məntiqi cəhətdən az səmərəli olan elementi. Aparat vasitələrində: ümumiyyətlə, problemin qısamüddətli və ya ötəri həlli; çox zaman çeşidli yapışqan lentlər, ekstravaqant elektrik birləşmələri və qeyri-adi tərtibatla xarakterizə olunur. Proqram təminatında: “yanan” məsələnin həlli üçün pis layihələndirilmiş və ya düşünülmüş proqram; belə proqram təminatını yaradıcısından başqa kimsə çətin ki müşayiət edə və ya dəyişdirə bilsin. <i>Bax</i>: <sc>BRAINDAMAGED HACK, SPAGETTI CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BRAINDAMAGED HACK"
+   },
+   {
+    "type": "see",
+    "text": "SPAGETTI CODE"
+   }
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "kludge ~ “клудж”, ляп ~ kludge ~ “kluc”, başdansovma"
+ },
+ {
+  "id": "knockout",
+  "term": "knockout",
+  "ru": "“выворотка”, нокаут",
+  "tr": "nakavt",
+  "az": "nokaut",
+  "body": "çoxrəngli çapda: bir görüntünün üzərinə qoyulmuş qrafika və ya mətnin rəngi altdakı rəngdən fərqli olduqda qoyulmuş hissənin uzaqlaşdırılması (silinməsi) prosesi. <i>Tut</i>: <sc>OVERPRINT, TRAPPING</sc> (2); <i>Bax</i>: <sc>SPOT COLOR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OVERPRINT",
+    "id": "overprint"
+   },
+   {
+    "type": "compare",
+    "text": "TRAPPING (2)",
+    "id": "trapping"
+   },
+   {
+    "type": "see",
+    "text": "SPOT COLOR",
+    "id": "spot-color"
+   }
+  ],
+  "figures": [
+   "p439-2",
+   "K-08"
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "knockout ~ “выворотка”, нокаут ~ nakavt ~ nokaut"
+ },
+ {
+  "id": "knowledge-base",
+  "term": "knowledge base",
+  "ru": "база знаний",
+  "tr": "bilgi tabanı",
+  "az": "biliklər bazası",
+  "body": "adətən, ekspert sistemlərində istifadə olunan verilənlər bazasının bir növü; müəyyən sahədə insanların (mütəxəssislərin) topladığı biliklərdən ibarətdir. Ekspert sisteminin başqa vacib hissəsi – nəticə mühərriki (<sc>INFERENCE ENGINE</sc>) mühakimələrdən və ya adətən, mütəxəssislər tərəfindən yerinə yetirilən məsələnin həllinə yanaşmalardan ibarətdir. <i>Bax</i>: <sc>EXPERT SYSTEM, INFERENCE</sc>; <i>Tut</i>: <sc>INTELLIGENT DATABASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPERT SYSTEM",
+    "id": "expert-system"
+   },
+   {
+    "type": "see",
+    "text": "INFERENCE",
+    "id": "inference"
+   },
+   {
+    "type": "compare",
+    "text": "INTELLIGENT DATABASE",
+    "id": "intelligent-database"
+   }
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "knowledge base ~ база знаний ~ bilgi tabanı ~ biliklər bazası"
+ },
+ {
+  "id": "knowledge-based-system",
+  "term": "knowledge-based system",
+  "ru": "система, основанная на знаниях",
+  "tr": "bilgi tabanlı sistem",
+  "az": "biliklərə əsaslanan sistem",
+  "body": "<i>Bax</i>: <sc>EXPERT SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPERT SYSTEM",
+    "id": "expert-system"
+   }
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "knowledge-based system ~ система, основанная на знаниях ~ bilgi tabanlı sistem ~ biliklərə əsaslanan sistem"
+ },
+ {
+  "id": "knowledge-representation",
+  "term": "knowledge representation",
+  "aliases": [
+   "KR"
+  ],
+  "ru": "представление знаний",
+  "tr": "bilgi gösterimi",
+  "az": "biliklərin təqdimolunması",
+  "body": "biliklərin (faktların, qaydaların) verilənlər strukturu şəklində təşkili. Süni intellektin fundamental problemlərindən biridir. <i>Bax</i>: <sc>AI, KNOWLEDGE BASE, KRL, SEMANTIC NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AI",
+    "id": "ai"
+   },
+   {
+    "type": "see",
+    "text": "KNOWLEDGE BASE",
+    "id": "knowledge-base"
+   },
+   {
+    "type": "see",
+    "text": "KRL",
+    "id": "krl"
+   },
+   {
+    "type": "see",
+    "text": "SEMANTIC NETWORK"
+   }
+  ],
+  "page": 438,
+  "pdf_page": 439,
+  "head": "knowledge representation (= KR) ~ представление знаний ~ bilgi gösterimi ~ biliklərin təqdimolunması"
+ },
+ {
+  "id": "kow",
+  "term": "KOW",
+  "body": "“<b>K</b>nock <b>O</b>f <b>W</b>ood” (“taleyin zərbəsi”). Elektron poçtda qəbul olunmuş qısaltma. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KOW"
+ },
+ {
+  "id": "kr-2",
+  "term": "KR",
+  "body": "<i>Bax</i>: <sc>KNOWLEDGE REPRESENTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KNOWLEDGE REPRESENTATION",
+    "id": "knowledge-representation"
+   }
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KR"
+ },
+ {
+  "id": "krl",
+  "term": "KRL",
+  "expansion": "Knowledge Representation Language",
+  "ru": "язык представления знаний",
+  "tr": "bilgi gösterimi dili",
+  "az": "biliklərin təqdimolunması dili",
+  "body": "biliklərə əsaslanan sistemdə: bilikləri təqdim etmək üçün istifadə olunan dil. <i>Bax</i>: <sc>AI, KNOWLEDGE REPRESENTATION, LISP, PROLOG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AI",
+    "id": "ai"
+   },
+   {
+    "type": "see",
+    "text": "KNOWLEDGE REPRESENTATION",
+    "id": "knowledge-representation"
+   },
+   {
+    "type": "see",
+    "text": "LISP",
+    "id": "lisp"
+   },
+   {
+    "type": "see",
+    "text": "PROLOG",
+    "id": "prolog"
+   }
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KRL (Knowledge Representation Language ~ язык представления знаний ~ bilgi gösterimi dili ~ biliklərin təqdimolunması dili)"
+ },
+ {
+  "id": "ksr-terminal",
+  "term": "KSR terminal",
+  "expansion": "keyboard send/receive",
+  "ru": "терминал KSR",
+  "tr": "KSR uçbirimi",
+  "az": "KSR terminalı",
+  "body": "siqnalları göndərən və qəbul edən, klaviatura ilə təchiz olunmuş terminalı bildirən qısaltma; teletayp terminalı (<sc>TELETYPE TERMINAL</sc>) da adlandırılır. <i>KSR terminalının</i> displeyi yoxdur, o, klaviaturadan daxil edilən simvolları əks etdirmək və qəbul olunan simvolları çap etmək üçün daxili printerlə təchiz olunur.",
+  "figures": [
+   "K-09"
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KSR terminal (keyboard send/receive) ~ терминал KSR ~ KSR uçbirimi ~ KSR terminalı"
+ },
+ {
+  "id": "kvm-switch",
+  "term": "KVM switch",
+  "ru": "KVM-переключатель",
+  "tr": "KVM anahtar",
+  "az": "KVM açar",
+  "body": "(KVM – “keyboard, video, mouse” sözlərinin abreviaturası) bir dəst giriş-çıxış qurğularını bir neçə kompüter arasında kommutasiya etmək üçün nəzərdə tutulmuş qurğu.",
+  "figures": [
+   "K-10"
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KVM switch ~ KVM-переключатель ~ KVM anahtar ~ KVM açar"
+ },
+ {
+  "id": "kwim",
+  "term": "KWIM",
+  "body": "“<b>K</b>now <b>w</b>hat <b>I m</b>ean?” (“Anlayırsınızmı, mən nəyi nəzərdə tuturam?”). Gap-forumlarda qəbul olunmuş qısaltma. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 439,
+  "pdf_page": 440,
+  "head": "KWIM"
+ },
+ {
+  "id": "kylix",
+  "term": "Kylix",
+  "body": "Linux platforması üçün Object Pascal və C/C++ dillərində tətbiqi proqramlar hazırlamaq üçün vasitə. <i>Kylix</i> adı kilik (yun. κύλιξ, lat. <i>calix</i>) əntiq qabından götürülüb. Bununla da gəlişdirmə vasitələrinin adlandırılmasında Delphi, Oracle ilə başlayan qədim yunan mövzusu davam edir. Eyni zamanda <i>-ix</i> suffiksi məhsulun Unix əməliyyat sisteminə aidliyini göstərir.",
+  "page": 439,
+  "pdf_page": 440,
+  "head": "Kylix"
+ }
+]

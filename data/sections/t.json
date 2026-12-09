@@ -1,0 +1,4944 @@
+[
+ {
+  "id": "t",
+  "term": "T",
+  "body": "<i>Bax</i>: <sc>TERA-</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERA-",
+    "id": "tera"
+   }
+  ],
+  "page": 730,
+  "pdf_page": 731,
+  "head": "T"
+ },
+ {
+  "id": "tab",
+  "term": "tab",
+  "body": "<b>1.</b> Tabulyasiya simvolu. <i>Bax</i>: <sc>TAB CHARACTER</sc>. <b>2.</b> Dialoq boksunda bir neçə səhifənin əyani göstərilməsi. Hər hansı səhifəyə keçmək üçün, sadəcə, həmin səhifənin adı yazılmış “qulaqlığı” çıqqıldatmaq lazımdır.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TAB CHARACTER",
+    "id": "tab-character"
+   }
+  ],
+  "figures": [
+   "T-01"
+  ],
+  "page": 730,
+  "pdf_page": 731,
+  "head": "tab"
+ },
+ {
+  "id": "tabbed-browsing",
+  "term": "tabbed browsing",
+  "body": "səkməklə gözdən keçirmə; veb-brauzerin yuxarısındakı “qulaqlıq”ları (<sc>TABS</sc>) çıqqıldatmaqla bir pəncərədə açılmış bir neçə veb-səhifənin birindən o birinə tez keçmək imkanı. Birdən çox veb-səhifə açıldıqda brauzerin pəncərəsinin yuxarısında “qulaqlıq”lar əmələ gəlir. Hər bir açıq veb-səhifənin öz “qulaqlığı” olur və aktiv “qulaqlıq” öz səhifəsi ilə ön planda əks olunur, qeyri-aktiv “qulaqlıq”lar isə arxada gizlənir. İstifadəçi hər hansı “qulaqlığı” çıqqıldatmaqla onu aktivləşdirə, yəni həmin səhifəni ön plana keçirə bilər.",
+  "figures": [
+   "p731-2",
+   "T-02"
+  ],
+  "page": 730,
+  "pdf_page": 731,
+  "head": "tabbed browsing"
+ },
+ {
+  "id": "tab-character",
+  "term": "tab character",
+  "ru": "символ табуляции",
+  "tr": "sekme karakteri",
+  "az": "səkmə simvolu, tabulyasiya simvolu",
+  "body": "ekranda və çap olunan səhifədə sətirlər və sütunları düzləndirmək üçün istifadə olunan işarə. <i>Tabulyasıya simvolu</i> görünüşcə &lt;Spacebar&gt; klavişini basarkən daxil edilən boşluq simvolları ardıcıllığından fərqlənmir, ancaq kompüter üçün <i>tabulyasiya simvolu</i> və boşluq simvolu fərqlidir. Faylların ötürülməsi və saxlanması ilə bağlı bəzi əməliyyatlar zamanı <i>tabulyasiya simvolu</i> uyğun sayda boşluq simvoluna çevrilir ki, bu da faylın bir proqramda yaradılıb başqa proqramda istifadə edildiyi hal üçün çox faydalıdır. ASCII kodlaşdırma sxemində <i>tabulyasiya simvolu</i> üçün iki kod var: ekrana, yaxud səhifəyə köndələn aralıqlar almaq üçün üfüqi tabulyasiya (onluq kodu: 9, onaltılıq kodu: 9h) və ekran, yaxud səhifə boyunca aralıqlar almaq üçün şaquli tabulyasiya (onluq kodu: 11, onaltılıq kodu: 08h). <i>Bax</i>: <sc>TABULATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TABULATION"
+   }
+  ],
+  "page": 730,
+  "pdf_page": 731,
+  "head": "tab character ~ символ табуляции ~ sekme karakteri ~ səkmə simvolu, tabulyasiya simvolu"
+ },
+ {
+  "id": "tab-delimited",
+  "term": "tab-delimited",
+  "body": "səkmə simvolu ilə sınırılmış, tabulyasiya simvolu (ASCII 9) ilə ayrılmış; <i>səkmə simvolu ilə sınırılmış</i> fayl mətn faylıdır və bu faylda verilənlər bir-birindən tabulyasiya simvolu ilə ayrılır ki, redaktorda baxanda onlar sütun boyunca düzülmüş kimi görünür. Doğrudur, müxtəlif redaktorlar sütunları fərqli yerləşdirə bilər, ancaq bu, cədvəldəki elementlərin nizamını pozmadan onları mətn faylında saxlamağın yollarından biridir. <i>Tut</i>: <sc>CSV FILE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CSV FILE",
+    "id": "csv-file"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tab-delimited"
+ },
+ {
+  "id": "tab-key",
+  "term": "Tab key",
+  "ru": "клавиша табуляции",
+  "tr": "sekme tuşu, Tab tuşu",
+  "az": "səkmə klavişi, tabulyasiya klavişi",
+  "body": "klaviaturada: üzərində iki ox şəkli (biri sola, o biri sağa yönəli), yaxud, sadəcə, <b>Tab</b> qeyd olunmuş klaviş. Bu klavişdən ənənəvi olaraq (məsələn, mətn prosessorunda) sənədə tabulyasiya simvolları daxil etmək üçün istifadə olunur. Başqa tətbiqi proqramlarda <i>tabulyasiya klavişi</i> çox zaman ekranda seçdirilmiş elementi bir yerdən başqa yerə aparmaq üçün istifadə olunur. Menyu sisteminin istifadə edildiyi proqramlarda menyu bəndinin birindən başqasına keçmək üçün, adətən, <i>tabulyasiya klavişindən</i> istifadə olunur; verilənlər bazası və elektron cədvəllərin əksəriyyətində <i>tabulyasiya klavişi</i> basıldıqda seçilmiş elementin göstəricisi (işıqlanma, kursor, çərçivə və s.) yazı hüdudunda, yaxud xanalar arasında hərəkət edir. <i>Bax</i>: <sc>TAB CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TAB CHARACTER",
+    "id": "tab-character"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "Tab key ~ клавиша табуляции ~ sekme tuşu, Tab tuşu ~ səkmə klavişi, tabulyasiya klavişi"
+ },
+ {
+  "id": "table",
+  "term": "table",
+  "ru": "таблица",
+  "tr": "çizelge",
+  "az": "cədvəl",
+  "body": "<b>1.</b> Relyasiyalı verilənlər bazasında: eyni struktura malik verilənlər yığını. <i>Bax</i>: <sc>RECORD</sc>; <i>Sin</i>: <sc>DATABASE FILE</sc>. <b>2.</b> Elektron cədvəldə iş vərəqi. <i>Bax</i>: <sc>SPREADSHEET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RECORD",
+    "id": "record"
+   },
+   {
+    "type": "synonym",
+    "text": "DATABASE FILE"
+   },
+   {
+    "type": "see",
+    "text": "SPREADSHEET",
+    "id": "spreadsheet"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "table ~ таблица ~ çizelge ~ cədvəl"
+ },
+ {
+  "id": "table-lookup",
+  "term": "table lookup",
+  "ru": "табличный поиск",
+  "tr": "çizelgeye bakma",
+  "az": "cədvəl axtarışı",
+  "body": "lazım olan verilənlərin qabaqcadan yaradılmış qiymətlər cədvəlində axtarılması üçün müəyyən qiymətdən istifadə olunması prosesi; məsələn, alış qiymətindən istifadə etməklə vergilər cədvəlindən uyğun dövriyyə vergisini axtarıb tapmaq lazımdır. <i>Bax</i>: <sc>LOOKUP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOOKUP",
+    "id": "lookup"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "table lookup ~ табличный поиск ~ çizelgeye bakma ~ cədvəl axtarışı"
+ },
+ {
+  "id": "tablet",
+  "term": "tablet",
+  "ru": "планшет",
+  "tr": "tablet",
+  "az": "planşet",
+  "body": "<i>Bax</i>: <sc>GRAPHICS TABLET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS TABLET",
+    "id": "graphics-tablet"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tablet ~ планшет ~ tablet ~ planşet"
+ },
+ {
+  "id": "tab-stop",
+  "term": "tab stop",
+  "ru": "позиция табуляции",
+  "tr": "sekme durağı",
+  "az": "tabulyasiya yeri",
+  "body": "pəncərədə, sətirdə: TAB klavişini basdıqda kursorun yerini dəyişdiyi nöqtə. <i>Bax</i>: <sc>RULER, TABULATION, WORD PROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RULER",
+    "id": "ruler"
+   },
+   {
+    "type": "see",
+    "text": "TABULATION"
+   },
+   {
+    "type": "see",
+    "text": "WORD PROCESSOR",
+    "id": "word-processor"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tab stop ~ позиция табуляции ~ sekme durağı ~ tabulyasiya yeri"
+ },
+ {
+  "id": "tag-image-file-format",
+  "term": "Tag Image File Format",
+  "body": "<i>Bax</i>: <sc>TIFF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TIFF",
+    "id": "tiff"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "Tag Image File Format"
+ },
+ {
+  "id": "tag",
+  "term": "tag",
+  "ru": "тег",
+  "tr": "biçim imi",
+  "az": "teq",
+  "body": "HTML dilində: sənədin bölümünü, mətnin formatlanması üsulunu, yaxud başqa hərəkətləri müəyyən edən xüsusi simvol. <i>Teq</i> \"&lt;\" işarəsi ilə başlayır və \"&gt;\" işarəsi ilə bitir. HTML-də <i>teqlər,</i> bir qayda olaraq, qoşa-qoşa istifadə olunur. Bağlanan <i>teq</i> açılan <i>teqdən</i> onunla fərqlənir ki, bağlanan teqin sol künc mötərizəsindən sonra əyik cizgi olur:\n<code>&lt;p&gt;İki teq – açılan və bağlanan</code>\n<code>teq arasındakı mətn.&lt;/p&gt;</code>",
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tag ~ тег ~ biçim imi ~ teq"
+ },
+ {
+  "id": "tall",
+  "term": "tall",
+  "body": "<b>hündür</b>. <i>Bax</i>: <sc>PORTRAIT, VERTICAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTRAIT",
+    "id": "portrait"
+   },
+   {
+    "type": "see",
+    "text": "VERTICAL",
+    "id": "vertical"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tall"
+ },
+ {
+  "id": "tan",
+  "term": "tan",
+  "body": "triqonometrik tangens funksiyası. Əgər A düz üçbucaqlının bucağıdırsa, onda A bucağının <i>tangensi</i> (<i>tan A</i>, yaxud <i>tg A</i> kimi yazılır) aşağıdakı kimi təyin olunur:\nqarşıdakı tərəfin uzunluğu tan A = bitişik tərəfin uzunluğu Bir çox proqramlaşdırma dilində <code><b>tan(A)</b></code> funksiyası <i>tan A</i> qiymətini (A radianla verilir) hesablayır. <i>Bax</i>: <sc>TRIGONOMETRIC FUNCTIONS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRIGONOMETRIC FUNCTIONS",
+    "id": "trigonometric-functions"
+   }
+  ],
+  "page": 731,
+  "pdf_page": 732,
+  "head": "tan"
+ },
+ {
+  "id": "tandem-processors",
+  "term": "tandem processors",
+  "ru": "тандем-процессоры",
+  "tr": "tandem işlemciler",
+  "az": "tandem prosessorlar",
+  "body": "iki prosessorun birləşməsindən ibarət elə çoxprosessorlu sistemdir ki, prosessorlardan biri sıradan çıxdıqda onun funksiyalarını o biri yerinə yetirir. <i>Tandem prosessorlardan</i> istifadə xətaya-dayanıqlı sistemlərin yaradılması strategiyasının bir hissəsidir. <i>Bax</i>: <sc>FAIL-SAFE SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAIL-SAFE SYSTEM",
+    "id": "fail-safe-system"
+   }
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tandem processors ~ тандем-процессоры ~ tandem işlemciler ~ tandem prosessorlar"
+ },
+ {
+  "id": "tangent",
+  "term": "tangent",
+  "ru": "Касательная",
+  "tr": "teğet",
+  "az": "toxunan",
+  "head_sense": 1,
+  "body": "çevrəyə, yaxud başqa əyriyə bir nöqtədə toxunan düz xətt. <b>2. Тангенс</b> ~ <b>tanjant</b> ~ <b>tangens</b> – triqonometrik tangens funksiyası. <i>Bax</i>: <sc>TRIGONOMETRIC FUNCTIONS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRIGONOMETRIC FUNCTIONS",
+    "id": "trigonometric-functions"
+   }
+  ],
+  "figures": [
+   "T-03a"
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tangent ~ 1. Касательная ~ teğet ~ toxunan"
+ },
+ {
+  "id": "tape",
+  "term": "tape",
+  "ru": "магнитная лента",
+  "tr": "manyetik bant",
+  "az": "maqnit lenti",
+  "body": "üzərinə verilənlərin yazıldığı maqnit materialla örtülmüş nazik maylar zolaq. <i>Lentdən</i> istifadə etmək üçün verilənlərin saxlanması qurğusu iki dolama (sarğı) çarxına və oxuma-yazma başcığına malik olmalıdır. <i>Lent</i> kəsilməz informasiya daşıyıcısı olduğundan, başcıq isə dərhal lazım olan yerə “adlaya” bilmədiyindən <i>lentdən</i> oxuma, yaxud <i>lentə</i> yazma diskdə olduğu kimi ixtiyari deyil, ardıcıl aparılmalıdır. <i>Bax</i>: <sc>CASSETTE TAPE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CASSETTE TAPE",
+    "id": "cassette-tape"
+   }
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tape ~ магнитная лента ~ manyetik bant ~ maqnit lenti"
+ },
+ {
+  "id": "tape-cartridge",
+  "term": "tape cartridge",
+  "ru": "кассета магнитной ленты",
+  "tr": "bant kartuşu",
+  "az": "maqnit lent kartrici",
+  "body": "müəyyən dərəcədə audiokasetə bənzəyən və içərisində maqnit lenti olan modul. Qabaqlar <i>maqnit lent kartriclərindən</i> sərt disklərdə saxlanılan informasiyanın üzünü çıxarmaq üçün istifadə edilirdi.",
+  "figures": [
+   "T-04"
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tape cartridge ~ кассета магнитной ленты ~ bant kartuşu ~ maqnit lent kartrici"
+ },
+ {
+  "id": "tape-drive",
+  "term": "tape drive",
+  "ru": "накопитель на магнитной ленте",
+  "tr": "teyp sürücü",
+  "az": "maqnit lent qurğusu",
+  "body": "maqnit lentində oxuma-yazma əməliyyatını yerinə yetirmək üçün lenti hərəkət etdirən qurğu. <i>Bax</i>: <sc>TAPE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TAPE",
+    "id": "tape"
+   }
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tape drive ~ накопитель на магнитной ленте ~ teyp sürücü ~ maqnit lent qurğusu"
+ },
+ {
+  "id": "tar-file",
+  "term": "tar file",
+  "body": "UNIX əməliyyat sistemində: <code>tar</code> (“<b>t</b>ape <b>ar</b>chive” – “lent arxivi”) proqramı vasitəsilə bir faylda birləşdirilmiş fayllar toplusu. (Hazırda <i>tar fayllar</i> lentdə deyil, demək olar ki, həmişə diskdə saxlanılır.) <i>tar faylı</i> açmaq, yəni ona toplanmış faylları çıxartmaq üçün aşağıdakı komandadan istifadə olunur:\n<code>% tar –xvf filename.tar</code>\nZIP fayllardan fərqli olaraq, <i>tar</i> sıxılmış fayl deyil; belə ki, <i>tar fayllar</i> çox zaman başqa utulit (<code>compress</code>) vasitəsilə sıxılmış olur. <i>Bax</i>: <sc>ZIP FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ZIP FILE",
+    "id": "zip-file"
+   }
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "tar file"
+ },
+ {
+  "id": "target",
+  "term": "target",
+  "ru": "адресат",
+  "tr": "hedef",
+  "az": "hədəf, adresat",
+  "body": "ən ümumi anlamda: komandanın, yaxud əməliyyatın “təyinat məntəqəsi”. <i>Sin</i>: <sc>DESTINATION</sc>; <i>Tut</i>: <sc>SOURCE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DESTINATION"
+   },
+   {
+    "type": "compare",
+    "text": "SOURCE",
+    "id": "source"
+   }
+  ],
+  "page": 732,
+  "pdf_page": 733,
+  "head": "target ~ адресат ~ hedef ~ hədəf, adresat"
+ },
+ {
+  "id": "target-computer",
+  "term": "target computer",
+  "ru": "целевой компьютер",
+  "tr": "hedef bilgisayar",
+  "az": "hədəf kompüteri",
+  "body": "verilənləri rabitə qurğularından, yardımçı aparat vasitələrindən, yaxud proqramdan qəbul edən kompüter.",
+  "page": 733,
+  "pdf_page": 734,
+  "head": "target computer ~ целевой компьютер ~ hedef bilgisayar ~ hədəf kompüteri"
+ },
+ {
+  "id": "target-disk",
+  "term": "target disk",
+  "ru": "целевой диск",
+  "tr": "hedef disk",
+  "az": "hədəf diski",
+  "body": "adətən, verilənlərin köçürüldüyü disk. Diskləri köçürərkən onlardan biri qaynaq disk, verilələrin köçürüldüyü disk isə <i>hədəf diski</i> olur. <i>Tut</i>: <sc>SOURCE DISK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOURCE DISK",
+    "id": "source-disk"
+   }
+  ],
+  "page": 733,
+  "pdf_page": 734,
+  "head": "target disk ~ целевой диск ~ hedef disk ~ hədəf diski"
+ },
+ {
+  "id": "target-language",
+  "term": "target language",
+  "ru": "объектный язык, выходной язык",
+  "tr": "amaç dil",
+  "az": "obyekt dili",
+  "body": "ilkin dildə (adətən, yüksək səviyyəli dildə) yazılmış proqramın kompilyasiyadan, yaxud assemblerləşmədən sonra verildiyi dil. <i>Bax</i>: <sc>ASSEMBLER, COMPILER, CROSS-COMPILER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSEMBLER",
+    "id": "assembler"
+   },
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "CROSS-COMPILER",
+    "id": "cross-compiler"
+   }
+  ],
+  "page": 733,
+  "pdf_page": 734,
+  "head": "target language ~ объектный язык, выходной язык ~ amaç dil ~ obyekt dili"
+ },
+ {
+  "id": "task",
+  "term": "task",
+  "ru": "задача",
+  "tr": "görev",
+  "az": "tapşırıq",
+  "body": "müstəqil element kimi yerinə yetirilən avtonom tətbiqi proqram, yaxud altproqram.",
+  "page": 733,
+  "pdf_page": 734,
+  "head": "task ~ задача ~ görev ~ tapşırıq"
+ },
+ {
+  "id": "taskbar",
+  "term": "taskbar",
+  "ru": "панель задач",
+  "tr": "görev çubuğu",
+  "az": "tapşırıqlar zolağı",
+  "body": "Windows əməliyyat sistemində: ekranın aşağısında məsələlərin siyahısından ibarət üfüqi zolaq. <i>Tapşırıqlar zolağı</i> iş masasının yuxarı, sol və ya sağ qırağına da yerləşdirilə bilər. Açılmış hər bir proqram <i>tapşırıqlar zolağında</i> düymə kimi təmsil olunur və istənilən zaman həmin proqrama keçmək üçün, sadəcə, <i>tapşırıqlar zolağındakı</i> uyğun düyməni çıqqıldatmaq lazımdır. <i>Bax</i>: <sc>GUI, MINIMIZE (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   },
+   {
+    "type": "see",
+    "text": "MINIMIZE (1)",
+    "id": "minimize"
+   }
+  ],
+  "figures": [
+   "T-05"
+  ],
+  "page": 733,
+  "pdf_page": 734,
+  "head": "taskbar ~ панель задач ~ görev çubuğu ~ tapşırıqlar zolağı"
+ },
+ {
+  "id": "task-management",
+  "term": "task management",
+  "ru": "управление задачами",
+  "tr": "görev yönetimi",
+  "az": "tapşırıqların idarəolunması",
+  "body": "kompüterdə, xüsusən çoxistifadəçi rejimində yerinə yeririlən ayrı-ayrı tapşırıqları və prosesləri izləmək və onları lazım olan resurslarla təmin etmək üçün əməliyyat sisteminin gördüyü işlər.",
+  "page": 733,
+  "pdf_page": 734,
+  "head": "task management ~ управление задачами ~ görev yönetimi ~ tapşırıqların idarəolunması"
+ },
+ {
+  "id": "task-manager",
+  "term": "Task Manager",
+  "ru": "Диспетчер задач",
+  "tr": "Görev Yöneticisi",
+  "az": "Tapşırıqlar yönəticisi",
+  "body": "Microsoft Windows əməliyyat sistemləri ailəsində: başladılmış proseslərin və onların istifadə etdikləri resursların (status, prosessor vaxtı, sərf olunan operativ yaddaş və s.) siyahısını ekrana çıxarmaq üçün utilit. Proseslər üzərində bəzi əməliyyatlar etmək (məsələn, prosesi durdurmaq) imkanı vardır.",
+  "figures": [
+   "T-06"
+  ],
+  "page": 733,
+  "pdf_page": 734,
+  "head": "Task Manager ~ Диспетчер задач ~ Görev Yöneticisi ~ Tapşırıqlar yönəticisi"
+ },
+ {
+  "id": "tb",
+  "term": "TB",
+  "body": "<i>Bax</i>: <sc>TERABYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERABYTE",
+    "id": "terabyte"
+   }
+  ],
+  "page": 733,
+  "pdf_page": 734,
+  "head": "TB"
+ },
+ {
+  "id": "tcl",
+  "term": "Tcl",
+  "pron": "tikl, ti-si-el",
+  "expansion": "Tool Command Language",
+  "body": "interpretasiya olunan dil, veb-də ssenarilər yazmaq üçün dillərdən biri; 1994-cü ildə ABŞ alimi Con Ousterhaut (John Ousterhout) tərəfindən işlənib hazırlanıb. <i>Tcl</i> çox zaman Tk (Tool Kit) qrafik kitabxanası ilə birlikdə tətbiq olunur. Əsas tətbiq sahələri konsol proqramları (proqramlar paketi) üçün qrafik interfeyslərin yaradılması, tətbiqi proqramlara yerləşdirmə, testləmədir. Bu dildən veb işlərində də istifadə olunur. <i>Tcl</i> dilində proqramın kodu da daxil olmaqla bütün növ verilənlərlə sətirlər kimi işləmək olar. Bu dildə proqramlar bir-birindən yeni sətir simvolları və ya nöqtələrlə ayrılmış komandalardan ibarət olur. Hər bir komanda aralarında boşluq simvolu olan sahələr yığınından ibarətdir. Birinci sahə komandanın adı olmalıdır, vacib olmayan qalan sahələr isə bu komandaya ötürülən arqumentlər olur. Komanda qiymət qaytarır və bu qiymət bəzən boş olur. Yəni Lisp dilində olduğu kimi, <i>Tcl</i> dilində də prefiks yazılışından (<sc>PREFIX NOTATION</sc>) istifadə olunur. Veb-ünvanı: <i>http://www.tclconsortium.org</i>.",
+  "figures": [
+   "p735-1",
+   "p735-3"
+  ],
+  "page": 734,
+  "pdf_page": 735,
+  "head": "Tcl <tikl, ti-si-el> (Tool Command Language)"
+ },
+ {
+  "id": "tcltk",
+  "term": "Tcl/Tk",
+  "pron": "tikl tok",
+  "expansion": "Tool Command Language/Tool Kit",
+  "body": "<sc>TCL</sc> dilində Tk qrafik kitabxanasının köməyi ilə ssenarilər yazmaq üçün proqramlaşdırma sistemi. <i>Bax</i>: <sc>GUI, SCRIPT, SCRIPTING LANGUAGE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   },
+   {
+    "type": "see",
+    "text": "SCRIPT",
+    "id": "script"
+   },
+   {
+    "type": "see",
+    "text": "SCRIPTING LANGUAGE",
+    "id": "scripting-language"
+   }
+  ],
+  "figures": [
+   "T-07"
+  ],
+  "page": 734,
+  "pdf_page": 735,
+  "head": "Tcl/Tk <tikl tok> (Tool Command Language/Tool Kit)"
+ },
+ {
+  "id": "tco",
+  "term": "TCO",
+  "body": "<b>1.</b> (<b>Total Cost of Ownership</b> ~ <b>совокупная стоимость владения</b>, <b>ССВ</b> ~ <b>toplam sahip olma maliyeti</b> ~ <b>toplam sahibolma xərci</b>) – avadanlıq və proqram təminatı üçün ən yaxşı qiymət/keyfiyyət nisbətinin müəyyənləşdirilməsi metodikası. Bu termin ilk dəfə 1995-ci ildə Gartner Group hesabatlarının birində işlədilib. Dəyərləndirmə meyarları olaraq alış, quraşdırma, inzibatçılıq, texniki dəstək və müşayiət, modernləşdirmə, məcburi boşdayanma qiymətləri və başqa məsrəflər götürülür. <i>Bax</i>: <sc>ACT, PBOC</sc>. <b>2.</b> Elektron avadanlıqların (ilk növbədə kompüterlərin) erqonomika və təhlükəsizlik baxımından könüllü sertifikatlaşdırılması üçün standartlar qrupu. İşveç Peşəkar Qulluqçular Konfederasiyasının (Swedish Confederation of Professional Employees) bir hissəsi olan TCO Development komitəsi tərəfindən işlənib hazırlanıb. Standartlar illər üzrə nömrələnir və hazırda TCO'92, TCO'95, TCO'99, TCO'01, TCO'03, TCO'04, TCO'05, TCO'06 və TCO'07 standartları mövcuddur. İlk standart yalnız monitorlara aid idi, sonrakılar isə mobil telefonlara, ofis avadanlıqlarına, fərdi kompüterlərin sistem bloklarına, noutbuklara və telefonlar üçün baş qarniturlarına da aiddir.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACT",
+    "id": "act"
+   },
+   {
+    "type": "see",
+    "text": "PBOC",
+    "id": "pboc"
+   }
+  ],
+  "figures": [
+   "p735-2"
+  ],
+  "page": 734,
+  "pdf_page": 735,
+  "head": "TCO"
+ },
+ {
+  "id": "tco92",
+  "term": "TCO'92",
+  "body": "İşveç Peşəkar Qulluqçular Konfederasiyası (Swedish Confederation of Professional Employees) tərəfindən 1992-ci ildə işlənib hazırlanmış ilk normativlər. Onlar elektrik təhlükəsizliyi, elektrik sərfi, elektrik və maqnit sahəsinin təsiri baxımından monitorun parametrlərini nizama salır. <i>Bax</i>: <sc>TCO'95</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TCO'95",
+    "id": "tco95"
+   }
+  ],
+  "page": 734,
+  "pdf_page": 735,
+  "head": "TCO'92"
+ },
+ {
+  "id": "tco95",
+  "term": "TCO'95",
+  "body": "TCO'92 tövsiyələrinə 1995-ci ildə qəbul olunmuş əlavələr. Maqnit sahəsinin gərginliyinin ölçülməsi monitordan 30 sm məsafədə iki tezlik diapazonunda aparılır: 5 Hs-dən 2 kHs-dək və 2 kHs-dən 400 kHs-dək. Sətirlərin uzunluqları arasında fərq 1%-dən çox ola bilməz. Enerjiyə qənaət funksiyalarının NUTEK İsveç standartına və Energy Star ABŞ standartına uyğun olması vacibdir. Bundan başqa, <i>TCO'95</i> monitorların hazırlanması prosesinə də diqqət yetirir: planetin ozon qatına ziyan vuran maddələrdən, eləcə də tərkibində xlor olan həlledicilərdən istifadə qadağan olunur. <i>Bax</i>: <sc>TCO'99</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TCO'99",
+    "id": "tco99"
+   }
+  ],
+  "page": 734,
+  "pdf_page": 735,
+  "head": "TCO'95"
+ },
+ {
+  "id": "tco99",
+  "term": "TCO'99",
+  "body": "İşveç Peşəkar Qulluqçular Konfederasiyası (Swedish Confederation of Professional Employees) tərəfindən işlənib hazırlanmış beynəlxalq standart. Monitorlar üçün aşağı tezlikli elektromaqnit şüalanmasının və elektrostatik sahənin sərhəd qiymətlərini və elektrik enerjisi ilə təchizatın idarəolunmasını, eləcə də görüntünün parlaqlıq, titrəmə, xəttilik və başqa mühüm parametrlərini müəyyən edir. TCO'92, TCO'95 standartlarının davamıdır. <i>TCO'99</i> standartı 1999-cu ilin noyabrında qüvvəyə minib. Bu standartda printerlərın, faksimile və üzçıxaran aparatların, eləcə də çoxfunksiyalı qurğuların sertifikatlaşdırılması tənzimlənir. <i>TCO</i> tələbləri “de yure” olaraq beynəlxalq standart deyil. Bu standartlara uyğunluq sertifikatının olması vacib deyil, ancaq monitorlarda TCO embleminin olması onların yüksək keyfiyyətini təsdiq edir. <i>Bax</i>: <sc>TCO (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TCO (2)",
+    "id": "tco"
+   }
+  ],
+  "page": 735,
+  "pdf_page": 736,
+  "head": "TCO'99"
+ },
+ {
+  "id": "tcpip",
+  "term": "TCP/IP",
+  "expansion": "Transmission Control Protocol / Internet Protocol",
+  "body": "şəbəkələrdə, o cümlədən İnternetdə verilənlərin ötürülməsi üçün razılaşdırılmış beynəlxalq standart. <i>TCP/IP</i> adı iki mühüm protokolun adından yaranıb. <i>TCP</i> protokolu iki host kompüter arasında bağlantı qurmağa və verilənləri ötürməyə imkan verir. Host kompüter, sadəcə, uzaqdan müraciət edilən kompüterdir. <i>IP</i> protokolu ünvanlama sxemi ilə işləyir. O, ünvanı daxil etməyə və onu o biri kompüterə göndərməyə imkan verir; bundan sonra <i>TCP</i> protokolu verilənləri daşıyır. <i>Bax</i>: <sc>INTERNET, IPADDRESS, TCP, UNIX, WAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "IPADDRESS",
+    "match": "fuzzy",
+    "id": "ip-address"
+   },
+   {
+    "type": "see",
+    "text": "TCP"
+   },
+   {
+    "type": "see",
+    "text": "UNIX",
+    "id": "unix"
+   },
+   {
+    "type": "see",
+    "text": "WAN",
+    "id": "wan"
+   }
+  ],
+  "page": 735,
+  "pdf_page": 736,
+  "head": "TCP/IP (Transmission Control Protocol / Internet Protocol)"
+ },
+ {
+  "id": "technology",
+  "term": "technology",
+  "ru": "технология",
+  "tr": "teknoloji",
+  "az": "texnologiya",
+  "body": "insanların yaşayış şəraitini yaxşılaşdıran, yaxud, heç olmasa, insan fəaliyyətinin səmərəliliyini yüksəldən maşın və metodların işlənib hazırlanması prosesində elmi və texniki biliklərin gerçəkləşdirilməsi. <i>Bax</i>: <sc>HIGH TECH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH TECH",
+    "id": "high-tech"
+   }
+  ],
+  "page": 735,
+  "pdf_page": 736,
+  "head": "technology ~ технология ~ teknoloji ~ texnologiya"
+ },
+ {
+  "id": "tech-support",
+  "term": "tech support",
+  "aliases": [
+   "technical support"
+  ],
+  "ru": "техническая поддержка",
+  "tr": "teknik destek",
+  "az": "texniki dəstək",
+  "body": "kompüterə texniki yardım. <i>Texniki dəstəyi</i> kompüterin istehsalçısı, kompüteri aldığınız mağaza, yaxud kompüterdən “başı çıxan” tanışınız göstərə bilər.",
+  "page": 735,
+  "pdf_page": 736,
+  "head": "tech support (= technical support) ~ техническая поддержка ~ teknik destek ~ texniki dəstək"
+ },
+ {
+  "id": "tеh",
+  "term": "tеh",
+  "body": "“the” artiklinin klaviaturada yığım zamanı tez-tez rast gəlinən yanlış yazılışı; qəsdən komik yazılış şəkli kimi qəbul olunub. <i>Bax</i>: <sc>LEETSPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEETSPEAK",
+    "id": "leetspeak"
+   }
+  ],
+  "page": 735,
+  "pdf_page": 736,
+  "head": "tеh"
+ },
+ {
+  "id": "telecommunications",
+  "term": "telecommunications",
+  "ru": "дистанционная связь, телекоммуникация",
+  "tr": "uz iletişim, telekomünikasyon",
+  "az": "uz rabitə, telekommunikasiya",
+  "body": "verilənlər, telegörüntülər, səslər, faksimile sənədləri də daxil olmaqla istənilən növ informasiyanın elektron formada ötürülməsinin üsul və formalarını ifadə edən termin. <i>Bax</i>: <sc>BROADBAND COMMUNICATIONS, MODEM, SATELLITE COMMUNICATIONS, WIRELESS COMMUNICATIONS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROADBAND COMMUNICATIONS"
+   },
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   },
+   {
+    "type": "see",
+    "text": "SATELLITE COMMUNICATIONS"
+   },
+   {
+    "type": "see",
+    "text": "WIRELESS COMMUNICATIONS"
+   }
+  ],
+  "page": 735,
+  "pdf_page": 736,
+  "head": "telecommunications ~ дистанционная связь, телекоммуникация ~ uz iletişim, telekomünikasyon ~ uz rabitə, telekommunikasiya"
+ },
+ {
+  "id": "telecommuting",
+  "term": "telecommuting",
+  "ru": "удалённая работа, работа на дому",
+  "tr": "uzaktan çalışma, evde çalışma",
+  "az": "uzaqdan çalışma, evdə çalışma",
+  "body": "kompüter, modem, telefon, faks və başqa xüsusi avadanlıqların köməyi ilə ev ofisində oturmaqla bir işdə çalışmaq.",
+  "page": 735,
+  "pdf_page": 736,
+  "head": "telecommuting ~ удалённая работа, работа на дому ~ uzaktan çalışma, evde çalışma ~ uzaqdan çalışma, evdə çalışma"
+ },
+ {
+  "id": "telecomputing",
+  "term": "telecomputing",
+  "body": "genişmiqyaslı şəbəkədən (<sc>WIDE AREA NETWORK</sc>), yaxud modem bağlantısından istifadə etməklə başqa yerdəki hesablama texnikasından istifadə.",
+  "page": 735,
+  "pdf_page": 736,
+  "head": "telecomputing"
+ },
+ {
+  "id": "teleconferencing",
+  "term": "teleconferencing",
+  "ru": "телеконференцсвязь",
+  "tr": "telekonferans",
+  "az": "telekonfrans rabitəsi",
+  "body": "rabitə sistemi ilə birləşdirilmiş və müxtəlif yerlərdə olan insanlara yığıncaqlar, konfranslar, məsləhətləşmələr və başqa tədbirlər keçirməyə imkan verən audio, video, yaxud kompüter avadanlıqlarından kompleks istifadə texnologiyası. <i>Telekonfranslar</i> iki növə ayrılır: audiokonfranslar (səsin ötürülməsi vasitələrindən istifadə etməklə) və videokonfranslar (videorabitə vasitələrindən istifadə etməklə). <i>Telekonfranslardan</i> çox zaman hökumət orqanları istifadə edir. <i>Bax</i>: <sc>VIDEOCONFERENCING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEOCONFERENCING",
+    "id": "videoconferencing"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teleconferencing ~ телеконференцсвязь ~ telekonferans ~ telekonfrans rabitəsi"
+ },
+ {
+  "id": "telecopying",
+  "term": "telecopying",
+  "ru": "телефаксимильная связь",
+  "tr": "telekopyalama",
+  "az": "telefaksimile rabitəsi",
+  "body": "<i>Bax</i>: <sc>FAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAX",
+    "id": "fax"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "telecopying ~ телефаксимильная связь ~ telekopyalama ~ telefaksimile rabitəsi"
+ },
+ {
+  "id": "telematics",
+  "term": "telematics",
+  "ru": "телематика",
+  "tr": "telematik",
+  "az": "telematika",
+  "body": "(“telematique” fransız sözündən əmələ gəlib) rabitədə: kompüterin və distant rabitənin kombinasiyası.",
+  "page": 736,
+  "pdf_page": 737,
+  "head": "telematics ~ телематика ~ telematik ~ telematika"
+ },
+ {
+  "id": "telephony",
+  "term": "telephony",
+  "ru": "телефонная связь",
+  "tr": "telefonculuk",
+  "az": "telefon rabitəsi",
+  "body": "səsin elektrik siqnallarına çevrilməsi, onların başqa yerə ötürülməsi və geriyə – səsə çevrilməsi texnologiyası.",
+  "page": 736,
+  "pdf_page": 737,
+  "head": "telephony ~ телефонная связь ~ telefonculuk ~ telefon rabitəsi"
+ },
+ {
+  "id": "teleprinter",
+  "term": "teleprinter",
+  "body": "<i>Bax</i>: <sc>TTY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TTY",
+    "id": "tty"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teleprinter"
+ },
+ {
+  "id": "teleprocessing",
+  "term": "teleprocessing",
+  "ru": "телеобработка",
+  "tr": "tele işlem",
+  "az": "tele-emal",
+  "body": "(IBM firmasının daxil etdiyi termin) başqa yerdə yerləşmiş kompüterə, yaxud kompüter fayllarına müraciət etmək üçün terminaldan (kompüterdən) və rabitə avadanlıqlarından istifadə.",
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teleprocessing ~ телеобработка ~ tele işlem ~ tele-emal"
+ },
+ {
+  "id": "teletext",
+  "term": "teletext",
+  "ru": "телетекст",
+  "tr": "telegün, teletekst",
+  "az": "teletekst",
+  "body": "televiziya yayım stansiyalarının, yaxud kabel televiziyasının öz abonentləri üçün verdiyi mətn və sadə görüntülərdən ibarət informasiya xidməti. <i>Teletekst</i> vasitəsilə, adətən, müxtəlif xəbərlər, hava proqnozu, televiziya verilişlərinin proqramı və başqa bənzər informasiyalar verilir. Sistem 1970-ci illərdə Böyük Britaniyada işlənib hazırlanıb.",
+  "figures": [
+   "T-08"
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teletext ~ телетекст ~ telegün, teletekst ~ teletekst"
+ },
+ {
+  "id": "teletype",
+  "term": "Teletype",
+  "body": "<i>Bax</i>: <sc>TTY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TTY",
+    "id": "tty"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "Teletype"
+ },
+ {
+  "id": "teletype-mode",
+  "term": "teletype mode",
+  "ru": "телетайпный режим",
+  "tr": "uzyazıcı kipi",
+  "az": "teletayp rejimi",
+  "body": "kompüterin, yaxud tətbiqi proqramın teletayp kimi işlədiyi iş rejimi.",
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teletype mode ~ телетайпный режим ~ uzyazıcı kipi ~ teletayp rejimi"
+ },
+ {
+  "id": "teletypewriter",
+  "term": "teletypewriter",
+  "body": "<i>Bax</i>: <sc>TTY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TTY",
+    "id": "tty"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "teletypewriter"
+ },
+ {
+  "id": "telnet",
+  "term": "Telnet",
+  "aliases": [
+   "TELNET",
+   "telnet"
+  ],
+  "body": "bir kompüterdən başqa bir kompüteri terminal kimi istifadə etmək üçün protokol (və ona uyğun proqram). Yalnız mətn rejimini dəstəkləyir. UNIX sistemlərinə uzaqdan erişmək üçün <i>Telnet</i> geniş istifadə olunur. Ondan istifadə etmək üçün komanda sətrindən <code>telnet</code> və ya <code>tn</code> komandasını vermək, yaxud brauzerin unvan zolağında <code>telnet: abc.xyz.com</code> kimi ünvan daxil etmək lazımdır. <i>Bax</i>: <sc>RLOGIN, TCP/IP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RLOGIN",
+    "id": "rlogin"
+   },
+   {
+    "type": "see",
+    "text": "TCP/IP",
+    "id": "tcpip"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "Telnet (= TELNET, = telnet)"
+ },
+ {
+  "id": "template",
+  "term": "template",
+  "ru": "шаблон",
+  "tr": "şablon, kalıp",
+  "az": "şablon",
+  "body": "<b>1.</b> Sənədlərin trafareti, yaxud forması; məsələn, tətbiqi proqramın satış dəstində klaviaturada müəyyən əməliyyatları yerinə yetirmək üçün xüsusi klavişləri və onların kombinasiyalarını göstərən qalın kağızdan hazırlanmış <i>şablon</i> ola bilər. <b>2.</b> Blok-sxemlərin tərtibində: trassirovka simvolları və oxlar üçün forma. <b>3.</b> Görüntülərin emalında: daranmış görüntünü tanımaq, yaxud tutuşdurmaq üçün istifadə olunan element nümunəsi. <b>4.</b> Elektron cədvəl proqramlarında: qabaqcadan yaradılmış, düsturları, tərtibat elementləri və başqa obyektləri olan və informasiyanın birbaşa hazır blanka daxil edilməsini nəzərdə tutan elektron cədvəl. <b>5.</b> MS-DOS əməliyyat sistemində: tez-tez istifadə olunan komandaların saxlandığı və F1–F5 funksional klavişləri vasitəsilə redaktə edilə bilən çox da böyük olmayan yaddaş sahəsi. <b>6.</b> Proqramlaşdırmada: ümumi şəkildə olan, bir çox müxtəlif verilənlər tipləri ilə işləyə bilən və proqramçıların kiçik dəyişikliklərlə öz tələbatlarına uyğunlaşdıra bildiyi proqramlar və verilənlər strukturları. <i>Bax</i>: <sc>CLASS LIBRARY, OOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLASS LIBRARY",
+    "id": "class-library"
+   },
+   {
+    "type": "see",
+    "text": "OOP",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "page": 736,
+  "pdf_page": 737,
+  "head": "template ~ шаблон ~ şablon, kalıp ~ şablon"
+ },
+ {
+  "id": "temporary-file",
+  "term": "temporary file",
+  "expansion": "temp file",
+  "ru": "временный файл",
+  "tr": "geçici dosya",
+  "az": "müvəqqəti fayl",
+  "body": "əməliyyat sisteminin, yaxud hər hansı başqa proqramın yaddaşda, yaxud diskdə yaratdığı fayl; <i>müvəqqəti fayl</i> iş seansı zamanı istifadə olunur, sonra isə məhv edilir.",
+  "page": 737,
+  "pdf_page": 738,
+  "head": "temporary file (temp file) ~ временный файл ~ geçici dosya ~ müvəqqəti fayl"
+ },
+ {
+  "id": "temporary-storage",
+  "term": "temporary storage",
+  "ru": "временное запоминающее устройство",
+  "tr": "geçici bellek",
+  "az": "müvəqqəti saxlama yeri",
+  "body": "hesablamalar, çeşidləmə, yaxud veriliş zamanı müvəqqəti olaraq aralıq verilənləri yazmaq üçün ayrılmış yaddaş, yaxud yaddasaxlama qurğusunun bölümü.",
+  "page": 737,
+  "pdf_page": 738,
+  "head": "temporary storage ~ временное запоминающее устройство ~ geçici bellek ~ müvəqqəti saxlama yeri"
+ },
+ {
+  "id": "tens-complement",
+  "term": "ten's complement",
+  "ru": "дополнение до десяти",
+  "tr": "on'a tümler",
+  "az": "on'a tamamlama",
+  "body": "onluq say sistemində başqa bir ədədin dəqiq tamamlayıcısı olan ədəd. <i>Tamamlayıcı ədəd</i> ya verilmiş ədədin hər bir rəqəmini say sisteminin əsasından 1 vahid az olan ədəddən çıxmaq və nəticəyə 1 əlavə etməklə, ya da verilmiş ədədi say sisteminin əsasının növbəti qüvvətindən çıxmaqla alınır; məsələn, 25 ədədinin <i>on'a tamamlaması</i> 75-dir və bu ədəd ya 25-in hər bir rəqəmini 9-dan (ədədin olduğu say sisteminin əsasından 1 vahid az olan ədəddən) çıxmaq (9 – 2 = 7, 9 – 5 = 4) və nəticəyə 1 əlavə etməklə alınır (74 + 1 = 75), ya da 25 ədədini say sisteminin əsasının növbəti qüvvətindən çıxmaqla alınır (100 – 25 = 75). <i>Bax</i>: <sc>COMPLEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPLEMENT",
+    "id": "complement"
+   }
+  ],
+  "page": 737,
+  "pdf_page": 738,
+  "head": "ten's complement ~ дополнение до десяти ~ on'a tümler ~ on'a tamamlama"
+ },
+ {
+  "id": "ter",
+  "term": "ter",
+  "body": "latın dilindəki “ter thrice” (“üçüncü dəfə”) ifadəsindəndir; CCITT və ITU-T standartlarına baxıldığını qeyd etmək üçün istifadə olunur.",
+  "page": 737,
+  "pdf_page": 738,
+  "head": "ter"
+ },
+ {
+  "id": "tera",
+  "term": "tera-",
+  "expansion": "T",
+  "ru": "тера-",
+  "tr": "tera-",
+  "az": "tera-",
+  "body": "10<sup>12</sup>-ni bildirən prefiks; bir trilyon. <i>Bax</i>: <sc>TERABYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERABYTE",
+    "id": "terabyte"
+   }
+  ],
+  "page": 737,
+  "pdf_page": 738,
+  "head": "tera- (T) ~ тера- ~ tera- ~ tera-"
+ },
+ {
+  "id": "terabyte",
+  "term": "terabyte",
+  "expansion": "TB",
+  "ru": "терабайт",
+  "tr": "terabayt",
+  "az": "terabayt",
+  "body": "verilənlərin yüksək sıxlıqla yazıldığı yaddasaxlama qurğuları üçün istifadə olunan ölçü. Bir terabayt 2<sup>40</sup>, yaxud 1 099 511 627 776 bayta bərabərdir, ancaq o, adətən, bir trilyon bayt kimi yozulur.",
+  "figures": [
+   "p738-1"
+  ],
+  "page": 737,
+  "pdf_page": 738,
+  "head": "terabyte (TB) ~ терабайт ~ terabayt ~ terabayt"
+ },
+ {
+  "id": "teragrid",
+  "term": "TeraGrid",
+  "body": "ABŞ-ın National Science Foundation (<sc>NSF</sc>) fondu tərəfindən təşkil olunmuş və hesablaması çətin olan elmi məsələlərin həlli üçün nəzərdə tutulmuş qrid-hesalamalar (<sc>GRID COMPUTING</sc>) sistemi. Layihənin icrasına 2001-ci ildə başlanılıb. Veb ünvanı: <i>www.teragrid.org</i>.",
+  "page": 737,
+  "pdf_page": 738,
+  "head": "TeraGrid"
+ },
+ {
+  "id": "term",
+  "term": "term",
+  "ru": "Термин",
+  "tr": "terim",
+  "az": "termin",
+  "head_sense": 1,
+  "body": "hər hansı elm, texnika, incəsənət və başqa sahədə müəyyən anlayışın adı olan söz və ya söz birləşməsi. <b>2. Терм</b> ~ <b>term</b> ~ <b>term</b> – hesabi, simvollu və ya məntiqi ifadənin tərkib hissələrinə ayrılmayan elementi. <i>Bax</i>: <sc>ATOM</sc>. <b>3.</b> “Terminal emulyatoru” ifadəsinin qısaltması. <i>Bax</i>: <sc>TERMINAL EMULATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ATOM",
+    "id": "atom"
+   },
+   {
+    "type": "see",
+    "text": "TERMINAL EMULATION",
+    "id": "terminal-emulation"
+   }
+  ],
+  "page": 737,
+  "pdf_page": 738,
+  "head": "term ~ 1. Термин ~ terim ~ termin"
+ },
+ {
+  "id": "terminal",
+  "term": "terminal",
+  "ru": "терминал",
+  "tr": "uçbirim",
+  "az": "terminal",
+  "body": "verilənləri kompüterə daxil etmək və alınan nəticələri çıxışa vermək üçün elektron, yaxud elektromexaniki qurğu (adətən, monitor klaviatura ilə). İlk <i>terminallar</i> teletayp makinaları idi. İndi də çox iri kompüter sistemlərində fərdi kompüterlərdən <i>terminal</i> kimi istifadə olunur. <i>Bax</i>: <sc>DATA COMMUNICATIONS, DOWNLOAD, MODEM, REMOTE DESKTOP, TELNET, UPLOAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA COMMUNICATIONS",
+    "id": "data-communications"
+   },
+   {
+    "type": "see",
+    "text": "DOWNLOAD",
+    "id": "download"
+   },
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   },
+   {
+    "type": "see",
+    "text": "REMOTE DESKTOP"
+   },
+   {
+    "type": "see",
+    "text": "TELNET",
+    "id": "telnet"
+   },
+   {
+    "type": "see",
+    "text": "UPLOAD",
+    "id": "upload"
+   }
+  ],
+  "page": 737,
+  "pdf_page": 738,
+  "head": "terminal ~ терминал ~ uçbirim ~ terminal"
+ },
+ {
+  "id": "terminal-emulation",
+  "term": "terminal emulation",
+  "ru": "эмуляция терминала",
+  "tr": "uçbirim öykünmesi",
+  "az": "terminal təqlidi",
+  "body": "kommunikasiya proqramı vasitələri ilə istifadə olunan terminaldan fərqli terminalın mübadilə protokolunun və komandalarının təqlid edilməsi. Fərdi kompüterləri meynfreymlərə qoşmaq üçün də istifadə olunur. <i>Bax</i>: <sc>MAINFRAME, TERMINAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MAINFRAME",
+    "id": "mainframe-computer"
+   },
+   {
+    "type": "see",
+    "text": "TERMINAL",
+    "id": "terminal"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminal emulation ~ эмуляция терминала ~ uçbirim öykünmesi ~ terminal təqlidi"
+ },
+ {
+  "id": "terminal-node-controller",
+  "term": "terminal-node controller",
+  "body": "<i>Bax</i>: <sc>PACKET RADIO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PACKET RADIO",
+    "id": "packet-radio"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminal-node controller"
+ },
+ {
+  "id": "terminal-session",
+  "term": "terminal session",
+  "ru": "сеанс работы с терминалом",
+  "tr": "uçbirim oturumu",
+  "az": "terminalla iş seansı",
+  "body": "terminaldan bilavasitə istifadəyə sərf olunan zaman. <i>Bax</i>: <sc>SESSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SESSION",
+    "id": "session"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminal session ~ сеанс работы с терминалом ~ uçbirim oturumu ~ terminalla iş seansı"
+ },
+ {
+  "id": "terminate",
+  "term": "terminate",
+  "ru": "завершать, прекращать",
+  "tr": "sonlandırmak",
+  "az": "sonlandırmaq",
+  "body": "prosesin, yaxud proqramın sona çatması. <i>Sonlandırma</i> normal və ya qəzalı ola bilər. İkinci hal istifadəçinin komandası, aparat və ya proqram təminatında olan xətalar səbəbindən baş verə bilər<b>.</b> <i>Bax</i>: <sc>ABORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ABORT",
+    "id": "abort"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminate ~ завершать, прекращать ~ sonlandırmak ~ sonlandırmaq"
+ },
+ {
+  "id": "terminate-and-stay-resident-program",
+  "term": "terminate-and-stay-resident program",
+  "expansion": "TSR",
+  "ru": "резидентная программа",
+  "tr": "bitince yerleşik kalan program",
+  "az": "rezident proqram",
+  "body": "MS-DOS əməliyyat sistemində: icra olunmadıqda (işini sona çatdırdıqda) da yaddaşa yüklənmiş qalan proqram. Bu, başqa proqramların müəyyən məsələləri yerinə yetirərkən ona tez müraciət etmələri üçün önəmlidir. <i>Bax</i>: <sc>HOT KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HOT KEY",
+    "id": "hot-key"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminate-and-stay-resident program (TSR) ~ резидентная программа ~ bitince yerleşik kalan program ~ rezident proqram"
+ },
+ {
+  "id": "terminator",
+  "term": "terminator",
+  "ru": "терминатор",
+  "tr": "sonlandırıcı",
+  "az": "sonlandırıcı",
+  "body": "magistral kabeldən keçən siqnalların əks olunmasının qarşısını almaq məqsədilə həmin siqnalların boğulması üçün kabelin hər iki ucuna quraşdırılan rezistorlu konnektor. <i>Sonlandırıcılardan</i>, adətən, SCSI kabellərində və koaksial şəbəkə kabellərində istifadə olunur. <i>Bax</i>: <sc>NETWORK, SCSI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "SCSI",
+    "id": "scsi"
+   }
+  ],
+  "figures": [
+   "T-09"
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "terminator ~ терминатор ~ sonlandırıcı ~ sonlandırıcı"
+ },
+ {
+  "id": "ternary",
+  "term": "ternary",
+  "ru": "троичный",
+  "tr": "üçlü",
+  "az": "üçlük",
+  "body": "proqramlaşdırmada: 3 mümkün qiymətli element; 3 mümkün durumu olan şərt; əsası 3 olan say sistemi. <i>Tut</i>: <sc>BINARY, UNARY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BINARY",
+    "id": "binary"
+   },
+   {
+    "type": "compare",
+    "text": "UNARY",
+    "id": "unary"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "ternary ~ троичный ~ üçlü ~ üçlük"
+ },
+ {
+  "id": "test-data",
+  "term": "test data",
+  "ru": "контрольные данные",
+  "tr": "test verileri",
+  "az": "sınaq verilənləri",
+  "body": "proqramın düzgün işləməsini yoxlamaq üçün istifadə olunan qiymətlər toplusu.",
+  "page": 738,
+  "pdf_page": 739,
+  "head": "test data ~ контрольные данные ~ test verileri ~ sınaq verilənləri"
+ },
+ {
+  "id": "testing",
+  "term": "testing",
+  "ru": "тестирование",
+  "tr": "sınama",
+  "az": "sınama",
+  "body": "müxtəlif komandalar və giriş kəmiyyətləri toplusunu buraxmaq yolu ilə proqramın düzgün işləməsinin yoxlanması. <i>Bax</i>: <sc>DEBUG, TEST DATA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEBUG",
+    "id": "debug"
+   },
+   {
+    "type": "see",
+    "text": "TEST DATA",
+    "id": "test-data"
+   }
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "testing ~ тестирование ~ sınama ~ sınama"
+ },
+ {
+  "id": "tex",
+  "term": "TeX",
+  "pron": "tex",
+  "body": "kompüter mətbəəsi yaratmaq məqsədilə Amerika alimi Donald Knut (Donald Knuth) tərəfindən işlənib hazırlanmış səhifələmə sistemi. Mürəkkəb riyazi düsturları yazmaq imkanlarına görə akademik dairədə, xüsusən də riyaziyyatçılar və fiziklər arasında populyardır. Sərbəst (havayı) yayılan proqram təminatıdır. <i>TeX</i> riyazi düsturlar üçün xüsusi mətn sintaksisi təklif edir; məsələn, kvadrat tənliyin köklər düsturu belə görünəcək:\n<code>The quadratic formula is $-b</code>\n<code>\\pm \\sqrt{b^2 - 4ac} \\over 2a$</code>\n<code>\\bye</code>\nvə aşağıdakı kimi olacaq:\nThe quadratic formula is 2<i>a</i>",
+  "figures": [
+   "p739-1",
+   "p739-2",
+   "p739-4"
+  ],
+  "page": 738,
+  "pdf_page": 739,
+  "head": "TeX <tex>"
+ },
+ {
+  "id": "texas-instruments-inc",
+  "term": "Texas Instruments Inc.",
+  "expansion": "TI",
+  "body": "elektrik avadanlıqlarının və elektron cihazların istehsalı ilə məşğul olan şirkət. Mənzil-qərargahı Dallaş şəhərində (ABŞ, Texas ştatı) yerləşir. Yarımkeçirici cihazların istehsalı sahəsində dünyada Intel, Samsung və Toshiba şirkətlərindən sonra 4-cü yeri tutur. Mobil qurğular üçün mikrosxemlərin istehsalı üzrə isə 1-ci yerdədir.",
+  "figures": [
+   "p740-2"
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "Texas Instruments Inc. (TI)"
+ },
+ {
+  "id": "texas-instruments-graphics-architecture",
+  "term": "Texas Instruments Graphics Architecture",
+  "body": "<i>Bax</i>: <sc>TIGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TIGA",
+    "id": "tiga"
+   }
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "Texas Instruments Graphics Architecture"
+ },
+ {
+  "id": "text",
+  "term": "text",
+  "ru": "текст",
+  "tr": "metin",
+  "az": "mətn",
+  "body": "adi nitqin söz və simvollarından ibarət olan və hesablama sisteminin qəbul edə bildiyi formada (məsələn, ASCII standartına uyğun olaraq) kodlaşdırılmış verilənlər. Tətbiqi proqramların sənədlərində <i>mətn</i>, adətən, düsturun ədədi qiymətlərindən fərqli şəkildə saxlanılır və emal edilir. <i>Bax</i>: <sc>ASCII, TEXT EDITOR, TEXT FILE, TEXT WRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCII",
+    "id": "ascii"
+   },
+   {
+    "type": "see",
+    "text": "TEXT EDITOR",
+    "id": "text-editor"
+   },
+   {
+    "type": "see",
+    "text": "TEXT FILE",
+    "id": "text-file"
+   },
+   {
+    "type": "see",
+    "text": "TEXT WRAP",
+    "id": "text-wrap"
+   }
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "text ~ текст ~ metin ~ mətn"
+ },
+ {
+  "id": "text-box",
+  "term": "text box",
+  "ru": "текстовое окно",
+  "tr": "metin kutusu",
+  "az": "mətn boksu",
+  "body": "qrafik istifadəçi interfeysində: istifadəçinin proqrama gərəkli mətn informasiyasını daxil etdiyi sahə. İstifadəçi interfeysi prinsiplərinə görə, əgər birsətirlik mətni daxil etmək tələb olunursa, təksətirli <i>mətn boksundan</i> istifadə etmək məsləhətdir. Yox, əgər daxil ediləcək mətn bir sətirdən çoxdursa, onda çoxsətirli <i>mətn boksu</i> daha münasibdir. <i>Mətn bokslarından</i>, sadəcə, mətnləri əks etdirmək üçün istifadə edilməsi məsləhət görülmür. Tipik <i>mətn boksu</i> hər hansı ölçülü düzbucaqlıdır və ətraf interfeysdən ayrılması üçün, adətən, bu düzbucaqlının sərhədi də olur. Mətn boksunun bir, yaxud iki fırlatma zolağı da ola bilər. <i>Mətn bokslarında</i>, adətən, yanıb-sönən saquli cizgi şəklində mətn kursoru görünür. Bu kursor mətnin daxil ediləcək, yaxud redaktə olunacaq yerini göstərir.",
+  "figures": [
+   "T-10"
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "text box ~ текстовое окно ~ metin kutusu ~ mətn boksu"
+ },
+ {
+  "id": "text-editor",
+  "term": "text editor",
+  "ru": "текстовый редактор",
+  "tr": "metin editörü",
+  "az": "mətn redaktoru",
+  "body": "mətn faylları üçün redaktor. <i>Bax</i>: <sc>EDITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EDITOR",
+    "id": "editor"
+   }
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "text editor ~ текстовый редактор ~ metin editörü ~ mətn redaktoru"
+ },
+ {
+  "id": "text-file",
+  "term": "text file",
+  "ru": "текстовый файл",
+  "tr": "metin dosyası",
+  "az": "mətn faylı",
+  "body": "mətn simvollarından ibarət fayl. <i>Mətn faylında</i>, adətən, yalnız ASCII simvolları, yəni yalnız, demək olar ki, bütün proqramların istifadə edə biləcəyi simvollar olur. Adətən, mətn redaktorunda yaradılır. <i>Bax</i>: <sc>ASCII FILE, CHARACTER SET, FILE, TEXT, TEXT EDITOR</sc>; <i>Tut</i>: <sc>RICH TEXT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCII FILE",
+    "id": "ascii-file"
+   },
+   {
+    "type": "see",
+    "text": "CHARACTER SET",
+    "id": "character-set"
+   },
+   {
+    "type": "see",
+    "text": "FILE",
+    "id": "file"
+   },
+   {
+    "type": "see",
+    "text": "TEXT",
+    "id": "text"
+   },
+   {
+    "type": "see",
+    "text": "TEXT EDITOR",
+    "id": "text-editor"
+   },
+   {
+    "type": "compare",
+    "text": "RICH TEXT",
+    "id": "rich-text"
+   }
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "text file ~ текстовый файл ~ metin dosyası ~ mətn faylı"
+ },
+ {
+  "id": "text-mode",
+  "term": "text mode",
+  "ru": "текстовый режим",
+  "tr": "metin kipi",
+  "az": "mətn rejimi",
+  "body": "bəzi kompüterlərin ekranında qrafik görüntülərin (məsələn, siçanın göstəricisinin) deyil, yalnız hərflərin, ədədlərin və başqa simvolların əks olunduğu və “nə görürsən, onu da alacaqsan” (<sc>WYSIWYG</sc>) rejiminə əməl olunmadığı hərf-rəqəm (işarə) iş rejimi. IBM-uyumlu fərdi kompüterlər həm <i>mətn rejimində</i>, həm də qrafik rejimdə işləyir; Apple Macintosh kompüterlərində isə təkcə qrafik rejim dəstəklənir. <i>Bax</i>: <sc>GRAPHICS MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS MODE",
+    "id": "graphics-mode"
+   }
+  ],
+  "figures": [
+   "T-11"
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "text mode ~ текстовый режим ~ metin kipi ~ mətn rejimi"
+ },
+ {
+  "id": "texture",
+  "term": "texture",
+  "ru": "текстура",
+  "tr": "doku",
+  "az": "tekstura",
+  "body": "kompüter qrafikasında: səth materialı illüziyası yaratmaq üçün qrafik görüntünün “səthinə” əlavə olunan kölgə, yaxud başqa atributlar; məsələn, <i>tekstura</i> metal, yaxud şüsə səthini modelləşdirərək güzgü əksi verə bilər.",
+  "figures": [
+   "T-12"
+  ],
+  "page": 739,
+  "pdf_page": 740,
+  "head": "texture ~ текстура ~ doku ~ tekstura"
+ },
+ {
+  "id": "texture-mapping",
+  "term": "texture mapping",
+  "ru": "наложение текстуры",
+  "tr": "doku kaplama",
+  "az": "teksturayla örtmə",
+  "body": "kompüter qrafikasında: üçölçülü səthlərin üzərinə tekstura çəkilməsi. <i>Bax</i>: <sc>3D GRAPHICS, BAMP MAPPING, GEOMETRY PROCESSING, TEXTURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "3D GRAPHICS",
+    "id": "3-d-graphics"
+   },
+   {
+    "type": "see",
+    "text": "BAMP MAPPING"
+   },
+   {
+    "type": "see",
+    "text": "GEOMETRY PROCESSING"
+   },
+   {
+    "type": "see",
+    "text": "TEXTURE",
+    "id": "texture"
+   }
+  ],
+  "figures": [
+   "T-13"
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "texture mapping ~ наложение текстуры ~ doku kaplama ~ teksturayla örtmə"
+ },
+ {
+  "id": "text-wrap",
+  "term": "text wrap",
+  "body": "<i>Bax</i>: <sc>REFLOW, WORDWRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REFLOW",
+    "id": "reflow"
+   },
+   {
+    "type": "see",
+    "text": "WORDWRAP",
+    "id": "wordwrap"
+   }
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "text wrap"
+ },
+ {
+  "id": "thermal-printer",
+  "term": "thermal printer",
+  "ru": "термографический принтер",
+  "tr": "termal yazıcı",
+  "az": "termal printer",
+  "body": "təmassız səssiz printer. Termik çap başcığına malikdir və xüsusi emal olunmuş kağıza çap edir. Belə kağızda çoxlu sayda tez qızan kiçicik nöqtələr olur və çap həmin nöqtələrin qızdırılması ilə həyata keçirilir. <i>Termal printerlər</i> baha olmayan printerlərdəndir və onlardan çox zaman kalkulyatorlarda və ucuz faks maşınlarında istifadə olunur. Bu printerlərdə çap olunmuş kağızlar zaman keçdikcə solur. <i>Bax</i>: <sc>NONIMPACT PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NONIMPACT PRINTER",
+    "id": "nonimpact-printer"
+   }
+  ],
+  "figures": [
+   "T-14"
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "thermal printer ~ термографический принтер ~ termal yazıcı ~ termal printer"
+ },
+ {
+  "id": "thesaurus",
+  "term": "thesaurus",
+  "ru": "тезаурус",
+  "tr": "eşanlamlılar sözlüğü",
+  "az": "tezaurus",
+  "body": "sinonimlər “sözlüyü”; kompüterlərin proqram təminatında: sinonimlərdən ibarət olan və ondan istifadə edən proqramla eyni diskə yazılmış fayl.",
+  "page": 740,
+  "pdf_page": 741,
+  "head": "thesaurus ~ тезаурус ~ eşanlamlılar sözlüğü ~ tezaurus"
+ },
+ {
+  "id": "thick-ethernet",
+  "term": "thick Ethernet",
+  "ru": "“толстый” Ethernet",
+  "tr": "kalın Ethernet",
+  "az": "“qalın” Ethernet",
+  "body": "yoğun koaksial kabel vasitəsilə qurulmuş yerli Ethernet şəbəkəsi. <i>Bax</i>: <sc>10BASE-2, 10BASE-5, THIN ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "10BASE-2"
+   },
+   {
+    "type": "see",
+    "text": "10BASE-5"
+   },
+   {
+    "type": "see",
+    "text": "THIN ETHERNET",
+    "id": "thin-ethernet"
+   }
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "thick Ethernet ~ “толстый” Ethernet ~ kalın Ethernet ~ “qalın” Ethernet"
+ },
+ {
+  "id": "thickwire",
+  "term": "thickwire",
+  "body": "yoğun naqil; Ethernet koaksial kabelin qalın növü. <i>Bax</i>: <sc>10BASE-5, THICK ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "10BASE-5"
+   },
+   {
+    "type": "see",
+    "text": "THICK ETHERNET",
+    "id": "thick-ethernet"
+   }
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "thickwire"
+ },
+ {
+  "id": "thimble",
+  "term": "thimble",
+  "ru": "напёрсток",
+  "tr": "yüksük",
+  "az": "üskük",
+  "body": "hər bir simvolu ayrıca liter qoluna yerləşdirilmiş olan, qızçiçəyi çarxına (<sc>DAISY WHEEL</sc>) bənzəyən çap elementi<b>.</b> Qızçiçəyi çarxında olduğu kimi, bütün liter qolları mərkəzi çarx topunda birləşib, ancaq <i>üskükdə</i> liter qolları 90 dərəcə qatlanıb. Çap zamanı printer <i>üsküyü</i> elə fırladır ki, lazım olan liter çap ediləcəyi yerin qarşısında olur və arxadan toxmaqcıqla liter qoluna zərbə endirərək literi kağıza vurur. <i>Tut</i>: <sc>DAISY WHEEL, DAISY-WHEEL PRINTER</sc>; <i>Bax</i>: <sc>THIMBLE PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DAISY WHEEL",
+    "id": "daisy-wheel"
+   },
+   {
+    "type": "compare",
+    "text": "DAISY-WHEEL PRINTER",
+    "id": "daisy-wheel-printer"
+   },
+   {
+    "type": "see",
+    "text": "THIMBLE PRINTER",
+    "id": "thimble-printer"
+   }
+  ],
+  "figures": [
+   "T-15"
+  ],
+  "page": 740,
+  "pdf_page": 741,
+  "head": "thimble ~ напёрсток ~ yüksük ~ üskük"
+ },
+ {
+  "id": "thimble-printer",
+  "term": "thimble printer",
+  "ru": "принтер со шрифтовыми наконечниками",
+  "tr": "yüksüklü yazıcı",
+  "az": "üsküklü printer",
+  "body": "çap ucluğu üskük şəklində olan printer. Bu printerlərdə (yazı makinalarında olduğu kimi) hazır literlərdən istifadə edildiyindən onlarda çap olunan yazılar öz yüksək keyfiyyəti ilə seçilirdi. Lazerli printerlərin qiyməti çox baha olanda <i>üsküklü printerlər</i> populyar idi. Hazırda isə istifadədə olan <i>üsküklü printerlərə</i> rast gəlmək çox çətindir. <i>Tut</i>: <sc>DAISY-WHEEL PRINTER</sc>; <i>Bax</i>: <sc>THIMBLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DAISY-WHEEL PRINTER",
+    "id": "daisy-wheel-printer"
+   },
+   {
+    "type": "see",
+    "text": "THIMBLE",
+    "id": "thimble"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thimble printer ~ принтер со шрифтовыми наконечниками ~ yüksüklü yazıcı ~ üsküklü printer"
+ },
+ {
+  "id": "thin-client",
+  "term": "thin client",
+  "ru": "\"тонкий\" клиент",
+  "tr": "ince istemci",
+  "az": "“incə” müştəri",
+  "body": "məhdud resurslara malik şəbəkə kompüteri. <i>Tut</i>: <sc>FAT CLIENT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FAT CLIENT",
+    "id": "fat-client"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thin client ~ \"тонкий\" клиент ~ ince istemci ~ “incə” müştəri"
+ },
+ {
+  "id": "thin-ethernet",
+  "term": "thin Ethernet",
+  "ru": "“тонкий” Ethernet",
+  "tr": "ince Ethernet",
+  "az": "incə Ethernet",
+  "body": "nazik koaksial kabel vasitəsilə qurulmuş lokal Ethernet şəbəkəsi. <i>Bax</i>: <sc>10BASE-2, 10BASE-5, THICK ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "10BASE-2"
+   },
+   {
+    "type": "see",
+    "text": "10BASE-5"
+   },
+   {
+    "type": "see",
+    "text": "THICK ETHERNET",
+    "id": "thick-ethernet"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thin Ethernet ~ “тонкий” Ethernet ~ ince Ethernet ~ incə Ethernet"
+ },
+ {
+  "id": "thinking-outside-the-box",
+  "term": "thinking outside the box",
+  "body": "(<i>jarqon</i>) <b>“qutunun dışında düşünmə”</b>; fərqli, qeyri-standart düşünmə anlamını verən metafora. Bu ifadə çox zaman yeni, yaradıcı düşüncəyə aid edilir. Terminin mənşəyi məşhur “doqquz nöqtə” məsələsi ilə bağlıdır: 1970-ci və 1980-ci illərdə idarəetmə üzrə məsləhətçilər öz müştərilərinə həlli qeyri-standart düşüncə tələb edən həmin məsələni təklif edirdilər. “Doqquz nöqtə” məsələsində məqsəd qələmi kağızdan ayırmadan və eyni yerdən ikinci dəfə keçməməklə verilmiş 9 nöqtəni dörd və ya daha az düz xətlə birləşdirməkdir.",
+  "figures": [
+   "T-16"
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thinking outside the box"
+ },
+ {
+  "id": "thinnet",
+  "term": "thinnet",
+  "body": "<i>Bax</i>: <sc>THIN ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "THIN ETHERNET",
+    "id": "thin-ethernet"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thinnet"
+ },
+ {
+  "id": "thin-space",
+  "term": "thin space",
+  "ru": "минимальный интервал",
+  "tr": "ince boşluk",
+  "az": "incə boşluq",
+  "body": "şriftin ölçüsünün dörddə birinə (bəzən altıda birinə) bərabər olan sözlərarası boşluq; məsələn, ölçüsü 12-punkt olan şriftdə <i>incə boşluq</i> 3 punkt olur. <i>Bax</i>: <sc>EM SPACE, EN SPACE, FIXED SPACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EM SPACE",
+    "id": "em-space"
+   },
+   {
+    "type": "see",
+    "text": "EN SPACE",
+    "id": "en-space"
+   },
+   {
+    "type": "see",
+    "text": "FIXED SPACE",
+    "id": "fixed-space"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thin space ~ минимальный интервал ~ ince boşluk ~ incə boşluq"
+ },
+ {
+  "id": "thinwire",
+  "term": "thinwire",
+  "body": "<b>nazik naqil</b>; Ethernet koaksial kabelin nazik növü. <i>Bax</i>: <sc>10BASE-2</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "10BASE-2"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "thinwire"
+ },
+ {
+  "id": "third-generation-computer",
+  "term": "third-generation computer",
+  "ru": "компьютер третьего поколения",
+  "tr": "üçüncü kuşak bilgisayar",
+  "az": "üçüncü nəsil kompüter",
+  "body": "bir-biri ilə naqillər vasitəsilə birləşdirilmiş tranzistorlar deyil, inteqral sxemlər əsasında qurulmuş hesablama maşınları. 1960-cı illərin ortalarından 1970-ci illərədək istehsal olunmuşdur. <i>Bax</i>: <sc>COMPUTERS HISTORY OF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTERS HISTORY OF",
+    "id": "computers-history-of"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "third-generation computer ~ компьютер третьего поколения ~ üçüncü kuşak bilgisayar ~ üçüncü nəsil kompüter"
+ },
+ {
+  "id": "third-normal-form",
+  "term": "third normal form",
+  "ru": "третья нормальная форма",
+  "tr": "üçüncü normal form",
+  "az": "üçüncü normal forma",
+  "body": "<i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 741,
+  "pdf_page": 742,
+  "head": "third normal form ~ третья нормальная форма ~ üçüncü normal form ~ üçüncü normal forma"
+ },
+ {
+  "id": "third-party",
+  "term": "third party",
+  "ru": "третья сторона",
+  "tr": "üçüncü parti",
+  "az": "üçüncü tərəf",
+  "body": "başqa istehsalçının məhsulu olan hesablama maşınının, yaxud periferiya qurğusunun hissələrini, o cümlədən onlar üçün proqram təminatını istehsal edib satan şirkət; məsələn, <i>üçüncü tərəf</i> proqram təminatı kompüter istehsalçısından gələn proqram təminatı deyil, yaxud istifadəçinin işləyib hazırladığı proqram deyil. Bu gün mövcud proqramların əksəriyyəti <i>üçüncü tərəf</i> proqramlardır.",
+  "page": 741,
+  "pdf_page": 742,
+  "head": "third party ~ третья сторона ~ üçüncü parti ~ üçüncü tərəf"
+ },
+ {
+  "id": "thrashing",
+  "term": "thrashing",
+  "ru": "пробуксовка",
+  "tr": "boşuna çalışma",
+  "az": "boşuna çalışma",
+  "body": "virtual yaddaş sistemlərində: demək olar ki, bütün vaxtını tətbiqi proqramların icrasına deyil, səhifələrin yaddaşa verilməsinə və yaddaşdan alınmasına (<sc>SWAPPING</sc>) sərf etməsi səbəbindən prosessorun effektivliyinin aşağı düşməsi. <i>Bax</i>: <sc>PAGE OVERLAPPING, SWAPPING, VIRTUAL MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAGE OVERLAPPING"
+   },
+   {
+    "type": "see",
+    "text": "SWAPPING",
+    "id": "swapping"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL MEMORY",
+    "id": "virtual-memory"
+   }
+  ],
+  "page": 742,
+  "pdf_page": 743,
+  "head": "thrashing ~ пробуксовка ~ boşuna çalışma ~ boşuna çalışma"
+ },
+ {
+  "id": "thread",
+  "term": "thread",
+  "ru": "поток, тред",
+  "tr": "iş parçacığı",
+  "az": "axın, tred",
+  "body": "<b>1.</b> Kompüter proqramında çoxtapşırıqlılıqdan (<sc>MULTITASKING</sc>) istifadə edən tapşırıq (<sc>TASK</sc>) və ya proses; məsələn, mətn redaktoru klaviaturada klavişin basılmasını qəbul etmək üçün bir <i>axına</i>, ekranın yenilənməsini yadda saxlamaq üçünsə birinci ilə eyni zamanda işləyən başqa bir <i>axına</i> malik ola bilər. Java proqramlaşdırma dili birdən çox <i>axına</i> malik proqramlar yaratmaq işini asanlaşdırmaq üçün nəzərdə tutulub. <i>Bax</i>: <sc>MULTITASKING, MULTITHREADING, SCHEDULING.</sc> <b>2.</b> Proqramlaşdırmada: daha böyük əməliyyatın, yaxud proqramın hissəsi olan prosedur və ya məsələ. <b>3.</b> Ağacşəkilli verilənlər strukturunda: ana bəndi tanıdan (identifikasiya edən) və “ağacda keçid” üçün istifadə olunan göstərici.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTITASKING",
+    "id": "multitasking"
+   },
+   {
+    "type": "see",
+    "text": "MULTITHREADING",
+    "id": "multithreading"
+   },
+   {
+    "type": "see",
+    "text": "SCHEDULING"
+   }
+  ],
+  "page": 742,
+  "pdf_page": 743,
+  "head": "thread ~ поток, тред ~ iş parçacığı ~ axın, tred"
+ },
+ {
+  "id": "three-dimensional-graphics",
+  "term": "three-dimensional graphics",
+  "aliases": [
+   "3D graphics",
+   "3-D graphics"
+  ],
+  "ru": "трёхмерная графика",
+  "tr": "üç boyutlu grafik",
+  "az": "üçölçülü qrafika",
+  "body": "kompüterdə həcm və perspektivə malik videogörüntülərin qurulmasının metod və instrumental vasitələri. <i>Üçölçülü qrafikanın</i> vektor qrafikası (<sc>VECTOR GRAPHICS</sc>) ilə bir çox oxşar cəhətləri var. Burada da istər üçölçülü səhnənin bütün elementlərini, istərsə də hər bir obyekti ayrı-ayrılıqda dəyişmək olar. <i>Üçölçülü qrafikadan</i> interyer dizaynında, memarlıq obyektlərinin, reklamların, öyrədici kompüter proqramlarının, kompüter oyunlarının, videoçarxların, maşınqayırmada detalların və məmulatların əyani təsvirinin hazırlanmasında və başqa sahələrdə istifadə olunur. <i>Üçölçülü kompüter qrafikasının</i> yaradılması prosesini üç əsas mərhələyə ayırmaq olar: • 3D modelləşdirmə (<sc>3D MODELING</sc>) adlandırılan birinci mərhələdə obyektin modeli – forması yaradılır; • tərtibat və animasiya (<sc>LAYOUT AND ANIMATION</sc>) adlandırılan ikinci mərhələdə obyektlərin hərəkəti və bir-birinə nəzərən yerləşməsi təsvir olunur; • və nəhayət, renderinq (<sc>RENDERING</sc>) adlandırılan üçüncü mərhələdə obyektin yekun obrazı yaradılır.",
+  "page": 742,
+  "pdf_page": 743,
+  "head": "three-dimensional graphics (= 3D graphics, = 3-D graphics) ~ трёхмерная графика ~ üç boyutlu grafik ~ üçölçülü qrafika"
+ },
+ {
+  "id": "three-dimensional-model",
+  "term": "three-dimensional model",
+  "ru": "трехмерная модель",
+  "tr": "üç boyutlu model",
+  "az": "üçölçülü model",
+  "body": "kompüterdə fiziki obyektin eninin, uzunluğunun və dərinliyinin real göstərilməklə modelləşdirilməsi; <i>üçölçülü modeli</i> fırladaraq müxtəlif bucaqlar altında baxmaq olur.",
+  "figures": [
+   "T-17"
+  ],
+  "page": 742,
+  "pdf_page": 743,
+  "head": "three-dimensional model ~ трехмерная модель ~ üç boyutlu model ~ üçölçülü model"
+ },
+ {
+  "id": "three-finger-salute",
+  "term": "three-finger salute",
+  "ru": "салют с тремя пальцами",
+  "tr": "üç parmak selam",
+  "az": "üç barmaqla salam",
+  "body": "<i>Bax</i>: <sc>CTRL+ALT+DEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CTRL+ALT+DEL",
+    "id": "ctrl+alt+del"
+   }
+  ],
+  "page": 742,
+  "pdf_page": 743,
+  "head": "three-finger salute ~ салют с тремя пальцами ~ üç parmak selam ~ üç barmaqla salam"
+ },
+ {
+  "id": "three-tier-architecture",
+  "term": "three-tier architecture",
+  "ru": "трехуровневая архитектура",
+  "tr": "üç katmanlı mimari",
+  "az": "üçqatlı arxitektura",
+  "body": "proqram kompleksinin arxitekturasının bir növü; <i>üçqatlı arxitektura</i> üç əsas komponentin olmasını nəzərdə tutur: müştəri, tətbiqi proqramlar serveri və verilənlər bazası serveri. Müştəri (<sc>CLIENT</sc>) kompleksin son istifadəçiyə təqdim olunan interfeys (adətən, qrafik) komponentidir. Bu səviyyənin verilənlər bazası ilə birbaşa əlaqəsi olmamalıdır (təhlükəsizlik və genişlənəbilmə tələblərinə görə). Bu səviyyəyə, adətən, yetkiləndirmə (<sc>AUTHORIZATION</sc>) interfeysi, şifrləmə alqoritmləri, daxil edilən qiymətlərin mümkün formata uyğunluğu, terminala yüklənmiş verilənlər üzərində mürəkkəb olmayan əməliyyatlar (çeşidləmə, qruplaşdırma, qiymətlərin hesablanması) çıxarılır. Tətbiqi proqramlar serveri (<sc>APPLICATION SERVER</sc>) ikinci səviyyədə yerləşir, iş məntiqinin (<sc>BUSINESS LOGIC</sc>) əksər hissəsi orada cəmləşib. Ondan kənarda yalnız müştəriyə (terminallara) ixrac edilən fraqmentlər, eləcə də verilənlər bazasına salınmış məntiq elementləri (saxlanılan prosedurlar və triggerlər) qalır. Verilənlər bazası serveri (<sc>DATABASE SERVER</sc>) verilənlərin saxlanmasını təmin edir. O, bir qayda olaraq, verilənlər bazasının idarəedilməsi sistemləri (<sc>DBMS</sc>) vasitəsilə reallaşdırılır. Bu komponentə yalnız tətbiqi proqramlar serveri səviyyəsində bağlanmaq olar. <i>Bax</i>: <sc>CLIENT/ SERVER ARCHITECTURE, FILE SERVER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLIENT/ SERVER ARCHITECTURE",
+    "match": "fuzzy",
+    "id": "clientserver-architecture"
+   },
+   {
+    "type": "see",
+    "text": "FILE SERVER",
+    "id": "file-server"
+   }
+  ],
+  "figures": [
+   "T-18"
+  ],
+  "page": 742,
+  "pdf_page": 743,
+  "head": "three-tier architecture ~ трехуровневая архитектура ~ üç katmanlı mimari ~ üçqatlı arxitektura"
+ },
+ {
+  "id": "throughput",
+  "term": "throughput",
+  "ru": "пропускная способность",
+  "tr": "iş çıkarma yeteneği, üretilen iş",
+  "az": "buraxılış imkanı",
+  "body": "mürəkkəb rabitə sistemi ilə verilənlərin ötürülmə sürəti, yaxud hesablama sistemində verilənlərin ötürülmə sürəti. <i>Bax</i>: <sc>BPS, DATA TRANSFER RATE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BPS",
+    "id": "bps"
+   },
+   {
+    "type": "see",
+    "text": "DATA TRANSFER RATE",
+    "id": "data-transfer-rate"
+   }
+  ],
+  "page": 743,
+  "pdf_page": 744,
+  "head": "throughput ~ пропускная способность ~ iş çıkarma yeteneği, üretilen iş ~ buraxılış imkanı"
+ },
+ {
+  "id": "thumb",
+  "term": "thumb",
+  "ru": "перст",
+  "tr": "başparmak",
+  "az": "baş barmaq",
+  "body": "<b>1.</b> Şəhadət barmağı açılmış əl şəklində göstərici. <i>Sin</i>: <sc>HAND POINTER</sc>; <i>Bax</i>: <sc>MOUSE POINTER</sc>. <b>2.</b> Fırlatma zolağında (<sc>SCROLL BAR</sc>) boks. <i>Sin</i>: <sc>SCROLL BOX</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "HAND POINTER"
+   },
+   {
+    "type": "see",
+    "text": "MOUSE POINTER",
+    "id": "mouse-pointer"
+   },
+   {
+    "type": "synonym",
+    "text": "SCROLL BOX",
+    "id": "scroll-box"
+   }
+  ],
+  "page": 743,
+  "pdf_page": 744,
+  "head": "thumb ~ перст ~ başparmak ~ baş barmaq"
+ },
+ {
+  "id": "thumb-drive",
+  "term": "thumb drive",
+  "body": "<b>“baş barmaq” disksürən</b>. <i>Bax</i>: <sc>USB FLASH DRIVE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USB FLASH DRIVE",
+    "id": "usb-flash-drive"
+   }
+  ],
+  "page": 743,
+  "pdf_page": 744,
+  "head": "thumb drive"
+ },
+ {
+  "id": "thumbnail",
+  "term": "thumbnail",
+  "ru": "эскиз, миниатюра",
+  "tr": "küçük resim",
+  "az": "miniatür",
+  "body": "qrafik obyektin, eləcə də masaüstü nəşriyyat sistemində səhifələnən sənədin maketinin (adətən, ayrıca kiçik pəncərədə) kiçildilmiş və sadələşdirilmiş kopiyası.",
+  "figures": [
+   "T-19"
+  ],
+  "page": 743,
+  "pdf_page": 744,
+  "head": "thumbnail ~ эскиз, миниатюра ~ küçük resim ~ miniatür"
+ },
+ {
+  "id": "thumbs.db",
+  "term": "Thumbs.db",
+  "body": "Microsoft Windows əməliyyat sistemlərində: qovluqdakı rəsmlərin miniatürlərinin saxlandığı xüsusi fayl. Hər bir qovluğun tərkibini birinci dəfə əks etdirdikdə həmin qovluqda <i>Thumbs.db</i> faylı yaranır. <i>Thumbs.db</i> faylına JPEG, BMP, GIF, TIF, PDF və HTML formatlı görüntülərin kiçildilmiş kopiyaları (eskizləri) haqqında verilənlər yerləşdirilir. İlkin görüntünün formatından asılı olmayaraq, hər bir eskiz struktur baxımından JPEG formatında olur. <i>Thumbs.db</i> gizli fayldır və adətən, Windows Explorer proqramında əks olunmur. Bu faylda qovluqdan artıq uzaqlaşdırılmış faylların da eskizi saxlanıla bilər. Ona görə də həmin faylın kənar şəxsin əlinə düşməsi arzuolunmazdır.",
+  "page": 743,
+  "pdf_page": 744,
+  "head": "Thumbs.db"
+ },
+ {
+  "id": "thumbwheel",
+  "term": "thumbwheel",
+  "body": "<b>“baş barmaq təkərciyi”</b>; korpusa bərkidilmiş elə təkərcikdir ki, onun yalnız bayırda qalan çənbəri açıq olur və təkərciyin fırladılması nəticəsində ekranda göstəricinin, yaxud kursorun hərəkəti idarə olunur. “<i>Baş barmaq təkərciyi</i>”ndən coystiklərdə, trekbollarda göstəricini dərinlik boyunca idarə etmək üçün istifadə olunur. <i>Bax</i>: <sc>JOYSTICK, RELATIVE POINTING DEVICE, TRACKBALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JOYSTICK",
+    "id": "joystick"
+   },
+   {
+    "type": "see",
+    "text": "RELATIVE POINTING DEVICE",
+    "id": "relative-pointing-device"
+   },
+   {
+    "type": "see",
+    "text": "TRACKBALL",
+    "id": "trackball"
+   }
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "thumbwheel"
+ },
+ {
+  "id": "thx",
+  "term": "THX",
+  "aliases": [
+   "TNX"
+  ],
+  "body": "“thanks” (“sağ ol”) sözünün elektron poçtda və gap-forumlarda qəbul olunmuş abreviaturası; məsələn, <i>TNX 1.0E6</i> (<i>TNXE6</i>) yazılışı “milyon dəfə sağ ol” deməkdir. <i>Bax</i>: <sc>DIGISPEAK, TIA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "TIA",
+    "id": "tia"
+   }
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "THX (= TNX)"
+ },
+ {
+  "id": "tia",
+  "term": "TIA",
+  "body": "“<b>t</b>hanks <b>i</b>n <b>a</b>dvance” (“qabaqcadan minnətdaram”) üçün qısaltma. Hər hansı xahişlə bağlı elektron məktubun sonunda yazılır. <i>Bax</i>: <sc>DIGISPEAK, THX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "THX",
+    "id": "thx"
+   }
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "TIA"
+ },
+ {
+  "id": "tick",
+  "term": "tick",
+  "ru": "импульс сигнала времени, тик",
+  "tr": "tık",
+  "az": "tık",
+  "body": "sinxronlaşdırıcı sxem tərəfindən generasiya olunan requlyar, sürətlə təkrarlanan siqnal; eyni zamanda bu siqnalın generasiya etdiyi kəsilmə.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tick ~ импульс сигнала времени, тик ~ tık ~ tık"
+ },
+ {
+  "id": "tickler",
+  "term": "tickler",
+  "body": "kompüterdə sistem tarixini (<sc>SYSTEM DATE</sc>) yoxlayan və qabaqcadan planlaşdırılmış hadisələr haqqında istifadəçini xəbərdar edən proqram.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tickler"
+ },
+ {
+  "id": "tiebreaker",
+  "term": "tiebreaker",
+  "body": "<b>tay-breyker</b>; rəqabət aparan sxemlər arasında hakim rolunu oynayan sxem; o, resursları sxemlərin öncəliyinə uyğun olaraq paylaşdırır.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tiebreaker"
+ },
+ {
+  "id": "tie-line",
+  "term": "tie line",
+  "ru": "линия прямой связи",
+  "tr": "bağlantı hattı",
+  "az": "birbaşa bağlantı xətti",
+  "body": "şəbəkənin sahibi olan şirkətdən icarəyə götürülmüş özəl rabitə xətti. Çox zaman şirkətin iki və ya daha çox məntəqəsini birləşdirmək üçün istifadə olunur.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tie line ~ линия прямой связи ~ bağlantı hattı ~ birbaşa bağlantı xətti"
+ },
+ {
+  "id": "tiff",
+  "term": "TIFF",
+  "expansion": "Tagged Image File Format",
+  "body": "rastr qrafik görüntülərin daranması, saxlanması və mübadiləsi zamanı istifadə olunan standart fayl formatı. Aldus və Microsoft şirkətləri tərəfindən işlənib hazırlanıb. Praktik olaraq bütün qrafik paketlər <i>TIFF</i> formatını dəstəkləyir. <i>Bax</i>: <sc>BMP, FILE FORMAT, GRAY SCALE, PCX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BMP",
+    "id": "bmp"
+   },
+   {
+    "type": "see",
+    "text": "FILE FORMAT",
+    "id": "file-format"
+   },
+   {
+    "type": "see",
+    "text": "GRAY SCALE",
+    "id": "grayscale"
+   },
+   {
+    "type": "see",
+    "text": "PCX",
+    "id": "pcx"
+   }
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "TIFF (Tagged Image File Format)"
+ },
+ {
+  "id": "tiga",
+  "term": "TIGA",
+  "expansion": "Texas Instruments Graphics Architecture",
+  "body": "Texas Instruments şirkəti tərəfindən yaradılmış qrafik interfeys standartı; qrafik prosessorlar üçün proqram interfeysini müəyyən edib.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "TIGA (Texas Instruments Graphics Architecture)"
+ },
+ {
+  "id": "tight",
+  "term": "tight",
+  "ru": "плотный",
+  "tr": "sıkı",
+  "az": "sıx",
+  "body": "hərflərin sanki bir-birinə yapışdığı yazı. <i>Bax</i>: <sc>KERNING, LETTER-SPACING, TRACKING (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KERNING",
+    "id": "kerning"
+   },
+   {
+    "type": "see",
+    "text": "LETTER-SPACING",
+    "id": "letter-spacing"
+   },
+   {
+    "type": "see",
+    "text": "TRACKING (2)",
+    "id": "letter-spacing"
+   }
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tight ~ плотный ~ sıkı ~ sıx"
+ },
+ {
+  "id": "tilde",
+  "term": "tilde",
+  "ru": "тильда",
+  "tr": "yaklaşık işareti",
+  "az": "tilda",
+  "body": "<b>˜</b> işarəsi. UNIX əməliyyat sistemində və bir çox veb-ünvanlarda tilda ayrıca istifadəçinin baş kataloqunu (<sc>HOME DIRECTORY</sc>) göstərir; məsələn, <code>˜alpay</code> yazılışı <code>alpay</code> adlı istifadəçinin baş kataloqudur.",
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tilde ~ тильда ~ yaklaşık işareti ~ tilda"
+ },
+ {
+  "id": "tiled-windows",
+  "term": "tiled windows",
+  "ru": "мозаичные окна",
+  "tr": "döşeme pencereler",
+  "az": "mozaik pəncərələr",
+  "body": "qrafik istifadəçi interfeysində (<sc>GUI</sc>): açıq pəncərələrin bir-birini örtmədən (bir-birinin qarşısını kəsmədən) ekranda yerləşməsi üsulu. Əlavə pəncərələr açıldıqda hər bir pəncərəyə düşən hissə uyğun olaraq öz-özünə azalır, ancaq bütün pəncərələr ekranda görünən qalır. <i>Bax</i>: <sc>CASCADING WINDOWS, OVERLAID WINDOWS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CASCADING WINDOWS",
+    "id": "cascading-windows"
+   },
+   {
+    "type": "see",
+    "text": "OVERLAID WINDOWS",
+    "id": "overlaid-windows"
+   }
+  ],
+  "figures": [
+   "T-20"
+  ],
+  "page": 744,
+  "pdf_page": 745,
+  "head": "tiled windows ~ мозаичные окна ~ döşeme pencereler ~ mozaik pəncərələr"
+ },
+ {
+  "id": "time-and-date",
+  "term": "time and date",
+  "ru": "время и дата",
+  "tr": "zaman ve tarih",
+  "az": "zaman və tarix",
+  "body": "hesablamalarda: kompüterin əməliyyat sistemi tərəfindən təmin olunan tarix və zamanı özündə saxlayan, faylın son versiyasına cari tarix və zamanın “möhürünü vuran” vasitə kimi istifadə olunan funksiyalar. Hesablama maşınlarında <i>zaman və tarix</i> akkumulyatordan qidalanan və kompüter söndürüldükdə də işləməyə davam edən daxili saat vasitəsilə izlənir.",
+  "page": 745,
+  "pdf_page": 746,
+  "head": "time and date ~ время и дата ~ zaman ve tarih ~ zaman və tarix"
+ },
+ {
+  "id": "timer",
+  "term": "timer",
+  "ru": "таймер",
+  "tr": "süreölçer",
+  "az": "zamanölçən, taymer",
+  "body": "akustik sistemi idarə etmək, tarix və zamanı izləmək və başqa işlərdə gərəkli olan zaman intervallarını ölçmək üçün istifadə edilən hesablama sistemində: registr (yüksəksürətli yaddasaxlama sxemi), xüsusi sxem (kristal), yaxud sistem proqramı. <i>Taymerin</i> impulsları sinxronlaşmanın sistem tezliyi əsasında alına bilərsə də, o, sistem saatı deyil. Sistemlərin çoxunda kəsilmə <i>taymerləri</i> olur ki, onlar cari proqramın icrasını dayandırır və idarəetməni əməliyyat sisteminə verir. <i>Tut</i>: <sc>CLOCK, CLOCK/CALENDAR</sc>; <i>Bax</i>: <sc>TIME AND DATE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CLOCK",
+    "id": "clock"
+   },
+   {
+    "type": "compare",
+    "text": "CLOCK/CALENDAR",
+    "id": "clockcalendar"
+   },
+   {
+    "type": "see",
+    "text": "TIME AND DATE",
+    "id": "time-and-date"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "timer ~ таймер ~ süreölçer ~ zamanölçən, taymer"
+ },
+ {
+  "id": "timeout",
+  "term": "timeout",
+  "aliases": [
+   "time-out"
+  ],
+  "ru": "тайм-аут",
+  "tr": "zaman aşımı",
+  "az": "zaman aşımı",
+  "body": "hadisənin gözləmə zamanının (adətən, periferiya qurğuları ilə əməliyyatlar üçün təyin olunur) ötməsi səbəbindən xətaların yaranması və onların emalı. <i>Bax</i>: <sc>LATENCY, WAIT TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LATENCY"
+   },
+   {
+    "type": "see",
+    "text": "WAIT TIME"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "timeout (= time-out) ~ тайм-аут ~ zaman aşımı ~ zaman aşımı"
+ },
+ {
+  "id": "time-sharing",
+  "term": "time sharing",
+  "aliases": [
+   "time-sharing",
+   "timesharing"
+  ],
+  "ru": "разделение времени",
+  "tr": "zaman paylaşımı",
+  "az": "zaman paylaşımı",
+  "body": "çoxlu istifadəçinin birprosessorlu, yaxud çoxprosessorlu kompüterə (hesablama resursuna) eyni vaxtda girişinin təşkili üsulu. Bunun üçün əməliyyat sisteminin tapşırıqlar yönəticisi (<sc>TASK MANAGER</sc>) hər bir tapşırığa sabit, yaxud dəyişən zaman kvantı ayırır və nəticədə hər bir iştifadəçi özünü sistemdə tək işləyən kimi hiss edir. <i>Bax</i>: <sc>MULTITASKING, OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTITASKING",
+    "id": "multitasking"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "time sharing (= time-sharing, = timesharing) ~ разделение времени ~ zaman paylaşımı ~ zaman paylaşımı"
+ },
+ {
+  "id": "time-slice",
+  "term": "time slice",
+  "ru": "временной интервал, квант времени",
+  "tr": "zaman dilimi",
+  "az": "zaman dilimi",
+  "body": "çoxtapşırıqlı mühitdə: tətbiqi proqram üçün ayrılan prosessor vaxtının miqdarı. <i>Bax</i>: <sc>MULTITASKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTITASKING",
+    "id": "multitasking"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "time slice ~ временной интервал, квант времени ~ zaman dilimi ~ zaman dilimi"
+ },
+ {
+  "id": "timing-signals",
+  "term": "timing signals",
+  "ru": "сигналы синхронизации",
+  "tr": "zamanlama sinyalleri",
+  "az": "zamanlama siqnalları",
+  "body": "ümumi anlamda: hesablama sistemi çərçivəsində əməliyyatları uzlaşdırmaq üçün istifadə olunan müxtəlif siqnalların hər hansı tipi; məsələn, verilənlərin ötürülməsi əməliyyatını uzlaşdırmaq üçün istifadə olunan siqnallar.",
+  "figures": [
+   "p746-2"
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "timing signals ~ сигналы синхронизации ~ zamanlama sinyalleri ~ zamanlama siqnalları"
+ },
+ {
+  "id": "times-roman",
+  "term": "Times Roman",
+  "body": "çıxıntılı (<sc>SERIF</sc>) şrift dəsti; 1931-ci ildə rəssam Viktor Lardent tərəfindən “The Times” qəzeti üçün yaradılıb. Bu şrift hətta aşağı çözümlülükdə də yaxşı göründüyündən lazerli printer şriftləri arasında populyardır. <i>Bax</i>: <sc>TYPEFACE;</sc> <i>Tut</i>: <sc>SANS SERIF, SWASH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TYPEFACE",
+    "id": "typeface"
+   },
+   {
+    "type": "compare",
+    "text": "SANS SERIF",
+    "id": "sans-serif"
+   },
+   {
+    "type": "compare",
+    "text": "SWASH",
+    "id": "swash"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "Times Roman"
+ },
+ {
+  "id": "tint",
+  "term": "tint",
+  "body": "<b>ağardılmış rəng</b>; rəngin ağ rənglə qarışığından alınan işıqlılığı artmış rəng. <i>Bax</i>: <sc>HUE</sc>; <i>Tut</i>: <sc>SHADE, TONE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HUE",
+    "id": "hue"
+   },
+   {
+    "type": "compare",
+    "text": "SHADE",
+    "id": "shade"
+   },
+   {
+    "type": "compare",
+    "text": "TONE",
+    "id": "tone"
+   }
+  ],
+  "figures": [
+   "T-21"
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "tint"
+ },
+ {
+  "id": "tiny-model",
+  "term": "tiny model",
+  "ru": "крошечная модель",
+  "tr": "küçücük model",
+  "az": "kiçicik model",
+  "body": "Intel 8086 prosessorları ailəsində altı yaddaş modelindən (<sc>TINY, SMALL, MEDIUM, COMPACT, LARGE, HUGE</sc>) biri. <i>Kiçicik modeldə</i> verilənləri və kodu saxlamaq üçün cəmi 64 Kbayt mümkündür. <i>Bax</i>: <sc>MEMORY MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MEMORY MODEL",
+    "id": "memory-model"
+   }
+  ],
+  "page": 745,
+  "pdf_page": 746,
+  "head": "tiny model ~ крошечная модель ~ küçücük model ~ kiçicik model"
+ },
+ {
+  "id": "title",
+  "term": "title",
+  "ru": "заголовок",
+  "tr": "başlık",
+  "az": "başlıq",
+  "body": "veb-səhifədə: veb-səhifənin başlığını təyin edən və brauzerin status zolağında əks olunan təsviri mətn. <i>Bax</i>: <sc>WEB PAGE TITLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WEB PAGE TITLE",
+    "id": "web-page-title"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "title ~ заголовок ~ başlık ~ başlıq"
+ },
+ {
+  "id": "title-bar",
+  "term": "title bar",
+  "aliases": [
+   "titlebar"
+  ],
+  "ru": "строка заголовка",
+  "tr": "başlık çubuğu",
+  "az": "başlıq zolağı",
+  "body": "qrafik istifadəçi interfeysində: pəncərənin yuxarı sərhədində üfüqi zolaq; burada pəncərənin (proqramın), yaxud dialoq boksunun adı, eləcə də Maximize, Minimize və Close düymələri olur. <i>Bax</i>: <sc>GUI, STATUS BAR, WINDOW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   },
+   {
+    "type": "see",
+    "text": "STATUS BAR",
+    "id": "status-bar"
+   },
+   {
+    "type": "see",
+    "text": "WINDOW",
+    "id": "window"
+   }
+  ],
+  "figures": [
+   "T-22"
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "title bar (= titlebar) ~ строка заголовка ~ başlık çubuğu ~ başlıq zolağı"
+ },
+ {
+  "id": "tla",
+  "term": "TLA",
+  "expansion": "Three-Letter Acronym",
+  "body": "<b>üçhərfli akronim</b>; elektron poçtda və gap-forumlarda qəbul olunmuş abreviatura. Akronimlərin çox böyük hissəsinin üç hərfdən ibarət olması faktını bildirir. <i>Bax</i>: <sc>ACRONYM, DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACRONYM",
+    "id": "acronym"
+   },
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "TLA (Three-Letter Acronym)"
+ },
+ {
+  "id": "tld",
+  "term": "TLD",
+  "expansion": "Top-Level Domain",
+  "ru": "домен верхнего уровня",
+  "tr": "üst seviye alan adı",
+  "az": "üst səviyyəli domen",
+  "body": "<i>Bax</i>: <sc>DOMAIN NAME, ICANN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOMAIN NAME",
+    "id": "domain-name"
+   },
+   {
+    "type": "see",
+    "text": "ICANN",
+    "id": "icann"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "TLD (Top-Level Domain ~ домен верхнего уровня ~ üst seviye alan adı ~ üst səviyyəli domen)"
+ },
+ {
+  "id": "tn",
+  "term": "tn",
+  "body": "<i>Bax</i>: <sc>TELNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TELNET",
+    "id": "telnet"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "tn"
+ },
+ {
+  "id": "tn3270",
+  "term": "tn3270",
+  "body": "<i>Bax</i>: <sc>TELNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TELNET",
+    "id": "telnet"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "tn3270"
+ },
+ {
+  "id": "tnc",
+  "term": "TNC",
+  "expansion": "terminal-node controller",
+  "body": "<i>Bax</i>: <sc>PACKET RADIO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PACKET RADIO",
+    "id": "packet-radio"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "TNC (terminal-node controller)"
+ },
+ {
+  "id": "tnx",
+  "term": "TNX",
+  "body": "<i>Bax</i>: <sc>THX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "THX",
+    "id": "thx"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "TNX"
+ },
+ {
+  "id": "tof",
+  "term": "TOF",
+  "body": "<b>1.</b> <i>Bax</i>: <sc>TOP-OF-FILE</sc>. <b>2. Top of form</b> ~ <b>начало формы</b>, <b>начало страницы</b> ~ <b>formun üstü</b> ~ <b>formanın başlanğıcı</b>, <b>səhifənin başlanğıcı</b> – üst sahədən sonra gələn və mətnin başlaya biləcəyi birinci sətir.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-OF-FILE",
+    "id": "top-of-file"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "TOF"
+ },
+ {
+  "id": "toggle",
+  "term": "toggle",
+  "ru": "переключатель",
+  "tr": "geçiş",
+  "az": "keçid",
+  "body": "iki dayanıqlı vəziyyəti olan elektron qurğu; yaxud proqramın eyni bir hərəkətlə (məsələn, siçanın çıqqıltısı ilə) açılan və ya qapadılan parametri. IBM klaviaturasında Num Lock <i>keçid</i> klavişi yardımçı rəqəm klaviaturasını gah ədədlərin daxiledilməsi, gah da kursorun yerinin dəyişdirilməsinin idarəolunması rejiminə keçirir.",
+  "page": 746,
+  "pdf_page": 747,
+  "head": "toggle ~ переключатель ~ geçiş ~ keçid"
+ },
+ {
+  "id": "token",
+  "term": "token",
+  "ru": "Маркер",
+  "tr": "simge",
+  "az": "marker",
+  "head_sense": 1,
+  "body": "lokal şəbəkədə daim dövr edən xüsusi formatlı kadr (bitlərin müəyyən ardıcıllığı). Token Ring topologiyalı şəbəkələrdə verilənlərin ötürülməsi prosesini idarə etmək üçün tətbiq olunur. Eyni zamanda şəbəkədəki yalnız bir iş stansiyası (kompüter) tərəfindən istifadə edilə bilər. İş stansiyasının <i>markerə</i> malik olması ona özünün bir məlumatını göndərmək hüququ verir, əks halda o yalnız başqalarının məlumatını göndərə bilər. Dairəvi <i>markerli</i> şəbəkə boyunca göndərilən məlumatı bütün stansiyalar alır və onların hər biri həmin məlumatın ona ünvanlanıb-ünvanlanmadığını yoxlayır. Əgər məlumat ona aid deyilsə, stansiya retranslyator kimi çıxış edir və alınan kadrı növbəti stansiyaya yönəldir. Stansiya özünə aid məlumat aşkarladıqda onun üzünü öz buferinə köçürür və dairə boyunca onu göndərmiş stansiyaya qaytarır. Həmin stansiya da öz növbəsində məlumatın düzgün köçürülüb-köçürülmədiyini yoxlayır və bundan sonra <i>markeri</i> boşaldır, yəni onu növbəti maşına yönəldir (<i>markerin</i> ötürülməsi, adətən, soldan sağa gedir). <i>Bax</i>: <sc>FRAME, TOKEN BUS NETWORK, TOKEN RING NETWORK</sc>. <b>2. Знак</b> ~ <b>simge</b> ~ <b>simgə</b> – çoxluqdakı başqa elementlərdən fərqlənib-fərqlənməməsindən asılı olmayaraq, onun hər hansı elementi; məsələn, <code>{a, a, b,</code>\n<code>c, c}</code> siyahısında beş <i>simgə</i> var, ancaq növlərin (<sc>TYPE</sc>) sayı üçdür. <i>Tut</i>: <sc>TYPE (2).</sc> <b>3. Лексема</b> ~ <b>sözlükbirim</b> ~ <b>leksem</b> – <i>Bax</i>: <sc>LEXEME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FRAME",
+    "id": "frame"
+   },
+   {
+    "type": "see",
+    "text": "TOKEN BUS NETWORK",
+    "id": "token-bus-network"
+   },
+   {
+    "type": "see",
+    "text": "TOKEN RING NETWORK"
+   },
+   {
+    "type": "compare",
+    "text": "TYPE (2)",
+    "id": "type"
+   },
+   {
+    "type": "see",
+    "text": "LEXEME",
+    "id": "lexeme"
+   }
+  ],
+  "page": 746,
+  "pdf_page": 747,
+  "head": "token ~ 1. Маркер ~ simge ~ marker"
+ },
+ {
+  "id": "token-bus-network",
+  "term": "token bus network",
+  "ru": "сеть с маркерным доступом",
+  "tr": "simgeli veri yolu ağı",
+  "az": "markerli şin şəbəkəsi",
+  "body": "verilənlər selini tənzimləmək vasitəsi kimi marker verilişindən istifadə olunduğu şin topologiyalı lokal şəbəkə.",
+  "page": 747,
+  "pdf_page": 748,
+  "head": "token bus network ~ сеть с маркерным доступом ~ simgeli veri yolu ağı ~ markerli şin şəbəkəsi"
+ },
+ {
+  "id": "token-identical",
+  "term": "token-identical",
+  "body": "təkcə bənzər deyil, tamamilə eyni; eyni obyektin eyni nümunəsi; məsələn, “ABŞ-ın paytaxtı” ilə “Vaşinqton şəhəri” <i>tamamilə eyni</i> anlayışlardır; onlar iki müxtəlif yolla təsvir (təyin) olunmuş eyni şeydir. <i>Tut</i>: <sc>TYPE-IDENTICAL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TYPE-IDENTICAL",
+    "id": "type-identical"
+   }
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "token-identical"
+ },
+ {
+  "id": "tokenize",
+  "term": "tokenize",
+  "body": "simvollar sətrini dildə mənası olan daha kiçik vahidlərə ayırmaq. <i>Bax</i>: <sc>TOKEN (3)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOKEN (3)",
+    "id": "token"
+   }
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "tokenize"
+ },
+ {
+  "id": "token-ring",
+  "term": "Token Ring",
+  "aliases": [
+   "Token-Ring",
+   "T-R"
+  ],
+  "body": "<b>“markerli halqa”</b>; şəbəkəyə erişmə hüququ simvolu kimi marker verilişindən istifadə edən lokal şəbəkə. IEEE 802.5 və ISO 8802-5 standartları ilə nizamlanır. <i>Token Ring</i> şəbəkəsi məntiqi baxımdan halqadır, fiziki baxımdan isə ulduzdur. Şəbəkənin stansiyalarından yan keçmək sxemi MAU-da olur. Ona görə də əgər iş stansiyası sönübsə, onda bu stansiyanın MAU-portundan yan keçilir və şəbəkənin bütövlüyü pozulmur. Şəbəkə ekranlanmamış sarınmış cütlük kabeli ilə qurulmuşsa, iş stansiyalarının sayı 72-yə, ekranlanmış kabellə qurulduqda isə 270-dək ola bilər. <i>Bax</i>: <sc>ACCESS METHOD, TOKEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACCESS METHOD"
+   },
+   {
+    "type": "see",
+    "text": "TOKEN",
+    "id": "token"
+   }
+  ],
+  "figures": [
+   "T-24"
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "Token Ring (= Token-Ring, = T-R)"
+ },
+ {
+  "id": "tone",
+  "term": "tone",
+  "body": "<b>bozardılmış rəng</b>; rəngin boz rənglə qarışığından, yaxud ağartma (<sc>TINTING</sc>) və qaraltma (<sc>SHADING</sc>) ilə alınan rəng. <i>Bax</i>: <sc>COLOR MODEL, HUE</sc>; <i>Tut</i>: <sc>SHADE, TINT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COLOR MODEL",
+    "id": "color-model"
+   },
+   {
+    "type": "see",
+    "text": "HUE",
+    "id": "hue"
+   },
+   {
+    "type": "compare",
+    "text": "SHADE",
+    "id": "shade"
+   },
+   {
+    "type": "compare",
+    "text": "TINT",
+    "id": "tint"
+   }
+  ],
+  "figures": [
+   "T-23"
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "tone"
+ },
+ {
+  "id": "toner",
+  "term": "toner",
+  "ru": "тонер",
+  "tr": "karartıcı",
+  "az": "toner",
+  "body": "üzçıxarma aparatlarında, lazerli printerlərdə, LED- və LCD-printerlərində istifadə olunan toz boyayıcı. <i>Toner</i> çap edilən görüntüyə uyğun olaraq elektrostatik yüklənmiş barabanın üzərinə vurulur, sonra kağıza köçürülür və əriyənədək qızdırılaraq kağızda möhkəmlənir. <i>Bax</i>: <sc>ELECTROPHOTOGRAPHIC PRINTERS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROPHOTOGRAPHIC PRINTERS",
+    "id": "electrophotographic-printers"
+   }
+  ],
+  "figures": [
+   "p748-1",
+   "p748-3"
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "toner ~ тонер ~ karartıcı ~ toner"
+ },
+ {
+  "id": "toner-cartridge",
+  "term": "toner cartridge",
+  "ru": "картридж с тонером",
+  "tr": "karartıcı kartuşu",
+  "az": "toner kartrici",
+  "body": "lazerli printer, yaxud başqa çap qurğusu üçün tonerin (boyaq maddəsinin) qoyulduğu konteyner. <i>Kartriclərin</i> bəzi tiplərində ancaq toner olur; daha populyar olan kartriclərdə isə həm toner, həm də işığahəssas baraban olur.",
+  "page": 747,
+  "pdf_page": 748,
+  "head": "toner cartridge ~ картридж с тонером ~ karartıcı kartuşu ~ toner kartrici"
+ },
+ {
+  "id": "tool",
+  "term": "tool",
+  "body": "<b>alət</b>; siçan kursorunun ona yeni imkanlar və xassələr verən xüsusi versiyası; məsələn, rəsm proqramında fırça alətinin özəl forması, ölçüsü və rəngi ola bilər: “fırça” ilə toxunulan istənilən nöqtə fırçanın rəngini dəyişəcək.",
+  "page": 747,
+  "pdf_page": 748,
+  "head": "tool"
+ },
+ {
+  "id": "toolbox",
+  "term": "toolbox",
+  "ru": "инструментарий",
+  "tr": "araç kutusu",
+  "az": "alətlər qutusu",
+  "body": "<b>1.</b> Ayrıca maşın, mühit, yaxud tətbiq sahəsi üçün proqramların yazılışında istifadə olunan, qabaqcadan müəyyənləşdirilmiş (və adətən, kompilyasiya olunmuş) altproqramlar toplusu. <i>Bax</i>: <sc>LIBRARY</sc>. <b>2.</b> Tez-tez istifadə olunan komandaları ifadə edən simgələr kolleksiyası. <i>Alətlər qutusu</i> ekranın yuxarı hissəsi və ya yanları boyunca yerləşə bilər, yaxud siçan vasitəsilə başqa yerlərə sürüklənə bilər. Mürəkkəb rəsm proqramlarının, adətən, bir neçə <i>alətlər qutusu</i> olur ki, onların da hər birində bənzər alətlər bir yerə qruplaşdırılmış olur. <i>Bax</i>: <sc>DOCK.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIBRARY",
+    "id": "library"
+   },
+   {
+    "type": "see",
+    "text": "DOCK",
+    "id": "dock"
+   }
+  ],
+  "figures": [
+   "T-25"
+  ],
+  "page": 747,
+  "pdf_page": 748,
+  "head": "toolbox ~ инструментарий ~ araç kutusu ~ alətlər qutusu"
+ },
+ {
+  "id": "toolkit",
+  "term": "toolkit",
+  "ru": "пакет разработчика",
+  "tr": "araç takımı",
+  "az": "alətlər dəsti",
+  "body": "konkret maşın, mühit, tətbiq sahəsi üçün proqramların yazılışında istifadə olunan proqramlar və qabaqcadan müəyyənləşdirilmiş standart prosedurlar toplusu.",
+  "page": 748,
+  "pdf_page": 749,
+  "head": "toolkit ~ пакет разработчика ~ araç takımı ~ alətlər dəsti"
+ },
+ {
+  "id": "top-down-design",
+  "term": "top-down design",
+  "ru": "нисходящее проектирование",
+  "tr": "yukarıdan aşağıya tasarım",
+  "az": "yuxarıdan aşağıya layihələndirmə",
+  "body": "proqramın layihələndirilməsinin elə metodologiyasıdır ki, öncə proqramın yüksək səviyyədə funksiyaları (tapşırıqlar seriyası) müəyyənləşdirilir, sonra isə hər bir tapşırıq daha aşağı səviyyəli tapşırıqlara bölünür və s. <i>Tut</i>: <sc>BOTTOM-UP DESIGN</sc>; <i>Bax</i>: <sc>BOTTOM-UP PROGRAMMING, TOP-DOWN PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BOTTOM-UP DESIGN",
+    "id": "bottom-up-design"
+   },
+   {
+    "type": "see",
+    "text": "BOTTOM-UP PROGRAMMING",
+    "id": "bottom-up-programming"
+   },
+   {
+    "type": "see",
+    "text": "TOP-DOWN PROGRAMMING",
+    "id": "top-down-programming"
+   }
+  ],
+  "page": 748,
+  "pdf_page": 749,
+  "head": "top-down design ~ нисходящее проектирование ~ yukarıdan aşağıya tasarım ~ yuxarıdan aşağıya layihələndirmə"
+ },
+ {
+  "id": "top-down-programming",
+  "term": "top-down programming",
+  "ru": "нисходящее программирование",
+  "tr": "yukarıdan aşağıya programlama",
+  "az": "yuxarıdan aşağıya proqramlaşdırma",
+  "body": "proqramın “yuxarıdan aşağıya texnologiyası” ilə yaradılmasına əsaslanan proqramlaşdırma. Bu, adətən, əsas blokun yazılması yoluyla edilir ki, bu blokda bir neçə başlıca prosedur (müvəqqəti olaraq “dondurulmuş”) çağırılır. Bu prosedurların hər biri ayrıca yaradılır və onlar da özlüyündə daha aşağı səviyyəli başqa proqramları çağıra bilər. <i>Tut</i>: <sc>BOTTOM-UP PROGRAMMING</sc>; <i>Bax</i>: <sc>BOTTOM-UP DESIGN, STUB, TOP-DOWN DESIGN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BOTTOM-UP PROGRAMMING",
+    "id": "bottom-up-programming"
+   },
+   {
+    "type": "see",
+    "text": "BOTTOM-UP DESIGN",
+    "id": "bottom-up-design"
+   },
+   {
+    "type": "see",
+    "text": "STUB",
+    "id": "stub"
+   },
+   {
+    "type": "see",
+    "text": "TOP-DOWN DESIGN",
+    "id": "top-down-design"
+   }
+  ],
+  "page": 748,
+  "pdf_page": 749,
+  "head": "top-down programming ~ нисходящее программирование ~ yukarıdan aşağıya programlama ~ yuxarıdan aşağıya proqramlaşdırma"
+ },
+ {
+  "id": "top-level-domain",
+  "term": "top-level domain",
+  "expansion": "TLD",
+  "ru": "домен верхнего уровня",
+  "tr": "üst seviye alan adı",
+  "az": "üst səviyyəli domen",
+  "body": "domen adları sisteminin (DNS) iyerarxiyasında: kök domenindən (<sc>ROOT DOMAIN</sc>) sonra ən yüksək səviyyə. Hər bir İnternet-domen adı bir-birindən nöqtə ilə ayrılmış və tərs ardıcıllıqla yazılmış bir neçə hissədən ibarət olduğundan <i>üst səviyyəli domen</i> ən sonda gələn hissədir; məsələn, <i>az.wikipedia.org</i> domen adında <i>üst səviyyəli domen org</i> və ya <i>ORG</i> olur (domen adlarında registrin əhəmiyyəti yoxdur). <i>Üst səviyyəli domenlərin</i> yaradılması, dəstəklənməsi və inzibati idarəolunmasıyla əvvəllər ABŞ Müdafiə Nazirliyi ilə müqavilə əsasında IANA (Internet Assigned Numbers Authority) məşğul idi. IANA-nın rəhbəri Conatan Postelin (Jonathan Bruce Postel) ölümündən sonra (1998) bu məsələlər başqa beynəlxalq quruma – ICANN (Internet Corporation for Assigned Names and Numbers) təşkilatına verildi, podratçı funksiyası isə ABŞ Ticarət Nazirliyinə keçdi. Hazırda ICANN İnternet şəbəkəsində bütün DNS ünvan fəzasının dəstəklənməsi və idarəolunmasını təmin edir. Yalnız məhdud istifadəli <i>üst səviyyəli domenlər</i> birbaşa ABŞ dövlət qurumları tərəfindən idarə olunur. <i>Üst səviyyəli domenlərin</i> üç əsas növü vardır. Birincisi, İnternetin ilk çağlarında yaranmış ilk domenlər:\n<i>.com</i> kommersiya qurumları <i>.edu</i> təhsil qurumları <i>.gov</i> dövlət qurumları <i>.int</i> beynəlxalq təşkilatlar (BMT, ITU kimi) <i>.mil</i> ABŞ-ın hərbi qurumları <i>.net</i> İnternet xidmətləri təminatçıları <i>.org</i> qeyri-dövlət və qeyri-kommersiya qurumları\n<i>.mil</i> istisna olmaqla qalan domenlər hər yerdə istifadə oluna bilsə də, onlardan daha çox ABŞ-da istifadə edilir. 1990-cı illərin sonunda bəzi qeydiyyatçı qurumlar fərqinə varmadan <i>.com</i>, <i>.net</i> və <i>.org</i> domenlərini istənilən növ saytlara verməyə başladı. 2000-ci ildə ICANN əlavə olaraq aşağıdakı <i>üst səviyyəli domenləri</i> dövriyyəyə buraxdı:\n.<i>aero</i> aeronavtika sənayesi saytları .<i>biz</i> istənilən növ biznes saytları .<i>coop</i> kooperativlər .<i>info</i> istənilən növ saytlar .<i>museum</i> muzeylər .<i>name</i> fərdlər .<i>pro</i> lisenziyalı peşəkarlar (hüquqşünaslar və s.)\nEyni zamanda ölkə kodlu <i>üst səviyyəli domenlər</i> təsdiqlənib istifadə olunmağa başlandı. Azərbaycanın <i>üst səviyyəli domen</i> kodu <i>.az</i> domenidir. Bu domenlər əsasən aid olduqları ölkələrin daxilində istifadə edilir, ancaq <i>.tv</i> və <i>.ws</i> kimi domenlərin başlıca istifadəçiləri ölkə xaricindədir. Ən iri domen zonaları bunlardır: <sc>.COM, .DE, .NET, .UK, .ORG, .CN, .INFO, .NL, .RU, .EU.</sc> <i>Bax</i>: <sc>DNS, ROOT DOMAIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DNS",
+    "id": "dns"
+   },
+   {
+    "type": "see",
+    "text": "ROOT DOMAIN",
+    "id": "root-domain"
+   }
+  ],
+  "page": 748,
+  "pdf_page": 749,
+  "head": "top-level domain (TLD) ~ домен верхнего уровня ~ üst seviye alan adı ~ üst səviyyəli domen"
+ },
+ {
+  "id": "top-of-file",
+  "term": "top-of-file",
+  "expansion": "TOF",
+  "ru": "начало файла",
+  "tr": "dosya başlangıcı",
+  "az": "faylın başlanğıcı",
+  "body": "faylın başlanğıcını nişanlamaq üçün istifadə olunan simvol; faylda, yaxud indekslənmiş (nizamlanmış) verilənlər bazasında birinci işarə. <i>Bax</i>: <sc>BEGINNING-OF-FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BEGINNING-OF-FILE",
+    "id": "beginning-of-file"
+   }
+  ],
+  "page": 749,
+  "pdf_page": 750,
+  "head": "top-of-file (TOF) ~ начало файла ~ dosya başlangıcı ~ faylın başlanğıcı"
+ },
+ {
+  "id": "topology",
+  "term": "topology",
+  "ru": "топология",
+  "tr": "topoloji",
+  "az": "topologiya",
+  "body": "lokal şəbəkədə qurğular arasında yaranan konfiqurasiya. Kompüter şəbəkəsini qurarkən <i>topologiyanın</i>, yəni şəbəkə qurğularının və kabel infrastrukturunun quraşdırılması sxeminin önəmi çox böyükdür. Elə <i>topologiya</i> seçmək lazımdır ki, şəbəkə etibarlı və səmərəli işləsin, şəbəkədə verilənlər selini rahat idarə etmək mümkün olsun. Şəbəkələrin əksəriyyəti üç təməl <i>topologiyaya</i> əsaslanır: <i>1.</i> <b>Şin</b> <i>topologiyası</i> (<sc>BUS TOPOLOGY</sc>). Bu <i>topologiyada</i> bütün kompüterlər bir-biriylə bir kabellə birləşdirilir. Belə şəbəkəyə göndərilən verilənlər şəbəkədəki bütün kompüterlərə ötürülür. Hər bir kompüter məlumatın ona ünvanlanıb-ünvanlanmadığını yoxlayır. Əgər ona ünvanlanıbsa, onda kompüter məlumatı qəbul edərək emal edir. Şin <i>topologiyasına</i> xətti <i>topologiya</i> (<sc>LINE TOPOLOGY</sc>) da deyilir. Bu <i>topologiya</i> çox sadədir və ucuz başa gəlir (az kabel sərf olunur), ancaq onun bir sıra çatışmazlıqları var. Belə şəbəkənin hansısa hissəsinin sıradan çıxması bütün şəbəkənin işini dayandırır. Məhz həmin çatışmazlıqlar səbəbindən vaxtilə çox populyar olan şin <i>topologiyalı</i> şəbəkələrdən indi, demək olar ki, istifadə edilmir. <i>2.</i> <b>Halqa</b> <i>topologiyası</i> (<sc>RING TOPOLOGY</sc>). Bu <i>topologiyada</i> hər bir kompüter başqa iki kompüterlə elə birləşir ki, onların birindən informasiyanı alıb başqasına verə bilsin. Sonuncu kompüter birinci kompüterə birləşdirilir və beləliklə, halqa qapanır. Bu <i>topologiyanın</i> da çatışmazlıqları üstünlüklərindən çoxdur; məsələn, şəbəkədəki nasazlıqların axtarışı mürəkkəbdir. Kompüterin birinin sıradan çıxması ona birləşmiş kompüterlərin və nəhayət, bütün şəbəkənin işinə də təsir göstərir. Buna görə də bir zamanlar populyar olan halqavarı şəbəkələrə indi çox az rast gəlinir. <i>3.</i> <b>Ulduz</b> <i>topologiyası</i> (<sc>STAR TOPOLOGY</sc>). Hesablama texnikasının ilk çağlarından meydana çıxan bu topologiyada şəbəkədə olan bütün istifadəçilər güclü mərkəzi kompüterə qoşulur. Belə konfiqurasiyada bütün verilənlər seli yalnız mərkəzi kompüterdən keçməklə ötürülür; şəbəkənin bütün hissələri arasındakı informasiya mübadiləsinin idarəolunmasına da məhz mərkəzi kompüter cavabdehdir. Bu şəbəkələrin də çatışmazlıqları var, belə ki, burada mərkəzi kompüterə o qədər yük düşür ki, həmin kompüter şəbəkəyə xidmətdən savayı, demək olar ki, heç bir işlə məşğul ola bilmir. Onun sıradan çıxması isə bütün şəbəkəni “iflic” edir. Belə şəbəkələrə də indi çox az rast gəlinir. <i>Bax</i>: <sc>BUS NETWORK, RING NETWORK, STAR NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUS NETWORK",
+    "id": "bus-network"
+   },
+   {
+    "type": "see",
+    "text": "RING NETWORK",
+    "id": "ring-network"
+   },
+   {
+    "type": "see",
+    "text": "STAR NETWORK",
+    "id": "star-network"
+   }
+  ],
+  "figures": [
+   "T-26"
+  ],
+  "page": 749,
+  "pdf_page": 750,
+  "head": "topology ~ топология ~ topoloji ~ topologiya"
+ },
+ {
+  "id": "total-bypass",
+  "term": "total bypass",
+  "ru": "глобальный обход",
+  "tr": "toplam yan geçit",
+  "az": "ümumi yankeçmə",
+  "body": "yerli və şəhərlərarası telefon xətlərini birləşdirmək üçün peyk rabitəsindən istifadə.",
+  "page": 750,
+  "pdf_page": 751,
+  "head": "total bypass ~ глобальный обход ~ toplam yan geçit ~ ümumi yankeçmə"
+ },
+ {
+  "id": "total-cost-of-ownership",
+  "term": "Total cost of ownership",
+  "body": "<i>Bax</i>: <sc>TCO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TCO",
+    "id": "tco"
+   }
+  ],
+  "page": 750,
+  "pdf_page": 751,
+  "head": "Total cost of ownership"
+ },
+ {
+  "id": "touchpad",
+  "term": "touchpad",
+  "ru": "сенсорная панель, тачпад",
+  "tr": "dokunma duyarlı panel",
+  "az": "sensor panel",
+  "body": "əsasən noutbuk kompüterlərində tətbiq olunan göstərici giriş qurğusu. Başqa göstərici qurğularda olduğu kimi, <i>sensor paneldən</i> də, adətən, barmağı qurğunun səthi boyunca hərəkət etdirməklə göstəricini (<sc>POINTER</sc>) idarə etmək üçün istifadə olunur. <i>Sensor panellərin</i> ölçüləri müxtəlif olur, ancaq, adətən, onların sahələri 50 sm<sup>2</sup>-dən böyük olmur. Çox zaman düzbucaqlı formasında olur, ancaq dairə şəklində modelləri də mövcuddur. Apple şirkəti ənənəvi olaraq “<i>touchpad</i>” əvəzinə “<i>trackpad</i>” terminindən istifadə edir.",
+  "figures": [
+   "T-27"
+  ],
+  "page": 750,
+  "pdf_page": 751,
+  "head": "touchpad ~ сенсорная панель, тачпад ~ dokunma duyarlı panel ~ sensor panel"
+ },
+ {
+  "id": "touch-screen",
+  "term": "touch screen",
+  "aliases": [
+   "touchscreen",
+   "touchsensitive screen"
+  ],
+  "ru": "сенсорный экран",
+  "tr": "dokunma duyarlı ekran",
+  "az": "sensor ekran",
+  "body": "istifadəçiyə barmağı, yaxud qələmlə monitorun ekranındakı simgələrə və ya qrafik obyektlərə toxunmaqla kompüterlə qarşılıqlı əlaqədə olmağa imkan verən giriş qurğusu. Toxunma yerinin koordinatlarının hesablanması ekranın səthi boyunca yerləşmiş infraqırmızı şüalar torunun barmaqla kəsişdiyi nöqtənin qeydiyyatı hesabına aparılır. Torun addımı 10–15 mm olur. Çox zaman informasiya köşklərində və bankomatlarda tətbiq edilir. İlk <i>sensor ekranlar</i> 1970-ci illərdə Elo TouchSystems şirkəti tərəfindən işlənib hazırlanıb. <i>Bax</i>: <sc>LIGHT PEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIGHT PEN",
+    "id": "light-pen"
+   }
+  ],
+  "figures": [
+   "T-28"
+  ],
+  "page": 750,
+  "pdf_page": 751,
+  "head": "touch screen (= touchscreen, = touchsensitive screen) ~ сенсорный экран ~ dokunma duyarlı ekran ~ sensor ekran"
+ },
+ {
+  "id": "touch-sensitive-tablet",
+  "term": "touch-sensitive tablet",
+  "ru": "сенсорный планшет",
+  "tr": "dokunma duyarlı tablet",
+  "az": "sensor planşet",
+  "body": "<i>Bax</i>: <sc>TOUCHPAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOUCHPAD",
+    "id": "touchpad"
+   }
+  ],
+  "page": 750,
+  "pdf_page": 751,
+  "head": "touch-sensitive tablet ~ сенсорный планшет ~ dokunma duyarlı tablet ~ sensor planşet"
+ },
+ {
+  "id": "trace",
+  "term": "trace",
+  "ru": "трассировка",
+  "tr": "izleme",
+  "az": "izləmə",
+  "body": "proqramın deyimlərinin hər birinin icrasının nəticəsini izləmək məqsədilə onların ardıcıl yerinə yetirilməsi. Ən sadə <i>izləmə</i> üsulu proqrama çoxlu sayda çıxış deyimlərinin daxil edilməsidir, özü də hər bir deyim (ekrana, fayla, yaxud hər hansı oyuğa) tanıtma informasiyası və verilənlərin cari qiymətlərini yazır. Sazlama proqramlarının çoxu daha mürəkkəb <i>izləməni</i> təmin edir. <i>Bax</i>: <sc>DEBUGGER, SINGLE STEP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEBUGGER",
+    "id": "debugger"
+   },
+   {
+    "type": "see",
+    "text": "SINGLE STEP",
+    "id": "single-step"
+   }
+  ],
+  "page": 751,
+  "pdf_page": 752,
+  "head": "trace ~ трассировка ~ izleme ~ izləmə"
+ },
+ {
+  "id": "track",
+  "term": "track",
+  "ru": "дорожка",
+  "tr": "iz",
+  "az": "cığır",
+  "body": "əyilgən və ya sərt diskdə verilənləri saxlamaq üçün çoxlu sayda dairəvi (qrammofon valındakı izə bənzəyən, ancaq onun kimi spiralvarı olmayan) zonalardan biri. <i>Cığır</i> disksürənin oxuma/yazma başcığından azacıq enli olan maqnit halqasıdır. Diskdə 40-dan 1024-dək və daha çox iç-içə (konsentrik) <i>cığırlar</i> olur. Diskin formatlanması zamanı əməliyyat sistemi <i>cığırları</i> məntiqi sektorlara ayırır. Başqa daşıyıcılarda (məsələn, maqnit lentində) <i>cığırlar</i> daşıyıcının kənarına paralel olur. Kompakt-disklərdə də <i>cığırlardan</i> istifadə edilir, ancaq orada onlar mikroçuxurlardan (pitlərdən) ibarət olur. <i>Bax</i>: <sc>CLUSTER, CYLINDER, FLOPPY DISK, HARD DISK, HEAD, PLATTER, SECTOR, SEEK TIME.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLUSTER",
+    "id": "cluster"
+   },
+   {
+    "type": "see",
+    "text": "CYLINDER",
+    "id": "cylinder"
+   },
+   {
+    "type": "see",
+    "text": "FLOPPY DISK",
+    "id": "floppy-disk"
+   },
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   },
+   {
+    "type": "see",
+    "text": "HEAD",
+    "id": "head"
+   },
+   {
+    "type": "see",
+    "text": "PLATTER",
+    "id": "platter"
+   },
+   {
+    "type": "see",
+    "text": "SECTOR",
+    "id": "sector"
+   },
+   {
+    "type": "see",
+    "text": "SEEK TIME",
+    "id": "seek-time"
+   }
+  ],
+  "figures": [
+   "T-29"
+  ],
+  "page": 751,
+  "pdf_page": 752,
+  "head": "track ~ дорожка ~ iz ~ cığır"
+ },
+ {
+  "id": "trackball",
+  "term": "trackball",
+  "ru": "трекболл",
+  "tr": "iztopu",
+  "az": "trekbol",
+  "body": "kürəciyi və iki (yaxud daha çox) düyməsi olan və siçanın funksiyalarını yerinə yetirən populyar koordinat-göstərici qurğu. Bu qurğu, demək olar ki, siçan kimi işləyir, ancaq ondan fərqli olaraq <i>trekbol</i> səth üzərində hərəkət etdirilmir. Onun özü tərpənməz qalır, istifadəçi barmağının ucu ilə kürəciyi fırlatmaqla göstəricini idarə edir. <i>Trekbollardan</i> noutbuk kompüterlərində geniş istifadə olunur, çünki onlar tamamilə kompüterin korpusuna yerləşir və iş masasında ayrıca yer (siçan kimi) tələb etmir. <i>Bax</i>: <sc>JOYSTICK, MOUSE, POINTING DEVICE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JOYSTICK",
+    "id": "joystick"
+   },
+   {
+    "type": "see",
+    "text": "MOUSE",
+    "id": "mouse"
+   },
+   {
+    "type": "see",
+    "text": "POINTING DEVICE",
+    "id": "pointing-device"
+   }
+  ],
+  "figures": [
+   "T-30"
+  ],
+  "page": 751,
+  "pdf_page": 752,
+  "head": "trackball ~ трекболл ~ iztopu ~ trekbol"
+ },
+ {
+  "id": "tracking",
+  "term": "tracking",
+  "ru": "Слежение",
+  "tr": "izleme",
+  "az": "izləmə",
+  "head_sense": 1,
+  "body": "ümumi anlamda: hər hansı hərəkətə gözqoyma. Verilənlərin idarə- olunmasında <i>izləmə</i> informasiya axınına “əllə”, yaxud avtomatik sistemlərin köməyi ilə göz qoymaqdır. Verilənlərin saxlanmasında və axtarışında: yazının kanaldan diskə, yaxud maqnit lentinə oxunması. Kompüter qrafikasında: göstəricinin ekranda elə ardıcıl görsənməsidir ki, onun hərəkətinin izlərini görmək mümkün olsun. <b>2. Трекинг</b> ~ <b>harf aralığı</b> ~ <b>trekinq</b> – sözdə hərflərarası məsafənin qoyulması. <i>Bax</i>: <sc>LETTER-SPACING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LETTER-SPACING",
+    "id": "letter-spacing"
+   }
+  ],
+  "page": 751,
+  "pdf_page": 752,
+  "head": "tracking ~ 1. Слежение ~ izleme ~ izləmə"
+ },
+ {
+  "id": "tractor-feed",
+  "term": "tractor feed",
+  "ru": "тянущая подача",
+  "tr": "çekici besleme",
+  "az": "çəkici veriliş",
+  "body": "matrisli printerlərdə: fırlanan kəmərə bərkidilmiş ştiflər vasitəsilə kağızın verilməsi mexanizmi. Ştiflər sürəkli formalı kağızın (<sc>CONTINUOUS-FORM PAPER</sc>) qıraqları boyunca açılmış dəliklərə girir və kağızı printerdə itələyir, yaxud dartır. <i>Çəkici veriliş</i> termini çox zaman yanlış olaraq dişli veriliş (<sc>PIN FEED</sc>) termini ilə sinonim kimi işlədilir. <i>Tut</i>: <sc>PIN FEED</sc>; <i>Bax</i>: <sc>CONTINUOUS-FORM PAPER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PIN FEED",
+    "id": "pin-feed"
+   },
+   {
+    "type": "see",
+    "text": "CONTINUOUS-FORM PAPER",
+    "id": "continuous-form-paper"
+   }
+  ],
+  "figures": [
+   "T-31"
+  ],
+  "page": 751,
+  "pdf_page": 752,
+  "head": "tractor feed ~ тянущая подача ~ çekici besleme ~ çəkici veriliş"
+ },
+ {
+  "id": "traffic",
+  "term": "traffic",
+  "ru": "трафик, поток данных",
+  "tr": "trafik",
+  "az": "trafik",
+  "body": "rabitə xəttinin, yaxud kanalın yükü (verilənlər selinin sıxlığı). <i>Trafik</i> göndərilən verilənlərdən və onların ötürülməsi üçün zəruri olan xidməti informasiyadan ibarət olur. <i>Bax</i>: <sc>CHANNEL CAPACITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHANNEL CAPACITY",
+    "id": "channel-capacity"
+   }
+  ],
+  "page": 752,
+  "pdf_page": 753,
+  "head": "traffic ~ трафик, поток данных ~ trafik ~ trafik"
+ },
+ {
+  "id": "trailer-label",
+  "term": "trailer label",
+  "ru": "маркер конца, концевая метка",
+  "tr": "artetiket",
+  "az": "sonluq damğası",
+  "body": "maqnit lentinin emalı zamanı faylın sonunu qeyd etmək üçün kiçik informasiya bloku; <i>sonluq damğasında</i> başqa növ informasiya da (məsələn, fayldakı yazıların sayı, yaxud lendəki faylların sayı) ola bilər. <i>Tut</i>: <sc>HEADER LABEL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HEADER LABEL",
+    "id": "header-label"
+   }
+  ],
+  "page": 752,
+  "pdf_page": 753,
+  "head": "trailer label ~ маркер конца, концевая метка ~ artetiket ~ sonluq damğası"
+ },
+ {
+  "id": "trailing-edge",
+  "term": "trailing edge",
+  "ru": "задний край",
+  "tr": "art kenar",
+  "az": "arxa uc",
+  "body": "elektron siqnalın son hissəsi. Əgər rəqəmsal siqnal “qapalı” (<sc>OFF</sc>) vəziyyətindən “açıq” (<sc>ON</sc>) vəziyyətinə keçirsə, sonra isə “qapalı” vəziyyətinə qayıdırsa, onda birinci keçid siqnalın qabaq ucuna, ikinci keçid isə <i>arxa ucuna</i> uyğun olur.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "trailing edge ~ задний край ~ art kenar ~ arxa uc"
+ },
+ {
+  "id": "train",
+  "term": "train",
+  "ru": "последовательность, ряд, серия, цепочка",
+  "tr": "sıra",
+  "az": "ardıcıllıq, sıra",
+  "body": "nizamlanmış elementlər, yaxud hadisələr toplusu, məsələn, ikilik siqnallardan ibarət impulslar <i>ardıcıllığı</i>.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "train ~ последовательность, ряд, серия, цепочка ~ sıra ~ ardıcıllıq, sıra"
+ },
+ {
+  "id": "training",
+  "term": "training",
+  "ru": "обучение",
+  "tr": "eğitim",
+  "az": "təlim",
+  "body": "kimisə müəyyən işi, yaxud tapşırığı yerinə yetirməyə öyrətmək.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "training ~ обучение ~ eğitim ~ təlim"
+ },
+ {
+  "id": "transaction",
+  "term": "transaction",
+  "ru": "транзакция",
+  "tr": "hareket",
+  "az": "tranzaksiya",
+  "body": "<b>1.</b> Hesablama sistemində diskret əməliyyat: məsələn, müştərinin sifarişinin daxil edilməsi, yaxud inventarların siyahısının yenilənməsi. Tranzaksiyalar ardıcıl girişli (<sc>ORDER-ENTRY</sc>) sistemin verilənlər bazasının idarəolunması və başqa qeyri-avtonom sistemlərlə bağlıdır. Ancaq tərifə görə, kompüterdə həm faylın kopiyasının yaradılmasına, həm də onun uzaqlaşdırılmasına <i>tranzaksiya</i> kimi baxmaq olar. <b>2.</b> Proqramlaşdırmada: sorğudan (məsələn, verilənlər bazasına) və onun emalının nəticələrini almaqdan ibarət olan işin məntiqi vahidi. <i>Tranzaksiya</i> mexanizmi çoxlu istifadəçinin eyni zamanda verilənlər bazasına erişimini təmin edir. <i>Tranzaksiyalar</i> atomarlıq xassəsinə malikdir: hər bir <i>tranzaksiya</i> ya bütövlükdə yerinə yetirilir, ya da heç yerinə yetirilmir. Bu halda tranzaksiyanın “geri fırladılması” (<sc>TRANSACTION ROLLBACK</sc>) adlı əməliyyatı aparılır. <i>Tranzaksiyanın</i> başqa bir xassəsi onun tənhalığıdır (<sc>ISOLATION</sc>), yəni <i>tranzaksiyalar</i> bir-birindən asılı olmadan sanki təcrid edilmiş kimi yerinə yetirilir. <b>3.</b> Daha geniş anlamda: sistemin çoxlu komponentinin eyni zamanda və bir-birindən asılı qarşılıqlı əlaqəsi.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "transaction ~ транзакция ~ hareket ~ tranzaksiya"
+ },
+ {
+  "id": "transaction-file",
+  "term": "transaction file",
+  "ru": "файл транзакций",
+  "tr": "hareket kütüğü",
+  "az": "tranzaksiya faylı",
+  "body": "bütün daxili və xarici təsərrüfat əməliyyatları haqqında informasiyanın əks olunduğu fayl.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "transaction file ~ файл транзакций ~ hareket kütüğü ~ tranzaksiya faylı"
+ },
+ {
+  "id": "transaction-log",
+  "term": "transaction log",
+  "body": "<i>Bax</i>: <sc>TRANSACTION FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRANSACTION FILE",
+    "id": "transaction-file"
+   }
+  ],
+  "page": 752,
+  "pdf_page": 753,
+  "head": "transaction log"
+ },
+ {
+  "id": "transaction-processing",
+  "term": "transaction processing",
+  "ru": "обработка транзакций",
+  "tr": "hareket işleme",
+  "az": "tranzaksiyaların emalı",
+  "body": "sistem tərəfindən qəbul edilən tranzaksiyanın dərhal yerinə yrtirilməsindən ibarət emal üsulu. <i>Bax</i>: <sc>BATCH PROCESSING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BATCH PROCESSING",
+    "id": "batch-processing"
+   }
+  ],
+  "page": 752,
+  "pdf_page": 753,
+  "head": "transaction processing ~ обработка транзакций ~ hareket işleme ~ tranzaksiyaların emalı"
+ },
+ {
+  "id": "transact-sql",
+  "term": "Transact-SQL",
+  "expansion": "T-SQL",
+  "body": "SQL dilinin prosedurlu genişlənməsi; Microsoft (Microsoft SQL Server üçün) və Sybase (Sybase ASE üçün) şirkəti tərəfindən yaradılıb. SQL aşağıdakı əlavə imkanlarla genişləndirilib: • idarəedici operatorlar; • lokal və qlobal dəyişənlər; • sətirləri, tarixləri emal etmək üçün, eləcə də riyazi və başqa əlavə funksiyalar; • Microsoft Windows-un tanıma (<sc>AUTHENTICATION</sc>) sisteminin dəstəklənməsi.\n<i>Transact-SQL</i> dili MS SQL Server ilə işləmək üçün açardır. MS SQL Server nüsxəsi ilə qarşılıqlı əlaqədə olan bütün tətbiqi proqramlar (onların reallaşmasından və istifadəçi interfeysindən asılı olmayaraq) serverə <i>Transact-SQL</i> göstərişlərini göndərir.",
+  "page": 752,
+  "pdf_page": 753,
+  "head": "Transact-SQL (T-SQL)"
+ },
+ {
+  "id": "transceiver",
+  "term": "transceiver",
+  "ru": "трансивер, приемопередатчик",
+  "tr": "alıcı verici",
+  "az": "transiver, alıcı-verici",
+  "body": "siqnalları həm ötürə, həm də qəbul edə bilən qurğu; <sc>TRANSMITTER</sc> (verici) və <sc>RECEIVER</sc> (qəbuledici) sözlərindən yaranıb. <i>Transiverlərdən</i> telefon rabitəsində, “gəmi–sahil”, yaxud “hava– yer” tipli radiorabitədə istifadə olunur. Lokal şəbəkədə <i>transiver</i> verilənlərin ötürülməsini və onların qəbulunu təmin edən qurğudur; məsələn, şəbəkə kartını (<sc>NIC</sc>) şəbəkə koaksial kabeli ilə birləşdirən qurğu. <i>Bax</i>: <sc>COAXIAL CABLE, ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COAXIAL CABLE",
+    "id": "coaxial-cable"
+   },
+   {
+    "type": "see",
+    "text": "ETHERNET",
+    "id": "ethernet"
+   }
+  ],
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transceiver ~ трансивер, приемопередатчик ~ alıcı verici ~ transiver, alıcı-verici"
+ },
+ {
+  "id": "transducer",
+  "term": "transducer",
+  "ru": "преобразователь",
+  "tr": "güç çevirici",
+  "az": "çevirici",
+  "body": "enerjini bir növdən başqasına çevirən qurğu. Elektron <i>çeviricilər</i> elektrik enerjisini qeyri-elektrik enerjisinə və tərsinə çevirir; məsələn, səsucaldan elektrik enerjisini səsə, mikrofon isə səsi elektrik siqnallarına çevirir.",
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transducer ~ преобразователь ~ güç çevirici ~ çevirici"
+ },
+ {
+  "id": "transfer",
+  "term": "transfer",
+  "ru": "передача, пересылка",
+  "tr": "aktarım",
+  "az": "köçürülmə, keçid",
+  "body": "verilənlərin bir yerdən başqa yerə yerdəyişməsi.",
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transfer ~ передача, пересылка ~ aktarım ~ köçürülmə, keçid"
+ },
+ {
+  "id": "transfer-rate",
+  "term": "transfer rate",
+  "ru": "скорость передачи",
+  "tr": "aktarım hızı",
+  "az": "keçid sürəti",
+  "body": "verilənlərin bir yerdən başqa yerə yerdəyişmə sürəti; şinin, kanalın və başqa ötürücünün buraxılış imkanının ölçü vahidi. Bir saniyədəki bitlərin sayı (<sc>BITS PER SECOND, BPS</sc>), yaxud bir saniyədəki simvolların sayı (<sc>CHARACTER PER SECONDS, CPS</sc>) ilə ölçülür. <i>Bax</i>: <sc>ACCESS TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACCESS TIME",
+    "id": "access-time"
+   }
+  ],
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transfer rate ~ скорость передачи ~ aktarım hızı ~ keçid sürəti"
+ },
+ {
+  "id": "transfer-statement",
+  "term": "transfer statement",
+  "ru": "оператор перехода",
+  "tr": "transfer deyimi",
+  "az": "keçid deyimi",
+  "body": "proqramlaşdırma dilində deyim; proqramda keçmək lazım olan yeri göstərir. <i>Bax</i>: <sc>GOTO STATEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GOTO STATEMENT",
+    "id": "goto-statement"
+   }
+  ],
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transfer statement ~ оператор перехода ~ transfer deyimi ~ keçid deyimi"
+ },
+ {
+  "id": "transfer-time",
+  "term": "transfer time",
+  "ru": "время пересылки, время передачи",
+  "tr": "aktarım süresi",
+  "az": "keçid müddəti",
+  "body": "verilənlərin göndərilməyə başladığı zamandan sona çatmasınadək keçən müddət.",
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transfer time ~ время пересылки, время передачи ~ aktarım süresi ~ keçid müddəti"
+ },
+ {
+  "id": "transform",
+  "term": "transform",
+  "ru": "преобразование",
+  "tr": "dönüşüm",
+  "az": "çevirmə",
+  "body": "<b>1.</b> Ümumi anlamda: verilənlərin tərkibini dəyişmədən onun şəklinin və ya formatının dəyişilməsi; məsələn, qabaqcadan qoyulmuş qaydalara uyğun olaraq informasiyanın kodlaşdırılması. <b>2.</b> Riyaziyyatda və kompüter qrafikasında: obyekti başqa yerə aparmaqla, böyüdüb-kiçiltməklə, döndərməklə (fırlatmaqla), bir koordinat sistemindən başqasına keçirib koordinatlarını dəyişməklə və başqa üsullarla onun mövqeyinin, ölçüsünün və ya mahiyyətinin dəyişilməsi.",
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transform ~ преобразование ~ dönüşüm ~ çevirmə"
+ },
+ {
+  "id": "transformer",
+  "term": "transformer",
+  "ru": "преобразователь, трансформатор",
+  "tr": "dönüştürücü",
+  "az": "çevirici, transformator",
+  "body": "dəyişən cərəyan dövrəsində siqnalın gərginliyini və ya tam müqaviməti ölçmək üçün istifadə olunan qurğu. <i>Transformator</i>, adətən, ferromaqnit milə sarınmış iki və ya daha artıq sarğacdan ibarət olur. Ayrıca dolaqlar bir-biriylə elektriklə deyil, ancaq maqnit induksiyası ilə bağlıdır. Giriş sarğacından elektrik cərəyanı keçdikdə maqnit sahəsi yaranır ki, onun maqnit induksiya xətləri çıxış sarğacının dolaqlarını kəsir və orada cərəyan yaradır. Əgər çıxış sarğacında dolaqların sayı giriş sarğacından çoxdursa, çıxış gərginliyi giriş gərginliyindən yüksək olacaq və əksinə.",
+  "page": 753,
+  "pdf_page": 754,
+  "head": "transformer ~ преобразователь, трансформатор ~ dönüştürücü ~ çevirici, transformator"
+ },
+ {
+  "id": "transistor",
+  "term": "transistor",
+  "expansion": "transfer resistor",
+  "ru": "транзистор",
+  "tr": "transistör",
+  "az": "tranzistor",
+  "body": "adətən, üç çıxışı olan və çoxlu funksiyaları – elektrik siqnalını gücləndirməyi, dəyişdirməyi (çevirməyi) və generasiya etməyi yerinə yetirən bərk gövdəli elektron qurğu. Adi iş rejimində <i>tranzistorun</i> iki çıxışı (emitter və kollektor) arasından keçən nisbətən böyük cərəyan üçüncü çıxışa (baza) tətbiq olunan yetərincə kiçik cərəyanla idarə olunur. <i>Tranzistor</i> 1947-ci ildə Bell Laboratories (ABŞ) şirkətində Uilyam Şoklinin (William Shockley) rəhbərliyi altında bir qrup Amerika fiziki tərəfindən ixtira olunub və müasir elektronikada əsas konstruktiv elementdir. <i>Bax</i>: <sc>DIODE, GATE, LOGIC GATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIODE",
+    "id": "diode"
+   },
+   {
+    "type": "see",
+    "text": "GATE",
+    "id": "gate"
+   },
+   {
+    "type": "see",
+    "text": "LOGIC GATE",
+    "id": "logic-gate"
+   }
+  ],
+  "figures": [
+   "T-32",
+   "p755-2"
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transistor (transfer resistor) ~ транзистор ~ transistör ~ tranzistor"
+ },
+ {
+  "id": "translate",
+  "term": "translate",
+  "ru": "трансляция",
+  "tr": "çevirmek",
+  "az": "çevirmək",
+  "body": "proqramlaşdırmada: proqramın bir dildən başqa dilə çevrilməsi, məsələn, proqramın C dilində yazılmış qaynaq kodunun (<sc>SOURCE CODE</sc>) maşın dilində olan obyekt koduna (<sc>OBJECT CODE</sc>) çevrilməsi. <i>Çevirmə</i> xüsusi proqramlar – kompilyatorlar (<sc>COMPILER</sc>), assemblerlər (<sc>ASSEMBLER</sc>) və interpretatorlar (<sc>INTERPRETER</sc>) vasitəsilə yerinə yetirilir.",
+  "page": 754,
+  "pdf_page": 755,
+  "head": "translate ~ трансляция ~ çevirmek ~ çevirmək"
+ },
+ {
+  "id": "translator",
+  "term": "translator",
+  "ru": "транслятор",
+  "tr": "çevirmen",
+  "az": "translyator",
+  "body": "bir proqramlaşdırma dilində olan kodu başqa dilə çevirən proqram. Kompilyatorlar, assemblerlər, makroprosessorlar <i>translyator</i> ola bilər. <i>Bax</i>: <sc>COMPILER, INTERPRETER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETER",
+    "id": "interpreter"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "translator ~ транслятор ~ çevirmen ~ translyator"
+ },
+ {
+  "id": "transmission",
+  "term": "transmission",
+  "ru": "передача",
+  "tr": "iletim",
+  "az": "veriliş, ötürmə",
+  "body": "informasiyanın rabitə xətti ilə, yaxud mikrosxemdə verilişi. Kompüter vasitəsilə həyata keçirilən <i>verilişlər</i> aşağıdakı üsulların biri ilə yerinə yetirilə bilər: • asinxron (<sc>ASYNCHRONOUS</sc>), yaxud sinxron (<sc>SYNCHRONOUS</sc>); • ardıcıl (<sc>SERIAL</sc>), yaxud paralel (<sc>PARALLEL</sc>); • ikiyönlü (<sc>DUPLEX</sc>), yarı-ikiyönlü (<sc>HALF-DUPLEX</sc>); • paket (<sc>BATCH</sc>). <i>Bax</i>: <sc>DATA TRANSMISSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA TRANSMISSION",
+    "id": "data-transmission"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transmission ~ передача ~ iletim ~ veriliş, ötürmə"
+ },
+ {
+  "id": "transmission-channel",
+  "term": "transmission channel",
+  "ru": "канал передачи данных",
+  "tr": "iletim kanalı",
+  "az": "veriliş kanalı, verilənlərin ötürülməsi kanalı",
+  "body": "<i>Bax</i>: <sc>CHANNEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHANNEL",
+    "id": "channel"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transmission channel ~ канал передачи данных ~ iletim kanalı ~ veriliş kanalı, verilənlərin ötürülməsi kanalı"
+ },
+ {
+  "id": "transmit-data",
+  "term": "Transmit Data",
+  "ru": "передатчик данных",
+  "tr": "veri iletimi",
+  "az": "verilənlərin ötürülməsi",
+  "body": "<i>Bax</i>: <sc>TXD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TXD",
+    "id": "txd"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "Transmit Data ~ передатчик данных ~ veri iletimi ~ verilənlərin ötürülməsi"
+ },
+ {
+  "id": "transmitter",
+  "term": "transmitter",
+  "ru": "передатчик, трансмиттер",
+  "tr": "verici",
+  "az": "verici, transmitter",
+  "body": "verilənləri ötürmək üçün mikrosxem, yaxud qurğu. <i>Bax</i>: <sc>RECEIVER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RECEIVER"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transmitter ~ передатчик, трансмиттер ~ verici ~ verici, transmitter"
+ },
+ {
+  "id": "transparent",
+  "term": "transparent",
+  "ru": "прозрачный",
+  "tr": "saydam",
+  "az": "şəffaf",
+  "body": "kompüterdə: istifadəçi üçün nəzərə çarpmayacaq qədər aydın və sadə işləyən qurğu, funksiya, yaxud proqram hissəsi; məsələn, hər hansı bir tətbiqi proqram başqa bir tətbiqi proqramda yaradılmış fayllardan istifadə edərkən (açarkən, oxuyarkən) istifadəçi çətinliklərlə qarşılaşmırsa, onda həmin proqram <i>şəffaf</i> hesab olunur.",
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transparent ~ прозрачный ~ saydam ~ şəffaf"
+ },
+ {
+  "id": "transponder",
+  "term": "transponder",
+  "ru": "транспондер",
+  "tr": "transponder",
+  "az": "transponder",
+  "body": "(<b>trans</b>mitterres<b>ponder</b> – verici-cavablandırıcı) qəbul etdiyi siqnala cavab olaraq siqnal göndərən qəbuledici-ötürücü qurğu; məsələn, rabitə peyklərində quraşdırılmış transponder yerüstü stansiyadan qəbul etdiyi siqnalı başqa tezlikdə Yerdəki başqa stansiyaya (yaxud stansiyalara) ötürür. Bax: <sc>RECEIVER, TRANSMITTER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RECEIVER"
+   },
+   {
+    "type": "see",
+    "text": "TRANSMITTER",
+    "id": "transmitter"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transponder ~ транспондер ~ transponder ~ transponder"
+ },
+ {
+  "id": "transportable-computer",
+  "term": "transportable computer",
+  "body": "<i>Bax</i>: <sc>PORTABLE COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTABLE COMPUTER",
+    "id": "portable-computer"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transportable computer"
+ },
+ {
+  "id": "transport-control-protocolinternet-protocol",
+  "term": "Transport Control Protocol/Internet Protocol",
+  "body": "<i>Bax</i>: <sc>TCP/IP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TCP/IP",
+    "id": "tcpip"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "Transport Control Protocol/Internet Protocol"
+ },
+ {
+  "id": "transport-layer",
+  "term": "transport layer",
+  "ru": "транспортный уровень",
+  "tr": "ulaşım katmanı",
+  "az": "nəqliyyat səviyyəsi",
+  "body": "OSI/ISO modelinin yeddi səviyyəsindən dördüncüsü; verilənlərin şəbəkədə keçidini ünvanlamağa cavabdehdir. Bütün paketlərin lazım olan ardıcıllıqla alınmasını və düzgünlüyə nəzarəti təmin edir. <i>Bax</i>: <sc>APPLICATION LAYER, DATA LINK LAYER, NETWORK LAYER, PHYSICAL LAYER, PRESENTATION LAYER, SESSION LAYER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION LAYER",
+    "id": "application-layer"
+   },
+   {
+    "type": "see",
+    "text": "DATA LINK LAYER",
+    "id": "data-link-layer"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK LAYER",
+    "id": "network-layer"
+   },
+   {
+    "type": "see",
+    "text": "PHYSICAL LAYER",
+    "id": "physical-layer"
+   },
+   {
+    "type": "see",
+    "text": "PRESENTATION LAYER",
+    "id": "presentation-layer"
+   },
+   {
+    "type": "see",
+    "text": "SESSION LAYER",
+    "id": "session-layer"
+   }
+  ],
+  "page": 754,
+  "pdf_page": 755,
+  "head": "transport layer ~ транспортный уровень ~ ulaşım katmanı ~ nəqliyyat səviyyəsi"
+ },
+ {
+  "id": "transpose",
+  "term": "transpose",
+  "ru": "переставлять, транспонировать",
+  "tr": "yerini değiştirmek",
+  "az": "yerini dəyişdirmək",
+  "body": "bir-biriylə əvəzləmək; məsələn: “lama” yazılışını “alma” sözünə düzəltmək üçün “l” və “a” hərflərinin yerinin dəyişdirilməsi, yaxud sxemdə iki naqilin yerinin dəyişdirilməsi. Riyaziyyatda və elektron cədvəllərdə: matrisin (ədədlərin düzbucaqlı massivinin) diaqonal ətrafında fırladılması.",
+  "page": 755,
+  "pdf_page": 756,
+  "head": "transpose ~ переставлять, транспонировать ~ yerini değiştirmek ~ yerini dəyişdirmək"
+ },
+ {
+  "id": "transposition",
+  "term": "transposition",
+  "ru": "перестановка",
+  "tr": "yer-değiştirme",
+  "az": "yerdəyişmə",
+  "body": "çeşidləmə alqoritmlərində: iki elementin yerinin dəyişdirilməsi. <i>Bax</i>: <sc>SORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SORT",
+    "id": "sort"
+   }
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "transposition ~ перестановка ~ yer-değiştirme ~ yerdəyişmə"
+ },
+ {
+  "id": "trap",
+  "term": "trap",
+  "ru": "ловушка",
+  "tr": "tuzak",
+  "az": "tələ",
+  "body": "əməliyyat sistemində: müəyyən tip kəsilmələri (<sc>INTERRUPT</sc>) və ya müstəsna vəziyyətləri (<sc>EXCEPTION</sc>) tutmağa imkan verən mexanizm; burada məqsəd onları emal edilmək üçün xüsusi prosedurlara (<sc>TRAP HANDLER</sc>) ötürməkdir. <i>Bax</i>: <sc>EXCEPTION, INTERRUPT.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXCEPTION",
+    "id": "exception"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT",
+    "id": "interrupt"
+   }
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "trap ~ ловушка ~ tuzak ~ tələ"
+ },
+ {
+  "id": "trapdoor",
+  "term": "trapdoor",
+  "aliases": [
+   "trap door"
+  ],
+  "body": "<i>Bax</i>: <sc>BACK DOOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BACK DOOR",
+    "id": "back-door"
+   }
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "trapdoor (= trap door)"
+ },
+ {
+  "id": "trap-handler",
+  "term": "trap handler",
+  "ru": "обработчик системных прерываний",
+  "tr": "yakalama işleyicisi",
+  "az": "sistem kəsilmələr emalçısı",
+  "body": "<i>Bax</i>: <sc>INTERRUPT HANDLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERRUPT HANDLER",
+    "id": "interrupt-handler"
+   }
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "trap handler ~ обработчик системных прерываний ~ yakalama işleyicisi ~ sistem kəsilmələr emalçısı"
+ },
+ {
+  "id": "trapping",
+  "term": "trapping",
+  "ru": "Организация ловушек",
+  "tr": "tuzağa düşürmek",
+  "az": "tələyə salmaq",
+  "head_sense": 1,
+  "body": "adətən, başqa məsələni həll etmək məqsədilə prosesin, yaxud hadisənin ləngidilməsi əməliyyatı. Belə növ kəsilmədən, adətən, proqramın icrasının verilmiş yerdə kəsilməsini təmin edən sazlama proqramları istifadə edir. <i>Bax</i>: <sc>ERROR TRAPPING, INTERRUPT, INTERRUPT HANDLER</sc>. <b>2. Треппинг</b> ~ <b>bindirme</b> ~ <b>treppinq</b> – poliqrafiya prosesinin çapaqədərki mərhələsində (maketin hazırlanması zamanı) tuşlaşdırma (üst-üstə vurma) xətalarının “ört-basdır” edilməsi üçün tətbiq olunan üsul. <i>Bax</i>: <sc>OVERPRINTING, KNOCKOUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR TRAPPING",
+    "id": "error-trapping"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT",
+    "id": "interrupt"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT HANDLER",
+    "id": "interrupt-handler"
+   },
+   {
+    "type": "see",
+    "text": "OVERPRINTING"
+   },
+   {
+    "type": "see",
+    "text": "KNOCKOUT",
+    "id": "knockout"
+   }
+  ],
+  "figures": [
+   "T-33"
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "trapping ~ 1. Организация ловушек ~ tuzağa düşürmek ~ tələyə salmaq"
+ },
+ {
+  "id": "traveling-salesman-problem",
+  "term": "traveling salesman problem",
+  "expansion": "TSP",
+  "ru": "задача коммивояжёра",
+  "tr": "seyyar satıcı problemi",
+  "az": "səyyar satıcı məsələsi, kommivoyajer məsələsi",
+  "body": "kombinator optimallaşdırmanın ən məşhur məsələlərindən biri; göstərilən şəhərlərdən ən azı bir dəfə keçmək və sonda başlanğıc şəhərə qayıtmaqla ən əlverişli marşrutun axtarılıb tapılmasından ibarətdir. Məsələnin şərtində marşrutun üstünlük meyarları (ən qısa, ən ucuz, toplu meyarlar və s.) və uyğun məsafələrdən, qiymətlərdən ibarət matrislər göstərilir. Adətən, marşrutun hər bir şəhərdən yalnız bir dəfə keçməsi tələb olunur.",
+  "page": 755,
+  "pdf_page": 756,
+  "head": "traveling salesman problem (TSP) ~ задача коммивояжёра ~ seyyar satıcı problemi ~ səyyar satıcı məsələsi, kommivoyajer məsələsi"
+ },
+ {
+  "id": "traverse",
+  "term": "traverse",
+  "ru": "прослеживание, обход",
+  "tr": "çapraz geçiş",
+  "az": "çarpaz keçid",
+  "body": "proqramlaşdırmada: ağacşəkilli və ya ona bənzər verilənlər strukturunda müəyyən ardıcıllıqla bütün bəndlərə (<sc>NODE</sc>) erişilməsi.",
+  "page": 755,
+  "pdf_page": 756,
+  "head": "traverse ~ прослеживание, обход ~ çapraz geçiş ~ çarpaz keçid"
+ },
+ {
+  "id": "tree",
+  "term": "tree",
+  "ru": "дерево",
+  "tr": "ağaç",
+  "az": "ağac",
+  "body": "verilənlərin bir kök və bir neçə budağı olan iyerarxik struktur (<sc>HIERARCHICAL STRUCTURE</sc>) şəklində təşkil olunması üsulu. Belə adlandırılması onun adi ağaca bənzəməsi ilə bağlıdır (bunu “nəsil ağacı” nümunəsində görmək olar). Adi ağacdan fərqli olaraq, adətən, <i>ağacşəkilli struktur</i>, “baş-ayaq” təsvir olunur. Başqa sözlə, ağacşəkilli strukturda kök yuxarıda olur. İnformasiya modelinin <i>ağac</i> formasında obyektlər ağacın buğumları (<sc>NODE</sc>), onlar arasında münasibət isə budaqlar şəklində təsvir olunur. Elmi dildə buğumları təpələr, budaqları isə tillər (<sc>EDGE</sc>) adlandırırlar. Başlanğıc təpəyə (adi ağacda olduğu kimi) kök (<sc>ROOT</sc>) deyilir. Ağacşəkilli strukturun iki elementi arasında yalnız bir yol (<sc>PATH</sc>) olur. <i>Bax</i>: <sc>DIRECTORY, LIST STRUCTURE, STRUCTURE, SUBDIRECTORY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIRECTORY",
+    "id": "directory"
+   },
+   {
+    "type": "see",
+    "text": "LIST STRUCTURE"
+   },
+   {
+    "type": "see",
+    "text": "STRUCTURE",
+    "id": "structure"
+   },
+   {
+    "type": "see",
+    "text": "SUBDIRECTORY",
+    "id": "subdirectory"
+   }
+  ],
+  "page": 755,
+  "pdf_page": 756,
+  "head": "tree ~ дерево ~ ağaç ~ ağac"
+ },
+ {
+  "id": "tree-structure",
+  "term": "tree structure",
+  "ru": "древовидная структура",
+  "tr": "ağac yapısı",
+  "az": "ağacşəkilli struktur",
+  "body": "verilənlər ağacı kimi təşkil olunmuş hər hansı struktur. <i>Bax</i>: <sc>TREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "figures": [
+   "T-34"
+  ],
+  "page": 756,
+  "pdf_page": 757,
+  "head": "tree structure ~ древовидная структура ~ ağac yapısı ~ ağacşəkilli struktur"
+ },
+ {
+  "id": "trichromatic",
+  "term": "trichromatic",
+  "ru": "трехцветный",
+  "tr": "üç renkli",
+  "az": "üçrəngli",
+  "body": "qalan bütün rəngləri almaq üçün üç rəngdən (qırmızı, yaşıl, göy) istifadə edən sistem.",
+  "page": 756,
+  "pdf_page": 757,
+  "head": "trichromatic ~ трехцветный ~ üç renkli ~ üçrəngli"
+ },
+ {
+  "id": "trigger",
+  "term": "trigger",
+  "ru": "триггер",
+  "tr": "tetik, tetikleme",
+  "az": "trigger",
+  "body": "<b>1</b>. Verilənlər bazasının obyektləri ilə birlikdə saxlanılan və müəyyən SQL komandaları (adətən, verilənləri dəyişdirən) istifadə edildikdə avtomatik yerinə yetirilən, yəni hadisələrlə idarəolunan və istifadəçiyə görünməyən prosedur tipi. Bəzi proqram təminatçıları belə prosedurları qaydalar (<sc>RULES</sc>) adlandırırlar. <i>Triggerlər</i> verilənlərin tamlığını təmin etməyə xidmət edir, istifadəçinin hərəkətləri, sistem hadisələri haqqında məlumat toplayır və s. <b>2</b>. Çıxışda həmişə 0 və ya 1 qiyməti verən elektron sxem. Başqa sxemdən daxil olan tək impuls onu bir durumdan başqa duruma keçirənədək həmin qiymət dəyişilməz qalır. İkilik mərtəbələri registrlərdə, eləcə də bəzi növ operativ yaddaş qurğularında saxlamaq üçün nəzərdə tutulub. <b>3.</b> Proseduru (məsələn, virus göndərən) avtomatik başladan şərt və ya hadisə. Belə şərtlər təqvimdəki hər hansı tarix, yenidən yüklənmələrin sayı və ya başqa şərt ola bilər.",
+  "page": 756,
+  "pdf_page": 757,
+  "head": "trigger ~ триггер ~ tetik, tetikleme ~ trigger"
+ },
+ {
+  "id": "trigonometric-functions",
+  "term": "trigonometric functions",
+  "ru": "тригонометрические функции",
+  "tr": "trigonometrik fonksiyonlar",
+  "az": "triqonometrik funksiyalar",
+  "body": "düz üçbucaqlının tərəflərinin uzunluqlarının hipotenuza bitişik iti bucaqlardan asılılığını ifadə edən riyazi funksiyalar. <i>Triqonometrik funksiyaları</i> öyrənən elm triqonometriya adlanır. Bu funksiyalara aiddir:\nqarşıdakı tərəfin uzunluğu sin <i>A</i> = hipotenuzun uzunluğu <i>a</i> (sin <i>A</i> = <i>—</i> ) <i>h</i> bitişik tərəfin uzunluğu cos <i>A</i> = hipotenuzun uzunluğu <i>b</i> (cos <i>A</i> = <i>—</i> ) <i>h</i> qarşıdakı tərəfin uzunluğu tan <i>A</i> = bitişik tərəfin uzunluğu <i>a</i> (tan <i>A</i> = <i>—</i> ) <i>b</i>\n<i>A</i> bucağı kiçik olduqda sin <i>A</i> ≈ tan <i>A</i> ≈ <i>A</i> (radianla). <i>Bax</i>: <sc>ARC SINE, ARC COSINE, ARC TANGENT, ATN, SIN, COS, TAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARC SINE"
+   },
+   {
+    "type": "see",
+    "text": "ARC COSINE"
+   },
+   {
+    "type": "see",
+    "text": "ARC TANGENT"
+   },
+   {
+    "type": "see",
+    "text": "ATN",
+    "id": "atn"
+   },
+   {
+    "type": "see",
+    "text": "SIN"
+   },
+   {
+    "type": "see",
+    "text": "COS"
+   },
+   {
+    "type": "see",
+    "text": "TAN",
+    "id": "tan"
+   }
+  ],
+  "figures": [
+   "T-35"
+  ],
+  "page": 756,
+  "pdf_page": 757,
+  "head": "trigonometric functions ~ тригонометрические функции ~ trigonometrik fonksiyonlar ~ triqonometrik funksiyalar"
+ },
+ {
+  "id": "trigonometry",
+  "term": "trigonometry",
+  "ru": "тригонометрия",
+  "tr": "trigonometri",
+  "az": "triqonometriya",
+  "body": "riyaziyyatın funksiyalarla (məsələn, sinus və kosinus) ifadə olunmuş qövslər və bucaqlarla işləyən bölməsi. Triqonometrik funksiyalardan, məsələn, elektron cədvəllərdə və kompüter qrafikasında istifadə olunur.",
+  "page": 756,
+  "pdf_page": 757,
+  "head": "trigonometry ~ тригонометрия ~ trigonometri ~ triqonometriya"
+ },
+ {
+  "id": "trojan-horse",
+  "term": "Trojan horse",
+  "ru": "Троянский конь",
+  "tr": "Truva atı",
+  "az": "Troya atı",
+  "body": "özünü oyun, utilit, yaxud başqa proqram adıyla “qələmə verən” dağıdıcı proqram; virus proqramlarının bir növü. Adını Troya şəhərinin alınması ilə bağlı qədim yunan əsatirindən götürüb. Adi kompüter viruslarından fərqli olaraq <i>Troya atı</i> öz-özünə çoxalmır. <i>Bax</i>: <sc>VIRUS, WORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIRUS",
+    "id": "virus"
+   },
+   {
+    "type": "see",
+    "text": "WORM",
+    "id": "worm"
+   }
+  ],
+  "page": 756,
+  "pdf_page": 757,
+  "head": "Trojan horse ~ Троянский конь ~ Truva atı ~ Troya atı"
+ },
+ {
+  "id": "troll",
+  "term": "troll",
+  "ru": "тролль",
+  "tr": "troll",
+  "az": "troll",
+  "body": "(<i>slenq</i>) kompüter şəbəkəsində ünsiyyət zamanı: başqa iştirakçıya və ya iştirakçılara gizli, yaxud aşkar sataşmaq, onları alçaltmaq, təhqir etmək yolu ilə mübahisəni, münaqişəni qızışdıran şəxs.",
+  "page": 756,
+  "pdf_page": 757,
+  "head": "troll ~ тролль ~ troll ~ troll"
+ },
+ {
+  "id": "trolling",
+  "term": "trolling",
+  "ru": "троллинг",
+  "tr": "trolling",
+  "az": "trollinq",
+  "body": "kompüter şəbəkəsində ünsiyyət zamanı: ünsiyyət iştirakçısının başqa iştirakçıya və ya iştirakçılara gizli, yaxud aşkar sataşmaq, alçaltmaq, təhqir etmək yolu ilə qəzəbin, münaqişənin qızışdırılması. <i>Bax</i>: <sc>FLAME.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLAME",
+    "id": "flame"
+   }
+  ],
+  "figures": [
+   "p758-2"
+  ],
+  "page": 757,
+  "pdf_page": 758,
+  "head": "trolling ~ троллинг ~ trolling ~ trollinq"
+ },
+ {
+  "id": "true-basic",
+  "term": "True BASIC",
+  "body": "BASIC dilinin onun ilkin yaradıcıları Con Kemini (John Kemeny) və Tomas Kurtz (Thomas Kurtz) tərəfindən 1983-cü ildə işlənib hazırlanmış versiyası. Başlıca məqsəd bu dili standartlaşdırmaq və çağdaş səviyyəyə uyğun yeniləşdirmək olub. <i>True BASIC</i> kompilyasiya olunan dildir, onda sətirləri nömrələməyə gərək yoxdur və o, strukturlu proqramlaşdırmaya imkan verir. Veb ünvanı: <i>www.truebasic.com</i>; <i>Bax</i>: <sc>BASIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASIC",
+    "id": "basic"
+   }
+  ],
+  "figures": [
+   "p758-1",
+   "p758-3",
+   "T-36"
+  ],
+  "page": 757,
+  "pdf_page": 758,
+  "head": "True BASIC"
+ },
+ {
+  "id": "true-complement",
+  "term": "true complement",
+  "body": "<i>Bax</i>: <sc>COMPLEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPLEMENT",
+    "id": "complement"
+   }
+  ],
+  "page": 757,
+  "pdf_page": 758,
+  "head": "true complement"
+ },
+ {
+  "id": "truetype-font",
+  "term": "TrueType font",
+  "ru": "шрифт TrueType",
+  "tr": "TrueType yazı türü",
+  "az": "TrueType şrifti",
+  "body": "yüksək keyfiyyətli şrift vasitəsi kimi 1991-ci ildə Apple Computer şirkətinin Mac OS əməliyyat sistemində və 1992-ci ildə Microsoft Corporation şirkətinin Microsoft Windows əməliyyat sistemində istifadə etdikləri kontur şriftalma texnologiyası. <i>TrueType şriftləri</i> WYSIWYG (“What you see, is what you get” – “Nə görürsən, onu da alacaqsan”) texnologiyasına uyğundur, yəni <i>TrueType şriftinin</i> istifadə olunduğu sənədin çap şəkli tamamilə ekranda göründüyü kimi olacaq. <i>TrueType şrifti</i> iki hissədən ibarətdir: əməliyyat sisteminin özündə olan, şriftləri generasiya edən və göstərən “mühərrikdən” və diskdə ayrıca fayl şəklində yazılmış və ehtiyac olduqda cağırılan şriftlərin özlərindən. Şriftlər ayrı-ayrı yazıldığından isifadəçi şrift fayllarını, sadəcə, əlavə etməklə öz sisteminə yeni-yeni şritlər artıra bilər. <i>TrueType şriftləri</i> çap sürətini artırmaq üçün bəzi printerlərin özlərində də olur. <i>TrueType şriftləri</i> PostScript Type I şrifləri kimi kontur şriftləridir, yəni orada simvolların forması nöqtələr kombinasiyasıyla deyil, riyazi xətt və əyrilərlə müəyyən olunur. Kontur şriftlərin üstünlüyü ondadır ki, simvolları istənilən ölçüyədək böyüdüb-kiçiltmək olar. Ancaq bu zaman onların ümumi şəkillərinin qurulması prosesi formalardakı pozuntularla nəticələnə bilər. Bu xətaları düzəltmək üçün kontur şriftlərin təsvirində “ipucları” (hints) olur. <i>Tut</i>: <sc>BITMAPPED FONT, POSTSCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BITMAPPED FONT",
+    "id": "bit-mapped-font"
+   },
+   {
+    "type": "compare",
+    "text": "POSTSCRIPT",
+    "id": "postscript"
+   }
+  ],
+  "page": 757,
+  "pdf_page": 758,
+  "head": "TrueType font ~ шрифт TrueType ~ TrueType yazı türü ~ TrueType şrifti"
+ },
+ {
+  "id": "truncation",
+  "term": "truncation",
+  "ru": "усечение",
+  "tr": "kırpma",
+  "az": "qırpma",
+  "body": "<b>1.</b> Proqramlaşdırmada: kiçik mərtəbələri atmaqla yuvarlaqlaşdırmaq; məsələn, 6.45 ədədi <i>qırpıldıqda</i> 6, 737.984 <i>qırpıldıqda</i> 737 alınır. Pascal dilində bu əməl <code>trunc</code>, BASIC dilində <code>INT</code>, Java dilində <code>floor</code> funksiyası vasitəsilə işarə olunur. <i>Qırpmadan</i> tam ədədi bölmə zamanı istifadə olunur. <i>Tut</i>: <sc>ROUNDING;</sc> <i>Bax</i>: <sc>STRING</sc>. <b>2</b>. Sətrin başlanğıcının, yaxud sonunun uzaqlaşdırılması. <i>Bax</i>: <sc>APPEND, INSERT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ROUNDING",
+    "id": "rounding"
+   },
+   {
+    "type": "see",
+    "text": "STRING",
+    "id": "string"
+   },
+   {
+    "type": "see",
+    "text": "APPEND",
+    "id": "append"
+   },
+   {
+    "type": "see",
+    "text": "INSERT"
+   }
+  ],
+  "page": 757,
+  "pdf_page": 758,
+  "head": "truncation ~ усечение ~ kırpma ~ qırpma"
+ },
+ {
+  "id": "trunk",
+  "term": "trunk",
+  "ru": "транк",
+  "tr": "telefon hattı, gövde",
+  "az": "trank",
+  "body": "rabitə sistemlərində: iki telefon stansiyasını bir-birinə bağlayan kanal, yaxud qurğu. Adətən, <i>trank</i> eyni anda bir neçə kanalla işləyir.",
+  "page": 757,
+  "pdf_page": 758,
+  "head": "trunk ~ транк ~ telefon hattı, gövde ~ trank"
+ },
+ {
+  "id": "truth-table",
+  "term": "truth table",
+  "ru": "таблица истинности",
+  "tr": "doğruluk çizelgesi",
+  "az": "doğruluq cədvəli",
+  "body": "Bul ifadəsinin mümkün nəticələrini göstərən cədvəl; vurma cədvəlinin Bul ekvivalenti (<sc>BOOLEAN EQUIVALENT</sc>). Bu sözlükdə adıçəkilən bütün Bul operatorları üçün doğruluq cədvəli verilir. <i>Bax</i>: <sc>AND, BOOLEAN OPERATOR, EXCLUSIVE OR, NOT, OR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AND",
+    "id": "and"
+   },
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   },
+   {
+    "type": "see",
+    "text": "EXCLUSIVE OR",
+    "id": "exclusive-or"
+   },
+   {
+    "type": "see",
+    "text": "NOT",
+    "id": "not"
+   },
+   {
+    "type": "see",
+    "text": "OR",
+    "id": "or"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "truth table ~ таблица истинности ~ doğruluk çizelgesi ~ doğruluq cədvəli"
+ },
+ {
+  "id": "tsr",
+  "term": "TSR",
+  "ru": "резидентная программа",
+  "tr": "bitince yerleşik kalan program",
+  "az": "rezident proqram",
+  "body": "<i>Bax</i>: <sc>TERMINATE-AND-STAY-RESIDENT PROGRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERMINATE-AND-STAY-RESIDENT PROGRAM",
+    "id": "terminate-and-stay-resident-program"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TSR ~ резидентная программа ~ bitince yerleşik kalan program ~ rezident proqram"
+ },
+ {
+  "id": "ttfn-tt4n",
+  "term": "TTFN, TT4N",
+  "body": "Ta Ta For Now (“hələlik, sağ ol”). Elektron poçtda və gap-forumlarda qəbul edilən abreviatura. <i>Bax</i>: <sc>BTW, DIGISPEAK, IMHO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BTW",
+    "id": "btw"
+   },
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "IMHO",
+    "id": "imho"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TTFN, TT4N"
+ },
+ {
+  "id": "ttl",
+  "term": "TTL",
+  "body": "<i>Bax</i>: <sc>TRANSISTOR-TRANSISTOR LOGIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRANSISTOR-TRANSISTOR LOGIC"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TTL"
+ },
+ {
+  "id": "ttul",
+  "term": "TTUL",
+  "aliases": [
+   "TTYL"
+  ],
+  "body": "“Talk To You Later” (“hələlik”, “sonra danışarıq”). Elektron poçtda və gap-forumlarda qəbul olunmuş abreviatura. <i>Bax</i>: <sc>B4N, BFN, CYO, DIGISPEAK, SYL, TAFN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "B4N"
+   },
+   {
+    "type": "see",
+    "text": "BFN"
+   },
+   {
+    "type": "see",
+    "text": "CYO"
+   },
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "SYL"
+   },
+   {
+    "type": "see",
+    "text": "TAFN"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TTUL (= TTYL)"
+ },
+ {
+  "id": "tty",
+  "term": "TTY",
+  "expansion": "TeleTYpewriter",
+  "ru": "телетайп",
+  "tr": "teletayp",
+  "az": "teletayp",
+  "body": "iki abunəçi arasında mətn məlumatlarını sadə elektrik kanalı (adətən, bir cüt naqil) ilə ötürmək üçün istifadə olunan elektromexaniki çap makinası. Klaviatura və çap qurğusundan ibarət olur. Daha mükəmməl <i>teletayplar</i> tam elektron qurğulardır və onlarda printer əvəzinə displeydən istifadə olunur. <i>Teletaypların</i> əksəriyyətində 5-mərtəbəli Bodo kodu (<sc>BAUDOT CODE</sc>) tətbiq olunurdu ki, bu da yalnız 32 simvoldan istifadəyə imkan verirdi. İdarəedici simvollar daxil etməklə informativliyi artırmaq çətin deyildi; məsələn, SSRİ-də onların sayı 79 idi.",
+  "figures": [
+   "T-38"
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TTY (TeleTYpewriter) ~ телетайп ~ teletayp ~ teletayp"
+ },
+ {
+  "id": "ttyl",
+  "term": "TTYL",
+  "body": "<i>Bax</i>: <sc>TTUL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TTUL",
+    "id": "ttul"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "TTYL"
+ },
+ {
+  "id": "tune",
+  "term": "tune",
+  "ru": "настройка",
+  "tr": "ayarlama",
+  "az": "kökləmə",
+  "body": "sistemin məhsuldarlığını yüksəltmək məqsədilə “dəyiş-düyüş” faylının (<sc>SWAP FILE</sc>) ölçüsü, müəyyən əməliyyatlar üçün nəzərdə tutulmuş gecikmə zamanı (<sc>DELAY TIME</sc>) və bunlara bənzər başqa ədədi parametrlərin tənzimlənməsi.",
+  "page": 758,
+  "pdf_page": 759,
+  "head": "tune ~ настройка ~ ayarlama ~ kökləmə"
+ },
+ {
+  "id": "tuple",
+  "term": "tuple",
+  "ru": "кортеж, запись",
+  "tr": "çokuzlu",
+  "az": "kortej, yazı",
+  "body": "verilənlər bazası cədvəlində: hər biri müəyyən sütuna (atributa) aid olan əlaqəli qiymətlərin yığını. Relyasiyalı verilənlər bazalarının idarəolunması sistemlərində (<sc>RDBMS</sc>) <i>kortej</i>, adətən, qiymətlər sətri (sırası) kimi görünür; o, əlaqəli (relyasiyalı) olmayan fayldakı <i>yazının</i> analoqodur. <i>Sin</i>: <sc>RECORD</sc>; <i>Bax</i>: <sc>RELATION</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "RECORD",
+    "id": "record"
+   },
+   {
+    "type": "see",
+    "text": "RELATION",
+    "id": "relation"
+   }
+  ],
+  "page": 758,
+  "pdf_page": 759,
+  "head": "tuple ~ кортеж, запись ~ çokuzlu ~ kortej, yazı"
+ },
+ {
+  "id": "turbo-pascal",
+  "term": "Turbo Pascal",
+  "body": "DOS və Windows 3.x platformalarında proqram təminatı hazırlmaq üçün inteqrasiyalı gəlişdirmə mühiti və bu mühitdə proqramlaşdırma dili; Pascal dilinin Borland şirkəti tərəfindən işlənib hazırlanmış dialekti. İlk versiyası 1983-cü ildə, sonuncu olan 7.1 versiyası 1994-cü ilin martında buraxılıb. Adındakı “turbo” önlüyü həm kompilyasiyanın sürətlə getməsinə, həm də icra kodunun sürətlə işləməsinə işarədir. <i>Bax</i>: <sc>DELPHI, PASCAL.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DELPHI",
+    "id": "delphi"
+   },
+   {
+    "type": "see",
+    "text": "PASCAL",
+    "id": "pascal"
+   }
+  ],
+  "figures": [
+   "T-37"
+  ],
+  "page": 759,
+  "pdf_page": 760,
+  "head": "Turbo Pascal"
+ },
+ {
+  "id": "turing-award",
+  "term": "Turing award",
+  "ru": "премия им. Тьюринга",
+  "tr": "Turing ödülü",
+  "az": "Türinq mükafatı",
+  "body": "Hesablama Texnikası Cəmiyyətinin (<sc>ASSOCIATION FOR COMPUTING MACHINERY, ACM</sc>) ən nüfuzlu texniki mükafatı; məbləği 100000 ABŞ dollarıdır. Mükafat kompüter sahəsinə texniki xarakterli töhfə verən ayrıca fiziki şəxsə verilir. Verilən töhfənin kompüter sahəsində uzunmüddətli və böyük texniki dəyəri olmalıdır. <i>Türinq mükafatının</i> maliyyə dəstəyi Intel Corporation şirkəti tərəfindən təmin olunur. <i>Bax</i>: <sc>ASSOCIATION FOR COMPUTING MACHINERY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSOCIATION FOR COMPUTING MACHINERY",
+    "id": "association-for-computing-machinery"
+   }
+  ],
+  "page": 759,
+  "pdf_page": 760,
+  "head": "Turing award ~ премия им. Тьюринга ~ Turing ödülü ~ Türinq mükafatı"
+ },
+ {
+  "id": "turing-machine",
+  "term": "Turing machine",
+  "ru": "машина Тьюринга",
+  "tr": "Turing makinası",
+  "az": "Türinq maşını",
+  "body": "1936-cı ildə Britaniya riyaziyyatçısı Alan Matçison Türinq (Alan Matchison Turing) tərəfindən yaradılmış və rəqəmli hesablama maşınlarının prototipi kimi qəbul olunmuş nəzəri model. “Proceedings of the London Mathematical Society” jurnalında çap olunmuş “On Computable Numbers with an Application to the Entscheidungs problem” məqaləsində təsvir olunmuş <i>Türinq maşını</i> kağız lentdə birdəfəyə bir kvadratı oxuyan məntiqi qurğu idi. Hər bir kvadratda ya simvol ola bilər, ya da boş ola bilər. Oxunan simvoldan asılı olaraq maşın onun vəziyyətini dəyişə bilər və/və ya simvolu silmək, yaxud yeni simvol çap etmək üçün lenti geriyə, yaxud irəliyə sürüşdürə bilər. Rəqəmli hesablama maşınlarını qabaqlayan <i>Türinq maşını</i> hesablama texnikasında qiymətli nəzəri model hesab olunur. <i>Bax</i>: <sc>STATUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "STATUS"
+   }
+  ],
+  "page": 759,
+  "pdf_page": 760,
+  "head": "Turing machine ~ машина Тьюринга ~ Turing makinası ~ Türinq maşını"
+ },
+ {
+  "id": "turing-test",
+  "term": "Turing test",
+  "ru": "испытание Тьюринга",
+  "tr": "Turing testi",
+  "az": "Türinq sınağı",
+  "body": "“maşın intellektini” müəyyənləşdirmək üçün test. Süni sistemlərin “intellektuallığını” müəyyənləşdirmək üçün ingilis riyaziyyatçısı Alan Türinq (Alan Turing) bir sınaq təklif etmişdir. <i>Türinq sınağı</i>, yaxud <i>Türinq testi</i> adlandırılan bu sınaq xəyali kompüterin “intellektinin” insanın intellektindən nə dərəcədə fərqləndiyini müəyyənləşdirir. Eksperimentin iştirakçıları bir neçə adam və sınaqdan keçirilən “intellektual” sistemdir. Hər bir iştirakçı ayrıca otaqda yerləşdirilir. Onların qarşısında monitor və klaviatura olur. Ekranda o biri iştirakçıların adları göstərilir. Onların hər biri bilir ki, bu adlarlardan birinin altında kompüter gizlənir, ancaq hansı ad altında olması məlum deyil. İştirakçılar klaviaturadan istifadə etməklə bir-birinə istənilən sualı verə bilər, sonra isə həmin sualın düzgünlüyünü və məntiqiliyini qiymətləndirə bilər; məsələn, “Sizin fikrinizcə, sabah hava necə olacaq?” sualına həmsöhbətinizdən belə bir cavab eşitmək qəribə olardı: “Saniyədə 3 metr sürətlə qərb küləyi əsəcək, bəzi yerlərdə qısamüddətli yağış yağacaq, tufan ehtimalı var, temperatur +10...+12º C olacaq”. İnsan, yəqin ki, belə bir cavab verərdi: “Məncə, yağış yağacaq və təxminın 10º istilik olacaq”. Verilən cavablara görə hər bir iştirakçı-insan onun həmsöhbətlərindən hansının insan olmadığını sezməlidir. Əgər yetərincə uzun söhbət nəticəsində eksperimentdə iştirak edən heç bir insan (yaxud əksəriyyət) “kompüterin” hansı ad altında gizləndiyini müəyyən edə bilmirsə, demək, bu “kompüter” insana (yaxud, demək olar ki, insana) xas intellektə malikdir. <i>Sin</i>: <sc>IMITATION GAME</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "IMITATION GAME",
+    "id": "imitation-game"
+   }
+  ],
+  "figures": [
+   "p760-1",
+   "T-39"
+  ],
+  "page": 759,
+  "pdf_page": 760,
+  "head": "Turing test ~ испытание Тьюринга ~ Turing testi ~ Türinq sınağı"
+ },
+ {
+  "id": "turnaround-time",
+  "term": "turnaround time",
+  "ru": "оборотное время",
+  "tr": "dönüş süresi",
+  "az": "dövriyyə müddəti",
+  "body": "işin başlanğıcından hazır məhsul alanadək keçən zaman. Rabitədə: yarı-ikiyönlü (verilmiş zaman anında bir istiqamətə olan) rabitə rejimində verilişin istiqamətini dəyişmək üçin gərəkli olan zaman.",
+  "page": 760,
+  "pdf_page": 761,
+  "head": "turnaround time ~ оборотное время ~ dönüş süresi ~ dövriyyə müddəti"
+ },
+ {
+  "id": "turnpike-effect",
+  "term": "turnpike effect",
+  "ru": "барьерный эффект",
+  "tr": "dar geçit etkisi",
+  "az": "dar keçid effekti",
+  "body": "(rabitə sistemlərində şəbəkə kilidinin ekvivalenti) rabitə sistemində, yaxud şəbəkəsində xətlərin yüksək dərəcədə yüklənməsi nəticəsində özünəməxsus maneəli keçidin yaranması.",
+  "page": 760,
+  "pdf_page": 761,
+  "head": "turnpike effect ~ барьерный эффект ~ dar geçit etkisi ~ dar keçid effekti"
+ },
+ {
+  "id": "turtle",
+  "term": "turtle",
+  "ru": "черепашка",
+  "tr": "kaplumbağa",
+  "az": "bağa",
+  "body": "kompüter ekranında göstərici rolunu oynayan, adətən, üçbucaqlı və ya tısbağa şəklində kiçik fiqur. <i>Bağa</i> kompüterdə işləməyi öyrənən uşaqlar üçün işlənib hazırlanmış “mehriban”, asan idarəolunan alətdir. O öz adını Logo dili üçün hazırlanmış və Logo komandaları əsasında hərəkət edən və kağızda xətt çəkmək üçün qələmi qaldırıb-endirən günbəzəbənzər, mexaniki “tısbağa”dan götürüb. <i>Bax</i>: <sc>LOGO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGO",
+    "id": "logo"
+   }
+  ],
+  "figures": [
+   "T-41",
+   "T-40"
+  ],
+  "page": 760,
+  "pdf_page": 761,
+  "head": "turtle ~ черепашка ~ kaplumbağa ~ bağa"
+ },
+ {
+  "id": "turtle-graphics",
+  "term": "turtle graphics",
+  "ru": "черепашья графика",
+  "tr": "kaplumbağa grafiği",
+  "az": "bağa qrafikası",
+  "body": "Logo və başqa proqramlaşdırma dillərinin sadə qrafik rejimi; ekranda və ya kağızda iz qoyan bağanın hərəkəti sadə komandalarla idarə olunur, məsələn: “qələmi qaldır”, “qələmi endir”, “irəli”, “geri”, “sağa”, “sola”. Belə sistemlərin bəzi versiyalarında ekranda həm bağa, həm də onun izi göstərilir, başqalarında isə kağızda rəsm çəkmək üçün elektromexaniki bağadan istifadə olunur. <i>Bağa qrafikası</i>, adətən, uşaqlara riyaziyyatı və proqramlaşdırmanı öyrətmək üçün tətbiq olunur. <i>Bax</i>: <sc>LOGO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGO",
+    "id": "logo"
+   }
+  ],
+  "page": 760,
+  "pdf_page": 761,
+  "head": "turtle graphics ~ черепашья графика ~ kaplumbağa grafiği ~ bağa qrafikası"
+ },
+ {
+  "id": "tutorial",
+  "term": "tutorial",
+  "ru": "обучающая программа, средство обучения",
+  "tr": "eğitmen",
+  "az": "öyrədici proqram",
+  "body": "istifadə olunan proqram məhsulunun və ya prosedurunun öyrənilməsinə yardımçı olan təlim vasitəsi. Tətbiqi sistemlərdə <i>öyrədici proqram</i> ya dərslik və ya dərs vəsaiti şəklində, ya da sistemlə birlikdə verilən disklərə yazılmış interaktiv dərslər şəklində təqdim oluna bilər. İstənilən <i>öyrədici proqramda</i> dərslər sadədən mürəkkəbə doğru sıralanıb, adətən, qısa olur və hər bir dərs bir mövzuya həsr edilir.",
+  "page": 760,
+  "pdf_page": 761,
+  "head": "tutorial ~ обучающая программа, средство обучения ~ eğitmen ~ öyrədici proqram"
+ },
+ {
+  "id": "tüv",
+  "term": "TÜV",
+  "body": "(<i>almanca</i>: <b>T</b>echnischer <b>Ü</b>berwachungs-<b>V</b>erein, <i>ingiliscə</i>: Technical Inspection Association); Texniki Yoxlama Assosiasiyası. Baş ofisi Almaniyada yerləşən və məmulatların IEC və ya VDE (Verband der Elektrotechnik, Elektronik und Informationstechnik e.V.) tələblərinə uyğunluğunu yoxlamaq üçün sınaqlar və təhlükəsizlik testləri keçirən laboratoriyanın nişanı. <i>TÜV</i> nişanına sahib olan məmulat Avropa bazarı normalarına uyğundur.",
+  "page": 760,
+  "pdf_page": 761,
+  "head": "TÜV"
+ },
+ {
+  "id": "tv",
+  "term": "TV",
+  "body": "<b>1.</b> Televiziya. <b>2</b>. (<code><b>.tv</b></code>) Sakit okeanda Avstraliya və Havay adalarının arasında yerləşən doqquz mərcan adasından ibarət Tuvalu dövləti üçün yuxarı-səviyyəli doman adı; çox zaman başqa ölkələrin televiziya stansiyaları tərəfindən istifadə olunur. <i>Bax</i>: <sc>TOP-LEVEL DOMAIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   }
+  ],
+  "page": 760,
+  "pdf_page": 761,
+  "head": "TV"
+ },
+ {
+  "id": "twain",
+  "term": "TWAIN",
+  "expansion": "Technology Without An Interesting Name",
+  "body": "skanerlərlə işləyən tətbiqi proqramlar üçün proqram interfeysi (API). Aldus, Caere, Hewlett-Packard, Kodak və Logitech şirkətləri tərəfindən işlənib hazırlanıb. Veb-ünvanı: <i>http://www.twain.org</i>. <i>Bax</i>: <sc>SCANNER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCANNER",
+    "id": "scanner"
+   }
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "TWAIN (Technology Without An Interesting Name)"
+ },
+ {
+  "id": "tweak",
+  "term": "tweak",
+  "body": "<b>“yalamaq”</b>, <b>“çimdikləmək”</b>; aparat vasitələrinin və proqram təminatının xarakteristikalarını yüksəltmək üçün onlar üzərində aparılan son kiçik dəyişikliklər; demək olar ki, hazır məmulatda xırda dəyişiklik.",
+  "page": 761,
+  "pdf_page": 762,
+  "head": "tweak"
+ },
+ {
+  "id": "tweening",
+  "term": "tweening",
+  "aliases": [
+   "betweening"
+  ],
+  "ru": "твининг",
+  "tr": "tweening",
+  "az": "tvininq",
+  "body": "qrafik proqramda: tədricən transformasiya olunan aralıq formalar ardıcıllığı vasitəsilə bir obyektin başqa obyektə çevrilməsi üsulu; məsələn, istifadəçi kvadrat çəkə və proqrama kvadratı dairəyə çevirmək komandası verə bilər; sonra proqram bu transformasiya üçün gərəkli olan aralıq formaları hesablayıb yaradır. “Inbe<i>tweening</i>” (“aralıq”) ifadəsindən yaranıb. <i>Bax</i>: <sc>ANIMATION, MORPHING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANIMATION",
+    "id": "animation"
+   },
+   {
+    "type": "see",
+    "text": "MORPHING",
+    "id": "morphing"
+   }
+  ],
+  "figures": [
+   "T-42"
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "tweening (= betweening) ~ твининг ~ tweening ~ tvininq"
+ },
+ {
+  "id": "twiddle",
+  "term": "twiddle",
+  "body": "<b>1.</b> (<i>slenq</i>) Quraşdırılmış parametrlərdə (<sc>SETTINGS</sc>) kiçik dəyişikliklər etmək. <b>2.</b> <i>Bax</i>: <sc>TILDE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TILDE",
+    "id": "tilde"
+   }
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "twiddle"
+ },
+ {
+  "id": "twinaxial",
+  "term": "twinaxial",
+  "ru": "двуаксиальный",
+  "tr": "ikizeksenli",
+  "az": "ikinaqilli",
+  "body": "bir izolyasiya örtüyündə iki koaksial kabeli olan; məsələn, IBM firması periferiya qurğularını System/36 minikompüterinə bağlamaq üçün <i>ikinaqilli</i> kabeldən istifadə edib. <i>Bax</i>: <sc>COAXIAL CABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COAXIAL CABLE",
+    "id": "coaxial-cable"
+   }
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "twinaxial ~ двуаксиальный ~ ikizeksenli ~ ikinaqilli"
+ },
+ {
+  "id": "twip",
+  "term": "twip",
+  "ru": "твип",
+  "tr": "tvip",
+  "az": "tvip",
+  "body": "\"twentieth of a point\" (punktun iyirmidə biri) ifadəsinin qısaltması. 1 <i>tvip</i> = 1/1440 düym (1 <i>tvip</i> = 1/567 sm); bu uzunluq vahidi Microsoft şirkəti tərəfindən təklif olunub. Ekrandakı görüntülərin ölçülərini göstərmək, yaxud istifadəçi interfeysi elementlərinin yerini müəyyənləşdirmək üçün Visual Basic və Visual C++ proqramlaşdırma dillərində istifadə olunur; məsələn, Visual Basic dilində\n<code>Label1.Height = 48 * Screen.TwipsPerPixelY</code>\n<code>Label1.Width = 16 * Screen.TwipsPerPixelX</code>\nkodunun icrasından sonra <code>Label1</code> elementinin ölçüləri 48×16 piksel olacaq. <i>Tvip</i> və pikselin ölçülərinin nisbəti ekranın çözümlülüyündən asılı olaraq dəyişir və Visual Basic-də üfüqi və şaquli ölçülər üçün uyğun olaraq <code>Scre-</code>\n<code>en.TwipsPerPixelX</code> və <code>Scre-</code>\n<code>en.TwipsPerPixelY</code> dəyişənlərinin köməyi ilə ölçülür. Piksellə verilmiş ölçünü <i>tvipə</i> çevirmək üçün görüntünün enini və hündürlüyünü çözümlülüyə bölmək lazımdır. Sonra alınan qiymətləri 1440-a vurmaq lazımdır; məsələn, 1 düymdə 96 nöqtə çözümlülükdə ölçüləri 100×100 olan şəklin <i>tviplə</i> ölçüləri 100/96·1440×100/96·1440, yəni 1500×1500 olacaq. <i>Bax</i>: <sc>POINT (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POINT (1)",
+    "id": "point"
+   }
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "twip ~ твип ~ tvip ~ tvip"
+ },
+ {
+  "id": "twisted-pair-cable",
+  "term": "twisted-pair cable",
+  "ru": "витая пара",
+  "tr": "dolanmış çift kablo",
+  "az": "sarınmış cütlük kabeli",
+  "body": "bir-birinə sarınmış iki ayrıca izolyasiya edilmiş naqildən ibarət olan kabel; bu naqillərdən biri siqnalı keçirir, o birisi isə torpaqlanır. <i>Sarınmış cütlük kabelindən</i> istifadə olunması veriliş zamanı radiotezliklərin mənbəyindən, məsələn, qonşu kabeldən yönəlmiş əngəlləri azaldır. Torpaqlanmış naqil radioəngəlləri “udur” və bununla da o biri naqillə ötürülən siqnalı qoruyur.",
+  "figures": [
+   "T-43"
+  ],
+  "page": 761,
+  "pdf_page": 762,
+  "head": "twisted-pair cable ~ витая пара ~ dolanmış çift kablo ~ sarınmış cütlük kabeli"
+ },
+ {
+  "id": "twitter",
+  "term": "Twitter",
+  "body": "(ingiliscə “<i>tweet</i>” – “civildəmək”, “çənə vurmaq”) mikrobloq sistemi olan havayı veb-servis. Veb-interfeysdən, SMS-dən, ani məlumat xidmətindən istifadə etməklə istifadəçilərə qısa mətnlər (140 simvoladək) göndərməyə imkan verir. <i>Twitter-</i>in başlıca özəlliyi oxucularla – <i>Twitter-</i>də öz bloqu olan başqa bloqçularla ünsiyyətdə olmaqdır. Bundan başqa, <i>Twitter</i>-bloqa SMS vasitəsilə də yazmaq olar. Veb-ünvanı: <i>http://www.twitter.com. Bax</i>: <sc>BLOG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLOG",
+    "id": "blog"
+   }
+  ],
+  "figures": [
+   "p763-1"
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "Twitter"
+ },
+ {
+  "id": "two-dimensional",
+  "term": "two-dimensional",
+  "ru": "двухмерный",
+  "tr": "iki boyutlu",
+  "az": "ikiölçülü",
+  "body": "iki ölçünün (hündürlüyün və enin) olması; məsələn, XY koordinat sistemində <i>ikiölçülü</i> model, yaxud sətirlər və sütunlar boyunca yerləşmiş <i>ikiölçülü</i> ədədlər matrisi. <i>Bax</i>: <sc>CARTESIAN COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTESIAN COORDINATES",
+    "id": "cartesian-coordinates"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "two-dimensional ~ двухмерный ~ iki boyutlu ~ ikiölçülü"
+ },
+ {
+  "id": "two-dimensional-array",
+  "term": "two-dimensional array",
+  "ru": "двухмерный массив",
+  "tr": "iki boyutlu dizi",
+  "az": "ikiölçülü massiv",
+  "body": "<i>Bax</i>: <sc>MATRIX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MATRIX",
+    "id": "matrix"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "two-dimensional array ~ двухмерный массив ~ iki boyutlu dizi ~ ikiölçülü massiv"
+ },
+ {
+  "id": "two-dimensional-model",
+  "term": "two-dimensional model",
+  "ru": "двухмерная модель",
+  "tr": "iki boyutlu model",
+  "az": "ikiölçülü model",
+  "body": "kompüter modelləşdirməsində: fiziki obyektin iki ölçüdə (adətən, uzunluq və en) göstərilməsi; XY koordinatlarında model. <i>Tut</i>: <sc>THREE-DIMENSIONAL MODEL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "THREE-DIMENSIONAL MODEL",
+    "id": "three-dimensional-model"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "two-dimensional model ~ двухмерная модель ~ iki boyutlu model ~ ikiölçülü model"
+ },
+ {
+  "id": "two-out-of-five-code",
+  "term": "two-out-of-five code",
+  "ru": "код “два из пяти”",
+  "tr": "beşten ikisi kodu",
+  "az": "“beşdən ikisi” kodu",
+  "body": "verilənlərin ötürülməsində: on onluq rəqəmin (0-dan 9-dək) hər birini beş ikilik rəqəmdən ibarət yığın şəklində (ya iki 1 və üç 0, ya da iki 0 və üç 1) yazan və xətalara nəzarət imkanına malik kod.",
+  "figures": [
+   "T-44"
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "two-out-of-five code ~ код “два из пяти” ~ beşten ikisi kodu ~ “beşdən ikisi” kodu"
+ },
+ {
+  "id": "two-way-list",
+  "term": "two-way list",
+  "ru": "двунаправленный список",
+  "tr": "iki-yönlü liste",
+  "az": "ikiyönlü siyahı",
+  "body": "<i>Bax</i>: <sc>DOUBLE-LINKED LIST</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOUBLE-LINKED LIST",
+    "id": "double-linked-list"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "two-way list ~ двунаправленный список ~ iki-yönlü liste ~ ikiyönlü siyahı"
+ },
+ {
+  "id": "txd",
+  "term": "TXD",
+  "expansion": "Transmit Data",
+  "ru": "передача данных",
+  "tr": "veri iletimi",
+  "az": "verilənlərin ötürülməsi",
+  "body": "verilənlərin bir qurğudan digərinə, məsələn, kompüterdən modemə ötürülməsi xətti. RS-232-C birləşmələrində 2-ci mil (<sc>PIN</sc>). <i>Tut</i>: <sc>RXD</sc>; <i>Bax</i>: <sc>RS-232-C STANDARD</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RXD",
+    "id": "rxd"
+   },
+   {
+    "type": "see",
+    "text": "RS-232-C STANDARD",
+    "id": "rs-232-c-standard"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "TXD (Transmit Data) ~ передача данных ~ veri iletimi ~ verilənlərin ötürülməsi"
+ },
+ {
+  "id": "type",
+  "term": "type",
+  "ru": "Тип",
+  "tr": "tür",
+  "az": "tip",
+  "head_sense": 1,
+  "body": "proqramlaşdırmada <i>tip</i> dəyişənin, ədədin, yaxud əməlin xarakterini (məsələn: tam, yoxsa həqiqi ədəd, mətn sətri, sürüşkən nöqtəli ədəd və s. olmasını) müəyyən edir. Proqramlarda verilənlərin <i>tipləri</i> proqramçı tərəfindən göstərilir, onlar dəyişənin qiymətlər aralığını, eləcə də onlar üzərində aparıla bilən əməlləri müəyyən edir. <i>Bax</i>: <sc>DATA TYPE</sc>. <b>2. Вид</b> ~ <b>tür</b> ~ <b>növ</b> – çoxluqda fərqləndiriləbilən elementlərdən biri; məsələn, <code>{a, a, b, c, c}</code> siyahısında beş simgə (<sc>TOKEN</sc>), ancaq cəmi üç <i>növ</i> var. <i>Tut</i>: <sc>TOKEN (2)</sc>. <b>3. Печатать</b> ~ <b>yazmak</b> ~ <b>çap (etmək)</b> – informasiyanın klaviatura vasitəsilə daxil edilməsi. <b>4. Выводить</b>, <b>печатать</b> ~ <b>yazmak</b> ~ <b>çap etmək</b> – sənədlərin, yaxud verilənlərin çap edilməsi prosesi. <i>Bax</i>: <sc>FONT, TYPEFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   },
+   {
+    "type": "compare",
+    "text": "TOKEN (2)",
+    "id": "token"
+   },
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   },
+   {
+    "type": "see",
+    "text": "TYPEFACE",
+    "id": "typeface"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "type ~ 1. Тип ~ tür ~ tip"
+ },
+ {
+  "id": "type-1-font",
+  "term": "Type 1 font",
+  "body": "PostScript çap qurğuları üçün işlənib hazırlanmış miqyaslanabilən şriftlər. <i>Bax</i>: <sc>POSTSCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POSTSCRIPT",
+    "id": "postscript"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "Type 1 font"
+ },
+ {
+  "id": "type-ahead-buffer",
+  "term": "type-ahead buffer",
+  "body": "<i>Bax</i>: <sc>KEYBOARD BUFFER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD BUFFER",
+    "id": "keyboard-buffer"
+   }
+  ],
+  "page": 762,
+  "pdf_page": 763,
+  "head": "type-ahead buffer"
+ },
+ {
+  "id": "type-ahead-capability",
+  "term": "type-ahead capability",
+  "ru": "опережающий ввод с клавиатуры",
+  "tr": "önceden yazma yeteneği",
+  "az": "qabaqcadan yazma bacarığı",
+  "body": "basılmış klavişlərin kodlarının ekranda əks etdirmədən öncə proqram tərəfindən müvəqqəti yaddaşda saxlanması. Əksetdirmə zamanı ləngimə olduqda bu bacarıq simvolların itməməsinə imkan verir. Yetərincə güclü kompüterlərdə işləyən tətbiqi proqramların əksəriyyəti bu imkana malikdir.",
+  "page": 762,
+  "pdf_page": 763,
+  "head": "type-ahead capability ~ опережающий ввод с клавиатуры ~ önceden yazma yeteneği ~ qabaqcadan yazma bacarığı"
+ },
+ {
+  "id": "type-ball",
+  "term": "type ball",
+  "body": "<b>çap kürəciyi</b>; printerin, yaxud yazı makinasının çap başcığına bərkidilmiş və öz səthində bütün çap olunan simvolları daşıyan kiçik kürəcik. Lazım olan simvol kağıza vurulmazdan öncə kürəcik fırlanaraq həmin simvolu kağızla üzbəüz vəziyyətə gətitir. <i>Çap kürəciyindən</i> IBM Selectric yazı makinalarında istifadə olunub.",
+  "figures": [
+   "T-45"
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type ball"
+ },
+ {
+  "id": "type-checking",
+  "term": "type checking",
+  "ru": "контроль типов",
+  "tr": "tür kontrolü",
+  "az": "tiplərə nəzarət",
+  "body": "proqramda istifadə edilən tiplərin düzgünlüyünə əmin olmaq üçün kompilyator, yaxud interpretator tərəfindən əməllərin yoxlanılması; məsələn, əgər altproqramın parametrləri iki tam qiymət olmalıdırsa, ancaq proqram həmin altproqrama bir tam qiymət və bir sürüşkən nöqtəli qiymət göndərərsə, onda verilənlərin <i>tipinə nəzarət</i> edən kompilyator, yaxud interpretator bu yanlışlığı aşkarlayır. <i>Bax</i>: <sc>COMPILER, DATA TYPE, INTERPRETER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETER",
+    "id": "interpreter"
+   }
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type checking ~ контроль типов ~ tür kontrolü ~ tiplərə nəzarət"
+ },
+ {
+  "id": "type-declaration",
+  "term": "type declaration",
+  "ru": "описание типа",
+  "tr": "tür bildirimi",
+  "az": "tipin elanı",
+  "body": "proqramlaşdırmada: proqramda yeni verilənlər tipini müəyyən edən təsvir; adətən, artıq mövcud olan daha primitiv verilən tiplərinin kombinasiyası yolu ilə edilir.",
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type declaration ~ описание типа ~ tür bildirimi ~ tipin elanı"
+ },
+ {
+  "id": "typeface",
+  "term": "typeface",
+  "ru": "начертание шрифта",
+  "tr": "yazıyüzü ailesi",
+  "az": "şrift ailəsi",
+  "body": "<i>Bax</i>: <sc>FONT FAMILY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FONT FAMILY",
+    "id": "font-family"
+   }
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "typeface ~ начертание шрифта ~ yazıyüzü ailesi ~ şrift ailəsi"
+ },
+ {
+  "id": "type-font",
+  "term": "type font",
+  "body": "<i>Bax</i>: <sc>FONT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   }
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type font"
+ },
+ {
+  "id": "type-identical",
+  "term": "type-identical",
+  "body": "bənzər, ancaq eyni olmayan; məsələn, eyni sözün mətnin müxtəlif yerlərində iki nümunəsi, yaxud eyni verilənlərin yaddaşın müxtəlif yerlərində iki kopiyası. <i>Bax</i>: <sc>TOKEN-IDENTICAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOKEN-IDENTICAL",
+    "id": "token-identical"
+   }
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type-identical"
+ },
+ {
+  "id": "typeover-mode",
+  "term": "typeover mode",
+  "ru": "режим замены",
+  "tr": "üstüne yazma kipi",
+  "az": "əvəzləmə rejimi",
+  "body": "<i>Bax</i>: <sc>OVERWRITE MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OVERWRITE MODE",
+    "id": "overwrite-mode"
+   }
+  ],
+  "page": 763,
+  "pdf_page": 764,
+  "head": "typeover mode ~ режим замены ~ üstüne yazma kipi ~ əvəzləmə rejimi"
+ },
+ {
+  "id": "type-size",
+  "term": "type size",
+  "ru": "кегль шрифта",
+  "tr": "yazıyüzü boyutu",
+  "az": "şriftin ölçüsü",
+  "body": "çap edilən simvolların, adətən, nöqtələrlə ifadə olunan ölçüsü. (Nöqtə təxminən 1/72 düymə bərabərdir.) Beləliklə, <i>şriftinin ölçüsü</i> 18-nöqtə olan mətn sətri həmin şriftin 9-nöqtəli <i>ölçüsündə</i> yazılmış mətn sətrindən iki dəfə hündür olacaq.",
+  "page": 763,
+  "pdf_page": 764,
+  "head": "type size ~ кегль шрифта ~ yazıyüzü boyutu ~ şriftin ölçüsü"
+ }
+]

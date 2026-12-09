@@ -1,0 +1,2543 @@
+[
+ {
+  "id": "v.44",
+  "term": "V.44",
+  "body": "2000-ci ildə ITU-T tərəfindən qəbul olunmuş və modemlə ötürülən verilənlərin sıxılması üçün standart. Üst-üstə düşən sətirlərin axtarışı zamanı Lempel-Ziv metoduna əsaslanır. V.42bis ilə müqayisədə sıxma dərəcəsi müxtəlif fayllarda orta hesabla 26% yüksək olur ki, bu da analoq modemlərin məhsuldarlığını artırır.",
+  "page": 778,
+  "pdf_page": 779,
+  "head": "V.44"
+ },
+ {
+  "id": "v.92",
+  "term": "V.92",
+  "body": "2000-ci ildə Beynəlxalq Telekommunikasiya İttifaqı (International Telecommunications Union, ITU) tərəfindən təsdiq olunmuş standart. Telefon xətləri üzərindən verilənlərin modem vasitəsilə ötürülməsi üçün nəzərdə tutulub. Onun başlıca üstünlükləri: abonent informasiyasının ötürülmə sürətinin 48 Kbit/san sürətədək yüksəldilməsində, bağlantı qurulması müddətinin qısaldılmasında və İnternetdə iş zamanı gələn telefon zənglərinə cavab vermək üçün işin dayandırılması və danışıq bitdikdən sonra onun avtomatik bərpası imkanının olmasındadır.",
+  "page": 778,
+  "pdf_page": 779,
+  "head": "V.92"
+ },
+ {
+  "id": "vab",
+  "term": "VAB",
+  "body": "<i>Bax</i>: <sc>VOICE ANSWER BACK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOICE ANSWER BACK",
+    "id": "voice-answer-back"
+   }
+  ],
+  "page": 778,
+  "pdf_page": 779,
+  "head": "VAB"
+ },
+ {
+  "id": "vac",
+  "term": "VAC",
+  "body": "<i>Bax</i>: <sc>VOLTS ALTERNATING CURRENT.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLTS ALTERNATING CURRENT",
+    "id": "volts-alternating-current"
+   }
+  ],
+  "page": 778,
+  "pdf_page": 779,
+  "head": "VAC"
+ },
+ {
+  "id": "vaccine",
+  "term": "vaccine",
+  "ru": "вакцина",
+  "tr": "aşı",
+  "az": "vaksin",
+  "body": "əməliyyat sisteminin tamlığını mütəmadi yoxlamaq yoluyla kompüterin viruslara qarşı immunitetini təmin edən proqram. Başqa sözlə, <i>vaksin</i> kompüterin viruslarla mübarizəsinə kömək edən utilitdir. O, virus aktivliyinin simptomlarını (məsələn, sərt diskin yetərincə məhdud sahələrinə şübhəli girmək cəhdlərini) aşkarlamağa çalışır və virus aşkarlandıqda <i>vaksin</i> onu uzaqlaşdırmağa cəhd edir. <i>Sin</i>: <sc>ANTIVIRUS SOFTWARE</sc>; <i>Bax</i>: <sc>VIRUS</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ANTIVIRUS SOFTWARE",
+    "id": "antivirus-software"
+   },
+   {
+    "type": "see",
+    "text": "VIRUS",
+    "id": "virus"
+   }
+  ],
+  "page": 778,
+  "pdf_page": 779,
+  "head": "vaccine ~ вакцина ~ aşı ~ vaksin"
+ },
+ {
+  "id": "vacuum-tube",
+  "term": "vacuum tube",
+  "ru": "вакуумная лампа",
+  "tr": "vakum tüpü",
+  "az": "vakuum borusu",
+  "body": "elektron selini idarə etmək üçün metal elektrodlardan və tordan ibarət şüşə boru; vakuum yaratmaq üçün həmin borudan, demək olar ki, bütün qazlar çıxarılıb. 1950-ci illərdə yarımkeçiricilərin meydana çıxmasından qabaq <i>vakuum boruları</i> elektron sxemlərdə gücləndirici və açarların funksiyasını yerinə yetirirdi. Onlardan bu gün də müəyyən qurğularda, məsələn, çox yüksək səviyyəli gücün tələb olunduğu katod-şüa borularında istifadə edilir.",
+  "page": 778,
+  "pdf_page": 779,
+  "head": "vacuum tube ~ вакуумная лампа ~ vakum tüpü ~ vakuum borusu"
+ },
+ {
+  "id": "validation-suite",
+  "term": "validation suite",
+  "ru": "набор программ проверки",
+  "tr": "doğrulama paketi",
+  "az": "doğrulama paketi, yoxlama proqramları toplusu",
+  "body": "standarta, xüsusən də proqramlaşdırma dilinin standart təyinatına uyğunluğunu yoxlamaq üçün işlənib hazırlanmış testlər toplusu; məsələn, Ada dilinin translyatoru üçün (ABŞ Müdafiə Nazirliyinin sifarişiylə yaradılmış) bu toplu uğurla və düzgün kompilyasiya olunmalı və yerinə yetirilməlidir.",
+  "page": 778,
+  "pdf_page": 779,
+  "head": "validation suite ~ набор программ проверки ~ doğrulama paketi ~ doğrulama paketi, yoxlama proqramları toplusu"
+ },
+ {
+  "id": "validity-checking",
+  "term": "validity checking",
+  "ru": "проверка правильности",
+  "tr": "geçerlik denetimi",
+  "az": "doğruluq yoxlaması",
+  "body": "qabaqcadan müəyyən olunmuş tamlıq və ziddiyyətsizlik parametrlərinə uyğunluğu müəyyənləşdirmək üçün verilənlərin təhlili prosesi; məsələn, servis proqramı diskdə pis sektorların olub-olmadığını müəyyənləşdirmək üçün onu yoxlayır, yaxud verilənlər bazası proqramı bazaya daxil ediləsi yeni yazıların <i>doğruluq yoxlanmasını</i> aparır ki, hər bir yazı məlum mənada verilənlər bazası ilə uyuşsun.",
+  "page": 779,
+  "pdf_page": 780,
+  "head": "validity checking ~ проверка правильности ~ geçerlik denetimi ~ doğruluq yoxlaması"
+ },
+ {
+  "id": "value",
+  "term": "value",
+  "ru": "значение",
+  "tr": "değer",
+  "az": "qiymət",
+  "body": "proqramlaşdırmada və tətbiqi proqramlarda: dəyişənə, simvola, yaxud başqa oxşar elementə mənimsədilən kəmiyyət; məsələn, <i>qiymət</i> ədəd də ola bilər (TOTAL = 3755), mətn sətri də (FORM = üçbucaqlı).",
+  "page": 779,
+  "pdf_page": 780,
+  "head": "value ~ значение ~ değer ~ qiymət"
+ },
+ {
+  "id": "value-added-reseller",
+  "term": "value-added reseller",
+  "expansion": "VAR",
+  "body": "mövcud məhsulu dəyişdirən və ya imkanlarını genişləndirən (yəni <i>əlavə dəyər</i> yaradan), sonra isə onu yeni məhsul kimi baha qiymətə satan şirkət. Bu çox zaman informasiya texnologiyaları sənayesində tətbiq olunur, belə ki, mövcud aparat təminatına proqram məhsulu əlavə olunur. Ayrı-ayrı ehtiyat hissələri alan və onların əsasında hazır kompüterlər yığan kompüter şirkətlərini təyin etmək üçün bu termindən geniş istifadə olunur. <i>Bax</i>: <sc>TURNKEY SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TURNKEY SYSTEM"
+   }
+  ],
+  "figures": [
+   "p780-2"
+  ],
+  "page": 779,
+  "pdf_page": 780,
+  "head": "value-added reseller (VAR)"
+ },
+ {
+  "id": "vampire-tap",
+  "term": "vampire tap",
+  "ru": "\"зуб вампира\"",
+  "tr": "“vampir dişi”",
+  "az": "“vampir dişi”",
+  "body": "iti dişləri ilə kabelin izolyasiyasını deşən və içəridəki mis naqillə kontakt yaradan xüsusi birləşdirici. Nazik Ethernet (<sc>10BASE-5</sc>) koaksial kabelləri üçün istifadə olunur. <i>Bax</i>: <sc>COAXIAL CABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COAXIAL CABLE",
+    "id": "coaxial-cable"
+   }
+  ],
+  "figures": [
+   "V-01"
+  ],
+  "page": 779,
+  "pdf_page": 780,
+  "head": "vampire tap ~ \"зуб вампира\" ~ “vampir dişi” ~ “vampir dişi”"
+ },
+ {
+  "id": "vandal",
+  "term": "vandal",
+  "ru": "вандал",
+  "tr": "vandal",
+  "az": "vandal",
+  "body": "zaman-zaman veb-brauzerlərə “baş çəkən” İnternet virusunun bir növü. <i>Vandal</i> Java və ActiveX vasitəsilə İnternetə bağlanmış kompüterə girir və orada ya faylları korlaya, ya da hər hansı vacib informasiyanı geriyə mərkəzi (host) kompüterə göndərə bilər. <i>Vandalı</i> özlərini passiv aparan cookie-fayllarla qarışdırmaq lazım deyil. <i>Bax</i>: <sc>COOKIE, VIRUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COOKIE",
+    "id": "cookie"
+   },
+   {
+    "type": "see",
+    "text": "VIRUS",
+    "id": "virus"
+   }
+  ],
+  "page": 779,
+  "pdf_page": 780,
+  "head": "vandal ~ вандал ~ vandal ~ vandal"
+ },
+ {
+  "id": "vanilla",
+  "term": "vanilla",
+  "ru": "ваниль",
+  "tr": "vanilya",
+  "az": "vanil",
+  "body": "(<i>slenq</i>) xüsusi özəlliyi olmayan, adi; məsələn, Windows XP with .NET Framework ilə müqayisədə Windows XP “<i>vanil</i>” hesab oluna bilər. Bu termin belə bir geniş yayılmış yanlış təsəvvürlə bağlıdır ki, guya vanil dondurma ənənəvi dondurmadan dadlıdır. <i>Bax</i>: <sc>FLAVOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLAVOR",
+    "id": "flavor"
+   }
+  ],
+  "page": 779,
+  "pdf_page": 780,
+  "head": "vanilla ~ ваниль ~ vanilya ~ vanil"
+ },
+ {
+  "id": "vaporware",
+  "term": "vaporware",
+  "body": "(<b>“buxar” proqram təminatı</b>) söz verilmiş, ancaq elan olunmuş vaxtdan xeyli gec çıxmış proqram təminatı haqqında işlədilən kinayəli ifadə.",
+  "page": 779,
+  "pdf_page": 780,
+  "head": "vaporware"
+ },
+ {
+  "id": "var",
+  "term": "var",
+  "body": "Pascal proqramlaşdırma dilində: dəyişəni elan etmək üçün istifadə olunan açar söz. <i>Bax</i>: <sc>VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VARIABLE",
+    "id": "variable"
+   }
+  ],
+  "page": 779,
+  "pdf_page": 780,
+  "head": "var"
+ },
+ {
+  "id": "var-2",
+  "term": "VAR",
+  "body": "<i>Bax</i>: <sc>VALUE-ADDED RESELLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VALUE-ADDED RESELLER",
+    "id": "value-added-reseller"
+   }
+  ],
+  "page": 780,
+  "pdf_page": 781,
+  "head": "VAR"
+ },
+ {
+  "id": "variable",
+  "term": "variable",
+  "ru": "переменная",
+  "tr": "değişken",
+  "az": "dəyişən",
+  "body": "proqramlaşdırmada: proqramın yerinə yetirilməsi zamanı dəyişən, müəyyən tip verilənləri özündə saxlayan adlı yaddaş sahəsi; məsələn, “check” adlanan <i>dəyişən</i> 12 ədədini özündə saxlaya bilər, ancaq proqram istənilən anda həmin qiyməti dəyişə bilər. Proqramlaşdırma dillərinin əksəriyyəti <i>dəyişən</i> konsepsiyasını dəstəkləyir. Proqramda <i>dəyişəndən</i> istifadə etmək üçün onu aşkar, yaxud qeyri-aşkar elan etmək – identifikator mənimsətmək və tipini göstərmək lazımdır. <i>Dəyişənin</i> tipi onun hansı mümkün qiymətləri ala biləcəyini və onun üzərində hansı əməliyyatların aparıla biləcəyini müəyyən edir. Fəaliyyət sahələrinə görə <i>dəyişənləri</i> iki növə ayırırlar: <i>lokal dəyişənlər</i> və <i>qlobal dəyişənlər</i>. <i>Bax</i>: <sc>CONSTANT, DATA STRUCTURE, DATA TYPE, GLOBAL VARIABLE, IDENTIFIER, LOCAL VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONSTANT",
+    "id": "constant"
+   },
+   {
+    "type": "see",
+    "text": "DATA STRUCTURE",
+    "id": "data-structure"
+   },
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   },
+   {
+    "type": "see",
+    "text": "GLOBAL VARIABLE",
+    "id": "global-variable"
+   },
+   {
+    "type": "see",
+    "text": "IDENTIFIER",
+    "id": "identifier"
+   },
+   {
+    "type": "see",
+    "text": "LOCAL VARIABLE",
+    "id": "local-variable"
+   }
+  ],
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variable ~ переменная ~ değişken ~ dəyişən"
+ },
+ {
+  "id": "variable-expression",
+  "term": "variable expression",
+  "ru": "переменное выражение",
+  "tr": "değişken ifade",
+  "az": "dəyişən ifadə",
+  "body": "heç olmasa bir dəyişəni olan istənilən ifadə; <i>dəyişən ifadə</i> proqramın yerinə yetirilməsi zamanı hesablanmalıdır. <i>Tut</i>: <sc>CONSTANT EXPRESSION</sc>; <i>Bax</i>: <sc>RUN TIME</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CONSTANT EXPRESSION",
+    "id": "constant-expression"
+   },
+   {
+    "type": "see",
+    "text": "RUN TIME",
+    "id": "run-time"
+   }
+  ],
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variable expression ~ переменное выражение ~ değişken ifade ~ dəyişən ifadə"
+ },
+ {
+  "id": "variable-length-field",
+  "term": "variable-length field",
+  "ru": "поле переменной длины",
+  "tr": "değişken uzunlukta alan",
+  "az": "dəyişən uzunluqlu sahə",
+  "body": "özündə saxladığı verilənlərdən asılı olaraq uzunluğu dəyişilə bilən yazı sahəsi.",
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variable-length field ~ поле переменной длины ~ değişken uzunlukta alan ~ dəyişən uzunluqlu sahə"
+ },
+ {
+  "id": "variable-length-record",
+  "term": "variable-length record",
+  "ru": "запись переменной длины",
+  "tr": "değişken uzunlukta kayıt",
+  "az": "dəyişən uzunluqlu yazı",
+  "body": "uzunluğu dəyişə bilən yazı tipi; <i>dəyişən uzunluqlu yazının</i> dəyişən uzunluqlu sahəsi olur, yaxud bəzi sahələri yalnız müəyyən şərtlər daxilində olur, yaxud da hər iki hal olur.",
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variable-length record ~ запись переменной длины ~ değişken uzunlukta kayıt ~ dəyişən uzunluqlu yazı"
+ },
+ {
+  "id": "variable-pitch",
+  "term": "variable pitch",
+  "ru": "изменяемый шаг",
+  "tr": "değişken adım",
+  "az": "dəyişən addım",
+  "body": "şriftdə olan simvolların eninin dəyişilməsi; məsələn, I hərfi M hərfi ilə müqayisədə çox ensiz olacaq. <i>Sin</i>: <sc>PROPORTIONAL PITCH</sc>; <i>Bax</i>: <sc>FIXED-PITCH TYPE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "PROPORTIONAL PITCH"
+   },
+   {
+    "type": "see",
+    "text": "FIXED-PITCH TYPE",
+    "id": "fixed-pitch-type"
+   }
+  ],
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variable pitch ~ изменяемый шаг ~ değişken adım ~ dəyişən addım"
+ },
+ {
+  "id": "variant",
+  "term": "variant",
+  "body": "bəzi proqramlaşdırma dillərində (məsələn, Visual Basic və C++) universal verilən tipi. Bu tipdən olan dəyişən müxtəlif verilən tipinə aid qiymət ala bilər; məsələn, Visual Basic dilində <code>Variant</code> kimi elan olunmuş dəyişənin qiyməti tam (<sc>INTEGER</sc>), sürüşkən nöqtəli (<sc>FLOATING-POINT</sc>) ədədlər, sətirlər (<sc>STRINGS</sc>) və digər tipə aid ola bilər. Visual Basic dilində aşkar elan olunmamış istənilən dəyişənin tipi <i>variant</i> kimi götürülür.",
+  "page": 780,
+  "pdf_page": 781,
+  "head": "variant"
+ },
+ {
+  "id": "vax",
+  "term": "VAX",
+  "body": "(<b>V</b>irtual <b>A</b>ddress e<b>X</b>tension) 1978-ci ildən 1990-cı ilədək keçmiş Digital Equipment Corporation şirkəti tərəfindən istehsal olunmuş 32-mərtəbəli minikompüterlərin populyar ailəsi. <i>VAX</i> sistemlərində bir neçə əməliyyat sistemi: OpenVMS, Ultrix, VAXeln və ya BSD UNIX işləyə bilər. Bəzi <i>VAX</i> maşınlarında bu gün də Linux, NetBSD və OpenBSD əməliyyat sistemləri işləyir. <i>Bax</i>: <sc>DEC, VMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEC",
+    "id": "dec"
+   },
+   {
+    "type": "see",
+    "text": "VMS"
+   }
+  ],
+  "figures": [
+   "V-02"
+  ],
+  "page": 780,
+  "pdf_page": 781,
+  "head": "VAX"
+ },
+ {
+  "id": "vaxvms",
+  "term": "VAX/VMS",
+  "body": "OpenVMS əməliyyat sisteminin əvvəlki adı. <i>Bax</i>: <sc>OPENVMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPENVMS",
+    "id": "openvms"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VAX/VMS"
+ },
+ {
+  "id": "vb",
+  "term": "VB",
+  "body": "<i>Bax</i>: <sc>VISUAL BASIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISUAL BASIC",
+    "id": "visual-basic"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VB"
+ },
+ {
+  "id": "vba",
+  "term": "VBA",
+  "expansion": "Visual Basic for Applications",
+  "body": "Microsoft şirkətinin Visual Basic dilində Microsoft Office mühitində icra olunmaq üçün nəzərdə tutulmuş tətbiqi proqramlar yaratmağa imkan verən proqram paketi; 1993-cü ildə Excel və Project üçün meydana çıxıb, 1994-cü ildə isə Access sisteminə daxil edilib.",
+  "figures": [
+   "p782-1"
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VBA (Visual Basic for Applications)"
+ },
+ {
+  "id": "vb.net",
+  "term": "VB.NET",
+  "body": "<i>Bax</i>: <sc>VISUAL BASIC.NET</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISUAL BASIC.NET",
+    "id": "visual-basic.net"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VB.NET"
+ },
+ {
+  "id": "vbscript",
+  "term": "VBScript",
+  "expansion": "Microsoft Visual Basic Scripting Edition",
+  "body": "Microsoft şirkəti tərəfindən işlənib hazırlanmış və ssenarilər yazmaq üçün nəzərdə tutulmuş dil. Visual Basic dilinin MS Internet Explorer brauzeri tərəfindən dəstəklənən dialektidir (altçoxluğudur). Sistem administratorlarına Windows-kompüterləri idarə etmək üçün alətlər yaratmağa imkan verir. <i>Bax</i>: <sc>JAVASCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JAVASCRIPT",
+    "id": "javascript"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VBScript (Microsoft Visual Basic Scripting Edition)"
+ },
+ {
+  "id": "vdl",
+  "term": "VDL",
+  "expansion": "Vienna Definition Language",
+  "body": "P.Lukas (P.Lucas) və K.Uolk (K.Walk) tərəfindən işlənib hazırlanmış, başqa dillər yaratmaq üçün həm sintaktik, həm də semantik metadili olan metadil; məsələn, müəlliflər <i>VDL</i> dilindən PL/1 dilini təyin etmək üçün istifadə ediblər. <i>Bax</i>: <sc>METALANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "METALANGUAGE",
+    "id": "metalanguage"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VDL (Vienna Definition Language)"
+ },
+ {
+  "id": "vdsl",
+  "term": "VDSL",
+  "expansion": "Very high bit-rate Digital Subscriber Line",
+  "body": "yüksəksürətli rəqəmli abunəçi xətti; 2001–2006-cı illərdə ən müasir xDSL həlli. ADSL ilə müqayisədə <i>VDSL</i> verilənlərin ötürülməsi üçün daha yüksək sürət təmin edir: asimmetrik rejimdə iş zamanı şəbəkədən istifadəçi istiqamətinə (Downstream) 13-52 Mbit/san və istifadəçidən şəbəkə istiqamətinə (Upstream) 11 Mbit/san; simmetrik rejimdə iş zamanı <i>VDSL</i> xəttinin maksimal buraxılış imkanı hər bir istiqamətdə təxminən 26 Mbit/san təşkil edir. Tələb olunan buraxılış imkanından və kabelin tipindən asılı olaraq <i>VDSL</i> xəttinin uzunluğu 300 metr – 1.3 km aralığında olur.",
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VDSL (Very high bit-rate Digital Subscriber Line)"
+ },
+ {
+  "id": "vdt",
+  "term": "VDT",
+  "expansion": "video display terminal",
+  "body": "<i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VDT (video display terminal)"
+ },
+ {
+  "id": "vdu",
+  "term": "VDU",
+  "expansion": "video display unit",
+  "body": "<i>Bax</i>: <sc>MONITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MONITOR",
+    "id": "monitor"
+   }
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "VDU (video display unit)"
+ },
+ {
+  "id": "vector",
+  "term": "vector",
+  "ru": "вектор",
+  "tr": "vektör, yöney",
+  "az": "vektor",
+  "body": "<b>1.</b> Riyaziyyat və fizikada: həm uzunluğu, həm də istiqaməti olan dəyişən. <i>Tut</i>: <sc>SCALAR</sc>. <b>2.</b> Kompüter qrafikasında: başlanğıc nöqtədən son nöqtəyədək müəyyən istiqamətdə çəkilmiş xətt; hər iki nöqtənin düzbucaqlı koordinat sistemində koordinatları var. <i>Vektorlardan</i> qrafik görüntüləri nöqtələr (piksellər) yığınıtək deyil, xətlər yığını kimi yaradan qrafik və onlara bənzər tətbiqi proqramlarda istifadə edilir. <i>Bax</i>: <sc>VECTOR GRAPHICS</sc>. <b>3.</b> Verilənlər strukturunda: birölçülü massiv, yəni bir sətirdə, yaxud sütunda yerləşdirilən elementlər yığını. <i>Bax</i>: <sc>ARRAY, MATRIX</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SCALAR",
+    "id": "scalar"
+   },
+   {
+    "type": "see",
+    "text": "VECTOR GRAPHICS",
+    "id": "vector-graphics"
+   },
+   {
+    "type": "see",
+    "text": "ARRAY",
+    "id": "array"
+   },
+   {
+    "type": "see",
+    "text": "MATRIX",
+    "id": "matrix"
+   }
+  ],
+  "figures": [
+   "V-03"
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "vector ~ вектор ~ vektör, yöney ~ vektor"
+ },
+ {
+  "id": "vector-display",
+  "term": "vector display",
+  "ru": "векторный дисплей",
+  "tr": "vektör ekran",
+  "az": "vektor displeyi",
+  "body": "ekranda görüntünü yaratmaq üçün elektron şüasını x-koordinatı və y-koordinatı üzrə sapdıran elektron-şüa borusu; məsələn, <i>vektor displeyində</i> xətt çəkmək üçün videoadapter siqnalları sapdıran qurğuya göndərir ki, elektron şüası xətt boyunca hərəkət etsin; darama sətirlərindən ibarət heç bir fon yoxdur, ona görə də ekrana çıxarılan xətt piksellərdən yaranmır. <i>Vektor displeylərindən</i>, adətən, ossiloskoplarda və DVST (<sc>DIRECT-VIEWING STORAGE TUBE</sc>) displeylərində istifadə olunur. <i>Tut</i>: <sc>RASTER DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RASTER DISPLAY",
+    "id": "raster-display"
+   }
+  ],
+  "figures": [
+   "p783-2"
+  ],
+  "page": 781,
+  "pdf_page": 782,
+  "head": "vector display ~ векторный дисплей ~ vektör ekran ~ vektor displeyi"
+ },
+ {
+  "id": "vector-font",
+  "term": "vector font",
+  "ru": "векторный шрифт",
+  "tr": "vektör yazı tipi",
+  "az": "vektor şrifti",
+  "body": "simvolların əyrilər, yaxud bitlər vasitəsilə deyil, düz xətt parçalarının kombinasiyaları şəklində verildiyi şrift. <i>Vektor şriftlərindən</i> printerdə deyil, plotterlərdə çap etmək üçün optimallaşdırılmış CAD proqramlarında və başqa tətbiqi proqramlarda istifadə olunur. <i>Tut</i>: <sc>BIT-MAPPED FONT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BIT-MAPPED FONT",
+    "id": "bit-mapped-font"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "vector font ~ векторный шрифт ~ vektör yazı tipi ~ vektor şrifti"
+ },
+ {
+  "id": "vector-graphics",
+  "term": "vector graphics",
+  "ru": "векторная графика",
+  "tr": "vektor grafiği",
+  "az": "vektor qrafikası",
+  "body": "ekrana, yaxud çapa çıxarılan xətlərin yerinin, uzunluğunun və istiqamətinin müəyyən olunması üçün riyazi düsturlardan istifadə edilməklə görüntülərin yaradılması üsulu. <i>Vektor qrafikasında</i> obyektlər ayrı-ayrı nöqtələrin (piksellərin) yığını kimi deyil (rastr qrafikasında olduğu kimi), xətlər toplusu təki yaradılır. <i>Bax</i>: <sc>BITMAPPED GRAPHICS, FRACTAL GRAPHICS</sc>; <i>Tut</i>: <sc>RASTER GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BITMAPPED GRAPHICS",
+    "id": "bitmapped-graphics"
+   },
+   {
+    "type": "see",
+    "text": "FRACTAL GRAPHICS"
+   },
+   {
+    "type": "compare",
+    "text": "RASTER GRAPHICS",
+    "id": "raster-graphics"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "vector graphics ~ векторная графика ~ vektor grafiği ~ vektor qrafikası"
+ },
+ {
+  "id": "vector-monitor",
+  "term": "vector monitor",
+  "body": "<i>Bax</i>: <sc>VECTOR DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VECTOR DISPLAY",
+    "id": "vector-display"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "vector monitor"
+ },
+ {
+  "id": "vector-processor",
+  "term": "vector processor",
+  "ru": "векторный процессор",
+  "tr": "vektör işlemci",
+  "az": "vektor prosessoru",
+  "body": "rəqəmli verilənlərin birölçülü massivləri (vektorlar) üzərində paralel hesablamalar üçün komandalar toplusuna malik olan kompüter. <i>Vektor prosessoru</i> ilə matris prosessoru oxşar məsələləri həll etsə də, onlar arasında fərq var: <i>vektor prosessorında</i> vektor bütövlükdə xüsusi funksional bloka verilir, matris prosessorunda isə vektorun hər bir elementi ayrıca hesab qurğusuna göndərilir. <i>Sin</i>: <sc>ARRAY PROCESSOR</sc>; <i>Bax</i>: <sc>VECTOR</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ARRAY PROCESSOR",
+    "id": "array-processor"
+   },
+   {
+    "type": "see",
+    "text": "VECTOR",
+    "id": "vector"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "vector processor ~ векторный процессор ~ vektör işlemci ~ vektor prosessoru"
+ },
+ {
+  "id": "venn-diagram",
+  "term": "Venn diagram",
+  "ru": "диаграмма Венна",
+  "tr": "Venn çizimi",
+  "az": "Venn diaqramı",
+  "body": "riyaziyyatda: çoxluqlar (obyektlər qrupları) üzərində əməliyyatların nəticələrini göstərmək üçün istifadə olunan diaqram. <i>Venn diaqramında</i> bütün obyektlərə düzbucaqlı oblastın elementləri kimi baxılır və oblastın daxilində ayrı-ayrı çoxluqlar dairələr təki verilir. Çoxluqlar arasındakı əlaqələr dairələrin mövqeləri ilə göstərilir: dairə içində dairə onu bildirir ki, bir çoxluğın bütün elementləri başqa çoxluğun daxilində yerləşir, müəyyən hissələri üst-üstə düşən dairələr isə onu bildirir ki, kəsişmə daxilindəki elementlər hər iki çoxluğa aiddir.",
+  "figures": [
+   "V-04"
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "Venn diagram ~ диаграмма Венна ~ Venn çizimi ~ Venn diaqramı"
+ },
+ {
+  "id": "verification",
+  "term": "verification",
+  "ru": "верификация, контроль, проверка",
+  "tr": "doğrulama",
+  "az": "doğrulama, verifikasiya",
+  "body": "<b>1.</b> Ümumi anlamda: əməliyyatın icrasının düzgünlüyünün yoxlanması. <i>Bax</i>: <sc>DATA VERIFICATION</sc>. Elektron cihazların və qurğuların layihələndirilməsinin avtomatlaşdırılması sistemlərində: əsas elektrik sxeminin elektrik birləşmələrinin düzgünlüyünün, yaxud çap lövhələrinin hazırlanmasında texnoloji normalara necə əməl olunmasının yoxlanması. <b>2.</b> Proqramın düzgünlüyünün formal isbatı. Proqram mühəndisliyində: işlənib hazırlanmanın verilmiş mərhələsində məhsulun başlanğıcda qoyulmuş şərtlərə uyğun gəlib-gəlmədiyini müəyyənləşdirmək məqsədilə sistemin, yaxud onun komponentlərinin qiymətləndirilməsi prosesi. Əgər giriş spesifikasiyası düzgün olmamışsa, <i>verifikasiya</i> yanlışlığı aşkarlamayacaq və bu yanlışlıq sonrakı işlənib hazırlanma mərhələlərinə də yayıla bilər. <i>Bax</i>: <sc>VALIDATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA VERIFICATION"
+   },
+   {
+    "type": "see",
+    "text": "VALIDATION"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "verification ~ верификация, контроль, проверка ~ doğrulama ~ doğrulama, verifikasiya"
+ },
+ {
+  "id": "verifier",
+  "term": "verifier",
+  "ru": "верификатор",
+  "tr": "doğrulayıcı",
+  "az": "doğrulayıcı",
+  "body": "doğrulama (verifikasiya) ilə məşğul olan qurğu və ya proqram. <i>Bax</i>: <sc>VERIFICATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERIFICATION",
+    "id": "verification"
+   }
+  ],
+  "page": 782,
+  "pdf_page": 783,
+  "head": "verifier ~ верификатор ~ doğrulayıcı ~ doğrulayıcı"
+ },
+ {
+  "id": "verify",
+  "term": "verify",
+  "ru": "проверка",
+  "tr": "doğruluğunu sağlama",
+  "az": "doğruluğunu yoxlama",
+  "body": "nəticənin doğruluğunun, yaxud prosedurun icrasının, yaxud da əməllər ardıcıllığının təsdiqi.",
+  "page": 783,
+  "pdf_page": 784,
+  "head": "verify ~ проверка ~ doğruluğunu sağlama ~ doğruluğunu yoxlama"
+ },
+ {
+  "id": "version-number",
+  "term": "version number",
+  "ru": "номер версии",
+  "tr": "versiyon numarası",
+  "az": "versiya nömrəsi",
+  "body": "müəyyən mərhələdə konkret proqram təminatını identifikasiya etmək üçün onu hazırlayan tərəfindən təyin olunan nömrə. <i>Versiya nömrələrindən</i> həm proqramın buraxılışından öncə, həm də sonra istifadə edilir, ancaq buraxılışdan öncə verilmiş nömrələrin yalnız hazırlanma və testləmə mərhələsində dəyəri olur. Ümumiyyətlə, <i>versiya nömrələri məhsulun</i> adından onluq nöqtə ilə ayrılır. Proqramdakı dəyişiklikləri, modifikasiyaları, düzəlişləri bildirən ardıcıl buraxılışlar daha yüksək <i>versiya nömrəsinə</i> malik olur. Proqramdakı başlıca dəyişikliklər, adətən, <i>versiya nömrəsində</i> önəmli dəyişikliklə qeyd olunur, məsələn, <i>versiya 3.3</i> və <i>versiya 4.0</i>; cüzi dəyişikliklər isə <i>versiya nömrəsində</i> kiçik dəyişikliklərlə göstərilir, məsələn, 4.01, yaxud 4.1.",
+  "page": 783,
+  "pdf_page": 784,
+  "head": "version number ~ номер версии ~ versiyon numarası ~ versiya nömrəsi"
+ },
+ {
+  "id": "verso",
+  "term": "verso",
+  "ru": "левая страница, чётная страница",
+  "tr": "sol sayfa",
+  "az": "sol səhifə, cüt səhifə",
+  "body": "poliqrafiyada: mətnin cüt (sol) səhifəsi. <i>Tut</i>: <sc>RECTO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RECTO",
+    "id": "recto"
+   }
+  ],
+  "figures": [
+   "p784-1"
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "verso ~ левая страница, чётная страница ~ sol sayfa ~ sol səhifə, cüt səhifə"
+ },
+ {
+  "id": "vertical",
+  "term": "vertical",
+  "ru": "вертикальный",
+  "tr": "dikey",
+  "az": "şaquli",
+  "body": "<i>Bax</i>: <sc>LANDSCAPE MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LANDSCAPE MODE",
+    "id": "landscape-mode"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical ~ вертикальный ~ dikey ~ şaquli"
+ },
+ {
+  "id": "vertical-recording",
+  "term": "vertical recording",
+  "ru": "вертикальная запись",
+  "tr": "dikey kayıt",
+  "az": "şaquli yazı",
+  "body": "<i>Bax</i>: <sc>PERPENDICULAR RECORDING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PERPENDICULAR RECORDING"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical recording ~ вертикальная запись ~ dikey kayıt ~ şaquli yazı"
+ },
+ {
+  "id": "vertical-redundancy-check",
+  "term": "vertical redundancy check",
+  "body": "<i>Bax</i>: <sc>VRC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VRC",
+    "id": "vrc"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical redundancy check"
+ },
+ {
+  "id": "vertical-retrace",
+  "term": "vertical retrace",
+  "ru": "вертикальный обратный ход",
+  "tr": "dikey geri akma",
+  "az": "şaquli qayıdış",
+  "body": "rastr displeylərində: elektron şüası ekranda bir keçidini başa vurduqdan sonra, onun ekranın sağ aşağı küncündən geriyə sol yuxarı küncə hərəkəti. Elektron şüasının yerdəyişməsi üçün tələb olunan zaman <i>şaquli sönmə intervalı</i> adlanır, çünki şüa ekranın aşağı hissəsindən yuxarı hissəsinə hərəkət edərkən sönür. <i>Tut</i>: <sc>HORIZONTAL RETRACE</sc>; <i>Bax</i>: <sc>BLANKING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HORIZONTAL RETRACE",
+    "id": "horizontal-retrace"
+   },
+   {
+    "type": "see",
+    "text": "BLANKING",
+    "id": "blanking"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical retrace ~ вертикальный обратный ход ~ dikey geri akma ~ şaquli qayıdış"
+ },
+ {
+  "id": "vertical-scrolling",
+  "term": "vertical scrolling",
+  "ru": "вертикальная прокрутка",
+  "tr": "dikey kaydırma",
+  "az": "şaquli fırlatma",
+  "body": "sənədə öz pəncərəsində “yuxarıya”, yaxud “aşağıya” doğru baxma. <i>Bax</i>: <sc>SCROLL BAR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCROLL BAR",
+    "id": "scroll-bar"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical scrolling ~ вертикальная прокрутка ~ dikey kaydırma ~ şaquli fırlatma"
+ },
+ {
+  "id": "vertical-sync-signal",
+  "term": "vertical sync signal",
+  "ru": "вертикальный синхимпульс",
+  "tr": "dikey senkronizasyon sinyali",
+  "az": "şaquli sinxronlaşdırma siqnalı",
+  "body": "rastr displeyində: displeyin aşağı hissəsində axırıncı darama sətrinin sonunu bildirən videosiqnal hissəsi. <i>Şaquli sinxronlaşdırma siqnalı</i> elektron-şüa borusunun elektron şüasını displeyin yuxarı hissəsində birinci darama sətrinin başlanğıcına hərəkət etdirir.",
+  "page": 783,
+  "pdf_page": 784,
+  "head": "vertical sync signal ~ вертикальный синхимпульс ~ dikey senkronizasyon sinyali ~ şaquli sinxronlaşdırma siqnalı"
+ },
+ {
+  "id": "very-high-level-programming-language",
+  "term": "very high-level programming language",
+  "expansion": "VHLL",
+  "ru": "сверхвысокоуровневый язык программирования",
+  "tr": "çok üst düzey programlama dili",
+  "az": "çox yüksək səviyyəli proqramlaşdırma dili",
+  "body": "çox yüksək səviyyəli mücərrədləşməyə malik proqramlaşdırma dili. “Necə etmək lazımdır” prinsipinə əsaslanan yüksək səviyyəli proqramlaşdırma dillərindən fərqli olaraq, <i>çox yüksək səviyyəli proqramlaşdırma dillərində</i> yalnız “nə etmək lazımdır” prinsipi təsvir olunur. Termin ilk dəfə 1990-cı illərin ortasında işlədilib. Icon dilinin (və onun Unicon dialektinin) gəlişdiriciləri onu <i>VHLL</i> kimi təsvir edir. <i>Çox yüksək səviyyəli proqramlaşdırma dilləri</i> sinfinə Ruby və Haskell kimi müasir dillər, eləcə də Perl və AWK dilləri aid edilir. <i>Bax</i>: <sc>HIGH-LEVEL LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH-LEVEL LANGUAGE",
+    "id": "high-level-language"
+   }
+  ],
+  "page": 783,
+  "pdf_page": 784,
+  "head": "very high-level programming language (VHLL) ~ сверхвысокоуровневый язык программирования ~ çok üst düzey programlama dili ~ çox yüksək səviyyəli proqramlaşdırma dili"
+ },
+ {
+  "id": "very-high-speed-integrated-circuit",
+  "term": "very-high-speed integrated circuit",
+  "expansion": "VHSIC",
+  "ru": "сверхбыстродействующая интегральная схема",
+  "tr": "çok-yüksek hızlı tümleşik devre",
+  "az": "çox böyük sürətli inteqral sxem",
+  "body": "əməliyyatları (adətən, məntiqi) çox yüksək sürətlə yerinə yetirən inteqral sxem. Məntiqi sxemin sürəti nə qədər yüksək olursa, vahid zamanda bir o qədər çox informasiya emal oluna bilər.",
+  "page": 784,
+  "pdf_page": 785,
+  "head": "very-high-speed integrated circuit (VHSIC) ~ сверхбыстродействующая интегральная схема ~ çok-yüksek hızlı tümleşik devre ~ çox böyük sürətli inteqral sxem"
+ },
+ {
+  "id": "very-large-scale-integration",
+  "term": "very-large-scale integration",
+  "expansion": "VLSI",
+  "ru": "очень большая интеграция",
+  "tr": "çok büyük çapta tümleşim",
+  "az": "çox böyük miqyaslı inteqrasiya",
+  "body": "<i>VLSI</i> inteqral sxemində komponentlərin (tranzistorların və başqa elementlərin) təmərküzləşməsi dəqiq müəyyən olunmayıb, ancaq, ümumiyyətlə, 5000-dən 50000-dək komponentin birləşməsi hesab olunur. <i>Bax</i>: <sc>INTEGRATED CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTEGRATED CIRCUIT",
+    "id": "integrated-circuit"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "very-large-scale integration (VLSI) ~ очень большая интеграция ~ çok büyük çapta tümleşim ~ çox böyük miqyaslı inteqrasiya"
+ },
+ {
+  "id": "vesicular-film",
+  "term": "vesicular film",
+  "ru": "везикульярная пленка",
+  "tr": "veziküler film",
+  "az": "vezikulyar film",
+  "body": "verilənləri yazmaq üçün səthində yuvalar (standart CD-ROM disklərində olduğu kimi) deyil, xırda qabarcıqlar olan optik disk örtüyü. Yuvalardan fərqli olaraq, qabarcıqları sonradan hamarlamaq olar ki, bu da optik diskləri silinib-yazılan edir.",
+  "page": 784,
+  "pdf_page": 785,
+  "head": "vesicular film ~ везикульярная пленка ~ veziküler film ~ vezikulyar film"
+ },
+ {
+  "id": "vga",
+  "term": "VGA",
+  "pron": "veqea",
+  "expansion": "Video Graphics Array",
+  "body": "videoadapter; 1987-ci ildə IBM tərəfindən təqdim edilən bu videoadapterdə EGA videoadapterinin bütün videorejimləri olmaqla yanaşı, bir neçə yenisi də əlavə edilib ki, onlardan ən populyarları aşağıdakılardır: hər biri 262144 mümkün rəngdən 2, yaxud 16 rəng olmaqla üfüqi 640, şaquli 480 piksel; hər biri 262144 mümkün rəngdən 256 rəng olmaqla üfüqi 320, şaquli 200 piksel.",
+  "page": 784,
+  "pdf_page": 785,
+  "head": "VGA <veqea> (Video Graphics Array)"
+ },
+ {
+  "id": "vhll",
+  "term": "VHLL",
+  "body": "<i>Bax</i>: <sc>VERY HIGH-LEVEL PROGRAMMING LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERY HIGH-LEVEL PROGRAMMING LANGUAGE",
+    "id": "very-high-level-programming-language"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "VHLL"
+ },
+ {
+  "id": "vhsic",
+  "term": "VHSIC",
+  "body": "<i>Bax</i>: <sc>VERY-HIGH-SPEED INTEGRATED CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERY-HIGH-SPEED INTEGRATED CIRCUIT",
+    "id": "very-high-speed-integrated-circuit"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "VHSIC"
+ },
+ {
+  "id": "video",
+  "term": "video",
+  "ru": "видео",
+  "tr": "video, görüntü",
+  "az": "video",
+  "body": "latın dilindəki “görmək” feilindəndir; televiziya siqnalının (səs deyil) vizual komponenti. Kompüterlərdə <i>video</i> mətn və qrafik görüntülər üçün istifadə olunan texnologiyaya aiddir.",
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video ~ видео ~ video, görüntü ~ video"
+ },
+ {
+  "id": "video-adapter",
+  "term": "video adapter",
+  "ru": "видеоадаптер, видеоконтроллер",
+  "tr": "video bağdaştırıcısı",
+  "az": "videoadapter",
+  "body": "kabellə videodispleyə ötürülən videosiqnalları generasiya edən elektron lövhə. <i>Videoadapter</i>, adətən, ya kompüterin əsas sistem lövhəsində, ya da genişləndirmə lövhəsində yerləşdirilir, ancaq o, terminalın bir hissəsi də ola bilər. <i>Bax</i>: <sc>GRAPHICS ADAPTER, SVGA, VGA, VIDEO MEMORY, XGA</sc>; <i>Sin</i>: <sc>DISPLAY ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS ADAPTER",
+    "id": "graphics-adapter"
+   },
+   {
+    "type": "see",
+    "text": "SVGA",
+    "id": "svga"
+   },
+   {
+    "type": "see",
+    "text": "VGA",
+    "id": "vga"
+   },
+   {
+    "type": "see",
+    "text": "VIDEO MEMORY",
+    "id": "video-memory"
+   },
+   {
+    "type": "see",
+    "text": "XGA",
+    "id": "xga"
+   },
+   {
+    "type": "synonym",
+    "text": "DISPLAY ADAPTER",
+    "id": "display-adapter"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video adapter ~ видеоадаптер, видеоконтроллер ~ video bağdaştırıcısı ~ videoadapter"
+ },
+ {
+  "id": "video-board",
+  "term": "video board",
+  "body": "<i>Bax</i>: <sc>VIDEO ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO ADAPTER",
+    "id": "video-adapter"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video board"
+ },
+ {
+  "id": "video-buffer",
+  "term": "video buffer",
+  "ru": "видеобуфер",
+  "tr": "görüntü arabelleği",
+  "az": "videobufer",
+  "body": "displeydə əks olunmaq üçün nəzərdə tutulmuş verilənləri saxlamaq üçün videoadapter yaddaşı. Videoadapter simvol rejimində olduqda bu verilənlər ASCII simvollarının kodlarının və atributların kodlarının formasını alır. (<i>Videobufer</i> şriftin simvollarının təyinlərini saxlamaq üçün istifadə oluna bilər.) Videoadapter qrafik rejimdə olduqda bir, yaxud daha çox verilənlər biti hər bir pikseli təyin edir; hər bir piksel üçün istifadə olunan bitlərin sayı eyni zamanda əks etdirilə bilən rənglərin sayını müəyyənləşdirir. <i>Bax</i>: <sc>BIT IMAGE, BIT PLANE, COLOR BITS, PIXEL IMAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIT IMAGE",
+    "id": "bit-image"
+   },
+   {
+    "type": "see",
+    "text": "BIT PLANE",
+    "id": "bit-plane"
+   },
+   {
+    "type": "see",
+    "text": "COLOR BITS",
+    "id": "color-bits"
+   },
+   {
+    "type": "see",
+    "text": "PIXEL IMAGE"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video buffer ~ видеобуфер ~ görüntü arabelleği ~ videobufer"
+ },
+ {
+  "id": "video-capture",
+  "term": "video capture",
+  "ru": "захват видео",
+  "tr": "video yakalama",
+  "az": "video yaxalama",
+  "body": "xarici mənbədən daxil olan videosiqnalın fərdi kompüterin köməyi ilə rəqəmli video-axına çevrilməsi və sonradan emal etmək, saxlamaq, yaxud canlandırmaq məqsədilə videofayla yazılması prosesi. Xarici mənbə videokamera, maqnitofon, DVD-pleyer, TV-tüner və başqa qurğular ola bilər.",
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video capture ~ захват видео ~ video yakalama ~ video yaxalama"
+ },
+ {
+  "id": "video-card",
+  "term": "video card",
+  "ru": "видеокарта",
+  "tr": "ekran kartı",
+  "az": "videokart",
+  "body": "<i>Bax</i>: <sc>VIDEO ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO ADAPTER",
+    "id": "video-adapter"
+   }
+  ],
+  "page": 784,
+  "pdf_page": 785,
+  "head": "video card ~ видеокарта ~ ekran kartı ~ videokart"
+ },
+ {
+  "id": "videoconferencing",
+  "term": "videoconferencing",
+  "ru": "видеоконференция",
+  "tr": "videokonferans",
+  "az": "videokonfrans",
+  "body": "uzaq yerlərdə olan iştirakçılara elektron səs və video rabitə vasitəsilə konfransda iştirak etmək imkanı verən mexanizm.",
+  "figures": [
+   "V-05"
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "videoconferencing ~ видеоконференция ~ videokonferans ~ videokonfrans"
+ },
+ {
+  "id": "video-controller",
+  "term": "video controller",
+  "body": "<i>Bax</i>: <sc>VIDEO ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO ADAPTER",
+    "id": "video-adapter"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video controller"
+ },
+ {
+  "id": "video-digitizer",
+  "term": "video digitizer",
+  "ru": "цифровой видео-преобразователь",
+  "tr": "video sayısallaştırıcı",
+  "az": "video rəqəmsallaşdırıcı",
+  "body": "qrafik informasiyaları daxil etmək üçün qurğu. Kompüter qrafikasında istifadə olunan, televiziya, yaxud videoyazı kimi görüntüləri almaq və onları yaddaşda saxlamaq üçün videokamera və xüsusi kart ilə təchiz olunmuş qurğu. <i>Video rəqəmsallaşdırıcı</i> displey adapteri kimi işləyir, ancaq əks istiqamətdə: displey adapteri görüntünü yaddaşdan displeyə köçürür, <i>video rəqəmsallaşdırıcı</i> isə əks olunan görüntünü yazır və informasiyanı yaddaşda rəqəmli formada saxlayır. Belə qurğuların əksəriyyəti RGB siqnalı, yaxud NTSC siqnalı hasil edən istənilən videoavadanlığa qoşula bilər. <i>Tut</i>: <sc>DIGITAL CAMERA; DIGITIZE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DIGITAL CAMERA",
+    "id": "digital-camera"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video digitizer ~ цифровой видео-преобразователь ~ video sayısallaştırıcı ~ video rəqəmsallaşdırıcı"
+ },
+ {
+  "id": "videodisc",
+  "term": "videodisc",
+  "ru": "видеодиск",
+  "tr": "videodisk",
+  "az": "videodisk",
+  "body": "videogörüntülər və onlarla bağlı olan səs müşayiəti üçün optik disk. <i>Bax</i>: <sc>CD-ROM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CD-ROM",
+    "id": "cd-rom"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "videodisc ~ видеодиск ~ videodisk ~ videodisk"
+ },
+ {
+  "id": "video-display",
+  "term": "video display",
+  "ru": "видеодисплей",
+  "tr": "video görüntü birimi",
+  "az": "videodispley",
+  "body": "kompüterdən alınan mətn, yaxud qrafikanı əks etdirən qurğu.",
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display ~ видеодисплей ~ video görüntü birimi ~ videodispley"
+ },
+ {
+  "id": "video-display-adapter",
+  "term": "video display adapter",
+  "body": "<i>Bax</i>: <sc>VIDEO ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO ADAPTER",
+    "id": "video-adapter"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display adapter"
+ },
+ {
+  "id": "video-display-board",
+  "term": "video display board",
+  "ru": "видеоплата дисплея",
+  "tr": "video görüntü kartı",
+  "az": "videodispley lövhəsi",
+  "body": "kompüterin əsas sistem lövhəsində deyil, ayrıca genişləndirmə lövhəsi kimi hazırlanmış videoadapter.",
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display board ~ видеоплата дисплея ~ video görüntü kartı ~ videodispley lövhəsi"
+ },
+ {
+  "id": "video-display-card",
+  "term": "video display card",
+  "body": "<i>Bax</i>: <sc>VIDEO DISPLAY BOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO DISPLAY BOARD",
+    "id": "video-display-board"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display card"
+ },
+ {
+  "id": "video-display-page",
+  "term": "video display page",
+  "ru": "страница видеопамяти",
+  "tr": "video görüntü sayfası",
+  "az": "video displey səhifəsi",
+  "body": "kompüterin videobuferinin bütün ekranı tutan verilənləri özündə saxlayan hissəsi (xüsusi olaraq displey üçün ayrılmış yaddaş). Videobufer bir neçə səhifəni (freymi) saxlaya bilirsə, ekranın yenilənməsi sürətlə baş verir, çünki bir səhifə əks olunan zaman proqram videoyaddaşa hələ baxılmamış səhifəni göndərə bilər.",
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display page ~ страница видеопамяти ~ video görüntü sayfası ~ video displey səhifəsi"
+ },
+ {
+  "id": "video-display-tube",
+  "term": "video display tube",
+  "body": "<i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display tube"
+ },
+ {
+  "id": "video-display-unit",
+  "term": "video display unit",
+  "body": "<i>Bax</i>: <sc>MONITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MONITOR",
+    "id": "monitor"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video display unit"
+ },
+ {
+  "id": "video-game",
+  "term": "video game",
+  "ru": "видеоигра",
+  "tr": "video oyun",
+  "az": "video oyun",
+  "body": "<i>Bax</i>: <sc>COMPUTER GAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER GAME",
+    "id": "computer-game"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video game ~ видеоигра ~ video oyun ~ video oyun"
+ },
+ {
+  "id": "video-graphics-array",
+  "term": "Video Graphics Array",
+  "body": "<i>Bax</i>: <sc>VGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VGA",
+    "id": "vga"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "Video Graphics Array"
+ },
+ {
+  "id": "video-look-up-table",
+  "term": "video look-up table",
+  "body": "<i>Bax</i>: <sc>COLOR LOOK-UP TABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COLOR LOOK-UP TABLE",
+    "id": "color-look-up-table"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video look-up table"
+ },
+ {
+  "id": "videomail",
+  "term": "videomail",
+  "ru": "видеопочта",
+  "tr": "videoposta",
+  "az": "videopoçt",
+  "body": "çox zaman göndərən tərəfindən veb kamera ilə yazılmış və qarşı tərəfə məlumat üçün nəzərdə tutulmuş video-təqdimatdan ibarət olan elektron poçt. <i>Bax</i>: <sc>NETCAM</sc>; <i>Tut</i>: <sc>VOICEMAIL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETCAM",
+    "id": "netcam"
+   },
+   {
+    "type": "compare",
+    "text": "VOICEMAIL",
+    "id": "voice-mail"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "videomail ~ видеопочта ~ videoposta ~ videopoçt"
+ },
+ {
+  "id": "video-memory",
+  "term": "video memory",
+  "ru": "видеопамять",
+  "tr": "görüntü belleği",
+  "az": "videoyaddaş",
+  "body": "videokartda, yaxud video altsistemində yerləşən və ekrana çıxarılan görüntünün götürüldüyü yaddaş. Bəzi hallarda <i>videoyaddaşa</i> yalnız displeyin aparat vasitələri müraciət edə bilər, ancaq çox zaman həm videoprosessorun, həm də mərkəzi prosessorun <i>videoyaddaşa</i> çıxışı olur və görüntülər <i>videoyaddaşı</i> yeniləyən mərkəzi prosessorun işinin nəticəsi kimi alınır. <i>Videoyaddaşı</i> oxuma və ora yazma zamanı video-qurğular prosessora nisbətən üstunlüyə malikdir, buna görə də <i>videoyaddaşın</i> tərkibinin yenilənməsi operativ yaddaşa müraciətə nisbətən yavaş baş verir. <i>Bax</i>: <sc>VIDEO RAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO RAM",
+    "id": "video-ram"
+   }
+  ],
+  "page": 785,
+  "pdf_page": 786,
+  "head": "video memory ~ видеопамять ~ görüntü belleği ~ videoyaddaş"
+ },
+ {
+  "id": "video-mode",
+  "term": "video mode",
+  "ru": "видеорежим",
+  "tr": "video kipi",
+  "az": "video rejimi",
+  "body": "videoadapterin və displeyin iş rejimi; ənənəvi <i>video rejimləri</i> bunlardır (xüsusən də IBM PC uyumlu kompüterlərdə): mətn (simvol) rejimi və qrafik rejim. Mətn rejimində nöqtəli qrafik görüntülər deyil, simvollar (hərflər, ədədlər və xüsusi simvollar) əks olunur. Əksinə, qrafik rejim bütün görüntüləri (hərfləri, ədədləri, rəsmləri və s.) piksellər (nöqtələr) yığını kimi əks etdirir.",
+  "page": 786,
+  "pdf_page": 787,
+  "head": "video mode ~ видеорежим ~ video kipi ~ video rejimi"
+ },
+ {
+  "id": "video-ram",
+  "term": "video RAM",
+  "aliases": [
+   "VRAM"
+  ],
+  "ru": "видеопамять (видео ОЗУ)",
+  "tr": "video RAM (Rastgele Erişimli Bellek)",
+  "az": "video-yaddaş (video RAM)",
+  "body": "videoadapterdə, yaxud videokontrollerdə: videogörüntüləri monitora çıxartmaq üçün onların həm yazıldığı, həm də oxunduğu dinamik operativ yaddaş qurğusu. <i>Bax</i>: <sc>VIDEO ADAPTER, WRAM</sc>; <i>Sin</i>: <sc>SCREEN MEMORY, VIDEO MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO ADAPTER",
+    "id": "video-adapter"
+   },
+   {
+    "type": "see",
+    "text": "WRAM"
+   },
+   {
+    "type": "synonym",
+    "text": "SCREEN MEMORY"
+   },
+   {
+    "type": "synonym",
+    "text": "VIDEO MEMORY",
+    "id": "video-memory"
+   }
+  ],
+  "page": 786,
+  "pdf_page": 787,
+  "head": "video RAM (= VRAM) ~ видеопамять (видео ОЗУ) ~ video RAM (Rastgele Erişimli Bellek) ~ video-yaddaş (video RAM)"
+ },
+ {
+  "id": "video-signal",
+  "term": "video signal",
+  "ru": "видеосигнал",
+  "tr": "video sinyali",
+  "az": "videosiqnal",
+  "body": "görüntünü idarə etmək üçün videoadapter, yaxud başqa videoqurğu tərəfindən rastr displeyinə göndərilən siqnal. <i>Videosiqnalda</i> şaquli və üfüqi sinxronlaşdırma siqnalları, eləcə də əks etdirilən informasiya (görüntü) ola bilər. <i>Bax</i>: <sc>COMPOSITE VIDEO DISPLAY, RGB MONITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPOSITE VIDEO DISPLAY"
+   },
+   {
+    "type": "see",
+    "text": "RGB MONITOR",
+    "id": "rgb-monitor"
+   }
+  ],
+  "page": 786,
+  "pdf_page": 787,
+  "head": "video signal ~ видеосигнал ~ video sinyali ~ videosiqnal"
+ },
+ {
+  "id": "video-terminal",
+  "term": "video terminal",
+  "ru": "видеотерминал",
+  "tr": "video uçbirimi",
+  "az": "videoterminal",
+  "body": "<i>Bax</i>: <sc>TERMINAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERMINAL",
+    "id": "terminal"
+   }
+  ],
+  "figures": [
+   "V-06"
+  ],
+  "page": 786,
+  "pdf_page": 787,
+  "head": "video terminal ~ видеотерминал ~ video uçbirimi ~ videoterminal"
+ },
+ {
+  "id": "videotex",
+  "term": "videotex",
+  "ru": "видеотекс",
+  "tr": "videoteks",
+  "az": "videoteks",
+  "body": "abonentlərin telefon xətləri vasitəsilə müraciət etdikləri və yerli televiziya ekranında, yaxud terminalda əks etdirilən interaktiv informasiya xidməti. <i>Videoteks</i> informasiyanı (xəbərlər, hava, bank işi və ticarət də daxil olmaqla) bir çox verilənlər bazasından götürür, onları mətn və sadə qrafika şəklində ekranda əks etdirir. Abunəçi menyudan seçim etmək və xüsusi səhifələri çağırmaq üçün yardımçı klaviaturadan istifadə edir. İnformasiya baş kompüterdən dekoderə ötürülür, o isə verilənləri monitorda əks etdirən displeylə bağlanır.",
+  "page": 786,
+  "pdf_page": 787,
+  "head": "videotex ~ видеотекс ~ videoteks ~ videoteks"
+ },
+ {
+  "id": "view",
+  "term": "view",
+  "ru": "просмотр",
+  "tr": "görünüm",
+  "az": "görünüş, baxış",
+  "body": "<b>1.</b> İnformasiyanın kompüterin ekranında əks etdirilməsi, məsələn, fayla <i>baxış</i>. <b>2.</b> Müəyyən perspektivdən verilənlərin, yaxud qrafik görüntünün görünüşü. <b>3.</b> Relyasiyalı verilənlər bazalarının idarəedilməsi sistemlərində: bir və ya bir neçə cədvəlin əsasında bir, yaxud bir neçə relyasiyalı əməliyyatla (seçim, proyeksiya, bağlantı, birləşmə, kəsişmə, fərq, ayırma) yaradılmış məntiqi cədvəl. <b>4.</b> CAD proqramlarında: müəyyən yerdən, yaxud baxış nöqtəsindən görünən üçölçülü qrafik modelin görüntüsü.",
+  "page": 786,
+  "pdf_page": 787,
+  "head": "view ~ просмотр ~ görünüm ~ görünüş, baxış"
+ },
+ {
+  "id": "viewer",
+  "term": "viewer",
+  "ru": "программа просмотра, вьювер",
+  "tr": "görüntüleyici",
+  "az": "görüntüləyici, “vyuver”",
+  "body": "xüsusi formatda olan qrafik fayllara baxmaq üçün proqram. Çoxlu sayda qrafik fayl formatı olduğundan onlara baxmaq üçün də müxtəlif “<i>vyuver</i>”lər olur. <i>Bax</i>: <sc>ACROBAT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACROBAT",
+    "id": "acrobat"
+   }
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "viewer ~ программа просмотра, вьювер ~ görüntüleyici ~ görüntüləyici, “vyuver”"
+ },
+ {
+  "id": "vignetting",
+  "term": "vignetting",
+  "ru": "виньетирование",
+  "tr": "vinyetleme",
+  "az": "vinyetləmə",
+  "body": "fotoqrafiyada və optikada: kadrın qıraqları boyunca görüntünün tutqunlaşması.",
+  "figures": [
+   "V-07"
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "vignetting ~ виньетирование ~ vinyetleme ~ vinyetləmə"
+ },
+ {
+  "id": "virtual",
+  "term": "virtual",
+  "ru": "виртуальный",
+  "tr": "sanal",
+  "az": "xəyali, virtual",
+  "body": "gerçəkdə olduğu kimi deyil, sanki başqa cür olan qurğu, yaxud obyekt. Xəyali qurğunun gerçəkləşdirildiyi üsul istifadəçinin “gördüyündən” önəmli dərəcədə fərqlənir; məsələn, istifadəçi <i>xəyali</i> diskə fiziki disk kimi baxa bilər, ancaq <i>xəyali</i> disk faktik olaraq kompüterin yaddaşının disk kimi istifadə edilən hissəsidir. Başqa bir misal: diskdə xüsusi sahə kimi gerçəkləşdirilən <i>xəyali</i> yaddaş.",
+  "figures": [
+   "V-08"
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual ~ виртуальный ~ sanal ~ xəyali, virtual"
+ },
+ {
+  "id": "virtual-address",
+  "term": "virtual address",
+  "ru": "виртуальная адресация",
+  "tr": "sanal adres",
+  "az": "xəyali ünvan",
+  "body": "virtual yaddaş sistemində: tətbiqi proqramın yaddaş elementinə müraciət etməsi üçün istifadə etdiyi ünvan. Faktiki oxuma, yaxud yazmadan öncə yaddaşın idarəolunması bloku həmin ünvanı fiziki ünvana çevirir. <i>Tut</i>: <sc>REAL ADDRESS</sc>; <i>Bax</i>: <sc>PHYSICAL ADDRESS, VIRTUAL MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "REAL ADDRESS",
+    "id": "real-address"
+   },
+   {
+    "type": "see",
+    "text": "PHYSICAL ADDRESS",
+    "id": "physical-address"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL MEMORY",
+    "id": "virtual-memory"
+   }
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual address ~ виртуальная адресация ~ sanal adres ~ xəyali ünvan"
+ },
+ {
+  "id": "virtual-casino",
+  "term": "virtual casino",
+  "body": "<i>Bax</i>: <sc>INTERNET CASINO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET CASINO",
+    "id": "internet-casino"
+   }
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual casino"
+ },
+ {
+  "id": "virtual-circuit",
+  "term": "virtual circuit",
+  "ru": "виртуальный каналь",
+  "tr": "sanal kanal",
+  "az": "xəyali kanal",
+  "body": "hərfi anlamda: göndərən və alan arasında birbaşa kimi hesab edilən, əslində isə çoxlu sayda dolayı marşrutlardan ibarət ola bilən rabitə xətti. <i>Xəyali kanal</i> A çağıran operatoru B alan operatorla birləşdirir, ancaq A ilə B-ni birləşdirən fiziki xətt faktik olaraq D, E, F bəndlərindən keçə bilər.",
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual circuit ~ виртуальный каналь ~ sanal kanal ~ xəyali kanal"
+ },
+ {
+  "id": "virtual-device",
+  "term": "virtual device",
+  "ru": "виртуальное устройство",
+  "tr": "sanal aygıt",
+  "az": "xəyali qurğu",
+  "body": "fiziki olaraq mövcud olmayan, ancaq müraciət edilə bilən qurğu; məsələn, yaddaşın xəyali ünvanlama sxemi operativ yaddaşı modelləşdirmək üçün disk fəzasından istifadə edir.",
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual device ~ виртуальное устройство ~ sanal aygıt ~ xəyali qurğu"
+ },
+ {
+  "id": "virtual-disk",
+  "term": "virtual disk",
+  "ru": "виртуальный диск",
+  "tr": "sanal disk",
+  "az": "xəyali disk",
+  "body": "operativ yaddaşın disk kimi istifadə olunan hissəsi; belə “diskdə” oxuma və yazma sistemin səmərəliliyini önəmli dərəcədə yaxşılaşdıra bilər. Buna baxmayaraq <i>xəyali disk</i> yalnız yaddaşda mövcud olduğundan onun tərkibini daimi saxlamaq üçün fiziki diskə köçürmək gərəkdir, yoxsa verilənlər itəcək. Öz batareyası olan operativ yaddaş burada istisnadır; kompüterdə cərəyan kəsildikdə batareya operativ yaddaşdakı verilənlərin itməməsinə zəmanət verir.",
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual disk ~ виртуальный диск ~ sanal disk ~ xəyali disk"
+ },
+ {
+  "id": "virtual-image",
+  "term": "virtual image",
+  "ru": "виртуальное изображение",
+  "tr": "sanal görüntü",
+  "az": "xəyali görüntü",
+  "body": "kompüter qrafikasında: kompüterin yaddaşına köçürülmüş, ancaq ekranda tam əks edilməsi üçün çox böyük olan görüntü. O, yaddaşda mövcud olduğundan yetərincə böyük ekran olsa, <i>xəyali görüntünü</i> nəzəri olaraq bütövlükdə əks etdirmək olar. Gerçəkdə isə <i>xəyali görüntünün</i> baxış sahəsinə düşməyən hissələrini ekrana çıxarmaq üçün fırlatma və “panoramlama” üsullarından istifadə olunur. <i>Bax</i>: <sc>PANNING, SCROLLING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PANNING",
+    "id": "panning"
+   },
+   {
+    "type": "see",
+    "text": "SCROLLING",
+    "id": "scrolling"
+   }
+  ],
+  "page": 787,
+  "pdf_page": 788,
+  "head": "virtual image ~ виртуальное изображение ~ sanal görüntü ~ xəyali görüntü"
+ },
+ {
+  "id": "virtual-machine",
+  "term": "virtual machine",
+  "ru": "виртуальная машина",
+  "tr": "sanal makine",
+  "az": "xəyali maşın",
+  "body": "aparat vasitələrinin işini imitasiya edən proqram təminatı. Başqa sözlə, mövcud olmayan, ancaq işi proqram vasitələrinin köməyi ilə reallaşdırılan mücərrəd kompüter. Ən məşhur <i>xəyali maşın</i> konsepsiyası 1980-ci illərin əvvəllərində IBM şirkəti tərəfindən özünün meynfreymlər üçün əməliyyat sistemində təklif olunub. <i>Bax</i>: <sc>JVM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JVM",
+    "id": "jvm"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual machine ~ виртуальная машина ~ sanal makine ~ xəyali maşın"
+ },
+ {
+  "id": "virtual-memory",
+  "term": "virtual memory",
+  "ru": "виртуальная память",
+  "tr": "sanal bellek",
+  "az": "xəyali yaddaş",
+  "body": "disk fəzasından istifadə etməklə əlavə operativ yaddaş yaratmaq üsulu. Tətbiqi proqramlar <i>xəyali yaddaşa</i> xüsusi aparat vasitələrinin köməyi ilə fiziki ünvanlara çevrilən (inikas olunan) xəyali ünvanlar vasitəsilə müraciət edir. <i>Xəyali yaddaş</i> səhifələmə və seqmentləmə üsulları ilə gerçəkləşdirilir. <i>Bax</i>: <sc>PAGING, SEGMENTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAGING",
+    "id": "paging"
+   },
+   {
+    "type": "see",
+    "text": "SEGMENTATION",
+    "id": "segmentation"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual memory ~ виртуальная память ~ sanal bellek ~ xəyali yaddaş"
+ },
+ {
+  "id": "virtual-private-network",
+  "term": "virtual private network",
+  "ru": "виртуальная частная сеть",
+  "tr": "sanal özel ağ",
+  "az": "xəyali özəl şəbəkə",
+  "body": "<i>Bax</i>: <sc>VPN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VPN",
+    "id": "vpn"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual private network ~ виртуальная частная сеть ~ sanal özel ağ ~ xəyali özəl şəbəkə"
+ },
+ {
+  "id": "virtual-peripheral",
+  "term": "virtual peripheral",
+  "ru": "виртуальное периферийное устройство",
+  "tr": "sanal çevre birimi",
+  "az": "xəyali periferiya qurğusu",
+  "body": "fiziki mövcud olmayan, ancaq çağırıla bilən periferiya qurğusu; məsələn, tətbiqi proqram verilənlərin ötürülməsində keçdiyi ardıcıl portu printer kimi işlədə bilər, ancaq verilənləri alan qurğu başqa kompüter ola bilər.",
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual peripheral ~ виртуальное периферийное устройство ~ sanal çevre birimi ~ xəyali periferiya qurğusu"
+ },
+ {
+  "id": "virtual-reality",
+  "term": "virtual reality",
+  "expansion": "VR",
+  "ru": "виртуальная реальность",
+  "tr": "sanal gerçeklik",
+  "az": "xəyali gerçəklik",
+  "body": "kompüter qrafikasında: istifadəçidə hər hansı fəzada hərəkət illüziyası yaradan psevdofiziki gerçəkliyi (mövcud olan, yaxud uydurulmuş) modelləşdirmək üçün mürəkkəb sistemlər. Modelləşdirmə güclü kompüter və stereoskopik gözlük, sensor əlcəklər, şlem kimi aksesuarların köməyi ilə yerinə yetirilir. İstifadəçinin özünün hərəkətləri haqqında informasiya onun mövqeyini və hərəkətlərini qeyd edən qurğulardan kompüterə daxil olur. <i>Bax</i>: <sc>VRML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VRML",
+    "id": "vrml"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual reality (VR) ~ виртуальная реальность ~ sanal gerçeklik ~ xəyali gerçəklik"
+ },
+ {
+  "id": "virtual-reality-modeling-language",
+  "term": "Virtual Reality Modeling Language",
+  "body": "<i>Bax</i>: <sc>VRML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VRML",
+    "id": "vrml"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "Virtual Reality Modeling Language"
+ },
+ {
+  "id": "virtual-route",
+  "term": "virtual route",
+  "ru": "виртуальный маршрут",
+  "tr": "sanal yol",
+  "az": "xəyali marşrut",
+  "body": "<i>Bax</i>: <sc>VIRTUAL CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIRTUAL CIRCUIT",
+    "id": "virtual-circuit"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "virtual route ~ виртуальный маршрут ~ sanal yol ~ xəyali marşrut"
+ },
+ {
+  "id": "virtual-lan",
+  "term": "Virtual LAN",
+  "body": "<i>Bax</i>: <sc>VLAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VLAN",
+    "id": "vlan"
+   }
+  ],
+  "page": 788,
+  "pdf_page": 789,
+  "head": "Virtual LAN"
+ },
+ {
+  "id": "vlan",
+  "term": "VLAN",
+  "expansion": "Virtual LAN",
+  "ru": "виртуальная ЛВС (ВЛВС)",
+  "tr": "sanal yerel alan ağı",
+  "az": "virtual lokal hesablama şəbəkəsi",
+  "body": "bir-biriylə kanal səviyyəsində birbaşa qarşılıqlı əlaqədə olmaq imkanında olan, ancaq fiziki olaraq fərqli şəbəkə kommutatorlarına qoşulmuş ola bilən qurğular qrupu. Eləcə də, əksinə, müxtəlif <i>VLAN</i>-larda yerləşən qurğular hətta bir kommutatora qoşulsa da, kanal səviyyəsində bir-birini görmür və bu qurğular arasında əlaqə yalnız şəbəkə və daha yüksək səviyyələrdə mümkündür. Müasir şəbəkələrdə <i>VLAN</i> şəbəkənin fiziki topologiyasından asılı olmayan məntiqi topologiyasını yaratmaq üçün başlıca mexanizmdir. <i>VLAN</i>-lar həm şəbəkə trafikini azaltmaq, həm də təhlükəsizlik baxımından çox faydalıdır.",
+  "page": 788,
+  "pdf_page": 789,
+  "head": "VLAN (Virtual LAN) ~ виртуальная ЛВС (ВЛВС) ~ sanal yerel alan ağı ~ virtual lokal hesablama şəbəkəsi"
+ },
+ {
+  "id": "virtual-storage",
+  "term": "virtual storage",
+  "ru": "виртуальная память",
+  "tr": "sanal bellek",
+  "az": "xəyali yaddaş",
+  "body": "<i>Bax</i>: <sc>VIRTUAL MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIRTUAL MEMORY",
+    "id": "virtual-memory"
+   }
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "virtual storage ~ виртуальная память ~ sanal bellek ~ xəyali yaddaş"
+ },
+ {
+  "id": "virus",
+  "term": "virus",
+  "ru": "вирус",
+  "tr": "virüs",
+  "az": "virus",
+  "body": "kompüter fayllarına (adətən, icra fayllarına) girməklə onları “yoluxduran” proqram. “Yoluxmuş” fayl yaddaşa yüklənərkən onun içərisinə girmiş <i>virus</i> yerinə yetirilir və beləliklə, başqa fayllara da yoluxur. <i>Viruslar</i> çox zaman informasiyanı korlayır, yaxud onu tamamilə məhv edir. <i>Bax</i>: <sc>TROJAN HORSE, WORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TROJAN HORSE",
+    "id": "trojan-horse"
+   },
+   {
+    "type": "see",
+    "text": "WORM",
+    "id": "worm"
+   }
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "virus ~ вирус ~ virüs ~ virus"
+ },
+ {
+  "id": "virus-protection-software",
+  "term": "virus protection software",
+  "body": "<i>Bax</i>: <sc>ANTIVIRUS SOFTWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANTIVIRUS SOFTWARE",
+    "id": "antivirus-software"
+   }
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "virus protection software"
+ },
+ {
+  "id": "visible-page",
+  "term": "visible page",
+  "ru": "видимая страница",
+  "tr": "görünen sayfa",
+  "az": "görünən səhifə",
+  "body": "kompüter qrafikasında: ekranda əks olunan görüntü; ona görə səhifə adlandırılır ki, əks etdiriləsi görüntü kompüterin displeyinin yaddaşında <i>səhifə</i> adlandırılan seqmentlərlə yazılır ki, onların hər biri ekrana yerləşən bir görüntünü özündə saxlayır.",
+  "page": 789,
+  "pdf_page": 790,
+  "head": "visible page ~ видимая страница ~ görünen sayfa ~ görünən səhifə"
+ },
+ {
+  "id": "visicalc",
+  "term": "Visicalc",
+  "body": "fərdi kompüterlər üçün ilk elektron cədvəl. 1979-cu ildə Den Briklin (Dan Bricklin) və Bob Frenkston (Bob Frankston) tərəfindən Apple II fərdi kompüterləri üçün işlənib hazırlanıb. Tez-tez deyirlər ki, məhz <i>Visicalc</i> mikrokompüterləri əyləncə və hobbi alətindən işgüzar sənəd dövriyyəsi aparmaq üçün ciddi alətə çevirdi. Cəmi 6 il ərzində proqramın 700000-dən çox nüsxəsi satılmışdı. <i>Bax</i>: <sc>SPREADSHEET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPREADSHEET",
+    "id": "spreadsheet"
+   }
+  ],
+  "figures": [
+   "p790-1",
+   "p790-2",
+   "p790-3",
+   "V-09"
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "Visicalc"
+ },
+ {
+  "id": "visio",
+  "term": "Visio",
+  "expansion": "Microsoft Visio",
+  "body": "vektor qrafik redaktoru, diaqram və blok-sxem redaktoru. İlk versiyası Visio Corporation şirkəti tərəfindən işlənib hazırlanıb və buraxılıb. 2000-ci ildə bu şirkət Microsoft tərəfindən alınıb və Visio 2000 proqramı Microsoft Office paketinə daxil edilib.",
+  "figures": [
+   "V-10"
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "Visio (Microsoft Visio)"
+ },
+ {
+  "id": "vision-computer",
+  "term": "vision, computer",
+  "ru": "машинное зрение",
+  "tr": "bilgisayar vizyonu",
+  "az": "kompüter görməsi",
+  "body": "<i>Bax</i>: <sc>COMPUTER VISION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER VISION",
+    "id": "computer-vision"
+   }
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "vision, computer ~ машинное зрение ~ bilgisayar vizyonu ~ kompüter görməsi"
+ },
+ {
+  "id": "vision-machine",
+  "term": "vision, machine",
+  "body": "<i>Bax</i>: <sc>COMPUTER VISION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER VISION",
+    "id": "computer-vision"
+   }
+  ],
+  "page": 789,
+  "pdf_page": 790,
+  "head": "vision, machine"
+ },
+ {
+  "id": "visit",
+  "term": "visit",
+  "ru": "посещение, визит",
+  "tr": "ziyaret",
+  "az": "ziyarət",
+  "body": "bir veb-brauzerin qısa zamanda hər hansı saytdan sənədlər (veb-səhifələr) tələb etməsi hadisəsi. Veb-saytın bir dəfə <i>ziyarət</i> olunması nəticəsində bir neçə başvurma (<sc>HITS</sc>) generasiya oluna bilər.",
+  "page": 789,
+  "pdf_page": 790,
+  "head": "visit ~ посещение, визит ~ ziyaret ~ ziyarət"
+ },
+ {
+  "id": "vista",
+  "term": "Vista",
+  "body": "Microsoft Windows NT ailəsindən olan və fərdi kompüterlər üçün nəzərdə tutulmuş əməliyyat sistemi. İşlənib hazırlanma mərhələsində kod adı “Longhorn” idi. Windows NT məhsulları cərgəsində <i>Windows Vista</i> sisteminin versiya nömrəsi 6.0'dır (Windows 2000 – 5.0, Windows XP – 5.1, Windows Server 2003 – 5.2). Bəzən <i>Vista-</i>nı göstərmək üçün “WinVI” abreviaturasından istifadə olunur, çünki bu yazılışda “Vista” adı və versiya nömrəsi Roma rəqəmlərinin köməyi ilə birləşib. <i>Windows Vista</i> da<i>,</i> Windows XP kimi, sırf müştəri sistemidir. Ancaq Microsoft bu əməliyyat sisteminin server versiyasını da buraxıb: Windows Server 2008.",
+  "figures": [
+   "V-11",
+   "p791-2"
+  ],
+  "page": 790,
+  "pdf_page": 791,
+  "head": "Vista"
+ },
+ {
+  "id": "visual-basic",
+  "term": "Visual Basic",
+  "body": "Microsoft şirkəti tərəfindən istehsal olunmuş (1991) proqram təminatının işlənib hazırlanması vasitəsi; proqramlaşdırma dili və gəlişdirmə mühitindən ibarətdir. <i>Visual Basic</i> öz ruhunu, üslubunu və qismən sintaksisini sələfi olan Basic dilindən alıb. Eyni zamanda <i>Visual Basic</i> obyekt-yönlü və komponent-yönlü proqramlaşdırma dillərinin elementlərini özündə birləşdirir. Özündən əvvəlki Windows proqramlaşdırma mühitlərindən fərqli olaraq, pəncərələri başlatmaq (<sc>INITIALIZE</sc>), hadisələri emal etmək, yaxud əməliyyat sistemi ilə qarşılıqlı əlaqədə olmaq üçün proqramçılar hər hansı ümumi kod yazmalı deyillər. Hazırkı versiyası <i>Visual Basic.NET</i>, yaxud <i>VB.NET</i> adlanır. <i>Bax</i>: <sc>BASIC, EVENT-DRIVEN PROGRAMMING, OBJECT-ORIENTED PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASIC",
+    "id": "basic"
+   },
+   {
+    "type": "see",
+    "text": "EVENT-DRIVEN PROGRAMMING",
+    "id": "event-driven-programming"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "figures": [
+   "V-12"
+  ],
+  "page": 790,
+  "pdf_page": 791,
+  "head": "Visual Basic"
+ },
+ {
+  "id": "visual-basic.net",
+  "term": "Visual Basic.NET",
+  "expansion": "VB.NET",
+  "body": "Microsoft .NET platformasında reallaşdırılmış və Visual Basic (VB) dilinin növbəti təkamül həlqəsi kimi baxılan obyekt-yönlü proqramlaşdırma dili. <i>VB.NET</i> daha əvvəlki versiya ilə (Visual Basic 6.0) geriyə uyumlu (<sc>BACKWARD COMPATIBLE</sc>) deyil. Əski versiyada olan layihələri (*.vbp) inkişaf etdirmək üçün onları qabaqcadan xüsusi sehrbaz (Migration Wizard) vasitəsilə <i>VB.NET</i> formatına çevirmək lazımdır; ancaq, adətən, çevirmədən sonra mətnləri əhəmiyyətli dərəcədə yenidən işləmək tələb olunur.",
+  "page": 790,
+  "pdf_page": 791,
+  "head": "Visual Basic.NET (VB.NET)"
+ },
+ {
+  "id": "visual-basic-for-applications",
+  "term": "Visual Basic for Applications",
+  "body": "<i>Bax</i>: <sc>VBA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VBA",
+    "id": "vba"
+   }
+  ],
+  "page": 791,
+  "pdf_page": 792,
+  "head": "Visual Basic for Applications"
+ },
+ {
+  "id": "visual-interface",
+  "term": "visual interface",
+  "ru": "визуальный интерфейс",
+  "tr": "görsel arayüz",
+  "az": "vizual interfeys",
+  "body": "<i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 791,
+  "pdf_page": 792,
+  "head": "visual interface ~ визуальный интерфейс ~ görsel arayüz ~ vizual interfeys"
+ },
+ {
+  "id": "visualization",
+  "term": "visualization",
+  "ru": "визуализация",
+  "tr": "görüntüleme",
+  "az": "vizuallaşdırma",
+  "body": "informasiyanın (məsələn, elmi eksperimentin nəticələrinin) istifadəçiyə qrafiklər, diaqramlar, animasiyalar şəklində çatdırılması. İkiölçülü və üçölçülü olur.",
+  "figures": [
+   "p792-3"
+  ],
+  "page": 791,
+  "pdf_page": 792,
+  "head": "visualization ~ визуализация ~ görüntüleme ~ vizuallaşdırma"
+ },
+ {
+  "id": "visual-j#",
+  "term": "Visual J#",
+  "body": "Java dilinə çox bənzəyən proqramlaşdırma dili. Microsoft şirkəti tərəfindən .NET Framework platforması üçün yaradılıb. Xüsusi qeyd etmək lazımdır ki, Visual J# mühitinin dili Java dili deyil, o yalnız Javaya bənzər sintaksisi və mnemonikanı təmin edir; J# (J Sharp) adı da məhz bunu nəzərə çarpdırır. Visual J# dili Visual Studio 2005 tərəfindən dəstəklənirdi, ancaq o, Visual Studio 2008 paketinə daxil edilməyib. Bax: C#, JAVA.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "C#",
+    "id": "c#"
+   },
+   {
+    "type": "see",
+    "text": "JAVA",
+    "id": "java"
+   }
+  ],
+  "figures": [
+   "V-13"
+  ],
+  "page": 791,
+  "pdf_page": 792,
+  "head": "Visual J#"
+ },
+ {
+  "id": "visual-foxpro",
+  "term": "Visual FoxPro",
+  "expansion": "VFP",
+  "body": "mərkəzində relyasiyalı verilənlər bazalarının idarəolunması sistemi olan obyektyönlü və prosedurlu proqramlaşdırma dili. Microsoft şirkəti tərəfindən işlənib hazırlanıb. Əsasında FoxPro proqramlaşdırma dili dayanır. dBase proqramlaşdırma dilinin bazasında hazırlanmış xBase dillər ailəsinə aiddir. Bu ailənin başqa üzvləri Clipper və Recital dilləridir. FoxBASE adlı ilk versiyası 1984-cü ildə Fox Software şirkətində işlənib hazırlanıb. 1992-ci ildə Fox Technologies şirkəti Microsoft tərəfindən alındıqdan sonra, proqram məhsulunun yeni versiyaları önəmli dərəcədə dəyişdirilmiş və adına “Visual” önşəkilçisi əlavə edilmişdir. Orijinal FoxPro proqramının sonuncu 2.6 versiyası DOS, Windows və Unix əməliyyat sistemlərində işləyirdi; Visual FoxPro 3.0 versiyası Mac OS və Windows, daha sonrakı versiyalar isə yalnız Windows tərəfindən dəstəklənirdi. Cari MS Visual FoxPro versiyası COM texnologiyasına əsaslanır. Bax: FOXPRO.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FOXPRO",
+    "id": "foxpro"
+   }
+  ],
+  "figures": [
+   "V-14a",
+   "V-14b"
+  ],
+  "page": 791,
+  "pdf_page": 792,
+  "head": "Visual FoxPro (VFP)"
+ },
+ {
+  "id": "visual-studio",
+  "term": "Visual Studio",
+  "body": "Microsoft şirkətinin istehsalı olan gəlişdirmə mühiti. Bu mühitə aşağıdakı komponentlərdən biri, yaxud bir neçəsi daxil olur: • Visual Basic.NET (Visual Basic) • Visual C++ • Visual C# • Visual F# (Visual Studio 2010 versiyasından daxil edilib) Bir çox təchizat variantında bunlar da var: • Microsoft SQL Server, yaxud Microsoft SQL Server Express Əvəllər Visual Studionun tərkibinə aşağıdakı məhsullar da daxil idi: • Visual InterDev • Visual J++ • Visual J# • Visual FoxPro • Visual Source Safe –",
+  "figures": [
+   "p794-1",
+   "V-15"
+  ],
+  "page": 793,
+  "pdf_page": 794,
+  "head": "Visual Studio"
+ },
+ {
+  "id": "vlsi",
+  "term": "VLSI",
+  "body": "<i>Bax</i>: <sc>VERY-LARGE-SCALE INTEGRATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERY-LARGE-SCALE INTEGRATION",
+    "id": "very-large-scale-integration"
+   }
+  ],
+  "page": 793,
+  "pdf_page": 794,
+  "head": "VLSI"
+ },
+ {
+  "id": "vm",
+  "term": "VM",
+  "body": "<i>Bax</i>: <sc>JVM, VIRTUAL MACHINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JVM",
+    "id": "jvm"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL MACHINE",
+    "id": "virtual-machine"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "VM"
+ },
+ {
+  "id": "vmcms",
+  "term": "VM/CMS",
+  "body": "<i>Bax</i>: <sc>CMS, VM/ESA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CMS"
+   },
+   {
+    "type": "see",
+    "text": "VM/ESA",
+    "id": "vmesa"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "VM/CMS"
+ },
+ {
+  "id": "vmesa",
+  "term": "VM/ESA",
+  "expansion": "Virtual Machine/Enterprise Systems Architecture",
+  "body": "IBM meynfreym kompüterləri (System/370, System/390, zSeries, System z) üçün əməliyyat sistemi. İlk versiyası 1972-ci ildə IBM System/370 kompüterləri üçün buraxılıb.",
+  "figures": [
+   "V-16"
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "VM/ESA (Virtual Machine/Enterprise Systems Architecture)"
+ },
+ {
+  "id": "voice-answer-back",
+  "term": "voice answer back",
+  "expansion": "VAB",
+  "ru": "речевой ответ",
+  "tr": "sesli yanıt",
+  "az": "səsli cavab",
+  "body": "komandalara, yaxud sorğulara cavab olaraq kompüter tərəfindən yazılmış səsli məlumatlardan istifadə.",
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice answer back (VAB) ~ речевой ответ ~ sesli yanıt ~ səsli cavab"
+ },
+ {
+  "id": "voice-input",
+  "term": "voice input",
+  "ru": "речевой ввод",
+  "tr": "ses girişi",
+  "az": "səsli giriş",
+  "body": "səslə verilən, mikrofon və nitqin tanınması texnologiyasının köməyi ilə kompüter vasitəsilə yerinə yetirilən komandalara, yaxud sənəd mətninə çevrilən komandalar. <i>Bax</i>: <sc>SPEECH RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPEECH RECOGNITION",
+    "id": "speech-recognition"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice input ~ речевой ввод ~ ses girişi ~ səsli giriş"
+ },
+ {
+  "id": "voice-mail",
+  "term": "voice mail",
+  "aliases": [
+   "voicemail"
+  ],
+  "ru": "речевая почта",
+  "tr": "sesli posta",
+  "az": "səsli poçt",
+  "body": "danışığın məktub şəklində saxlandığı elektron poçt növü. Ümumi halda: səs şəklində olan məlumatların göndərilməsi, saxlanması və alınması. <i>Bax</i>: <sc>E-MAIL, MAILBOX</sc>; <i>Tut</i>: <sc>VIDEOMAIL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-MAIL",
+    "id": "email"
+   },
+   {
+    "type": "see",
+    "text": "MAILBOX",
+    "id": "mailbox"
+   },
+   {
+    "type": "compare",
+    "text": "VIDEOMAIL",
+    "id": "videomail"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice mail (= voicemail) ~ речевая почта ~ sesli posta ~ səsli poçt"
+ },
+ {
+  "id": "voice-output",
+  "term": "voice output",
+  "body": "<i>Bax</i>: <sc>SPEECH SYNTHESIS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPEECH SYNTHESIS",
+    "id": "speech-synthesis"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice output"
+ },
+ {
+  "id": "voice-over-ip",
+  "term": "Voice over IP",
+  "body": "<i>Bax</i>: <sc>VOIP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOIP",
+    "id": "voip"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "Voice over IP"
+ },
+ {
+  "id": "voice-recognition",
+  "term": "voice recognition",
+  "body": "<i>Bax</i>: <sc>SPEECH RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPEECH RECOGNITION",
+    "id": "speech-recognition"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice recognition"
+ },
+ {
+  "id": "voice-synthesis",
+  "term": "voice synthesis",
+  "body": "<i>Bax</i>: <sc>SPEECH SYNTHESIS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPEECH SYNTHESIS",
+    "id": "speech-synthesis"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "voice synthesis"
+ },
+ {
+  "id": "void",
+  "term": "void",
+  "body": "(<i>ing</i>. “boş”). C++ və bir sıra başqa yüksək səviyyəli proqramlaşdırma dillərində (Java, C#, Objective-C, D və ActionScript) istifadə olunan açar söz. Müəyyən funksiyanın önündə gələn “<i>void</i>” sözü həmin funksiyanın heç nə qaytarmadığını bildirir. <i>Bax</i>: <sc>FUNCTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION",
+    "id": "function"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "void"
+ },
+ {
+  "id": "voip",
+  "term": "VoIP",
+  "expansion": "Voice over IP",
+  "body": "<b>IP üzərindən səs</b>; danışığın paket kommutasiyası şəbəkələri ilə ötürülməsi üçün IP protokolu bazasında qurulmuş texnologiya. Şəhərlərarası və beynəlxalq telefon danışıqlarına sərf olunan xərclərə qənaət etmək üçün istifadə olunur. Bu texnologiya danışıq və verilənlərin inteqrasiyasına imkan verir. Bəzən <i>VoIP</i> termini IP telefoniya (IP Telephony) termini ilə sinonim kimi işlədilir. <i>Bax</i>: <sc>IP TELEPHONY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IP TELEPHONY",
+    "id": "ip-telephony"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "VoIP (Voice over IP)"
+ },
+ {
+  "id": "volatile",
+  "term": "volatile",
+  "ru": "Непостоянный, временный",
+  "tr": "uçucu",
+  "az": "müvəqqəti, uçucu",
+  "head_sense": 1,
+  "body": "yaddaşa yazılan, ancaq proqram işini sona çatdırdıqdan sonra orada saxlanılmayan informasiya haqqında işlədilən termin. <b>2. Энергозависимый</b> ~ <b>uçucu</b>, <b>enerji bağımlı</b> ~ <b>uçucu</b>, <b>enerjidən asılı</b> – elektrik enerjisi kəsildikdə informasiyanı saxlamayan (yaddasaxlama qurğusu).",
+  "page": 794,
+  "pdf_page": 795,
+  "head": "volatile ~ 1. Непостоянный, временный ~ uçucu ~ müvəqqəti, uçucu"
+ },
+ {
+  "id": "volatile-memory",
+  "term": "volatile memory",
+  "ru": "энергозависимая память",
+  "tr": "uçucu bellek",
+  "az": "uçucu yaddaş, enerjidən asılı yaddaş",
+  "body": "sistemdə cərəyan kəsildikdə verilənləri itirən yaddaş (məsələn: kompüterin operativ yaddaşı). Bu termin proqramın gedişi zamanı tərkibi dəyişilə bilən yaddaşa da aid edilə bilər. <i>Tut</i>: <sc>NONVOLATILE MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "NONVOLATILE MEMORY",
+    "id": "nonvolatile-memory"
+   }
+  ],
+  "page": 794,
+  "pdf_page": 795,
+  "head": "volatile memory ~ энергозависимая память ~ uçucu bellek ~ uçucu yaddaş, enerjidən asılı yaddaş"
+ },
+ {
+  "id": "volt",
+  "term": "volt",
+  "ru": "Вольт (В)",
+  "tr": "Volt",
+  "az": "volt",
+  "body": "potensiallar fərqinin (gərginliyin), yaxud elektrik-hərəkət qüvvəsinin ölçü vahidi. <i>1 volt</i> 1 kulon yükü daşıyarkən 1 coul iş görən potensial kimi təyin olunur; eləcə də <i>1 volt</i> 1 om müqavimətdən keçən 1 amper cərəyanın yaratdığı potensialdır.",
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volt ~ Вольт (В) ~ Volt ~ volt"
+ },
+ {
+  "id": "voltage",
+  "term": "voltage",
+  "ru": "напряжение",
+  "tr": "gerilim",
+  "az": "gərginlik",
+  "body": "<i>Bax</i>: <sc>ELECTROMOTIVE FORCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROMOTIVE FORCE",
+    "id": "electromotive-force"
+   }
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "voltage ~ напряжение ~ gerilim ~ gərginlik"
+ },
+ {
+  "id": "voltage-regulator",
+  "term": "voltage regulator",
+  "ru": "регулятор напряжения",
+  "tr": "voltaj regülatörü",
+  "az": "gərginlik tənzimləyicisi",
+  "body": "giriş gərginliyinin oynamasına baxmayaraq öz çıxışında sabit gərginliyi saxlayan sxem və ya sxem komponenti.",
+  "page": 795,
+  "pdf_page": 796,
+  "head": "voltage regulator ~ регулятор напряжения ~ voltaj regülatörü ~ gərginlik tənzimləyicisi"
+ },
+ {
+  "id": "volts-alternating-current",
+  "term": "volts alternating current",
+  "expansion": "VAC",
+  "ru": "напряжение переменного тока",
+  "tr": "alternatif akım gerilimi",
+  "az": "dəyişən cərəyanın gərginliyi",
+  "body": "dəyişən elektrik siqnalının gərginlik ölçüsü. Dəyişən cərəyan öz təbiəti etibarilə sabit cərəyan kimi sabit gərginliyə malik olmur. +10 və –10 volt aralığında dəyişən siqnal 20 <i>VAC</i> kimi ölçüləcək.",
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volts alternating current (VAC) ~ напряжение переменного тока ~ alternatif akım gerilimi ~ dəyişən cərəyanın gərginliyi"
+ },
+ {
+  "id": "volume",
+  "term": "volume",
+  "ru": "том",
+  "tr": "cild",
+  "az": "cild",
+  "body": "verilənləri bənzərsiz adla, yaxud nömrəylə saxlayan diskin və ya lentin əski adı. Bəzi hallarda böyük həcmli sərt disk hər biri ayrıca disk kimi emal olunan ayrı-ayrı <i>cildlərə</i> bölünə bilər.",
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volume ~ том ~ cild ~ cild"
+ },
+ {
+  "id": "volume-label",
+  "term": "volume label",
+  "ru": "метка тома, имя тома",
+  "tr": "birim etiketi",
+  "az": "cildin yarlığı, cildin adı",
+  "body": "adətən, formatlama zamanı diskə, yaxud lentə verilən ad. <i>Cildin yarlığı</i> hərflərdən, rəqəmlərdən, xüsusi simvollardan, yaxud onların kombinasiyasından ibarət ola bilər. MS-DOS-da nadir hallarda <i>cildin yarlığından</i> istifadə olunur. Bəzən <i>cildin yarlığı</i> termininin əvəzinə <i>cildin adı</i> (<sc>VOLUME NAME</sc>) işlədilir. <i>Bax</i>: <sc>VOLUME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLUME",
+    "id": "volume"
+   }
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volume label ~ метка тома, имя тома ~ birim etiketi ~ cildin yarlığı, cildin adı"
+ },
+ {
+  "id": "volume-name",
+  "term": "volume name",
+  "body": "<i>Bax</i>: <sc>VOLUME LABEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLUME LABEL",
+    "id": "volume-label"
+   }
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volume name"
+ },
+ {
+  "id": "volume-reference-number",
+  "term": "volume reference number",
+  "body": "<i>Bax</i>: <sc>VOLUME SERIAL NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLUME SERIAL NUMBER",
+    "id": "volume-serial-number"
+   }
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volume reference number"
+ },
+ {
+  "id": "volume-serial-number",
+  "term": "volume serial number",
+  "ru": "порядковый номер тома",
+  "tr": "birim seri numarası",
+  "az": "cildin seriya nömrəsi",
+  "body": "diski, yaxud lenti tanıtmaq (identifikasiya) etmək üçün vacib olmayan cild nömrəsi. MSDOS-da (4 və yuxarı versiyalarda) formatlanan hər bir diskə <i>cildin seriya nömrəsi</i> verilir. <i>Tut</i>: <sc>VOLUME LABEL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VOLUME LABEL",
+    "id": "volume-label"
+   }
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "volume serial number ~ порядковый номер тома ~ birim seri numarası ~ cildin seriya nömrəsi"
+ },
+ {
+  "id": "von-neumann-architecture",
+  "term": "Von Neumann architecture",
+  "ru": "архитектура фон Неймана",
+  "tr": "Von Neumann mimarisi",
+  "az": "fon Neyman arxitekturası",
+  "body": "mikrokompüterlər də daxil olmaqla adi kompüterlərin konstruksiyasının xarakteristikası. 1945-ci ildə əslən macar olan Amerika alimi Con fon Neyman (John von Neumann) tərəfindən \"First Draft of a Report on the EDVAC\" hesabatında təklif olunmuşdur. Ancaq <i>Fon Neyman arxitekturasının</i> müəlliflik hüququ ona deyil, həmin dövrdə son dərəcə məxfi olan ENIAC kompüterinin gəlişdiriciləri Con Moçli (J. Mauchly) və Con Ekkertə (J. Eckert) məxsusdur. Ona görə də çox zaman bu arxitekturanı Mauçli və Ekkertin işlədikləri universitetin adına görə Priston arxitekturası (<sc>PRINCETON ARCHITECTURE</sc>) adlandırırlar. <i>Fon Neyman arxitekturası</i> kompüterin yaddaşında komandaların və verilənlərin birgə saxlanması prinsipinə əsaslanır. Eyni zamanda bu yanaşma prosessor modulunun proqram və verilənlərin saxlanması qurğularından fiziki ayrılmasını nəzərdə tutur. Komandaların və verilənlərin bir yaddaşda saxlanmasının bir sıra çatışmazlıqları olduğundan Harvard arxitekturası (<sc>HARVARD ARCHITECTURE</sc>) meydana çıxmışdır. <i>Bax</i>: <sc>PARALLEL COMPUTER;</sc> <i>Tut</i><sc>: HARVARD ARCHITECTURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PARALLEL COMPUTER",
+    "id": "parallel-computer"
+   },
+   {
+    "type": "compare",
+    "text": "HARVARD ARCHITECTURE",
+    "id": "harvard-architecture"
+   }
+  ],
+  "figures": [
+   "p796-1",
+   "V-17"
+  ],
+  "page": 795,
+  "pdf_page": 796,
+  "head": "Von Neumann architecture ~ архитектура фон Неймана ~ Von Neumann mimarisi ~ fon Neyman arxitekturası"
+ },
+ {
+  "id": "voxel",
+  "term": "voxel",
+  "ru": "воксел",
+  "tr": "voksel",
+  "az": "voksel",
+  "body": "həcmli görüntü elementi; üçölçülü fəzada rastr elementinin qiymətini özündə saxlayır. “<b>Vo</b>lumetric pi<b>xel</b>” (“həcmli piksel”) sözlərindən yaranıb. <i>Voksellər</i> üçölçülü fəzada piksellərin analoqudur. <i>Voksel</i> modellərdən çox zaman tibbi və elmi informasiyaları vizuallaşdırmaq üçün istifadə olunur. Piksellərdə olduğu kimi, <i>voksellər</i> də fəzadakı koordinatları haqqında informasiyanı özündə saxlamır. Onların koordinatları üçölçülü matrisdəki yerlərinə görə hesablanır. Bununla <i>voksellər</i> vektor qrafikası obyektlərindən fərqlənir, belə ki, vektor qrafikasında obyektlərin dayaq nöqtələrinin (təpələrin) koordinatları və başqa parametrlər məlum olur. Hər bir <i>vokselin</i> müəyyən qiyməti, məsələn, rəngi olur. <i>Voksel</i> modeli saxlamaq üçün X×Y×Z ölçülü massivdən istifadə olunur. Sıxılmamış <i>voksel</i> modelləri vektor modellərlə müqayisədə emal üçün yaddaşda daha çox yer tutur; məsələn, ölçüsü 256×256×256 voksel olan bir sıxılmamış model yaddaşda 32 Mb (256*256*256=16777216 <i>voksel</i> və hər bir <i>voksel</i> üçün minimum 2 bayt ayrılsa, yekun 16777216*2 = 33554432 bayt = 33554432/1024 = 32768 Kb = 32768/1024 = 32 Mb) yer tutacaq, eyni- ölçülü vektor modelinin tutacağı yer isə onlarca və hətta yüzlərcə dəfə az olacaq. <i>Bax</i>: <sc>PIXEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PIXEL",
+    "id": "pixel"
+   }
+  ],
+  "figures": [
+   "V-18"
+  ],
+  "page": 796,
+  "pdf_page": 797,
+  "head": "voxel ~ воксел ~ voksel ~ voksel"
+ },
+ {
+  "id": "vpn",
+  "term": "VPN",
+  "expansion": "Virtual Private Network",
+  "ru": "виртуальная частная сеть",
+  "tr": "sanal özel ağ",
+  "az": "xəyali özəl şəbəkə",
+  "body": "korporativ şəbəkəyə uzaq istifadəçilərin təhlükəsiz daxil olmasını təmin edən altşəbəkə. Bu altşəbəkələrdən, əsasən, məxfi informasiyanın İnternet vasitəsilə təhlükəsiz göndərilməsi üçün istifadə olunur. Belə ki, məxfi verilənlərin IP-paketləri başqa paketlərin içərisinə salınır (inkapsulyasiya) və sonra lazım olan istiqamətlərə yönləndirilir.",
+  "figures": [
+   "V-19"
+  ],
+  "page": 796,
+  "pdf_page": 797,
+  "head": "VPN (Virtual Private Network ~ виртуальная частная сеть ~ sanal özel ağ ~ xəyali özəl şəbəkə)"
+ },
+ {
+  "id": "vram",
+  "term": "VRAM",
+  "body": "<i>Bax</i>: <sc>VIDEO RAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO RAM",
+    "id": "video-ram"
+   }
+  ],
+  "page": 797,
+  "pdf_page": 798,
+  "head": "VRAM"
+ },
+ {
+  "id": "vrc",
+  "term": "VRC",
+  "expansion": "vertical redundancy check",
+  "body": "şaquli artıqlıq yoxlaması; ötürülən verilənlərin dəqiqliyini yoxlamaq üçün istifadə olunan xəta aşkarlama metodu. <i>VRC</i> hər bir ötürülən simvol üçün yardımçı bit (cütlük yoxlaması biti) generasiya edir ki, o da simvolun (baytın) tək (təklik yoxlaması üçün), yaxud cüt (cütlük yoxlaması üçün) sayda bitlərdən ibarət olub-olmadığını müəyyənləşdirir. Qiymət istifadə edilən cütlük yoxlaması tipinə uyğun gəlmirsə, simvol yanlış hesab olunur. <i>Tut</i>: <sc>LRC</sc>; <i>Bax</i>: <sc>PARITY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LRC",
+    "id": "lrc"
+   },
+   {
+    "type": "see",
+    "text": "PARITY",
+    "id": "parity"
+   }
+  ],
+  "page": 797,
+  "pdf_page": 798,
+  "head": "VRC (vertical redundancy check)"
+ },
+ {
+  "id": "vrml",
+  "term": "VRML",
+  "pron": "vermul",
+  "expansion": "Virtual Reality Modeling Language",
+  "ru": "язык моделирования виртуальной реальности",
+  "tr": "sanal gerçeklik modelleme dili",
+  "az": "xəyali gerçəklik modelləşdirmə dili",
+  "body": "üçölçülü səhnələri təsvir etməyə, İnternetdə müxtəlif layihələr üçün animasiyalardan istifadə etməyə imkan verən dil. İlk versiyası Silicon Graphics şirkətində işlənib hazırlanmışdı və Virtual Reality Markup Language adlanırdı. Veb ünvanı: <i>http://www.web3d.org</i>; <i>Bax</i>: <sc>VIRTUAL REALITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIRTUAL REALITY",
+    "id": "virtual-reality"
+   }
+  ],
+  "figures": [
+   "V-20"
+  ],
+  "page": 797,
+  "pdf_page": 798,
+  "head": "VRML <vermul> (Virtual Reality Modeling Language ~ язык моделирования виртуальной реальности ~ sanal gerçeklik modelleme dili ~ xəyali gerçəklik modelləşdirmə dili)"
+ },
+ {
+  "id": "vsn",
+  "term": "VSN",
+  "body": "<i>Bax</i>: <sc>VOLUME SERIAL NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLUME SERIAL NUMBER",
+    "id": "volume-serial-number"
+   }
+  ],
+  "figures": [
+   "V-21"
+  ],
+  "page": 797,
+  "pdf_page": 798,
+  "head": "VSN"
+ },
+ {
+  "id": "vт100",
+  "term": "VТ100",
+  "body": "Digital Equipment Corporation (<sc>DEC</sc>) şirkətinin istehsalı olan video- terminal. 1978-ci ildə buraxılıb.",
+  "page": 797,
+  "pdf_page": 798,
+  "head": "VТ100"
+ }
+]

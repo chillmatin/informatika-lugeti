@@ -1,0 +1,2543 @@
+[
+ {
+  "id": "w3",
+  "term": "W3",
+  "body": "<i>Bax</i>: <sc>WORLD-WIDE WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORLD-WIDE WEB",
+    "id": "world-wide-web"
+   }
+  ],
+  "figures": [
+   "p799-1"
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "W3"
+ },
+ {
+  "id": "w3c",
+  "term": "W3C",
+  "aliases": [
+   "WWWC",
+   "World Wide Web Consortium"
+  ],
+  "body": "World-Wide Web konsorsiumu. 1994-cü ildə yaradılmış bu konsorsiuma onun yaradıcısı Tim Berners-Li (Tim Berners Lee) başçılıq edir. Ümumilikdə 28 ölkədən 350-dən artıq təşkilat onun üzvüdür. Onların arasında Apple, AT&amp;T, America Online, CompuServe, Hewlett Packard, IBM, Microsoft, Netscape Communications, Sony, Xerox və başqa şirkətlər də var. Konsorsiumun vəzifəsi Veb-in funksionallığını yüksəldən vahid standartların (HTML, XML və s. kimi) yaradılması və onların yayılmasıdır. Veb-ünvanı: <i>http://www.w3.org</i>. <i>Bax</i>: <sc>WWW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WWW",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "W3C (= WWWC, World Wide Web Consortium)"
+ },
+ {
+  "id": "w4rez",
+  "term": "w4rez",
+  "body": "<i>Bax</i>: <sc>WAREZ</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WAREZ",
+    "id": "warez"
+   }
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "w4rez"
+ },
+ {
+  "id": "wait-state",
+  "term": "wait state",
+  "ru": "состояние ожидания",
+  "tr": "bekleme durumu",
+  "az": "gözləmə durumu",
+  "body": "yaddaşa müraciət zamanı erişmənin mümkünsüzlüyü haqqında siqnal aldıqdan sonra mərkəzi prosessorun heç nə etmədən bir, yaxud bir neçə takt gözləməsi. Giriş-çıxış və bir sıra başqa hallarda da prosessor <i>gözləmə durumuna</i> keçə bilər. <i>Bax</i>: <sc>ZERO WAIT STATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ZERO WAIT STATE",
+    "id": "zero-wait-state"
+   }
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "wait state ~ состояние ожидания ~ bekleme durumu ~ gözləmə durumu"
+ },
+ {
+  "id": "wallet-pc",
+  "term": "wallet PC",
+  "body": "“cüzdan kompüter”. Elektron pullarla işləmək üçün nəzərdə tutulmuş və hələ ki işlənib hazırlanma mərhələsində olan cib kompüteri. <i>Bax</i>: <sc>E-MONEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-MONEY",
+    "id": "e-money"
+   }
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "wallet PC"
+ },
+ {
+  "id": "wallpaper",
+  "term": "wallpaper",
+  "ru": "обои",
+  "tr": "duvar kağıdı",
+  "az": "divar kağızı",
+  "body": "kompüter texnikasında: qrafik əməliyyat sistemlərində iş masasının tərtibatı üçün görüntü. Bu termindən Microsoft Windows əməliyyat sistemində istifadə olunur, Mac OS sistemində isə “<i>divar kağızı</i>”na “iş masası üçün şəkil” (“desktop picture”) deyilir. İş masası üçün <i>divar kağızı</i> kimi istifadə olunan görüntülər, adətən, rastr görüntülər olur və ölçüləri ekranın çözümlülüyünə uyğun olur ki (məsələn, 1024×768 və ya 1280×1024 piksel), bütün ekranı tutsun. Bəzi əməliyyat sistemlərində, məsələn, Mac OS (8.6 və sonrakı versiyalar), KDE (3.4 və sonrakı versiyalar) və GNOME sistemində <i>divar kağızları</i> vektor formatında da ola bilir. <i>Tut</i>: <sc>SCREEN-SAVER</sc>; <i>Bax</i>: <sc>GUI, SPLASH SCREEN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SCREEN-SAVER",
+    "id": "screen-saver"
+   },
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   },
+   {
+    "type": "see",
+    "text": "SPLASH SCREEN",
+    "id": "splash-screen"
+   }
+  ],
+  "figures": [
+   "W-01"
+  ],
+  "page": 798,
+  "pdf_page": 799,
+  "head": "wallpaper ~ обои ~ duvar kağıdı ~ divar kağızı"
+ },
+ {
+  "id": "wall-transformer",
+  "term": "wall transformer",
+  "ru": "настенный трансформатор",
+  "tr": "duvar transformatörü",
+  "az": "divar transformatoru",
+  "body": "çox zaman başqa elektrik təchizatı komponentlərinə daxil edilən və elektrik rozetinə taxılan kiçik transformator. <i>Divar transformatorları</i> elektrik şəbəkəsinə qoşulmuş avadanlıqları tamamilə yüksək gərginlikli dəyişən cərəyandan kənar tutur. Ona görə də avadanlıqların başqa hissələri deyil, sadəcə, <i>divar transformatoru</i> yanğın təhlükəsizliyi sertifikatlaşmasından keçməlidir<i>.</i> Bu səbəbdən onlar və istehsalçıları çox populyardırlar. <i>Divar transformatorlarının</i> əksəriyyəti aşırı yüklənmə zamanı zərər vermədən yanır; onlarda əvəzlənəbilən qoruyucu (<sc>FUSE</sc>) olmur. Avadanlığın işləməməsi, adətən, <i>divar transformatorunun</i> yanmış olması ilə bağlı olur<i>. Bax</i>: <sc>AC ADAPTER</sc>, <sc>ALTERNATING CURRENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AC ADAPTER",
+    "id": "ac-adapter"
+   },
+   {
+    "type": "see",
+    "text": "ALTERNATING CURRENT",
+    "id": "alternating-current"
+   }
+  ],
+  "figures": [
+   "W-02"
+  ],
+  "page": 799,
+  "pdf_page": 800,
+  "head": "wall transformer ~ настенный трансформатор ~ duvar transformatörü ~ divar transformatoru"
+ },
+ {
+  "id": "wall-wart",
+  "term": "wall wart",
+  "body": "(<i>slenq</i>) “divar ziyili”. <i>Bax</i>: <sc>WALL TRANSFORMER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WALL TRANSFORMER",
+    "id": "wall-transformer"
+   }
+  ],
+  "page": 799,
+  "pdf_page": 800,
+  "head": "wall wart"
+ },
+ {
+  "id": "wan",
+  "term": "WAN",
+  "body": "<i>Bax</i>: <sc>WIDE AREA NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WIDE AREA NETWORK",
+    "id": "wide-area-network"
+   }
+  ],
+  "page": 799,
+  "pdf_page": 800,
+  "head": "WAN"
+ },
+ {
+  "id": "wand",
+  "term": "wand",
+  "ru": "электронный карандаш",
+  "tr": "okuma kalemi",
+  "az": "oxuma qələmi",
+  "body": "planşet qələmi də daxil olmaqla qələm şəklində istənilən əşya; ancaq çox zaman qələm şəklində olan darama qurğusu nəzərdə tutulur. Ştrixli kodların oxunmasında istifadə olunur; bunun üçün qələmin ucunu ştrixli kodun üzərində gəzdirmək lazımdır. <i>Tut</i>: <sc>STYLUS</sc>; <i>Bax</i>: <sc>OPTICAL SCANNER, SCAN HEAD</sc>. <b>WAP</b> &lt;vəp&gt; <b>1.</b> <i>Bax</i>: <sc>WIRELESS ACCESS POINT</sc>. <b>2.</b> (<b>Wireless Application Protocol</b> ~ <b>протокол приложений для беспро- водной связи</b> ~ <b>kablosuz uygulama protokolü</b> ~ <b>naqilsiz rabitə üçün tətbiqi proqramlar protokolu</b>) – xüsusi olaraq GSM şəbəkələri üçün yaradılmış və portativ qurğuların (mobil telefonların, cib kompüterlərinin, peycerlərin, smartfonların, kommunikator və digər terminalların) İnternet şəbəkəsi ilə əlaqəsini qurmaq üçün nəzərdə tutulmuş protokol. Mobil qurğu istifadəçisi <i>WAP-</i>ın köməyi ilə İnternetdən istənilən rəqəmli verilənləri yükləyə bilər. 1997-ci ildə Unwired Planet firması tərəfindən təklif olunub və Ericsson, Motorola, Nokia, Unwired Planet və başqa şirkətlərin dəstəyi ilə WAP Forum təşkilatı tərəfindən işlənib hazırlanıb. <i>Bax</i>: <i>www.wapforum.org</i>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "STYLUS",
+    "id": "stylus"
+   },
+   {
+    "type": "see",
+    "text": "OPTICAL SCANNER",
+    "id": "optical-scanner"
+   },
+   {
+    "type": "see",
+    "text": "SCAN HEAD"
+   },
+   {
+    "type": "see",
+    "text": "WIRELESS ACCESS POINT",
+    "id": "wireless-access-point"
+   },
+   {
+    "type": "see",
+    "text": "www.wapforum.org"
+   }
+  ],
+  "figures": [
+   "W-03"
+  ],
+  "page": 799,
+  "pdf_page": 800,
+  "head": "wand ~ электронный карандаш ~ okuma kalemi ~ oxuma qələmi"
+ },
+ {
+  "id": "war-dialing",
+  "term": "war dialing",
+  "body": "(<i>slenq</i>) “savaş nömrəyığması”; avtomatik nömrəyığan modemdən istifadə etməklə telefon nömrələrini ardıcıl olaraq (məsələn, 000-0000 nömrəsindən 999-9999 nömrəsinədək) yığmaqla onların hansına kompüterin cavab verdiyini müəyyənləşdirmək praktikası. Əgər belə nömrə aşkarlanırsa, onun qoşulduğu kompüterə girməyə cəhd edilir. Dəstəyi qaldıran insan ya müəyyən tonlu səs eşidir, ya da heç nə eşitmir. Bu praktika WarGames (1983) filmindən sonra populyarlaşıb.",
+  "figures": [
+   "W-04"
+  ],
+  "page": 799,
+  "pdf_page": 800,
+  "head": "war dialing"
+ },
+ {
+  "id": "war-driving",
+  "term": "war driving",
+  "body": "(<i>slenq</i>) “savaş sürmə”; naqilsiz şəbəkə vasitəsilə kimsənin kompüterinə qoşulmaq üçün şəhərdə piyada, yaxud avtomobildə dizüstü kompüterlə ora-bura gəzişmək. <i>Tut</i>: <sc>WAR DIALING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "WAR DIALING",
+    "id": "war-dialing"
+   }
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "war driving"
+ },
+ {
+  "id": "warez",
+  "term": "warez",
+  "ru": "варез",
+  "tr": "warez",
+  "az": "varez",
+  "body": "(<i>warez</i> – “software” termininin qısaldılmış cəm halı olan “wares” sözünün slenq versiyası) müəlliflik hüququnu pozmaqla qanunsuz yolla yayılan proqram təminatı. Bu oğurluq proqramlar “sındırılaraq” müəyyən qədər dəyişdirilir və sərbəst istifadə üçün “varez saytlarında” (haker saytlarında) yerləşdirilir. <i>Varez</i> entuziast proqramçılar tərəfindən yaradılır. Bir çox ölkələrin qanunvericiliyində <i>varezin</i> yaradılması və yayılması cinayət hesab olunur. <i>Varez</i> proqramların əksəriyyəti NFO-fayllarla müşayiət olunur ki, orada proqramın təsviri, ondan istifadə üçün qeydlər, eləcə də orijinal proqramı sındıran qrup haqqında informasiya yerləşdirilir. Fəqət bu pis halla yanaşı, <i>varez</i> saytlarının müsbət tərəfi də var. Bu saytlardan proqram təminatı sahəsində ən yeni məlumatlar almaq olar. Son zamanlar isə orada sındırılmış haker proqramları deyil, lisenziyalı demoversiyalar yerləşdirilir. Deyilənlərə görə, proqram təminatı istehsal edən bəzi iri şirkətlər məhsullarının İnternetdə təbliği üçün özləri <i>varez</i> saytlarının xidmətindən istifadə edir. <i>Bax</i>: <sc>PIRACY, .WS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PIRACY",
+    "id": "piracy"
+   },
+   {
+    "type": "see",
+    "text": ".WS",
+    "id": "ws"
+   }
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "warez ~ варез ~ warez ~ varez"
+ },
+ {
+  "id": "warm-boot",
+  "term": "warm boot",
+  "ru": "“теплая” перезагрузка, горячая перезагрузка",
+  "tr": "sıcak önyükleme",
+  "az": "isti önyükləmə",
+  "body": "kompüterin söndürülmədən yenidən yüklənməsi; &lt;Ctrl+Alt+Delete&gt; klavişlər kombinasiyasını, yaxud sistem blokundakı uyğun düyməni (Reset düyməsini) basmaqla yerinə yetirilir. Belə yüklənmədə bəzi əməliyyatlar (məsələn, kompüterin operativ yaddaşının yoxlanması) baş vermir, çünki onlar soyuq önyükləmə zamanı yerinə yetirilir. Ona görə də adi yüklənmə ilə müqayisədə <i>isti önyükləmə</i> daha tez sona çatır. <i>Bax</i>: <sc>BOOT, COLD BOOT, HARD BOOT, REBOOT, SOFT BOOT</sc>; <i>Sin</i>: <sc>WARM START, WARM RESTART</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOT",
+    "id": "boot"
+   },
+   {
+    "type": "see",
+    "text": "COLD BOOT",
+    "id": "cold-boot"
+   },
+   {
+    "type": "see",
+    "text": "HARD BOOT"
+   },
+   {
+    "type": "see",
+    "text": "REBOOT",
+    "id": "reboot"
+   },
+   {
+    "type": "see",
+    "text": "SOFT BOOT"
+   },
+   {
+    "type": "synonym",
+    "text": "WARM START",
+    "id": "warm-start"
+   },
+   {
+    "type": "synonym",
+    "text": "WARM RESTART"
+   }
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "warm boot ~ “теплая” перезагрузка, горячая перезагрузка ~ sıcak önyükleme ~ isti önyükləmə"
+ },
+ {
+  "id": "warm-start",
+  "term": "warm start",
+  "ru": "“теплый” запуск",
+  "tr": "sıcak başlatma",
+  "az": "isti başlatma",
+  "body": "<i>Bax</i>: <sc>WARM BOOT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WARM BOOT",
+    "id": "warm-boot"
+   }
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "warm start ~ “теплый” запуск ~ sıcak başlatma ~ isti başlatma"
+ },
+ {
+  "id": "warp",
+  "term": "Warp",
+  "body": "<i>Bax</i>: <sc>OS/2 WARP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OS/2 WARP"
+   }
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "Warp"
+ },
+ {
+  "id": "wart",
+  "term": "wart",
+  "ru": "бородавка",
+  "tr": "siğil",
+  "az": "ziyil",
+  "body": "(<i>slenq</i>) proqram təminatında: proqram haqqında ümumi təəssüratı korlayan, ancaq onun normal istifadəsinə mane olmayan gərəksiz bir şey.",
+  "page": 800,
+  "pdf_page": 801,
+  "head": "wart ~ бородавка ~ siğil ~ ziyil"
+ },
+ {
+  "id": "watch-icon",
+  "term": "watch icon",
+  "body": "<b>qol saatı simgəsi</b>; kompüterin əməliyyatı başa çatdıranadək istifadəçinin gözləməli olduğunu bildirmək üçün siçan göstəricisinin aldığı xarici görünüş. O, qol saatı şəklində olur. Adətən, Macintosh əməliyyat sistemində Windows əməliyyat sisteminin qum saatının əvəzinə <i>qol saatı simgəsindən</i> istifadə olunur. <i>Bax</i>: <sc>HOURGLASS CURSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HOURGLASS CURSOR",
+    "id": "hourglass-cursor"
+   }
+  ],
+  "figures": [
+   "p802-1"
+  ],
+  "page": 800,
+  "pdf_page": 801,
+  "head": "watch icon"
+ },
+ {
+  "id": "watermark",
+  "term": "watermark",
+  "ru": "водяной знак",
+  "tr": "su seviyesi işareti",
+  "az": "su işarəsi",
+  "body": "<b>1.</b> Mətn prosessorlarında: sənədin hər səhifəsində görünən mətn, yaxud qrafika (məsələn, firmanın loqotipi). <b>2.</b> Kompüter qrafikasında və animasiyada: müəlliflik hüququnu qorumaq üçün görüntünün üzərinə yerləşdirilən görünən, yaxud görünməz işarə.",
+  "page": 801,
+  "pdf_page": 802,
+  "head": "watermark ~ водяной знак ~ su seviyesi işareti ~ su işarəsi"
+ },
+ {
+  "id": "watt",
+  "term": "watt",
+  "ru": "Ватт (Вт)",
+  "tr": "watt",
+  "az": "vatt (Vt)",
+  "body": "elektrik gücünün ölçü vahidi; universal buxar maşınının yaradıcısı Ceyms Vattın (James Watt) şərəfinə adlandırılıb. 1 <i>vatt</i> saniyədə 1 coul enerjinin ayrılmasına bərabərdir. E – potensial, I – cərəyan şiddəti, R – müqavimət, W isə <i>vattla</i> ifadə olunan gücdürsə, onda o, belə hesablana bilər: W = (I) <sc>×</sc> (E), W = (I<sup>2</sup>) <sc>×</sc> (R), yaxud W = E<sup>2</sup> / R. Məsələn, kiçik elektrik fənəri 1–2 <i>Vt</i>, avtomobil radiosu təxminən 5 <i>Vt</i>, toster təxminən 1200 <i>Vt</i> sərf edir. Aşağı gücü olan elektrik dövrələrində ölçmə mikrovatla (0.000001 <i>Vt</i>), yaxud millivatla (0.001 <i>Vt</i>) aparılır; yüksək gücü olan elektrik dövrələrində kilovatlardan (1000 <i>Vt</i>), yaxud meqavatlardan (1000000 <i>Vt</i>) istifadə olunur.",
+  "page": 801,
+  "pdf_page": 802,
+  "head": "watt ~ Ватт (Вт) ~ watt ~ vatt (Vt)"
+ },
+ {
+  "id": "watt-hour",
+  "term": "watt-hour",
+  "ru": "ватт-час",
+  "tr": "watt-saat",
+  "az": "vatt-saat",
+  "body": "hasil edilmiş və ya istifadə olunmuş, o cümlədən görülmüş işin miqdarının ölçü vahidi. 1 <i>vatt-saat</i> = 3600 coul. <i>Bax</i>: <sc>WATT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WATT",
+    "id": "watt"
+   }
+  ],
+  "page": 801,
+  "pdf_page": 802,
+  "head": "watt-hour ~ ватт-час ~ watt-saat ~ vatt-saat"
+ },
+ {
+  "id": "wav",
+  "term": ".wav",
+  "body": "Microsoft Windows əməliyyat sistemində rəqəmli səs fayllarının uzantısı.",
+  "page": 801,
+  "pdf_page": 802,
+  "head": ".wav"
+ },
+ {
+  "id": "wave",
+  "term": "wave",
+  "ru": "волна, колебание",
+  "tr": "dalga",
+  "az": "dalğa",
+  "body": "rəqsli, yaxud periodik xarakterli istənilən siqnal, maneə, yaxud dəyişiklik; məsələn, işıq, yaxud səs <i>dalğaları</i>. Elektronikada: <i>dalğa</i> (<i>dalğa forması</i>) termini amplituda və zamana görə dəyişilən elektrik siqnalına aid işlədilir.",
+  "page": 801,
+  "pdf_page": 802,
+  "head": "wave ~ волна, колебание ~ dalga ~ dalğa"
+ },
+ {
+  "id": "waveform",
+  "term": "waveform",
+  "ru": "форма волны",
+  "tr": "dalga biçimi",
+  "az": "dalğa forması",
+  "body": "dalğanın amplitudasının zamana görə dəyişdiyi prosesi qrafik təsvir etmək üçün işlədilən termin. <i>Bax</i>: <sc>PERIOD, PHASE, WAVELENGTH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PERIOD",
+    "id": "period"
+   },
+   {
+    "type": "see",
+    "text": "PHASE",
+    "id": "phase"
+   },
+   {
+    "type": "see",
+    "text": "WAVELENGTH",
+    "id": "wavelength"
+   }
+  ],
+  "figures": [
+   "W-05"
+  ],
+  "page": 801,
+  "pdf_page": 802,
+  "head": "waveform ~ форма волны ~ dalga biçimi ~ dalğa forması"
+ },
+ {
+  "id": "wavelength",
+  "term": "wavelength",
+  "ru": "длина волны",
+  "tr": "dalga boyu",
+  "az": "dalğa uzunluğu",
+  "body": "periodik siqnalın iki ardıcıl yerləşmiş zirvəsi, yaxud çökəyi arasındakı məsafə. <i>Dalğa uzunluğu</i> yunan hərfi λ ilə işarə olunur; o, tezlik və siqnalın yayılma sürət ilə aşağıdakı münasibətlə birbaşa bağlıdır: <i>dalğa uzunluğu</i> = sürət / tezlik; məsələn, elektromaqnit şüalanması üçün: <i>dalğa uzunluğu</i> (metrlə) bərabərdir 300000000 m/san (işıq sürəti) bölünsün siqnalın tezliyi (herslə); havada yayılan səsin <i>dalğa uzunluğu</i> (metrlə) bərabərdir 335 m/san bölünsün dalğa tezliyinə (herslə). <i>Bax</i>: <sc>FREQUENCY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FREQUENCY",
+    "id": "frequency"
+   }
+  ],
+  "page": 801,
+  "pdf_page": 802,
+  "head": "wavelength ~ длина волны ~ dalga boyu ~ dalğa uzunluğu"
+ },
+ {
+  "id": "waz",
+  "term": "waz^",
+  "body": "“What's up?” (“Nə oldu?”) ifadəsinin onlayn abreviaturası.",
+  "page": 802,
+  "pdf_page": 803,
+  "head": "waz^"
+ },
+ {
+  "id": "wbasayc",
+  "term": "WBASAYC",
+  "body": "“<b>w</b>rite <b>b</b>ack <b>a</b>s <b>s</b>oon <b>a</b>s <b>y</b>ou <b>c</b>an” (“imkan olan kimi cavab yaz”) ifadəsinin onlayn abreviaturası.",
+  "page": 802,
+  "pdf_page": 803,
+  "head": "WBASAYC"
+ },
+ {
+  "id": "weak-typing",
+  "term": "weak typing",
+  "ru": "слабая типизация",
+  "tr": "zayıf türlendirme",
+  "az": "zəif tipləşdirmə",
+  "body": "proqramlaşdırma dillərində: proqramın icrası zamanı dəyişənin verilənlər tipini dəyişməyin mümkün olması xassəsi; məsələn, C dili belə xassəyə malikdir. <i>Tut</i>: <sc>STRONG TYPING</sc>; <i>Bax</i>: <sc>DATA TYPE, VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "STRONG TYPING",
+    "id": "strong-typing"
+   },
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   },
+   {
+    "type": "see",
+    "text": "VARIABLE",
+    "id": "variable"
+   }
+  ],
+  "page": 802,
+  "pdf_page": 803,
+  "head": "weak typing ~ слабая типизация ~ zayıf türlendirme ~ zəif tipləşdirmə"
+ },
+ {
+  "id": "web",
+  "term": "Web",
+  "body": "<i>Bax</i>: <sc>WORLD-WIDE WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORLD-WIDE WEB",
+    "id": "world-wide-web"
+   }
+  ],
+  "figures": [
+   "W-06"
+  ],
+  "page": 802,
+  "pdf_page": 803,
+  "head": "Web"
+ },
+ {
+  "id": "web-2",
+  "term": "WEB",
+  "body": "“savadlı proqramlaşdırma” məqsədilə 1981-ci ildə Donald Knut (Donald E. Knuth) tərəfindən yaradılmış proqramlaşdırma sistemi. İdeya ondan ibarətdir ki, proqram təminatı bədii əsər kimi yazılmalıdır: qaynaq kodu açıqlayıcı mətnin içərisinə yerləşdirilməlidir; proqramlaşdırma dillərinin əksəriyyətində isə əksinədir: qaynaq kodu insan üçün rahat oxunan sıra ilə deyil, kompilyatorun tələb etdiyi qaydada yazılır. <i>WEB</i> iki əlavə proqramdan ibarətdir: ilkin mətnlərdən kompilyasiya oluna bilən Pascal kodunu yaradan TANGLE proqramı və TeX-dən istifadə etməklə gözəl tərtib olunmuş, çap ediləbilən sənədlər yaradan WEAVE proqramı. <i>WEB</i> sistemində yazılmış ən əhəmiyyətli proqramlar TeX və Metafont-dur. <i>Bax</i>: <sc>LITERATE PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LITERATE PROGRAMMING",
+    "id": "literate-programming"
+   }
+  ],
+  "figures": [
+   "p803-1"
+  ],
+  "page": 802,
+  "pdf_page": 803,
+  "head": "WEB"
+ },
+ {
+  "id": "web-1.0",
+  "term": "Web 1.0",
+  "body": "Web 2.0 termini meydana çıxanadək WWW statusuna və istifadə olunan istənilən veb-sayt dizayn üslubuna aid olan anlayış. Bu termin 2001-ci ildə çoxlarının İnternet sahəsində inqilab hesab etdiyi “dot-kom qabarcığı” (<sc>DOT-COM BUBBLE</sc>) hadisəsindən əvvəlki İnterneti təsvir etmək üçün yaradılıb. Başqa sözlə, <i>Web 1.0</i> anlayışını, sadəcə, belə ifadə etmək olar: “Web 2.0-dək olan Veb”. <i>Web 1.0</i> üçün xarakterik olan cəhətlər: • İstifadəçilər tərəfindən generasiya olunan dinamik kontent əvəzinə statik səhifələr. • “Kasıb” hipermətnlər (kontentin çox hissəsi faktik olaraq sadə mətnlər idi). • Freymlərdən istifadə. • İnteraktivlik vermək üçün qonaq kitablarından, forumlardan və ya gap xidmətlərindən istifadə cəhdləri. • Dəstəklənən brauzerləri göstərmək üçün 88×31 ölçülü GIF formatlı düymələr. • CMS vasitələri ilə informasiyanın toplanması əvəzinə informerlərdən (hava, valyuta kursları və s.) istifadə. • Saytın daha korrekt əks olunduğu ekran ölçülərinin göstərilməsi.",
+  "page": 802,
+  "pdf_page": 803,
+  "head": "Web 1.0"
+ },
+ {
+  "id": "web-2.0",
+  "term": "Web 2.0",
+  "body": "istifadəçilərin özləri tərəfindən aktiv inkişaf etdirilən və təkmilləşdirilən layihələr və xidmətlər: bloqlar, wiki, sosial şəbəkələr və s.",
+  "page": 802,
+  "pdf_page": 803,
+  "head": "Web 2.0"
+ },
+ {
+  "id": "web-3.0",
+  "term": "Web 3.0",
+  "body": "İnternet-texnologiyalarının Web 2.0 konsepsiyasından sonrakı inkişaf konsepsiyası. Netscape Communications şirkətinin rəhbəri Ceyson Kalakanis (Jason Calacanis) tərəfindən təklif olunub. Mahiyyəti ondadır ki, Web 2.0 yalnız texnoloji platformadır, <i>Web 3.0</i> isə onun əsasında peşəkarların gücü ilə yüksəkkeyfiyyətli kontent və servislər yaratmağa imkan verəcək.",
+  "figures": [
+   "p804-1"
+  ],
+  "page": 802,
+  "pdf_page": 803,
+  "head": "Web 3.0"
+ },
+ {
+  "id": "web-address",
+  "term": "web address",
+  "ru": "веб-адрес",
+  "tr": "web adresi",
+  "az": "veb-ünvan",
+  "body": "<i>Bax</i>: <sc>URL.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web address ~ веб-адрес ~ web adresi ~ veb-ünvan"
+ },
+ {
+  "id": "web-browser",
+  "term": "web browser",
+  "aliases": [
+   "browser"
+  ],
+  "ru": "браузер, веб-обозреватель",
+  "tr": "web tarayıcısı, ağ gözatıcısı",
+  "az": "veb-brauzer",
+  "body": "İnternetdə veb-saytlara baxmaq, yəni veb-səhifələrə sorğu vermək, onları emal etmək, ekrana çıxarmaq və bir səhifədən başqasına keçmək üçün proqram təminatı. Çağdaş <i>brauzerlərin</i> əksəriyyəti faylları FTP-serverlərindən yükləmək imkanına da malikdir. Populyar brauzerlərin, demək olar ki, hamısı havayı, yaxud başqa proqramlarla “bir dəstdə” yayılır: <sc>INTERNET EXPLORER</sc> (Microsoft Windows ilə), <sc>MOZILLA FIREFOX</sc> (Linux-un bir çox distributivləri, məsələn, Ubuntu ilə), <sc>SAFARI</sc> (Mac OS X ilə və Microsoft Windows üçün havayı), <sc>GOOGLE CHROME</sc> (havayı), <sc>OPERA</sc> (havayı).",
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web browser (= browser) ~ браузер, веб-обозреватель ~ web tarayıcısı, ağ gözatıcısı ~ veb-brauzer"
+ },
+ {
+  "id": "webcam",
+  "term": "webcam",
+  "expansion": "web cam",
+  "ru": "веб-камера",
+  "tr": "web kamerası",
+  "az": "veb-kamera",
+  "body": "web + (cam)era; görüntülərin lokal şəbəkədə, yaxud İnternetdə ötürülməsi üçün istifadə olunan rəqəmsal videokamera.",
+  "figures": [
+   "W-07"
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "webcam (web cam) ~ веб-камера ~ web kamerası ~ veb-kamera"
+ },
+ {
+  "id": "webcast",
+  "term": "webcast",
+  "body": "(<b>web</b> broad<b>cast</b>) bir hadisənin İnternet üzərindən yayımı. <i>Tut</i>: <sc>INTERNET RADIO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERNET RADIO",
+    "id": "internet-radio"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "webcast"
+ },
+ {
+  "id": "web-design",
+  "term": "web design",
+  "ru": "веб-дизайн",
+  "tr": "web tasarım",
+  "az": "veb-dizayn",
+  "body": "veb-saytların (<sc>WEB SITE</sc>) planlaşdırılması və yaradılması. İnternet-saytın dizaynı ilə poliqrafiya məhsullarının dizaynı arasında ortaq cəhətlər çoxdur. Səhifələyicilər kimi, veb-dizayner də mətn və qrafik informasiya ilə işləyir. Bununla belə, bəzi məqamlar vardır ki, onlar <i>veb-dizayn</i> üçün vacibdir: 1. İstifadəçi səhifəni oxumur, onu gözdən keçirir. Özü də bu zaman onun baxışları çox xaotik ola bilər. Bu o deməkdir ki, elə bir maket qurmaq lazımdır ki, istifadəçi bir baxışda ondan “baş çıxara” bilsin, özü üçün lazım olan açar sözləri, görüntüləri tapsın. 2. Jurnalın yaradıcı heyəti həmişə üzərində işlədiyi vərəqin ölçülərini dəqiq bilir. Sayt isə müxtəlifölçülü monitorlarda təxminən eyni cür görünməlidir. Bu tələbi yerinə yetirmək heç də həmişə asan olmur. 3. Yeni jurnalı əlinə götürən kəs bir baxışda informasiyanın həcmini müəyyənləşdirə bilər. Tanış olmadığımız sayta daxil olduqda isə biz orada neçə səhifənin olduğunu təxmini də olsa deyə bilmirik. 4. Veb-saytın dizayneri həmişə ziddiyyətli vəziyyətlə qarşılaşır. Bir tərəfdən onun maketinin interfeysi başqa saytlara bənzəməlidir, digər tərəfdən isə o, orijinal olmalıdır.",
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web design ~ веб-дизайн ~ web tasarım ~ veb-dizayn"
+ },
+ {
+  "id": "web-hosting",
+  "term": "web hosting",
+  "body": "<i>Bax</i>: <sc>HOSTING SERVICE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HOSTING SERVICE",
+    "id": "hosting-service"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web hosting"
+ },
+ {
+  "id": "webliography",
+  "term": "webliography",
+  "body": "(<i>slenq</i>) <b>veblioqrafiya</b>; konkret mövzu üzrə veb-əsaslı sənədlərin siyahısı.",
+  "page": 803,
+  "pdf_page": 804,
+  "head": "webliography"
+ },
+ {
+  "id": "web-log",
+  "term": "web log",
+  "body": "<i>Bax</i>: <sc>BLOG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLOG",
+    "id": "blog"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web log"
+ },
+ {
+  "id": "webmaster",
+  "term": "webmaster",
+  "ru": "веб-мастер",
+  "tr": "ağ yöneticisi",
+  "az": "veb-master",
+  "body": "veb-saytların yaradılmasına və onların idarəolunmasına cavabdeh olan mütəxəssis. Çox zaman “veb-sayt administratoru” termininə sinonim kimi işlədilir. <i>Bax</i>: <sc>WEB SITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WEB SITE",
+    "id": "web-site"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "webmaster ~ веб-мастер ~ ağ yöneticisi ~ veb-master"
+ },
+ {
+  "id": "web-page",
+  "term": "web page",
+  "ru": "веб-страница",
+  "tr": "ağsayfası",
+  "az": "veb-səhifə",
+  "body": "Veb-də yerləşdirilmiş HTML-sənəd. Hər bir veb-səhifə obyektlərdən ibarətdir. Bunlar HTML-fayl, qrafik formatların birində olan görüntü, Java-aplet və başqa obyektlər ola bilər. Hər bir <i>veb-səhifənin</i> öz URL ünvanı olur. Adətən, <i>veb-səhifə</i> təməl HTML-fayldan və URL-istinadları bu faylda göstərilmiş obyektlərdən ibarət olur. <i>Bax</i>: <sc>DYNAMIC WEB PAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DYNAMIC WEB PAGE"
+   }
+  ],
+  "page": 803,
+  "pdf_page": 804,
+  "head": "web page ~ веб-страница ~ ağsayfası ~ veb-səhifə"
+ },
+ {
+  "id": "web-page-design",
+  "term": "web page design",
+  "body": "<i>Bax</i>: <sc>WEB DESIGN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WEB DESIGN",
+    "id": "web-design"
+   }
+  ],
+  "figures": [
+   "p805-1",
+   "p805-3"
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web page design"
+ },
+ {
+  "id": "web-page-title",
+  "term": "web page title",
+  "ru": "название веб-страницы",
+  "tr": "ağsayfası başlığı",
+  "az": "veb-səhifənin başlığı",
+  "body": "veb-brauzerin başlıq zolağında görünən açıqlayıcı mətn. İstifadəçi veb-səhifəyə işarət (<sc>BOOKMARK)</sc> yaradarkən ad kimi <i>veb-səhifə başlığından</i> istifadə olunur.",
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web page title ~ название веб-страницы ~ ağsayfası başlığı ~ veb-səhifənin başlığı"
+ },
+ {
+  "id": "web-search",
+  "term": "web search",
+  "ru": "поиск в интернете",
+  "tr": "web'de arama",
+  "az": "veb-də axtarış",
+  "body": "<i>Bax</i>: <sc>SEARCH ENGINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SEARCH ENGINE",
+    "id": "search-engine"
+   }
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web search ~ поиск в интернете ~ web'de arama ~ veb-də axtarış"
+ },
+ {
+  "id": "web-server",
+  "term": "web server",
+  "ru": "веб-сервер",
+  "tr": "web sunucusu",
+  "az": "veb-server",
+  "body": "istifadəçilərə İnternet və İntranet şəbəkələrinin xidmətlərinə və veb-səhifələrə erişməyə imkan verən kompüter. Bu funksiyanı yerinə yetirən proqram təminatına da <i>veb-server</i> deyilir. <i>Veb-server</i> informasiyanın saxlanmasını, təşkilini və göndərilməsini təmin edir. <i>Veb-server</i> brauzerdən qəbul etdiyi sorğu əsasında tapdığı sənədin surətini istifadəçiyə göndərir. İstifadəçi kompüteri ilə <i>veb-server</i> arasında verilənlərin mübadiləsi HTTP protokolu üzrə aparılır. <i>Veb-serverin</i> əsas funksiyalarından biri sistemin təhlükəsizliyini təmin etməkdir. İnternetdə <i>veb-serverlərlə</i> yanaşı, başqa növ serverlərdən də istifadə olunur: elektron poçt serverləri, FTP serverləri (fayllarla mübadilə üçün nəzərdə tutulub), İnternet-telefoniya (IP telefoniya) serverləri, İnternet vasitəsilə radio və videoyayım serverləri. Hazırda İnternet şəbəkələrində daha çox iki növ <i>veb-server</i> proqramından istifadə olunur: Microsoft Internet Information Server (IIS) və Apache. <i>Bax</i>: <sc>APACHE, SERVER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APACHE",
+    "id": "apache"
+   },
+   {
+    "type": "see",
+    "text": "SERVER",
+    "id": "server"
+   }
+  ],
+  "figures": [
+   "W-08"
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web server ~ веб-сервер ~ web sunucusu ~ veb-server"
+ },
+ {
+  "id": "web-sight",
+  "term": "web sight",
+  "body": "“<sc>WEB SITE”</sc> termini üçün geniş yayılmış yazılış xətası. Veb səhifələrin qrupu <i>sight</i> (görünüş) deyil, <i>site</i> (yerləşmə yeri) adlanır.",
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web sight"
+ },
+ {
+  "id": "web-site",
+  "term": "web site",
+  "expansion": "site",
+  "ru": "веб-сайт",
+  "tr": "web sitesi",
+  "az": "veb-sayt",
+  "body": "ümumi ad, mövzu və naviqasiya sistemi ilə bağlı olan veb-səhifələr qrupu. Çox böyük ölçülü <i>sayt</i> bir neçə veb-serverdə yerləşə bilər, ancaq çox zaman bir serverdə bir neçə <i>sayt</i> yerləşdirilir. <i>Bax</i>: <sc>BANNER, DEEP LINK, HOME PAGE, STALE LINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BANNER",
+    "id": "banner"
+   },
+   {
+    "type": "see",
+    "text": "DEEP LINK",
+    "id": "deep-link"
+   },
+   {
+    "type": "see",
+    "text": "HOME PAGE",
+    "id": "home-page"
+   },
+   {
+    "type": "see",
+    "text": "STALE LINK",
+    "id": "stale-link"
+   }
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "web site (site) ~ веб-сайт ~ web sitesi ~ veb-sayt"
+ },
+ {
+  "id": "weld",
+  "term": "weld",
+  "body": "<b>qaynaqetmə</b>; vektor qrafikasında: iki və ya daha çox obyektin elə birləşdirilməsidir ki, nəticədə alınan tək obyekt qrupdakı obyektlərin konturu olsun. <i>Tut</i>: <sc>COMBINE</sc>; <i>Bax</i>: <sc>GROUP</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMBINE"
+   },
+   {
+    "type": "see",
+    "text": "GROUP",
+    "id": "group"
+   }
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "weld"
+ },
+ {
+  "id": "well-behaved",
+  "term": "well-behaved",
+  "ru": "правильно работающая",
+  "tr": "iyi davranışlı",
+  "az": "yaxşı işləyən",
+  "body": "hətta yanlış giriş verilənləri ilə də düzgün işləyən proqrama, yaxud xüsusi proqramlaşdırma mühitinin qaydalarına tabe olan proqrama aid işlədilən termin. Əməliyyat sistemlərinin istehsalçıları tez-tez vəd verirlər ki, <i>yaxşı işləyən</i> proqramlar əməliyyat sisteminin genişləndirilmiş yeni versiyaları ilə aşağıdan yuxarıya uyarlı olacaq.",
+  "page": 804,
+  "pdf_page": 805,
+  "head": "well-behaved ~ правильно работающая ~ iyi davranışlı ~ yaxşı işləyən"
+ },
+ {
+  "id": "wep",
+  "term": "WEP",
+  "expansion": "Wired Equivalent Privacy",
+  "body": "Wi-Fi şəbəkələrinin təhlükəsizliyini təmin etmək üçün alqoritm. Naqilsiz şəbəkənin səlahiyyətli istifadəçilərinin məxfiliyini qorumaq və ötürülən verilənləri dinləmələrdən mühafizə etmək üçün istifadə olunur. <i>WEP-</i>in bir-birindən yalnız şifrləmə açarının uzunluğuna görə fərqlənən iki növü vardır: WEP-40 və WEP-104. Hazırda bu texnologiya köhnəlib, çünki bir neçə dəqiqəyə sındırıla bilir. Buna baxmayaraq hələ də geniş istifadə olunur. Wi-Fi şəbəkələrində təhlükəsizlik üçün WPA-dan istifadə etmək məsləhət görülür. <i>WEP</i>-i çox zaman yanlış olaraq “Wireless Encryption Protocol” adlandırırlar. <i>Bax</i>: <sc>WI-FI, WIRELESS NETWORK, WPA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WI-FI",
+    "id": "wi-fi"
+   },
+   {
+    "type": "see",
+    "text": "WIRELESS NETWORK",
+    "id": "wireless-network"
+   },
+   {
+    "type": "see",
+    "text": "WPA",
+    "id": "wpa"
+   }
+  ],
+  "figures": [
+   "p806-1"
+  ],
+  "page": 804,
+  "pdf_page": 805,
+  "head": "WEP (Wired Equivalent Privacy)"
+ },
+ {
+  "id": "whatsapp-messenger",
+  "term": "WhatsApp Messenger",
+  "body": "smartfonlarla ani məlumat mübadiləsi aparmaq üçün tətbiqi proqram. Tamamilə ödənişsiz olan bu xidmət vasitəsilə SMS-ə bənzər məlumatlara şəkillər, videolar, istinadlar, yaxud hər hansı fayl qoşmaq olar.",
+  "page": 805,
+  "pdf_page": 806,
+  "head": "WhatsApp Messenger"
+ },
+ {
+  "id": "what-if-evaluation",
+  "term": "“what-if” evaluation",
+  "ru": "оценка “что если”",
+  "tr": "“ne olur-eğer” değerlendirmesi",
+  "az": "“nə olur-əgər” qiymətləndirməsi",
+  "body": "düsturda müxtəlif hallara baxılması üsulu; məsələn, Microsoft Excel proqramında istifadəçi xanaya fərqli qiymətlər yazmaqla <i>“nə olur-əgər” qiymətləndirməsini</i> yerinə yetirmək və nəticələri müqayisə etmək imkanına malikdir.",
+  "page": 805,
+  "pdf_page": 806,
+  "head": "“what-if” evaluation ~ оценка “что если” ~ “ne olur-eğer” değerlendirmesi ~ “nə olur-əgər” qiymətləndirməsi"
+ },
+ {
+  "id": "wheel",
+  "term": "wheel",
+  "body": "(<i>slenq</i>) “təkər”; konkret sistem resurslarına erişməsinə məhdudiyyət olmayan kimsə.",
+  "page": 805,
+  "pdf_page": 806,
+  "head": "wheel"
+ },
+ {
+  "id": "wheel-printer",
+  "term": "wheel printer",
+  "ru": "колёсное печатающее устройство",
+  "tr": "tekerli yazıcı",
+  "az": "təkərli printer",
+  "body": "<i>Bax</i>: <sc>DAISY-WHEEL PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DAISY-WHEEL PRINTER",
+    "id": "daisy-wheel-printer"
+   }
+  ],
+  "page": 805,
+  "pdf_page": 806,
+  "head": "wheel printer ~ колёсное печатающее устройство ~ tekerli yazıcı ~ təkərli printer"
+ },
+ {
+  "id": "whetstone",
+  "term": "Whetstone",
+  "body": "kompüterlərin məhsuldarlığını qiymətləndirmək üçün etalon testi. Sürüşkən nöqtəli əməllərin sürətini və səmərəliliyini ölçməklə müəyyən olunur. Bu testin nəticəsi “<i>whetstone</i>” adlandırılan vahidlə verilir. <i>Whetstone</i> testi o qədər də faydalı deyil, çünki onun verdiyi nəticələr başqa etalon testlərinin, məsələn, Dhrystone-nun, “Eratosfen ələyi”nin verdiyi nəticələrlə uyuşmur. <i>Bax</i>: <sc>BENCHMARK, DHRYSTONE, SIEVE OF ERATOSTHENES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BENCHMARK",
+    "id": "benchmark"
+   },
+   {
+    "type": "see",
+    "text": "DHRYSTONE",
+    "id": "dhrystone"
+   },
+   {
+    "type": "see",
+    "text": "SIEVE OF ERATOSTHENES",
+    "id": "sieve-of-eratosthenes"
+   }
+  ],
+  "page": 805,
+  "pdf_page": 806,
+  "head": "Whetstone"
+ },
+ {
+  "id": "whidbey",
+  "term": "Whidbey",
+  "body": "Microsoft Visual Studio proqramlaşdırma mühitinin Visual Studio 2005 versiyasının kod adı. Sietl şəhərindən təxminən 48 km şimalda yerləşən adanın adıdır. <i>Whidbey</i> adası Vaşinqton ştatında (ABŞ) Island County adalar qrupuna daxil olan doqquz adadan ən böyüyüdür. <i>Bax</i>: <sc>VISUAL STUDIO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISUAL STUDIO",
+    "id": "visual-studio"
+   }
+  ],
+  "page": 805,
+  "pdf_page": 806,
+  "head": "Whidbey"
+ },
+ {
+  "id": "whistler",
+  "term": "Whistler",
+  "body": "işlənib hazırlanma mərhələsində Windows XP əməliyyat sisteminin daxili kod adı. <i>Tut</i>: <sc>BLACKCOMB, CAIRO, CHICAGO, LONGHORN, MEMPHIS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BLACKCOMB",
+    "id": "blackcomb"
+   },
+   {
+    "type": "compare",
+    "text": "CAIRO",
+    "id": "cairo"
+   },
+   {
+    "type": "compare",
+    "text": "CHICAGO",
+    "id": "chicago"
+   },
+   {
+    "type": "compare",
+    "text": "LONGHORN",
+    "id": "longhorn"
+   },
+   {
+    "type": "compare",
+    "text": "MEMPHIS",
+    "id": "memphis"
+   }
+  ],
+  "page": 805,
+  "pdf_page": 806,
+  "head": "Whistler"
+ },
+ {
+  "id": "whiteboard",
+  "term": "whiteboard",
+  "aliases": [
+   "white board",
+   "shared white board"
+  ],
+  "ru": "белая доска",
+  "tr": "beyaz tahta",
+  "az": "ağ lövhə",
+  "body": "<b>1.</b> Ağ rəngli elektron lövhə; belə lövhələrdə rəngli markerlərlə yazılan informasiyanı eyni zamanda kompüterin ekranına da çıxarmaq olur. <b>2.</b> Kompüterləşdirilmiş təqdimatlar üçün proyeksiya avadanlığı. <b>3.</b> Rastr görüntülərin qrafik redaktoru şəklində proqram vasitəsi; videokonfrans (<sc>VIDEOCONFERENCING</sc>) iştirakçıları başqa abonentlərə göstərmək istədiklərini yazmaq və ya çəkmək (təbaşirlə lövhədə olduğu kimi) üçün belə “<i>ağ lövhə</i>”lərdən istifadə edirlər.",
+  "page": 805,
+  "pdf_page": 806,
+  "head": "whiteboard (= white board, = shared white board) ~ белая доска ~ beyaz tahta ~ ağ lövhə"
+ },
+ {
+  "id": "white-hat",
+  "term": "white hat",
+  "ru": "“белая шляпа”",
+  "tr": "beyaz şapka",
+  "az": "ağ şlyapa",
+  "body": "özünün kompüter sistemində olan zəif yerləri aşkarlmaq məqsədilə (yaxşı niyyətlə) onu sındırmaq üçün müəyyən təşkilat tərəfindən muzdla tutulmuş kompüter hakeri. <i>Tut</i>: <sc>BLACK HAT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BLACK HAT",
+    "id": "black-hat"
+   }
+  ],
+  "page": 805,
+  "pdf_page": 806,
+  "head": "white hat ~ “белая шляпа” ~ beyaz şapka ~ ağ şlyapa"
+ },
+ {
+  "id": "white-noise",
+  "term": "white noise",
+  "ru": "белый шум",
+  "tr": "beyaz uğultu",
+  "az": "ağ uğultu",
+  "body": "bərabər paylanmış spektrli uğultu. Akustik <i>ağ uğultunun</i> fışıltılı səsi olur. <i>Ağ uğultuya</i> misal kimi yaxındakı şəlalənin səsini göstərmək olar (uzaq şəlalənin uğultusu çəhrayıdır, çünki havada səsin yüksək tezlikli komponentləri aşağı tezlikli komponentlərlə müqayisədə daha tez sönür). Təbiətdə və texnikada “xalis” <i>ağ uğultuya</i> rast gəlinmir, ancaq baxılan tezlik diapazonunda spektral sıxlığı eyni (yaxud azacıq fərqli) olan istənilən uğultu <i>ağ uğultu</i> kateqoriyasına aid edilir. <i>Bax</i>: <sc>NOISE, PINK NOISE, RANDOM NOISE</sc>. ■",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NOISE"
+   },
+   {
+    "type": "see",
+    "text": "PINK NOISE",
+    "id": "pink-noise"
+   },
+   {
+    "type": "see",
+    "text": "RANDOM NOISE",
+    "id": "random-noise"
+   }
+  ],
+  "figures": [
+   "W-09",
+   "p807-2"
+  ],
+  "page": 806,
+  "pdf_page": 807,
+  "head": "white noise ~ белый шум ~ beyaz uğultu ~ ağ uğultu"
+ },
+ {
+  "id": "white-paper",
+  "term": "White paper",
+  "ru": "Белая книга",
+  "tr": "Beyaz kitap",
+  "az": "Ağ kitab",
+  "body": "gəlişdirici şirkət tərəfindən hazırlanmış və adətən, yeni texnologiyanı tam təsvir edən (xülasədən tutmuş ən kiçik detallaradək) sənəd.",
+  "page": 806,
+  "pdf_page": 807,
+  "head": "White paper ~ Белая книга ~ Beyaz kitap ~ Ağ kitab"
+ },
+ {
+  "id": "white-space",
+  "term": "white space",
+  "aliases": [
+   "whitespace"
+  ],
+  "ru": "свободное место",
+  "tr": "beyaz boşluk",
+  "az": "ağ boşluq",
+  "body": "çap olunduqda kağızda iz qoymayan simvollar: boşluq (<sc>SPACE</sc>), tabulyasiya (<sc>TAB</sc>), yeni sətir (<sc>NEWLINE</sc>) və səhifə irəlilətmə (<sc>FORM FEED</sc>) simvolları.",
+  "page": 806,
+  "pdf_page": 807,
+  "head": "white space (= whitespace) ~ свободное место ~ beyaz boşluk ~ ağ boşluq"
+ },
+ {
+  "id": "whitespace",
+  "term": "Whitespace",
+  "body": "ezoterik proqramlaşdırma dili. 2003-cü ildə İngiltərənin Darem Universitetində (Durham University) E.Brendi (Edwin Brady) və K.Morris (Chris Morris) tərəfindən işlənib hazırlanıb. Başlıca özəlliyi: bu proqramlaşdırma dilində idarəedici konstruksiyaların yazılışında yalnız çap olunmayan “ağ boşluq” (<sc>WHITE SPACE</sc>) simvollarından istifadə edilməsidir. Nəticədə <i>Whitespace</i> dilində proqramın mətnini başqa proqramın ilkin kodlarının daxilində “gizlətmək” olur.",
+  "figures": [
+   "W-10"
+  ],
+  "page": 806,
+  "pdf_page": 807,
+  "head": "Whitespace"
+ },
+ {
+  "id": "whitespace-character",
+  "term": "whitespace character",
+  "body": "<i>Bax</i>: <sc>WHITE SPACE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WHITE SPACE",
+    "id": "white-space"
+   }
+  ],
+  "page": 806,
+  "pdf_page": 807,
+  "head": "whitespace character"
+ },
+ {
+  "id": "whole-number",
+  "term": "whole number",
+  "aliases": [
+   "integer number"
+  ],
+  "ru": "целое число",
+  "tr": "tamsayı",
+  "az": "tam ədəd",
+  "body": "kəsr hissəsi olmayan ədəd: məsələn, 1 və ya 123.",
+  "page": 806,
+  "pdf_page": 807,
+  "head": "whole number (= integer number) ~ целое число ~ tamsayı ~ tam ədəd"
+ },
+ {
+  "id": "wide-area-network",
+  "term": "wide area network",
+  "expansion": "WAN",
+  "ru": "глобальная компьютерная сеть",
+  "tr": "geniş alan ağı",
+  "az": "genişmiqyaslı şəbəkə",
+  "body": "coğrafi bölgələri birləşdirən kommunikasiya şəbəkəsi. Ən böyük <i>genişmiqyaslı şəbəkə</i>, şübhəsiz, İnternetdir. <i>Genişmiqyaslı şəbəkələrin</i> əksəriyyəti iki və daha artıq lokal şəbəkədən (<sc>LAN</sc>) ibarət olur və onlar bir-birinə yönləndiricilər (<sc>ROUTER</sc>) vasitəsilə bağlanır. Belə şəbəkələrdə rabitə kanalı kimi telefon sistemlərindən, rabitə peyklərindən, mikrodalğalardan, yaxud onların kombinasiyasından istifadə olunur. <i>Genişmiqyaslı şəbəkənin</i> iki variantından biri intranet (<sc>INTRANET</sc>), o biri isə ekstranetdir (<sc>EXTRANET</sc>). İntranet bir təşkilatın əməkdaşlarının müstəsna istifadəsi üçün hazırlanır. Böyük biznes qurumlarının çoxunun müxtəlif ofisləri arasında daxili sənəd dövriyyəsi məqsədilə belə şəbəkələr qurulur. Ekstranet şəbəkəsi intranetə bənzəyir, ancaq bu şəbəkədə təşkilatdan ənar xüsusi şəxslərə daxili informasiya sistemindən istifadə etməyə icazə verilir. İnternet kimi, intranet və ekstranet şəbəkələrində də veb texnologiyalarından istifadə olunur. <i>Bax</i>: <sc>LAN, NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   }
+  ],
+  "figures": [
+   "W-11"
+  ],
+  "page": 806,
+  "pdf_page": 807,
+  "head": "wide area network (WAN) ~ глобальная компьютерная сеть ~ geniş alan ağı ~ genişmiqyaslı şəbəkə"
+ },
+ {
+  "id": "wideband",
+  "term": "wideband",
+  "body": "<i>Bax</i>: <sc>BROADBAND NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROADBAND NETWORK",
+    "id": "broadband-network"
+   }
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "wideband"
+ },
+ {
+  "id": "widget",
+  "term": "widget",
+  "ru": "виджет",
+  "tr": "vicet",
+  "az": "vicet",
+  "body": "qrafik istifadəçi interfeysində (<sc>GUI</sc>): düymə (<sc>BUTTON</sc>), fırlatma zolağı (<sc>SCROLL BAR</sc>), sürgü (<sc>SLIDER</sc>), mətn boksu (<sc>TEXT BOX</sc>) və başqa standart idarəetmə elementləri. <i>Bax</i>: <sc>GUI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "figures": [
+   "W-12"
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "widget ~ виджет ~ vicet ~ vicet"
+ },
+ {
+  "id": "widow",
+  "term": "widow",
+  "ru": "“вдова”, висячая строка",
+  "tr": "tek satır",
+  "az": "tək sətir, “dul” sətir",
+  "body": "abzasın səhifədə axırıncı sətirdə duran və bununla da ümumi görünüşü korlayan birinci sətri. Adətən, <i>“dul” sətrin</i> ölçüsü o qədər də böyük olmur, buna görə də mətn artırmaqla, yaxud mətni ixtisar etməklə onu aradan qaldırmaq olar. <i>Tut</i>: <sc>ORPHAN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ORPHAN",
+    "id": "orphan"
+   }
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "widow ~ “вдова”, висячая строка ~ tek satır ~ tək sətir, “dul” sətir"
+ },
+ {
+  "id": "wi-fi",
+  "term": "Wi-Fi",
+  "pron": "vay-fay",
+  "expansion": "Wireless Fidelity",
+  "ru": "“беспроводная преданность”",
+  "tr": "“kablosuz bağlılık”",
+  "az": "“simsiz bağlılıq”",
+  "body": "IEEE 802.11 standartına əsaslanan simsiz şəbəkələrin ticarət markası. 1991-ci ildə Niderlandda NCR Corporation/AT&amp;T (sonradan – Lucent Technologies və Agere Systems) şirkətində yaradılıb. <i>Tut</i>: <sc>WIMAX;</sc> <i>Bax</i>: <sc>WEP.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "WIMAX",
+    "id": "wimax"
+   },
+   {
+    "type": "see",
+    "text": "WEP",
+    "id": "wep"
+   }
+  ],
+  "figures": [
+   "p808-3"
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "Wi-Fi <vay-fay> (Wireless Fidelity ~ “беспроводная преданность” ~ “kablosuz bağlılık” ~ “simsiz bağlılıq”)"
+ },
+ {
+  "id": "wiki",
+  "term": "wiki",
+  "body": "strukturu və məzmunu verilmiş alətlərin köməyi ilə istifadəçilər tərəfindən sərbəst dəyişdirilə bilən veb-sayt. Məşhur Wikipedia saytı da bu texnologiyanın əsasında qurulub.",
+  "figures": [
+   "p808-4"
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "wiki"
+ },
+ {
+  "id": "wikipedia",
+  "term": "Wikipedia",
+  "pron": "viki-pidiə",
+  "body": "ümumi istifadə üçün sərbəst olan çoxdilli universal internet-ensiklopediya. <i>www.wikipedia.org</i> veb-ünvanında yerləşir. Saytın sahibi Wikimedia Foundation (ABŞ) qeyri-kommersiya qurumudur. Ensiklopediyanın adı ingilis dilindəki “<i>wiki</i>” (Havay dilindən keçən bu söz “tez, cəld” anlamını verir) və “encyclo<i>pedia</i>” sözlərindən yaranıb. 2001-ci ilin yanvarında Cimmi Ueyls (Jimmy Wales) və Larri Senger (Larry Sanger) tərəfindən buraxılmış bu ensiklopediya indi İnternetdə ən iri və ən populyar informasiya mənbəyidir (2015-ci ilin göstəricisinə görə, saytda 35 milyondan çox məqalə var). Hazırda 288 dünya dilində olan bu ensiklopediya dünyanın hər yerindən olan könüllülər tərəfindən hazırlanır. <i>Vikipediya</i> internet-ensiklopediyasının başlıca özəlliyi ondadır ki, demək olar, istənilən İnternet istifadəçisi ensiklopediyanın məqalələrini yarada və redaktə edə bilər. Belə könüllülərin hər hansı məqaləyə etdikləri hər bir dəyişiklik dərhal saytda öz əksini tapır.",
+  "figures": [
+   "p808-5"
+  ],
+  "page": 807,
+  "pdf_page": 808,
+  "head": "Wikipedia <viki-pidiə>"
+ },
+ {
+  "id": "wildcard-character",
+  "term": "wildcard character",
+  "ru": "групповой символ, джокер",
+  "tr": "joker karakteri",
+  "az": "qrup simvolu, coker",
+  "body": "bir, yaxud bir neçə simvolu əvəz edən qrup simvolu. Sual işarəsi (?) istənilən bir simvolu təmsil edə bilər; ulduz simvolundan (*) istənilən simvolu və ya simvollar qrupunu təmsil etmək üçün istifadə olunur. Başqa sözlə, ? və ya * işarəsi <i>qrup simvolu</i> ola bilir; məsələn, <code>dir ab*.exe</code>\nWindows komandası “adı <code>ab</code> ilə başlayan və sonu <code>exe</code> olan bütün faylları göstər” deməkdir.",
+  "figures": [
+   "p809-2"
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "wildcard character ~ групповой символ, джокер ~ joker karakteri ~ qrup simvolu, coker"
+ },
+ {
+  "id": "wimax",
+  "term": "WiMax",
+  "body": "(Worldwide Interoperability for Microware Access) geniş spektrli qurğular üçün (iş stansiyaları və portativ kompüterlərdən tutmuş mobil telefonlaradək) böyük məsafələrə naqilsiz rabitəni təmin etmək məqsədilə yaradılmış telekommunikasiya texnologiyası. IEEE 802.16 standartına əsaslanır. Şəhər mühitində tikililər, ağaclar kimi maneələr, eləcə də hava şəraitindən asılı olmayaraq <i>WiMax</i> verilənləri radio kanalı ilə ötürməyə imkan verir. Təsir məsafəsi 50 km, verilənlərin maksimal ötürülmə sürəti isə 70 Mbit/san qədərdir. <i>WiMax</i> ötürücüləri provayderlər tərəfindən şəhərin müxtəlif rayonlarında quraşdırılır və onların əhatə dairəsində istifadəçilər bu texnologiyanı dəstəkləyən kompüter və ya mobil telefon vasitəsilə İnternetə qoşula bilərlər. İnternetlə yanaşı, <i>WiMax</i>dan yüksəkkeyfiyyətli səs və videorabitə üçün də istifadə olunur. <i>Bax</i>: <sc>WI-FI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WI-FI",
+    "id": "wi-fi"
+   }
+  ],
+  "figures": [
+   "W-13"
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "WiMax"
+ },
+ {
+  "id": "wimp-interface",
+  "term": "WIMP interface",
+  "body": "(<i>slenq</i>) pəncərələrdən (<b>w</b>indows), simgələrdən (<b>i</b>cons), siçandan (<b>m</b>ouse) və aşağı açılan menyulardan (<b>p</b>ull-down menus) istifadəyə əsaslanan interfeys. <i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "WIMP interface"
+ },
+ {
+  "id": "win2k",
+  "term": "Win2K",
+  "body": "<i>Bax</i>: <sc>WINDOWS 2K</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOWS 2K",
+    "id": "windows-2k"
+   }
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "Win2K"
+ },
+ {
+  "id": "win32",
+  "term": "Win32",
+  "body": "Windows 95/98, Windows 2000 və Windows NT üçün 32-mərtəbəli tətbiqi proqramlaşdırma interfeysi (API)<i>.</i> Tətbiqi proqramlara öz məhsuldarlıqlarını artırmaq üçün 32-mərtəbəli komandalardan istifadə etməyə, gəlişdiricilərə isə paralel olaraq 16- və 32-mərtəbəli tətbiqi proqramlar yaratmağa imkan verən kitabxanalar toplusu. Sadalanan əməliyyat sistemlərinin hər birində <i>Win32-</i>nin müxtəlif altçoxluqları reallaşdırılıb. <i>Bax</i>: <sc>API, CPU, WIN32S</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "API",
+    "id": "api"
+   },
+   {
+    "type": "see",
+    "text": "CPU",
+    "id": "central-processing-unit"
+   },
+   {
+    "type": "see",
+    "text": "WIN32S",
+    "id": "win32s"
+   }
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "Win32"
+ },
+ {
+  "id": "win32s",
+  "term": "Win32s",
+  "body": "Win32-nin Windows 3.x əməliyyat sistemində işləyən və sərbəst yayılan altçoxluğu. <i>Bax</i>: <sc>API, CPU</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "API",
+    "id": "api"
+   },
+   {
+    "type": "see",
+    "text": "CPU",
+    "id": "central-processing-unit"
+   }
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "Win32s"
+ },
+ {
+  "id": "winchester-disk",
+  "term": "Winchester disk",
+  "ru": "винчестерский диск, винчестер",
+  "tr": "Winchester diski",
+  "az": "vinçester diski",
+  "body": "kompüterlərdə istifadə üçün layihələndirilmiş sərt disk. “Winchester” brand adı deyil, kod adıdır. Bu adın maraqlı tarixçəsi var: ilk sərt disklərlərin işlənib hazırlandığı IBM firmasının bölməsi Vinçesterlər Evinin qonşuluğunda yerləşirdi. Bu ev məşhur “Vinçester 30-30” tüfənginin yaradıcısının dul arvadının idi. IBM-in buraxdığı ilk sərt disklərdə 30 cığır və hər cığırda 30 sektor olduğundan ona zarafatla “Vinçester” deməyə başladılar. İndi bu əhvalat unudulub, ancaq <i>vinçester</i> adı sərt disklərin üzərində hələ də qalır. <i>Bax</i>: <sc>HARD DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   }
+  ],
+  "page": 808,
+  "pdf_page": 809,
+  "head": "Winchester disk ~ винчестерский диск, винчестер ~ Winchester diski ~ vinçester diski"
+ },
+ {
+  "id": "window",
+  "term": "window",
+  "ru": "окно",
+  "tr": "pencere",
+  "az": "pəncərə",
+  "body": "tətbiqi proqram, yaxud onun bir hissəsi ilə qarşılıqlı əlaqədə olmaq üçün monitorun ekranında müəyyən düzbucaqlı sahə. <i>Pəncərələr</i> qrafik istifadəçi interfeyslərində (<sc>GUI</sc>) geniş tətbiq olunur. <i>Pəncərələri</i> təyinatından asılı olaraq üç növə ayırmaq olar: proqram pəncərəsi, sənəd pəncərəsi (<sc>DOCUMENT WINDOW</sc>) və dialoq boksu (<sc>DIALOG BOX</sc>). Hər bir <i>pəncərənin</i> çərçivəsi (<sc>BORDER</sc>) olur və ən yuxarı hissədə başlıq zolağı (<sc>TITLE BAR</sc>) yerləşir. Orada proqramın adı, eləcə də açıq faylın adı göstərilir. Başlıq zolağının bilavasitə altında, adətən, menyu zolağı (<sc>MENU BAR</sc>) yerləşir. Proqramın bütün komandalarını burada tapmaq olar. <i>Pəncərələrin</i> bir çoxunda menyu zolağının altında alətlər zolağı (<sc>TOOLBAR</sc>) olur. Burada ən çox istifadə olunan komandaların düymələri toplanır. Alətlər zolağından aşağıda xətkeş (<sc>RULER</sc>) ola bilər. Sənəd <i>pəncərəyə</i> yerləşmirsə, onu bütövlükdə görmək üçün <i>pəncərənin</i> sağ və aşağı qıraqları boyunca fırlatma zolaqları (<sc>SCROLLBARS</sc>) nəzərdə tutulub. Pəncərəni böyüdüb-kiçiltmək (<sc>MAXIMIZE</sc>, <sc>MINIMIZE</sc>), yerini dəyişmək (<sc>MOVE</sc>) və qapatmaq (<sc>CLOSE</sc>) olar. Onu tapşırıqlar zolağında (<sc>TASKBAR</sc>) müvəqqəti yerləşdirmək də mümkündür. Bu zaman yığılmış pəncərə tapşırıqlar zolağında düymə ilə əvəzlənir. Bu düyməni çıqqıldatmaqla pəncərəni yenidən bərpa etmək (<sc>RESTORE</sc>) olar. Pəncərənin ölçülərini siçan vasitəsilə dəyişmək (<sc>RESIZE</sc>) mümkündür. <i>Bax</i>: <sc>ACTIVE WINDOW, GUI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACTIVE WINDOW",
+    "id": "active-window"
+   },
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "figures": [
+   "W-14"
+  ],
+  "page": 809,
+  "pdf_page": 810,
+  "head": "window ~ окно ~ pencere ~ pəncərə"
+ },
+ {
+  "id": "windows",
+  "term": "Windows",
+  "expansion": "Microsoft",
+  "body": "Microsoft şirkətinin əməliyyat sistemləri ailəsini göstərən termin. <i>Windows</i> qrafik istifadəçi interfeysinə malik çoxtapşırıqlı mühitdir. Bu sistemin ilk versiyası (Windows 1.0) 1985-ci ildə meydana çıxıb. İşlənib hazırlanmasına 55 adam-il lazım gələn bu sistem yalnız adlı pəncərələrdə işləməyə imkan verirdi. 1987-ci ildə meydana çıxan növbəti versiyada (Windows 2.0) artıq bir-birini örtən pəncərələr və simgələr (<sc>ICONS</sc>) vardı. 1990-cı ildə operativ yaddaşın 640 Kbayt sərhədindən kənarda ünvanlanması imkanına malik olan <b>Windows 3.0</b> versiyası buraxıldı. Windows 3.1 versiyasına True Type şriftlərinin dəstəklənməsi və OLE texnologiyası əlavə olundu. Bu versiyada aşkarlanan xətalar Windows 3.11 versiyasında düzəldildi. Microsoft şirkəti bir müddət 80386, 486 və Pentium prosessorları üçün 32-bitlik çoxtapşırıqlı əməliyyat sisteminin yaradılması istiqamətində IBM şirkəti ilə əməkdaşlıq etmişdir. Bu əməkdaşlığın sona çatması nəticəsində IBM OS / 2 və Microsoft <b>Windows NT</b> kimi iki ayrıca məhsul meydana çıxmışdır. Daxili quruluş baxımından Windows NT sistemi UNIX-i xatırladır və UNIX üçün olan proqramları asanlıqla ona keçirmək mümkündür. 1995-ci ildə buraxılmış və Windows 95 ilə başlayan Windows 9x ailəsinə Win-WI dows 95, Windows 98 və Windows Me daxildir. Windows 95 yeni istifadəçi interfeysi, uzun fayl adlarının dəstəklənməsi, çevrəsəl qurğuların avtomatik olaraq aşkarlanması və köklənməsi üçün Plug and Play prinsipi, 32-bitlik tətbiqi proqramları icra etmək imkanı və TCP/IP protokolunun birbaşa sistemdə dəstəklənməsi kimi xüsusiyyətləri ilə seçilirdi. <b>Windows 2000, XP, Vista</b> və onların varisləri bilavasitə Windows NT sistemindən törəyib. Onlar Windows 3.0 üçün və ya DOS əməliyyat sisteminin istənilən versiyası üçün, demək olar ki, bütün proqramları çalışdıra bilir. <i>Windows</i> əməliyyat sisteminin ev kompüterləri üçün Windows 95/98/Me sırası <b>Windows XP</b> ilə əvəzləndi. Windows XP-nin <b>Home Edition</b> variantı (yalnız bəzi server və çoxistifadəçi imkanlar istisna olunmaqla) <b>Professional Edition</b> variantı kimi geniş imkanlara malikdir. N\nBaşlıca olaraq televiziya və audio yazılışlar və baxış üçün istifadə olunan kompüterlər üçün <b>Media Center Edition</b> variantı da vardır. <b>Windows CE</b> əməliyyat sistemi ovuciçi kompüterlər, smartfonlar və gömülü sistemlər üçün nəzərdə tutulub. <i>Bax</i>: <sc>OPERATING SYSTEM, WINDOWS 9X, WINDOWS 2000.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "WINDOWS 9X",
+    "id": "windows-9x"
+   },
+   {
+    "type": "see",
+    "text": "WINDOWS 2000"
+   }
+  ],
+  "figures": [
+   "p810-2",
+   "W-15",
+   "W-16"
+  ],
+  "page": 809,
+  "pdf_page": 810,
+  "head": "Windows (Microsoft)"
+ },
+ {
+  "id": "windows-2k",
+  "term": "Windows 2K",
+  "body": "“Windows 2000” üçün qeyri-rəsmi abreviatura. <i>Bax</i>: <sc>WINDOWS (MICROSOFT)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOWS (MICROSOFT)",
+    "id": "windows"
+   }
+  ],
+  "page": 810,
+  "pdf_page": 811,
+  "head": "Windows 2K"
+ },
+ {
+  "id": "windows-7",
+  "term": "Windows 7",
+  "body": "Windows NT ailəsindən olan və Windows Vista sistemindən sonra gələn istifadəçi əməliyyat sistemi. Windows NT cərgəsində bu əməliyyat sistemi 6.1 versiya nömrəsinə malikdir (Windows 2000 – 5.0, Windows XP – 5.1, Windows Server 2003 – 5.2, Windows Vista və Windows Server 2008 – 6.0). Həmin ailənin server əməliyyat sistemi Windows Server 2008 R2 sistemidir. <i>Windows 7</i> əməliyyat sistemi 22 oktyabr 2009-cu il tarixində satışa çıxarılıb.",
+  "figures": [
+   "p811-2"
+  ],
+  "page": 810,
+  "pdf_page": 811,
+  "head": "Windows 7"
+ },
+ {
+  "id": "windows-8",
+  "term": "Windows 8",
+  "body": "Microsoft Windows ailəsinə daxil olan əməliyyat sistemi. NT cərgəsində versiya nömrəsi 6.2-dir. 2012-ci ilin 26 oktyabrında satışa buraxılıb. Windows 7, Windows Vista, Windows XP və daha öncəki sələflərindən fərqli olaraq, <i>Windows 8</i> sistemində Metro adlı yeni interfeysdən istifadə olunub. Bu interfeys sistemin başladılmasından sonra birinci açılır və funksionallığına görə iş masasına bənzəyir. Başlanğıc ekrana simgələr və qısayolların əvəzinə tətbiqi proqram kirəmitləri (<sc>TILE</sc>) düzülüb; onları çıqqıldatdıqda tətbiqi proqram başladılır, sayt və ya qovluq açılır. Metro interfeysi sensor ekranlar üçün nəzərdə tutulsa da, belə ekranı olmayan fərdi kompüterlərdə də istifadə edilir. Sistemdə ayrıca tətbiqi proqram şəklində “klassik” iş masası da vardır.",
+  "page": 810,
+  "pdf_page": 811,
+  "head": "Windows 8"
+ },
+ {
+  "id": "windows-98-se",
+  "term": "Windows 98 SE",
+  "body": "“Windows 98 Second Edition” versiyasının qısa adı. 1999-cu ildə buraxılıb.",
+  "figures": [
+   "W-17",
+   "W-18"
+  ],
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows 98 SE"
+ },
+ {
+  "id": "windows-9x",
+  "term": "Windows 9x",
+  "body": "Microsoft Windows əməliyyat sisteminin 4.x versiyaları (Windows 95, Windows 98/98SE və Windows Me) üçün istifadə olunan ümumi ad. Bu əməliyyat sistemlərinin arxitekturaları çox oxşar olduğundan onların hamısını göstərmək üçün <i>Windows 9x</i> terminindən istifadə olunur. Bütün versiyalar isə bunlardır: Microsoft Windows 95 Windows 95 Windows 95 A (OEM Service Release 1) Windows 95 B (OEM Service Release 2) Windows 95 B USB (OEM Service Release 2.1) Windows 95 C (OEM Service Release 2.5) Microsoft Windows 98 Windows 98 Windows 98 Second Edition, yaxud qısaca Windows 98 SE Microsoft Windows Millennium Edition, yaxud qısaca Windows Me",
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows 9x"
+ },
+ {
+  "id": "windows-accelerator",
+  "term": "windows accelerator",
+  "ru": "ускоритель экранных операций",
+  "tr": "pencere hızlandırıcısı",
+  "az": "pəncərə tezləşdiricisi",
+  "body": "mərkəzi prosessorun iştirakı olmadan ekranda pəncərənin yerini dəyişə, yaxud onu tamamilə yenidən çəkə bilən qrafik kart. <i>Bax</i>: <sc>ACCELERATOR, GRAPHICS ACCELERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACCELERATOR",
+    "id": "accelerator"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICS ACCELERATOR"
+   }
+  ],
+  "page": 811,
+  "pdf_page": 812,
+  "head": "windows accelerator ~ ускоритель экранных операций ~ pencere hızlandırıcısı ~ pəncərə tezləşdiricisi"
+ },
+ {
+  "id": "windows-ce",
+  "term": "Windows CE",
+  "expansion": "WinCE",
+  "body": "Microsoft Windows əməliyyat sisteminin ovuciçi kompüterlər, smartfonlar və gömülü sistemlər üçün variantı; yeni adı: <b>Windows Embedded Compact</b>. 1996-cı ildə buraxılmış ilk versiyası Windows 95 əməliyyat sisteminin “qısaldılmış” versiyası idi.",
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows CE (WinCE)"
+ },
+ {
+  "id": "windows-embedded-ce",
+  "term": "Windows Embedded CE",
+  "body": "<i>Bax</i>: <sc>WINDOWS CE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOWS CE",
+    "id": "windows-ce"
+   }
+  ],
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows Embedded CE"
+ },
+ {
+  "id": "windows-embedded-compact",
+  "term": "Windows Embedded Compact",
+  "body": "<i>Bax</i>: <sc>WINDOWS CE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOWS CE",
+    "id": "windows-ce"
+   }
+  ],
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows Embedded Compact"
+ },
+ {
+  "id": "windows-for-workgroups",
+  "term": "Windows for Workgroups",
+  "body": "Windows əməliyyat sisteminin 1992-ci ildə buraxılmış Windows 3.1 versiyası. Bu versiya Ethernet bazasında qurulmuş kiçik lokal şəbəkələrdə işləmək üçün nəzərdə tutulmuşdu. Sonradan buraxılmış 3.11 versiyası daha geniş imkanlara malik idi. <i>Bax</i>: <sc>LAN, OPERATING SYSTEM, WINDOWS, WINDOWS NT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "WINDOWS",
+    "id": "windows"
+   },
+   {
+    "type": "see",
+    "text": "WINDOWS NT",
+    "id": "windows-nt"
+   }
+  ],
+  "figures": [
+   "p812-3"
+  ],
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows for Workgroups"
+ },
+ {
+  "id": "windows-live-messenger",
+  "term": "Windows Live Messenger",
+  "body": "ani məlumat mübadiləsi proqramı. 2005-ci ilin 13 dekabrında MSN Messenger proqramının varisi kimi buraxılıb. Windows əməliyyat sisteminin başlıca komponentlərindən biridir.",
+  "page": 811,
+  "pdf_page": 812,
+  "head": "Windows Live Messenger"
+ },
+ {
+  "id": "windows-nt",
+  "term": "Windows NT",
+  "body": "Microsoft şirkətinin 32-mərtəbəli çoxtapşırıqlı şəbəkə əməliyyat sistemi. Kod adı \"Cairo\" idi. 1996-cı ildə buraxılan Windows NT 4.0 versiyası daha məşhurdur. Müştəri kompüterində quraşdırılan Windows NT Workstation və serverdə quraşdırılan Windows NT Server əməliyyat sistemindən ibarətdir. Bu versiyadan başlayaraq NT-nin istifadəçi interfeysi Windows 95 əməliyyat sisteminin interfeysinə çox bənzəyir. VFAT, NTFS və CDFS fayl sistemlərini dəstəkləyir. <i>Windows NT</i> əməliyyat sisteminin işlənib hazırlanmasına Microsoft və IBM şirkətlərinin OS/2 əməliyyat sistemi üzərində birgə əməkdaşlığına son qoyulduqdan sonra başlanılıb. Bu layihə Windows ailəsinə daxil olan başqa əməliyyat sistemlərindən (Windows 3.x və Windows 9x) ayrı aparılıb və əsas diqqət iş stansiyaları (Windows NT Workstation) və serverlər (Windows NT Server) üçün etibarlı həllin tapılmasına yönəldilib. <i>Windows NT</i> yeni əməliyyat sistemləri ailəsinin başlanğıcını qoyub: Windows NT özü, Windows 2000, Windows XP, Windows Server 2003, Windows Vista, Windows Server 2008, Windows 7, Windows 8.",
+  "figures": [
+   "W-19",
+   "W-20",
+   "W-21",
+   "W-22",
+   "W-23"
+  ],
+  "page": 812,
+  "pdf_page": 813,
+  "head": "Windows NT"
+ },
+ {
+  "id": "windows-vista",
+  "term": "Windows Vista",
+  "body": "<i>Bax</i>: <sc>VISTA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISTA",
+    "id": "vista"
+   }
+  ],
+  "figures": [
+   "p813-3"
+  ],
+  "page": 812,
+  "pdf_page": 813,
+  "head": "Windows Vista"
+ },
+ {
+  "id": "windows-xp",
+  "term": "Windows XP",
+  "body": "(<b>Windows</b> e<b>XP</b>erience). Microsoft şirkətinin məhsulu olan əməliyyat sistemi. Windows 98 və Windows NT/2000 əməliyyat sistemlərinin təkmilləşdirilməsinin nəticəsi kimi meydana çıxıb. İşlənib hazırlanma mərhələsində kod adı “Whistler” idi. 2001-ci ilin 25 oktyabrında satışa buraxılıb. Windows XP Home Edition və Windows XP Professional Edition variantlarında satılır. Tablet PC üçün də versiyası var. Veb-ünvanı: <i>http://www.microsoft.com/windowsxp</i>. <i>Bax</i>: <sc>OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "page": 812,
+  "pdf_page": 813,
+  "head": "Windows XP"
+ },
+ {
+  "id": "win-key",
+  "term": "Win key",
+  "aliases": [
+   "Winkey"
+  ],
+  "pron": "vin key",
+  "body": "<b>Windows klavişi</b>; bəzi PC klaviaturalarında üzərində Microsoft Windows loqosu olan klaviş. Windows 95 əməliyyat sisteminin buraxılışından sonra meydana çıxıb. Ctrl və Alt klavişlərinin arasında yerləşir və Windows mühitində Start menyusunu açmaq üçün istifadə olunur. Klavişin dizaynı və yerləşməsi Microsoft şirkəti tərəfindən müəyyən olunur.",
+  "page": 812,
+  "pdf_page": 813,
+  "head": "Win key (= Winkey) <vin key>"
+ },
+ {
+  "id": "winmodem",
+  "term": "Winmodem",
+  "aliases": [
+   "softmodem"
+  ],
+  "body": "yalnız siqnalların rəqəmli emalının reallaşdırıldığı, verilənlərin emalının, kodlaşdırılmasının və xətaların düzəldilməsinin proqram təminatı (drayver) vasitəsilə gerçəkləşdirildiyi modem. Adi modemlərdə bu əməliyyatlar modemin prosessoru tərəfindən həyata keçirilir. İlk <i>Winmodem-</i>lərin işləməsi üçün tələb olunan proqram təminatı yalnız Windows ailəsindən olan əməliyyat sistemləri üçün nəzərdə tutulmuşdu (modemin adı da məhz oradan yaranıb: <b>Win</b>dows <b>modem</b>). Bu modemlərin başlıca üstünlüyü qiymətlərinin ucuz olmasıdır. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 813,
+  "pdf_page": 814,
+  "head": "Winmodem (= softmodem)"
+ },
+ {
+  "id": "wintel",
+  "term": "Wintel",
+  "body": "Intel şirkətinin prosessorlarının bazasında qurulmuş və Microsoft Windows əməliyyat sistemi altında işləyən fərdi kompüterləri göstərmək üçün termin. Windows + Intel sözlərinin birləşməsindən yaranıb. <i>Wintel</i> termini, əsasən, fərdi kompüterlər bazarında Microsoft və Intel şirkətlərinin inhisarçı fəaliyyətini vurğulamaq üçün işlədilir. <i>Bax</i>: PC-<sc>COMPATIBLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PC-COMPATIBLE"
+   }
+  ],
+  "page": 813,
+  "pdf_page": 814,
+  "head": "Wintel"
+ },
+ {
+  "id": "wipo",
+  "term": "WIPO",
+  "expansion": "World Intellectual Property Organization",
+  "ru": "Всемирная организация интеллектуальной собственности",
+  "tr": "Dünya Fikri Mülkiyet Örgütü",
+  "az": "Beynəlxalq Əqli Mülkiyyət Təşkilatı",
+  "body": "əqli mülkiyyət sahəsində bir sıra əsas beynəlxalq konvensiyaların, ilk növbədə “Ədəbi və incəsənət əsərlərinin qorunması haqqında” Bern Konvensiyasının və “Sənaye mülkiyyətinin qorunması haqqında” Paris Konvensiyasının inzibatçılığı ilə məşğul olan beynəlxalq təşkilat. Faktik olaraq 1893-cü ildə yaradılıb. 1974-cü ildən həm də Birləşmiş Millətlər Təşkilatının yaradıcılıq və zehni mülkiyyət məsələləri üzrə xüsusi idarəsinin funksiyalarını yerinə yetirir. Veb ünvanı: <i>http://www.wipo.int</i>; <i>Bax</i>: <sc>CYBER SQUATTING, INTELLECTUAL PROPERTY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CYBER SQUATTING"
+   },
+   {
+    "type": "see",
+    "text": "INTELLECTUAL PROPERTY",
+    "id": "intellectual-property"
+   }
+  ],
+  "page": 813,
+  "pdf_page": 814,
+  "head": "WIPO (World Intellectual Property Organization) ~ Всемирная организация интеллектуальной собственности ~ Dünya Fikri Mülkiyet Örgütü ~ Beynəlxalq Əqli Mülkiyyət Təşkilatı"
+ },
+ {
+  "id": "wireless-access-point",
+  "term": "wireless access point",
+  "expansion": "WAP",
+  "ru": "беспроводная точка доступа",
+  "tr": "kablosuz erişim noktası",
+  "az": "simsiz erişim nöqtəsi",
+  "body": "mövcud naqilli və ya naqilsiz şəbəkəyə naqilsiz girişi təmin etmək, yaxud tamamilə yeni naqilsiz şəbəkə yaratmaq üçün nəzərdə tutulmuş baza stansiyası. Kompüterləri naqilli şəbəkədə birləşdirmək, adətən, divarlar və tavan boyunca çoxlu kabellərin çəkilməsini tələb edir. Naqilli şəbəkələrdə həm də qurğuların yerləşməsinə müəyyən məhdudiyyətlər yaranır. Ancaq naqilsiz şəbəkələrin belə çatışmazlıqları yoxdur: minimal fiziki, zaman və material məsrəfləri ilə belə şəbəkələrə kompüterlər və başqa naqilsiz qurğular artırmaq olar. İnformasiyanı ötürmək üçün <i>simsiz erişim nöqtələri</i> IEEE 802.11 standartı ilə müəyyən olunmuş tezlik spektrində olan radiodalğalardan istifadə edir. Mobil qurğuların (noutbukların, printerlərin və s.) stasionar lokal şəbəkəyə çıxışını təmin etmək üçün çox zaman <i>simsiz erişim nöqtələrindən</i> istifadə olunur. Eləcə də <i>simsiz erişim nöqtələrindən</i> çox zaman “qaynar nöqtələr” adlandırılan sahələrdə – müştərilərə havayı İnternet xidməti göstərilən yerlərdə istifadə edilir. Adətən, belə nöqtələr kitabxanalarda, hava limanlarında, iri şəhərlərin küçə kafelərində yerləşir. Son zamanlar ev şəbəkələrinin yaradılması zamanı da <i>simsiz erişim nöqtələrinə</i> maraq artıb. Bir mənzil daxilində belə bir şəbəkənin yaradılması üçün bir <i>simsiz erişim nöqtəsi</i> yetərlidir.",
+  "figures": [
+   "W-24"
+  ],
+  "page": 813,
+  "pdf_page": 814,
+  "head": "wireless access point (WAP) ~ беспроводная точка доступа ~ kablosuz erişim noktası ~ simsiz erişim nöqtəsi"
+ },
+ {
+  "id": "wireless-communication",
+  "term": "wireless communication",
+  "ru": "беспроводная связь",
+  "tr": "kablosuz iletişim",
+  "az": "simsiz rabitə",
+  "body": "elektromaqnit siqnallarının bir yerdən başqa yerə kabelsiz, adətən, infraqırmızı işıq və ya radiodalğalar vasitəsilə ötürülməsi. İnfraqırmızı işıqla rabitə yalnız qısa məsafələrə və birbaşa görünüş olduqda (maneə olmadıqda) yararlı olur; məsələn, infraqırmızı işıqdan televizorla idarəetmə pultu, bəzən isə klaviatura və siçanla kompüter arasında rabitə üçün istifadə olunur. Bu siqnal divardan keçə bilmir. Radiodalğalar bütün istiqamətlərə sərbəst yayılır və maneələrdən keçir. Bu rabitədə hər bir vericinin (<sc>TRANSMITTER</sc>) siqnalları geniş bir sahəni doldurur. Tezliklərin yalnız məhdud diapazonu faydalı olduğundan vericilər çox zaman bir-birinə mane olur. Lisenziyasız vericilərin gücü və diapazonu çox məhdudlaşdırılır; güclü vericilər üçün tənzimlənmə və lisenziya tələb olunur.",
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wireless communication ~ беспроводная связь ~ kablosuz iletişim ~ simsiz rabitə"
+ },
+ {
+  "id": "wireless-lan",
+  "term": "wireless LAN",
+  "ru": "беспроводная ЛВС",
+  "tr": "kablosuz yerel ağ",
+  "az": "simsiz lokal şəbəkə",
+  "body": "<i>Bax</i>: <sc>WLAN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WLAN",
+    "id": "wlan"
+   }
+  ],
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wireless LAN ~ беспроводная ЛВС ~ kablosuz yerel ağ ~ simsiz lokal şəbəkə"
+ },
+ {
+  "id": "wireless-network",
+  "term": "wireless network",
+  "ru": "беспроводная сеть",
+  "tr": "kablosuz ağ",
+  "az": "simsiz şəbəkə",
+  "body": "<i>Bax</i>: <sc>WLAN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WLAN",
+    "id": "wlan"
+   }
+  ],
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wireless network ~ беспроводная сеть ~ kablosuz ağ ~ simsiz şəbəkə"
+ },
+ {
+  "id": "wire-pin-printer",
+  "term": "wire-pin printer",
+  "body": "<i>Bax</i>: <sc>DOT-MATRIX PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOT-MATRIX PRINTER",
+    "id": "dot-matrix-printer"
+   }
+  ],
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wire-pin printer"
+ },
+ {
+  "id": "wizard",
+  "term": "wizard",
+  "ru": "мастер",
+  "tr": "sihirbaz",
+  "az": "sehrbaz",
+  "body": "<b>1.</b> Proqramla iş zamanı istifadəçiyə ipucu, yaxud başqa faydalı informasiya verən yardımçı funksiya. Adətən, “<i>sehrbazlar</i>” yeni başlayanlar üçün faydalı olur. Təcrübəli istifadəçilər onun “xidmətindən imtina edə” bilər (onu “söndürə” bilər). <b>2.</b> Aparat və proqram təminatından “başı çıxan” və yeni başlayanlara köməklik göstərən şəxs.",
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wizard ~ мастер ~ sihirbaz ~ sehrbaz"
+ },
+ {
+  "id": "wizzywig",
+  "term": "wizzywig",
+  "body": "<i>Bax</i>: <sc>WYSIWYG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WYSIWYG",
+    "id": "wysiwyg"
+   }
+  ],
+  "page": 814,
+  "pdf_page": 815,
+  "head": "wizzywig"
+ },
+ {
+  "id": "wlan",
+  "term": "WLAN",
+  "expansion": "wireless LAN",
+  "ru": "беспроводная ЛВС",
+  "tr": "kablosuz yerel ağ",
+  "az": "simsiz lokal şəbəkə",
+  "body": "ötürmə mühiti olaraq infraqırmızı şüalanmadan, yaxud radiodalğalardan istifadə edən lokal şəbəkə. Bu gün simsiz lokal şəbəkənin ən geniş yayılmış növü Wi-Fi şəbəkəsidir. <i>Bax</i>: <sc>LAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   }
+  ],
+  "figures": [
+   "p815-2"
+  ],
+  "page": 814,
+  "pdf_page": 815,
+  "head": "WLAN (wireless LAN ~ беспроводная ЛВС ~ kablosuz yerel ağ ~ simsiz lokal şəbəkə)"
+ },
+ {
+  "id": "wma",
+  "term": "WMA",
+  "expansion": "Windows Media Audio",
+  "body": "audio informasiyanı saxlamaq və translyasiya etmək üçün Microsoft şirkətinin işləyib hazırladığı fayl formatı. Başlanğıcda <i>WMA</i> formatı MP3 formatının alternativi kimi reklam olunurdu, ancaq bu gün Microsoft həmin məqsədlə AAC formatına üstünlük verir.",
+  "page": 814,
+  "pdf_page": 815,
+  "head": "WMA (Windows Media Audio)"
+ },
+ {
+  "id": "wml",
+  "term": "WML",
+  "expansion": "Wireless Markup Language",
+  "body": "naqilsiz rabitə üçün hipermətn sənədlərinin nişanlanması dili; mobil telefonlardan İnternetə qoşulmaq üçün HTML dilinin sadələşdirilmiş versiyası. <i>Bax</i>: <sc>WAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WAP",
+    "id": "wireless-access-point"
+   }
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "WML (Wireless Markup Language)"
+ },
+ {
+  "id": "wo",
+  "term": "w/o",
+  "body": "“<b>w</b>ith<b>o</b>ut” (-sız<sup>4</sup>) üçün onlayn abreviatura.",
+  "page": 815,
+  "pdf_page": 816,
+  "head": "w/o"
+ },
+ {
+  "id": "woot",
+  "term": "woot",
+  "body": "(<i>slenq</i>) İnternetdə xoşbəxtlik və ya həyəcanı ifadə etmək üçün istifadə olunan nida. <i>w00t</i> kimi də yazılır.",
+  "page": 815,
+  "pdf_page": 816,
+  "head": "woot"
+ },
+ {
+  "id": "word",
+  "term": "word",
+  "ru": "слово",
+  "tr": "sözcük",
+  "az": "söz",
+  "body": "kompüterdə informasiyanın saxlanması vahidi. Mikroprosessordan asılı olaraq <i>söz</i> 8, 16, yaxud 32 bit ola bilər. <i>Bax</i>: <sc>BIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIT",
+    "id": "bit"
+   }
+  ],
+  "figures": [
+   "p816-2"
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "word ~ слово ~ sözcük ~ söz"
+ },
+ {
+  "id": "word-2",
+  "term": "Word",
+  "aliases": [
+   "MS Word"
+  ],
+  "body": "mətn sənədlərinin yaradılması, baxışı və redaktəsi üçün nəzərdə tutulmuş mətn prosessoru. Microsoft şirkətinin Microsoft Office paketinin tərkibinə daxil bu proqram həm Windows, həm də Macintosh platformasında işləyir. İlk versiyası 1983-cü ildə DOS əməliyyat sistemi ilə işləyən IBM PC kompüterləri üçün Riçard Brodi (Richard Brodie) tərəfindən yazılıb. Bazarda WordPerfect kimi güclü rəqibi olduğundan birinci versiya uğur qazana bilməyib. Sonradan Apple Macintosh (1984), SCO UNIX və Microsoft Windows (1989) əməliyyat sistemləri üçün versiyaları buraxılıb. Hazırda Windows üçün Microsoft Office Word 2013 və Mac üçün Microsoft Office Word 2011 versiyaları istifadə olunur. <i>Bax</i>: <sc>OFFICE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OFFICE"
+   }
+  ],
+  "figures": [
+   "p816-3"
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "Word (= MS Word)"
+ },
+ {
+  "id": "wordperfect",
+  "term": "WordPerfect",
+  "body": "mətnlərin elektron emalı üçün kompüter proqramı. 1980-ci illərin sonu – 1990-cı illərin başlanğıcında çox populyar idi. WordPerfect həmin dövrdə mətn redaktorları üçün faktiki standart idi, ancaq sonra Microsoft Word tərəfindən bazardan sıxışdırıldı.",
+  "figures": [
+   "W-25"
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "WordPerfect"
+ },
+ {
+  "id": "word-processing",
+  "term": "word processing",
+  "expansion": "WP",
+  "ru": "обработка текстов",
+  "tr": "metin işleme",
+  "az": "mətn emalı",
+  "body": "mətn prosessorlarının köməyi ilə mətn sənədləri ilə iş. <i>Bax</i>: <sc>WORD PROCESSOR.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORD PROCESSOR",
+    "id": "word-processor"
+   }
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "word processing (WP) ~ обработка текстов ~ metin işleme ~ mətn emalı"
+ },
+ {
+  "id": "word-processor",
+  "term": "word processor",
+  "ru": "текстовый процессор",
+  "tr": "kelime işlemci",
+  "az": "mətn prosessoru",
+  "body": "istənilən növ çap informasiyasının istehsalı (yığılması, redaktəsi, formatlanması, çapı) üçün nəzərdə tutulmuş tətbiqi kompüter proqramı növü. Bəzən <i>mətn prosessorunu</i> ikinci növ mətn redaktoru da adlandırırlar. 1970–80-ci illərdə mətnləri yazmaq və çap etmək üçün nəzərdə tutulmuş fərdi və ofis işlərində istifadə olunan elektron hesablayıcı maşınlara da <i>mətn prosessorları</i> deyilirdi. Belə maşınlar klaviaturadan, sadə mətnlərin emalı üçün daxili kompüterdən, eləcə də çap qurğusundan ibarət idi. Sonradan bənzər işlər üçün nəzərdə tutulmuş kompüter proqramlarını bu adla adlandırmağa başladılar. <i>Mətn prosessorları</i> mətn redaktorlarından fərqli olaraq mətnin formatlanması, ona qrafik, düstur, cədvəl və başqa obyektlər əlavə edilməsi üçün daha çox imkanlara malikdir. Ona görə də onlardan təkcə mətnlər yazmaq üçün deyil, eyni zamanda müxtəlif növ, o cümlədən rəsmi sənədlər yaratmaq üçün istifadə edilə bilər. <i>Mətn prosessorlarının</i> ən məşhur nümunələri Microsoft Word və OpenOffice.org Writer proqramlarıdır. Mətnlərlə işləmək üçün proqramları üç qrupa ayırmaq olar: sadə <i>mətn prosessorları</i>, güclü <i>mətn prosessorları</i> və nəşriyyat sistemləri. <i>Bax</i>: <sc>EDITOR, RTF, TEXT EDITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EDITOR",
+    "id": "editor"
+   },
+   {
+    "type": "see",
+    "text": "RTF",
+    "id": "rich-text-format"
+   },
+   {
+    "type": "see",
+    "text": "TEXT EDITOR",
+    "id": "text-editor"
+   }
+  ],
+  "figures": [
+   "W-26"
+  ],
+  "page": 815,
+  "pdf_page": 816,
+  "head": "word processor ~ текстовый процессор ~ kelime işlemci ~ mətn prosessoru"
+ },
+ {
+  "id": "wordspacing",
+  "term": "wordspacing",
+  "body": "<b>sözlərarası boşluq</b>; mətbəəçilikdə: sözlər arasındakı məsafənin ölçüsü. Bunu hərflərarası boşluqdan (<sc>LETTER SPACING</sc>) və cümlələrarası boşluqdan (<sc>SENTENCE SPACING</sc>) fərqləndirmək lazımdır. Mətnin oxunabilirliyini artırmaq, yaxud ona estetik effekt vermək üçün mətbəəçilər hərflər və ya sözlər arasındakı məsafəni dəyişə bilərlər. <i>Sin</i>: <sc>INTERWORD SPACING</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INTERWORD SPACING",
+    "id": "interword-spacing"
+   }
+  ],
+  "page": 816,
+  "pdf_page": 817,
+  "head": "wordspacing"
+ },
+ {
+  "id": "wordstar",
+  "term": "WordStar",
+  "body": "1980-ci illərin əvvəlindən ortasınadək məşhur olan mətn redaktoru. İlk versiyası CP/M əməliyyat sistemi üçün yazılmış bu proqram sonradan DOS əməliyyat sisteminə də köçürüldü.",
+  "figures": [
+   "W-27"
+  ],
+  "page": 816,
+  "pdf_page": 817,
+  "head": "WordStar"
+ },
+ {
+  "id": "wordwrap",
+  "term": "wordwrap",
+  "aliases": [
+   "wordwrap"
+  ],
+  "ru": "заворачивание слова",
+  "tr": "sözcük kaydırma",
+  "az": "söz sürüşdürmə",
+  "body": "mətn prosessorlarında: mətnin sol və sağ qıraqlarının avtomatik düzləndirilməsi və cari sətrə yerləşməyən mətn hissəsinin növbəti sətrə keçirilməsi. <i>Bax</i>: <sc>ALIGNMENT, JUSTIFICATION, REWRAP, TEXT WRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALIGNMENT",
+    "id": "alignment"
+   },
+   {
+    "type": "see",
+    "text": "JUSTIFICATION"
+   },
+   {
+    "type": "see",
+    "text": "REWRAP",
+    "id": "rewrap"
+   },
+   {
+    "type": "see",
+    "text": "TEXT WRAP",
+    "id": "text-wrap"
+   }
+  ],
+  "page": 816,
+  "pdf_page": 817,
+  "head": "wordwrap (= wordwrap) ~ заворачивание слова ~ sözcük kaydırma ~ söz sürüşdürmə"
+ },
+ {
+  "id": "workaround",
+  "term": "workaround",
+  "ru": "обходной путь",
+  "tr": "geçici çözüm",
+  "az": "dolayı yol",
+  "body": "müvəqqəti üsulla problemdən qaçmaq, adətən, sistemin xarab olmuş (nöqsanlı) elementindən istifadə etməmək; məsələn, klaviaturada &lt;Tab&gt; klavişi işləmirsə, mümkün <i>dolayı yollardan</i> biri &lt;Ctrl+I&gt; klavişlər kombinasiyasından istifadə etməkdir.",
+  "page": 816,
+  "pdf_page": 817,
+  "head": "workaround ~ обходной путь ~ geçici çözüm ~ dolayı yol"
+ },
+ {
+  "id": "workgroup",
+  "term": "workgroup",
+  "ru": "рабочая группа",
+  "tr": "çalışma grubu",
+  "az": "isçi qrupu",
+  "body": "<b>1.</b> Lokal şəbəkənin (<sc>LAN</sc>) ümumi layihə üzərində işləyən və bu şəbəkədə faylları, verilənlər bazalarını və başqa resursları paylaşan istifadəçilər qrupu. <i>İşçi qrupun</i> işi qrup proqram təminatının (<sc>GROUPWARE</sc>) köməyi ilə uzlaşdırılır. <b>2.</b> Windows NT əməliyyat sistemində: ümumi bənzərsiz ad altında birləşdirilmiş və inzibatçılığı bir kompüterin inzibatçılığı kimi olan kompüterlər qrupu.",
+  "page": 816,
+  "pdf_page": 817,
+  "head": "workgroup ~ рабочая группа ~ çalışma grubu ~ isçi qrupu"
+ },
+ {
+  "id": "worksheet",
+  "term": "worksheet",
+  "ru": "рабочий лист",
+  "tr": "işlem tablosu",
+  "az": "iş vərəqi",
+  "body": "elektron cədvəl proqramı (<sc>SPREADSHEET</sc>) vasitəsilə yaradılan və istifadə olunan verilənlər faylı, yaxud onun ayrıca bir hissəsi. Elektron cədvəl faylına iş kitabı <sc>(WORKBOOK)</sc>, yaxud, sadəcə, kitab da deyilir. İş kitabı bir neçə <i>iş vərəqindən</i> ibarətdir və ona yeni vərəqlər artırmaq olur. Ekranda <i>iş vərəqlərindən</i> yalnız biri görünür, o biri vərəqlərə keçmək üçün uyğun vərəqin yarlığını çıqqıldatmaq lazımdır. Hər bir <i>iş vərəqi</i> quruluş baxımından şahmat taxtasını xatırladır. O, hər birinin öz adı olan sətir və sütunlardan ibarətdir. <i>Bax</i>: <sc>SPREADSHEET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPREADSHEET",
+    "id": "spreadsheet"
+   }
+  ],
+  "page": 816,
+  "pdf_page": 817,
+  "head": "worksheet ~ рабочий лист ~ işlem tablosu ~ iş vərəqi"
+ },
+ {
+  "id": "workstation",
+  "term": "workstation",
+  "aliases": [
+   "WKS"
+  ],
+  "ru": "рабочая станция",
+  "tr": "iş istasyonu",
+  "az": "iş stansiyası",
+  "body": "<b>1.</b> Şəbəkə mühitində, yaxud müştəri-qulluqçu mühitində istifadə olunan fərdi kompüterləri göstərmək üçün ümumi termin. <b>2.</b> Kompüter qrafikası, avtomatlaşdırılmış layihələndirmə (<sc>CAD</sc>) və başqa proqramlar üçün istifadə olunan böyük monitorlu güclü kompüter. Belə <i>iş stansiyalarını</i> ilk dəfə 1980-ci illərin başlanğıcında Apollo firması işləyib hazırlayıb, sonra isə Sun Microsystems və başqa şirkətlər tərəfindən geniş inkişaf etdirilib. <i>Bax</i>: <sc>CAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CAD",
+    "id": "cad"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "workstation (= WKS) ~ рабочая станция ~ iş istasyonu ~ iş stansiyası"
+ },
+ {
+  "id": "world-wide-web",
+  "term": "World-Wide Web",
+  "expansion": "WWW",
+  "ru": "Всемирная паутина, Сеть",
+  "tr": "dünya çapında ağ",
+  "az": "“Dünya hörümçək toru”",
+  "body": "İnternetə qoşulmuş müxtəlif kompüterlərdə saxlanılan və bir-biriylə əlaqəli sənədlərə erişmək imkanı verən paylanmış sistem. “<i>Dünya hörümçək toru</i>” termininin əvəzinə çox zaman, sadəcə, “<b>veb</b>” (ingiliscə <i>web</i> – “<i>hörümçək toru</i>”) sözündən və ya <b>WWW</b> abreviaturasından istifadə olunur. <i>“Dünya hörümçək toru”ndakı</i> resursların əksəriyyəti hipermətn (<sc>HYPERTEXT</sc>) texnologiyasına əsaslanır. <i>Veb</i>-də yerləşdirilmiş hipermətn sənədlərinə veb-səhifələr (<sc>WEB PAGE</sc>) deyilir. Ümumi mövzu, dizayn ilə birləşdirilmiş, eləcə də bir-biriylə istinadlarla əlaqəli olan və adətən, bir veb-serverdə yerləşən bir neçə veb-səhifə veb-sayt (<sc>WEB-SITE</sc>) əmələ gətirir. Veb-səhifələri yükləmək və onlara baxmaq üçün xüsusi proqramlardan – brauzerlərdən (<sc>BROWSER</sc>) istifadə olunur. Bu gün insanların əksəriyyəti İnternet dedikdə ilk növbədə <i>Veb</i>-i (<i>WWW</i>) nəzərdə tutur. Əslində, onlar ayrı-ayrı anlayışlardır, belə ki, “<i>Dünya hörümçək toru”</i> İnternet istifadəçilərinə təqdim olunan çoxsaylı xidmətlərdən biridir. <i>Bax</i>: <sc>HTML</sc>, <sc>NETSCAPE NAVIGATOR</sc>, <sc>BROWSER</sc>, <sc>PROTOCOL, INTERNET EXPLORER, MOSAIC, INTERNET.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "NETSCAPE NAVIGATOR",
+    "id": "netscape-navigator"
+   },
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "PROTOCOL",
+    "id": "protocol"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET EXPLORER",
+    "id": "internet-explorer"
+   },
+   {
+    "type": "see",
+    "text": "MOSAIC",
+    "id": "mosaic"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "World-Wide Web (WWW) ~ Всемирная паутина, Сеть ~ dünya çapında ağ ~ “Dünya hörümçək toru”"
+ },
+ {
+  "id": "world-wide-web-consortium",
+  "term": "World Wide Web Consortium",
+  "body": "<i>Bax</i>: <sc>WORLD-WIDE WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORLD-WIDE WEB",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "World Wide Web Consortium"
+ },
+ {
+  "id": "worm",
+  "term": "worm",
+  "aliases": [
+   "worm virus"
+  ],
+  "ru": "червь",
+  "tr": "solucan",
+  "az": "soxulcan",
+  "body": "kompüter şəbəkələrinin bəndləri boyunca öz-özünü çoxaldan (yəni müstəqil olaraq yayılan) kompüter virusu növü. <i>Soxulcan</i> proqramı virus, bakteriya, yaxud başqa ziyanverici proqram da ola bilər, faydalı funksiyaları da yerinə yetirə bilər. <i>Bax</i>: <sc>CRACKER, TROJAN HORSE, VIRUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRACKER",
+    "id": "cracker"
+   },
+   {
+    "type": "see",
+    "text": "TROJAN HORSE",
+    "id": "trojan-horse"
+   },
+   {
+    "type": "see",
+    "text": "VIRUS",
+    "id": "virus"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "worm (= worm virus) ~ червь ~ solucan ~ soxulcan"
+ },
+ {
+  "id": "worm-2",
+  "term": "WORM",
+  "expansion": "write once, read many",
+  "ru": "“однократная запись, многократное чтение”",
+  "tr": "bir defa yaz, çok defa oku",
+  "az": "bir dəfə yaz, çox dəfə oxu",
+  "body": "kompakt diskin bir növü; belə disklərə yazılan verilənləri sonradan silmək, yaxud yenidən yazmaq olmaz, yalnız oxumaq olar.",
+  "page": 817,
+  "pdf_page": 818,
+  "head": "WORM (write once, read many) ~ “однократная запись, многократное чтение” ~ bir defa yaz, çok defa oku ~ bir dəfə yaz, çox dəfə oxu"
+ },
+ {
+  "id": "wp",
+  "term": "WP",
+  "body": "<i>Bax</i>: <sc>WORD PROCESSING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORD PROCESSING",
+    "id": "word-processing"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "WP"
+ },
+ {
+  "id": "wpa",
+  "term": "WPA",
+  "expansion": "Wi-Fi Protected Access",
+  "body": "simsiz rabitə qurğularını sertifikatlaşdırmaq üçün yeniləşdirilmiş proqram. <i>WPA</i> texnologiyası simsiz şəbəkələrin qorunması üçün WEP texnologiyasını əvəzləyib. Yeni texnologiyada verilənlərin təhlükəsizliyi gücləndirilib və simsiz şəbəkələrə erişimə nəzarəti sərtləşdirilib.",
+  "page": 817,
+  "pdf_page": 818,
+  "head": "WPA (Wi-Fi Protected Access)"
+ },
+ {
+  "id": "wrap",
+  "term": "wrap",
+  "body": "<i>Bax</i>: <sc>TEXT WRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TEXT WRAP",
+    "id": "text-wrap"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "wrap"
+ },
+ {
+  "id": "write",
+  "term": "write",
+  "ru": "запись, записывать",
+  "tr": "yazmak",
+  "az": "yazmaq",
+  "body": "rəqəmli informasiyanın diskə, yaxud lentə yazılması; verilənlərin operativ yaddaşdan xarici yaddasaxlama qurğusuna, yaxud prosessordan operativ yaddaşa göndərilməsi. <i>Tut</i>: <sc>READ</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "READ",
+    "id": "read"
+   }
+  ],
+  "page": 817,
+  "pdf_page": 818,
+  "head": "write ~ запись, записывать ~ yazmak ~ yazmaq"
+ },
+ {
+  "id": "write-back-cache",
+  "term": "write-back cache",
+  "aliases": [
+   "simply write cash"
+  ],
+  "ru": "кэш с обратной записью",
+  "tr": "geri yazma önbelleği",
+  "az": "geri yazma keşi",
+  "body": "keş-yaddaşa yazılış zamanı verilənlərin qısa müddətə ləngidilməsi. Keşləmə verilənləri oxumaq və yazmaq üçün yaddasaxlama qurğularına müraciətlərin sayını azaltmaqla sistemin ümumi effektivliyini artırır, çünki həmin əməliyyatların sürəti nisbətən yavaşdır. <i>Geri yazma keşi</i> diskin oxunması əməliyyatının effektivliyini artırmasa da, sistemin ümumi effektivliyini yaxşılaşdırır. Belə ki, o, diskə yazılmaq üçün göndərilən verilənləri “toplayır” və əməliyyat sisteminin işində yaranan fasilə müddətində onları öz yaddaşında saxlayır. <i>Bax</i>: <sc>CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CACHE",
+    "id": "cache"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write-back cache (= simply write cash) ~ кэш с обратной записью ~ geri yazma önbelleği ~ geri yazma keşi"
+ },
+ {
+  "id": "write-behind-cache",
+  "term": "write-behind cache",
+  "body": "<i>Bax</i>: <sc>WRITE-BACK CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WRITE-BACK CACHE",
+    "id": "write-back-cache"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write-behind cache"
+ },
+ {
+  "id": "write-cache",
+  "term": "write cache",
+  "body": "<i>Bax</i>: <sc>WRITE-BACK CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WRITE-BACK CACHE",
+    "id": "write-back-cache"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write cache"
+ },
+ {
+  "id": "write-error",
+  "term": "write error",
+  "ru": "ошибка при записи",
+  "tr": "yazma hatası",
+  "az": "yazma xətası",
+  "body": "verilənlərin operativ yaddaşdan yaddasaxlama qurğusuna, yaxud çıxış qurğusuna göndərilməsi zamanı meydana çıxan xəta. <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write error ~ ошибка при записи ~ yazma hatası ~ yazma xətası"
+ },
+ {
+  "id": "write-mode",
+  "term": "write mode",
+  "ru": "режим записи",
+  "tr": "yazma kipi",
+  "az": "yazı rejimi",
+  "body": "<b>1.</b> Proqram tərəfindən informasiyanın fayla yazıla bilməsi, yaxud faylın tərkibinin dəyişdirilə bilməsi. Bunun əksinə olaraq, “yalnız oxuma üçün” (<sc>READ-ONLY</sc>) rejimində proqram (və təbii ki, istifadəçi) mövcud faylı təkcə oxuya bilər, ancaq ora nəsə yaza bilməz. <b>2.</b> Kompüter qrafikasında: ekranın piksellərinə qiymətlərin mənimsədilməsi üsulu.",
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write mode ~ режим записи ~ yazma kipi ~ yazı rejimi"
+ },
+ {
+  "id": "write-protect",
+  "term": "write protect",
+  "ru": "защита от записи",
+  "tr": "yazma korumalı",
+  "az": "yazmadan qoruma",
+  "body": "informasiyanın, adətən, diskə, disketə, ayrıca fayla yazılmasının qarşısının alınması üsulu. Əyilgən diskdə <i>yazmadan qoruma</i> yarığının bağlanması oradakı informasiyanın təsadüfi silinməsinin, yaxud onun yenilənməsinin qarşısını alır, yəni proqramlara informasiyanı diskə yazmağa deyil, oxumağa imkan verir. Uyğun atributu (<sc>READ ONLY</sc>) aktivlədirməklə ayrıca faylı da <i>yazmadan qorumaq</i> olar. <i>Bax</i>: <sc>WRITE-PROTECT NOTCH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WRITE-PROTECT NOTCH",
+    "id": "write-protect-notch"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write protect ~ защита от записи ~ yazma korumalı ~ yazmadan qoruma"
+ },
+ {
+  "id": "write-protect-notch",
+  "term": "write-protect notch",
+  "ru": "вырез для защиты от записи",
+  "tr": "yazma koruma çentiği",
+  "az": "yazmadan qoruma yarığı",
+  "body": "əyilgən diski yazmadan qorumaq üçün onun korpusunda olan yarıq (kəsik). 5.25-düymlük əyilgən diskdə <i>yazmadan qoruma yarığı</i> disketin korpusunun qırağında düzbucaqlı kəsikdir; həmin kəsiyi bağladıqda, ora nəsə yapışdırdıqda kompüter həmin disketdən informasiyanı yalnız oxuya bilər, ora nəsə yaza bilməz. 3.5-düymlük disketdə isə <i>yazmadan qoruma yarığı</i> daxilində hərəkət edən sürüngəc olan oyuq şəklindədir; sürüngəc yarığı qapatdıqda disket yazmadan qorunmuş olur.",
+  "figures": [
+   "W-28"
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write-protect notch ~ вырез для защиты от записи ~ yazma koruma çentiği ~ yazmadan qoruma yarığı"
+ },
+ {
+  "id": "write-protect-tab",
+  "term": "write-protect tab",
+  "body": "<i>Bax</i>: <sc>WRITE-PROTECT NOTCH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WRITE-PROTECT NOTCH",
+    "id": "write-protect-notch"
+   }
+  ],
+  "page": 818,
+  "pdf_page": 819,
+  "head": "write-protect tab"
+ },
+ {
+  "id": "wrt",
+  "term": "WRT",
+  "expansion": "“with regard to”, “with respect to” – “ona gəldikdə isə”",
+  "body": "elektron poçtda və gap-forumlarda qəbul olunmuş abreviatura. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WRT (“with regard to”, “with respect to” – “ona gəldikdə isə”)"
+ },
+ {
+  "id": "ws",
+  "term": ".ws",
+  "body": "Sakit okeanın cənubunda ada-dövlət olan Samoa üçün yuxarı səviyyəli domen. Bu domen zonasında fəaliyyət sahəsindən asılı olmayaraq istənilən təşkilatın domeni qeydiyyatdan keçə bilər. Kiçik bir adaya məxsus olsa da, hazırda çox məşhur olmasının əsas səbəbi “ws” abreviaturasının “Web-Site” (veb-sayt), yaxud “World Site” (dünya saytı) kimi yozulmasıdır. Hazırda <i>.ws</i> domenindən daha çox varez-saytlar istifadə edir. <i>Bax</i>: <sc>TOP-LEVEL DOMAIN, WAREZ</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   },
+   {
+    "type": "see",
+    "text": "WAREZ",
+    "id": "warez"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": ".ws"
+ },
+ {
+  "id": "wsdl",
+  "term": "WSDL",
+  "expansion": "Web Services Description Language",
+  "ru": "язык описания Webсервисов",
+  "tr": "Web servisleri tanımlama dili",
+  "az": "veb-servislərin təsviri dili",
+  "body": "Microsoft və IBM şirkətləri tərəfindən işlənib hazırlanmış spesifik veb-servislərin standart təsvir üsulu. <i>Bax</i>: <sc>SOAP, UDDI.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SOAP",
+    "id": "soap"
+   },
+   {
+    "type": "see",
+    "text": "UDDI",
+    "id": "uddi"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WSDL (Web Services Description Language ~ язык описания Webсервисов ~ Web servisleri tanımlama dili ~ veb-servislərin təsviri dili)"
+ },
+ {
+  "id": "wtb",
+  "term": "WTB",
+  "expansion": "“Want to buy” – “Almaq istəyirəm”",
+  "body": "elektron poçtda və gap-forumlarda istifadə olunan qısaltma. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "figures": [
+   "p820-1"
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WTB (“Want to buy” – “Almaq istəyirəm”)"
+ },
+ {
+  "id": "wwf",
+  "term": "WWF",
+  "body": "Ümumdünya Vəhşi Təbiət Fondu (World Wide Fund for Nature, WWF) tərəfindən işlənib hazırlanmış elektron sənəd formatı. Dünyada kağızdan istifadəni azaltmaq məqsədilə yaradılmış <i>WWF</i> formatlı sənədi texniki olaraq printerdə çap etmək mümkün deyil. <i>WWF</i> formatı məşhur .PDF formatına əsaslanır, ona görə də .PDF formatını dəstəkləyən tətbiqi proqramların hamısı .<i>WWF</i> ilə də işləyə bilir. <i>Tut</i>: <sc>PDF</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PDF",
+    "id": "pdf"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WWF"
+ },
+ {
+  "id": "www",
+  "term": "WWW",
+  "body": "<i>Bax</i>: <sc>WORLD-WIDE WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORLD-WIDE WEB",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WWW"
+ },
+ {
+  "id": "wysiwyg",
+  "term": "WYSIWYG",
+  "pron": "viziviq",
+  "body": "(“<b>W</b>hat <b>y</b>ou <b>s</b>ee <b>i</b>s <b>w</b>hat <b>y</b>ou <b>g</b>et” – “Nə görürsən, onu da alacaqsan”). Mətn prosessorlarında və masaüstü nəşriyyat sistemlərində: ekranda olan sənədlə onun çap variantının qrafik baxımdan tam uyğun olması rejimi. <i>Bax</i>: <sc>PREVIEW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PREVIEW",
+    "id": "preview"
+   }
+  ],
+  "page": 819,
+  "pdf_page": 820,
+  "head": "WYSIWYG <viziviq>"
+ }
+]

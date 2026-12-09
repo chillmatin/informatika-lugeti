@@ -1,0 +1,64 @@
+:root {
+  --ink: #1a1a1a;
+  --muted: #767676;
+  --link: #1f4fbf;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6e6e6; --muted: #9a9a9a; --link: #8fb0ff; }
+  body { background: #121212; }
+  figure img { background: #fff; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 17px/1.55 "Charter", "Iowan Old Style", "Georgia", "Times New Roman", serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+#q {
+  width: 100%;
+  font: inherit;
+  font-size: 1.15rem;
+  padding: .45rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  background: transparent;
+  color: inherit;
+  outline: none;
+}
+#letters { margin: .4rem 0 1rem; font-size: .8rem; letter-spacing: .02em; }
+#letters a { color: var(--muted); margin-right: .55em; }
+#letters a.on { color: var(--ink); }
+
+#results { list-style: none; margin: 0; padding: 0; }
+#results li { padding: .18rem 0; display: flex; gap: .6em; align-items: baseline; cursor: pointer; }
+#results li .t { font-weight: 600; white-space: nowrap; }
+#results li .g { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#results li[aria-selected="true"] .t { text-decoration: underline; }
+#results .more { color: var(--muted); font-size: .85rem; cursor: default; }
+
+#entry h1 { font-size: 1.6rem; line-height: 1.25; margin: .2rem 0 .1rem; }
+#entry .sub { color: var(--muted); font-size: .9rem; }
+#entry dl { display: grid; grid-template-columns: 1.8em 1fr; gap: .05rem .6rem; margin: .7rem 0 1rem; }
+#entry dt { color: var(--muted); font-size: .72rem; letter-spacing: .06em; padding-top: .28rem; }
+#entry dd { margin: 0; }
+#entry .body p { margin: 0 0 .6em; }
+#entry .body pre { font-size: .8rem; line-height: 1.35; overflow-x: auto; margin: 0 0 .6em; }
+#entry .body .sc { font-variant: small-caps; text-transform: lowercase; letter-spacing: .02em; }
+#entry .src { color: var(--muted); font-size: .8rem; margin-top: 1.4rem; }
+code { font-size: .88em; }
+
+figure { margin: 1.2rem 0; }
+figure img { max-width: 100%; height: auto; display: block; }
+figcaption { color: var(--muted); font-size: .85rem; margin-top: .3rem; }
+figcaption b { color: var(--ink); font-weight: 600; }
+.hint { color: var(--muted); font-size: .9rem; }
+
+/* the source credit sits at the bottom of the window, or below the content if it is longer */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { width: 100%; }
+footer { margin-top: auto; padding: 1rem; text-align: center; color: var(--muted); font-size: .75rem; }

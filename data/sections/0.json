@@ -1,0 +1,963 @@
+[
+ {
+  "id": "sym-26",
+  "term": "&",
+  "body": "\"ampersand\" simvolu. <b>1.</b> UNIX və ona bənzər əməliyyat sistemlərində komandanın sonuna birləşdirilən və həmin komandanın fon rejimində yerinə yetirilməsini təmin edən simvol. <b>2.</b> HTML və SGML sənədlərində simvol obyektini (xüsusi simvolu) işarə etmək üçün susqunluqla istifadə olunan simvol. <b>3.</b> Elektron cədvəllərdə: xanalar arasında qarşılıqlı əlaqələri göstərməklə düstura mətn daxil edən operator.",
+  "page": 12,
+  "pdf_page": 13,
+  "head": "&"
+ },
+ {
+  "id": "sym-2a",
+  "term": "*",
+  "body": "<i>Bax</i>: <sc>ASTERISK.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASTERISK",
+    "id": "asterisk"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "*"
+ },
+ {
+  "id": "sym-2a-2e-2a",
+  "term": "*.*",
+  "body": "<i>Bax</i>: <sc>STAR-DOT-STAR.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "STAR-DOT-STAR",
+    "id": "star-dot-star"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "*.*"
+ },
+ {
+  "id": "sym-2e-2e",
+  "term": "..",
+  "body": "MS-DOS və UNIX əməliyyat sistemlərində üst və ya ana (<sc>PARENT</sc>) kataloqun işarəsi. Tək nöqtə cari kataloqu göstərir.",
+  "page": 12,
+  "pdf_page": 13,
+  "head": ".."
+ },
+ {
+  "id": "sym-2f",
+  "term": "/",
+  "body": "əyik cizgi (<sc>SLASH</sc>) simvolu. <b>1.</b> UNIX və FTP sistemlərində faylın yolunda kataloqların adlarını, yaxud veb-brauzerlərdə internet-ünvanların (<sc>URL</sc>) hissələrini bir-birindən ayırmaq üçün istifadə olunan simvol. <b>2.</b> Komanda sətri interfeysi (<sc>COMMANDLINE INTERFACE)</sc> vasitəsilə başladılmış proqramları idarə edən açarları və ya parametrləri ayırmaq üçün istifadə olunan simvol.",
+  "page": 12,
+  "pdf_page": 13,
+  "head": "/"
+ },
+ {
+  "id": "sym-2f-2f",
+  "term": "//",
+  "body": "URL-protokolunun adını (məsələn, <code>http</code> və ya <code>ftp</code>) və host-kompüterin URL-adını ayırmaq üçün işarə; məsələn: <code>http://alplogo.az</code>. <i>Bax</i>: <sc>URL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "//"
+ },
+ {
+  "id": "sym-3a",
+  "term": ":",
+  "body": "qoşa nöqtə; URL ünvanında protokolun adından (məsələn, <code>http</code> və ya <code>ftp</code>) sonra qoyulan simvol. <i>Bax</i>: //, <sc>URL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "//",
+    "id": "sym-2f-2f"
+   },
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": ":"
+ },
+ {
+  "id": "sym-3f",
+  "term": "?",
+  "body": "<i>Bax</i>: <sc>QUESTION MARK.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "QUESTION MARK",
+    "id": "question-mark"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "?"
+ },
+ {
+  "id": "sym-40",
+  "term": "@",
+  "body": "<i>Bax</i>: <sc>AT SIGN, CINNAMON BUN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AT SIGN",
+    "id": "at-sign"
+   },
+   {
+    "type": "see",
+    "text": "CINNAMON BUN",
+    "id": "cinnamon-bun"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "@"
+ },
+ {
+  "id": "sym-5c",
+  "term": "\\",
+  "body": "tərs əyik cizgi <sc>(BACKSLASH)</sc>, sola əyik cizgi simvolu. MS-DOS və UNIX sistemlərində faylın yolunda kataloqların adlarını ayırmaq üçün istifadə olunan simvol. <i>Bax</i>: <sc>PATH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PATH",
+    "id": "path"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "\\"
+ },
+ {
+  "id": "0-wait-state",
+  "term": "0 wait state",
+  "body": "<i>Bax</i>: <sc>ZERO WAIT STATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ZERO WAIT STATE",
+    "id": "zero-wait-state"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "0 wait state"
+ },
+ {
+  "id": "1000base-t",
+  "term": "1000base-T",
+  "body": "ötürmə sürəti saniyədə 1000 meqabit (1 giqabit) olan Ethernet kabeli. Daha çox Gigabit Ethernet kimi tanınır. <i>Bax</i>: <sc>ETHERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ETHERNET",
+    "id": "ethernet"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "1000base-T"
+ },
+ {
+  "id": "100base-t",
+  "term": "100base-T",
+  "body": "ötürmə sürəti saniyədə 100 meqabit olan Ethernet kabeli. <i>Tut</i>: <sc>1000BASE-T</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "1000BASE-T",
+    "id": "1000base-t"
+   }
+  ],
+  "page": 12,
+  "pdf_page": 13,
+  "head": "100base-T"
+ },
+ {
+  "id": "101-key-keyboard",
+  "term": "101-key keyboard",
+  "body": "101-klavişli klaviatura. <i>Bax</i>: <sc>ENHANCED KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENHANCED KEYBOARD",
+    "id": "enhanced-keyboard"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "101-key keyboard"
+ },
+ {
+  "id": "1024768",
+  "term": "1024×768",
+  "body": "videoadapteri super VGA olan standart kompüter displeyi. Sətirdə 1024, sütunda 768 piksel çözümlülüyə malikdir. <i>Bax</i>: <sc>SVGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SVGA",
+    "id": "svga"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "1024×768"
+ },
+ {
+  "id": "1.2m",
+  "term": "1.2M",
+  "body": "\"1.2 megabyte\" ifadəsinin qısaltması. Yüksək sıxlıqlı 5.25 düymlük disketləri bildirir.",
+  "page": 13,
+  "pdf_page": 14,
+  "head": "1.2M"
+ },
+ {
+  "id": "1394-1394a-1394b",
+  "term": "1394, 1394a, 1394b",
+  "body": "<i>Bax</i>: <sc>FIREWIRE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FIREWIRE",
+    "id": "firewire"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "1394, 1394a, 1394b"
+ },
+ {
+  "id": "14.4",
+  "term": "14.4",
+  "body": "verilənlərin maksimal ötürülmə sürəti 14.4 Kbit/saniyə olan modem. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "14.4"
+ },
+ {
+  "id": "1-2-3",
+  "term": "1-2-3",
+  "body": "<i>Bax</i>: <sc>LOTUS 1-2-3</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOTUS 1-2-3",
+    "id": "lotus-1-2-3"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "1-2-3"
+ },
+ {
+  "id": "1nf",
+  "term": "1NF",
+  "body": "\"first normal form\" (birinci normal forma) ifadəsinin qısaltması. <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "1NF"
+ },
+ {
+  "id": "2000-time-problem",
+  "term": "2000 time problem",
+  "body": "<i>Bax</i>: <sc>YEAR 2000 PROBLEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "YEAR 2000 PROBLEM",
+    "id": "year-2000-problem"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "2000 time problem"
+ },
+ {
+  "id": "2038-limit",
+  "term": "2038 limit",
+  "body": "<i>Bax</i>: <sc>YEAR 2038 PROBLEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "YEAR 2038 PROBLEM",
+    "id": "year-2038-problem"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "2038 limit"
+ },
+ {
+  "id": "247",
+  "term": "24×7",
+  "expansion": "yaxud 24/7, 24-7",
+  "body": "sutkada 24 saat, həftədə 7 gün mövcud olan (işləyən).",
+  "page": 13,
+  "pdf_page": 14,
+  "head": "24×7 (yaxud 24/7, 24-7)"
+ },
+ {
+  "id": "286",
+  "term": "286",
+  "body": "<i>Bax</i>: 80286.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "80286",
+    "id": "80286"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "286"
+ },
+ {
+  "id": "287",
+  "term": "287",
+  "body": "<i>Bax</i>: 80287.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "80287",
+    "id": "80287"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "287"
+ },
+ {
+  "id": "28.8",
+  "term": "28.8",
+  "body": "verilənlərin maksimal ötürülmə sürəti 28.8 Kbit/saniyə olan modem. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "28.8"
+ },
+ {
+  "id": "2nf",
+  "term": "2NF",
+  "body": "\"second normal form\" (ikinci normal forma) ifadəsinin qısaltması<sc>.</sc> <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "2NF"
+ },
+ {
+  "id": "33.6",
+  "term": "33.6",
+  "body": "verilənlərin maksimal ötürülmə sürəti 33.6 Kbit/saniyə olan modem. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "33.6"
+ },
+ {
+  "id": "3.5-inch-floppy-disk",
+  "term": "3.5-inch floppy disk",
+  "body": "3.5-düymlük əyilgən disk. <i>Bax</i>: <sc>FLOPPY DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOPPY DISK",
+    "id": "floppy-disk"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3.5-inch floppy disk"
+ },
+ {
+  "id": "386",
+  "term": "386",
+  "body": "32-bitlik daxili registrləri olan və çoxtapşırıqlı rejimi və artırılmış yaddaşı yaxşı dəstəkləyən ilk Intel mikroprosessoru; Windows 95 əməliyyat sistemini çalışdıra bilirdi, ancaq müasir proqram təminatlarının əksəriyyəti üçün çox yavaş idi. <i>Bax</i>: <sc>DX, MICROPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DX"
+   },
+   {
+    "type": "see",
+    "text": "MICROPROCESSOR",
+    "id": "microprocessor"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "386"
+ },
+ {
+  "id": "3com",
+  "term": "3Com",
+  "body": "kompüter şəbəkələri və telefoniya üçün avadanlıqların istehsalçısı kimi dünyada tanınmış şirkət. Əsası 1979-cu ildə qoyulmuş şirkətin mənzil-qərargahı ABŞ-ın Massaçusets ştatının Marlboro (Marlborough) şəhərində yerləşir. Rəsmi versiyaya görə “3Com” adı üç ingilis sözündən düzəlib: “сomputers” (kompüterlər), “communication” (rabitə) və “compatibility” (uyumluluq). Veb ünvanı: <i>www.3com.com.</i>",
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3Com"
+ },
+ {
+  "id": "3-d",
+  "term": "3-D",
+  "aliases": [
+   "3D"
+  ],
+  "body": "\"three-dimensional\" (üçölçülü) ifadəsinin qısaltması<sc>.</sc> Üç fəza ölçüsünün (uzunluq, en və dərinlik) hamısına malik olan, yaxud onlar vasitəsilə təqdim olunan obyektə və ya obraza aid edilir.",
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3-D (= 3D)"
+ },
+ {
+  "id": "3-d-graphics",
+  "term": "3-D graphics",
+  "aliases": [
+   "3D graphics"
+  ],
+  "body": "<i>Bax</i>: <sc>TREE-DIMENSIONAL GRAPHICS.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TREE-DIMENSIONAL GRAPHICS"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3-D graphics (= 3D graphics)"
+ },
+ {
+  "id": "3-finger-salute",
+  "term": "3-finger salute",
+  "body": "<i>Bax</i>: <sc>THREE-FINGER SALUTE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "THREE-FINGER SALUTE",
+    "id": "three-finger-salute"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3-finger salute"
+ },
+ {
+  "id": "3g",
+  "term": "3G",
+  "body": "\"3rd Generation\" (üçüncü nəsil) ifadəsinin qısaltması<sc>.</sc> Beynəlxalq Telekommunikasiya İttifaqının (<sc>INTERNATIONAL TELECOM MU NICA TIONS UNION, ITU</sc>) tərifinə görə, rəqəmsal simsiz rabitə texnologiyasının üçüncü nəsli. Bu texnologiyada verilənlərin ötürülmə sürəti 3.6 Mbit/saniyəyədək olur və videotelefon rabitəsini təşkil etməyə, mobil telefonda filmlərə və televiziya proqramlarına baxmağa imkan verir.",
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3G"
+ },
+ {
+  "id": "3gl",
+  "term": "3GL",
+  "body": "\"third-generation language\" (üçüncü nəsil dil) ifadəsinin qısaltması<sc>.</sc> İnteqral sxemlər texnologiyası əsasında qurulan üçüncü nəsil prosessorlarında istifadə üçün nəzərdə tutulmuş və təxminən 1965-ci ildən 1970-ci ilədək buraxılmış yüksək səviyyəli proqramlaşdırma dili. İndi də istifadə olunan C, FORTRAN, Basic və Pascal belə dillərdəndir. <i>Bax</i>: <sc>HIGH-LEVEL LAN GUAGE;</sc> <i>Tut</i>: <sc>4GL, LOW-LEVEL LANGUAGE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH-LEVEL LAN GUAGE",
+    "match": "fuzzy",
+    "id": "high-level-language"
+   },
+   {
+    "type": "compare",
+    "text": "4GL",
+    "id": "4gl"
+   },
+   {
+    "type": "compare",
+    "text": "LOW-LEVEL LANGUAGE",
+    "id": "low-level-language"
+   }
+  ],
+  "page": 13,
+  "pdf_page": 14,
+  "head": "3GL"
+ },
+ {
+  "id": "3nf",
+  "term": "3NF",
+  "body": "\"third normal form\" (üçüncü normal forma) ifadəsinin qısaltması<sc>.</sc> <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "3NF"
+ },
+ {
+  "id": "403-forbidden",
+  "term": "403 FORBIDDEN",
+  "body": "HTTP serverinin faylın oxunmasına izin vermədiyini göstərən xəta bildirişi. Bu, adətən, veb-səhifənin sahibinin fayla icazəni düzgün quraşdırmaması ilə bağlı olur. <i>Bax</i>: <sc>PERMISSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PERMISSION",
+    "id": "permission"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "403 FORBIDDEN"
+ },
+ {
+  "id": "404-not-found",
+  "term": "404 NOT FOUND",
+  "body": "veb-brauzerdə yükləməyə cəhd zamanı veb-səhifənin tapılmadığını bildirən məlumat. <i>Bax</i>: <sc>DEAD LINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEAD LINK",
+    "id": "dead-link"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "404 NOT FOUND"
+ },
+ {
+  "id": "486",
+  "term": "486",
+  "body": "<i>Bax</i>: <sc>I</sc>486<sc>DX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "I486DX",
+    "id": "i486dx"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "486"
+ },
+ {
+  "id": "4gl",
+  "term": "4GL",
+  "body": "<i>Bax</i>: <sc>FOURTH GENERATION LANGUAGE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FOURTH GENERATION LANGUAGE",
+    "id": "fourth-generation-language"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "4GL"
+ },
+ {
+  "id": "4mm-tape",
+  "term": "4mm tape",
+  "body": "<i>Bax</i>: <sc>DIGITALAUDIO TAPE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITALAUDIO TAPE",
+    "match": "fuzzy",
+    "id": "digital-audio-tape"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "4mm tape"
+ },
+ {
+  "id": "4nf",
+  "term": "4NF",
+  "body": "\"fourth normal form\" (dördüncü normal forma) ifadəsinin qısaltması<sc>.</sc> <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "4NF"
+ },
+ {
+  "id": "5.25-inch-floppy-disk",
+  "term": "5.25-inch floppy disk",
+  "body": "5.25-düymlük əyilgən disk. <i>Bax</i>: <sc>FLOPPY DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOPPY DISK",
+    "id": "floppy-disk"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "5.25-inch floppy disk"
+ },
+ {
+  "id": "586",
+  "term": "586",
+  "body": "<i>Bax</i>: <sc>P5, PENTIUM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "P5",
+    "id": "p5"
+   },
+   {
+    "type": "see",
+    "text": "PENTIUM",
+    "id": "pentium"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "586"
+ },
+ {
+  "id": "5nf",
+  "term": "5NF",
+  "body": "\"fifth normal form\" (beşinci normal forma) ifadəsinin qısaltması<sc>.</sc> <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "5NF"
+ },
+ {
+  "id": "5x86",
+  "term": "5x86",
+  "body": "Intel şirkətinin Pentium mərkəzi prosessorunun klonu; Cyrix Corporation şirkəti tərəfindən buraxılıb. <i>Tut</i>: <sc>586, CENTRAL PROCESSING UNIT, CLONE, PENTIUM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "586",
+    "id": "586"
+   },
+   {
+    "type": "compare",
+    "text": "CENTRAL PROCESSING UNIT",
+    "id": "central-processing-unit"
+   },
+   {
+    "type": "compare",
+    "text": "CLONE",
+    "id": "clone"
+   },
+   {
+    "type": "compare",
+    "text": "PENTIUM",
+    "id": "pentium"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "5x86"
+ },
+ {
+  "id": "68000",
+  "term": "68000",
+  "body": "adətən, Apple Macintosh kompüterlərində istifadə olunmuş Motorola mikroprosessorları seriyası. <i>Bax</i>: <sc>MICROPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROPROCESSOR",
+    "id": "microprocessor"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "68000"
+ },
+ {
+  "id": "7-layer-model",
+  "term": "7-layer model",
+  "body": "<i>Bax</i>: <sc>DATA COMMUNICATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA COMMUNICATION"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "7-layer model"
+ },
+ {
+  "id": "802.11",
+  "term": "802.11",
+  "body": "<i>Bax</i>: <sc>WIFI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WIFI"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "802.11"
+ },
+ {
+  "id": "802.16",
+  "term": "802.16",
+  "body": "<i>Bax</i>: <sc>WIMAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WIMAX",
+    "id": "wimax"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "802.16"
+ },
+ {
+  "id": "8088",
+  "term": "8088",
+  "body": "IBM PC kompüterlərində istifadə olunmuş Intel mikroprosessoru (1981). O, 16-bitlik registrlərə və 8-bitlik xarici şinə malik idi. <i>Bax</i>: <sc>MICROPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROPROCESSOR",
+    "id": "microprocessor"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "8088"
+ },
+ {
+  "id": "80286",
+  "term": "80286",
+  "aliases": [
+   "286"
+  ],
+  "body": "Intel şirkətinin 16-mərtəbəli mikroprosessoru; 1982-ci ildə buraxılmış və 1984-cü ildə IBM PC/AT və onunla uyumlu kompüterlərdə quraşdırılmışdır. 16-mərtəbəli registrlərə malikdir, informasiyanı verilənlər şini ilə 16 bitlik porsiyalarla ötürür, yaddaş xanalarının 24-mərtəbəli ünvanlarından istifadə edir. <i>80286</i> mikroprosessoru iki rejimdə işləyir: MS-DOS ilə uyumlu olan gerçək rejimdə (<sc>REAL MODE</sc>) və onun funksional imkanlarını genişləndirən qorunmuş rejimdə (<sc>PROTECTED MODE</sc>). Mikroprosessorun gerçək rejimdə ünvanlaya biləcəyi yaddaş həcmi 1 Mbayt ilə məhdudlaşır, qorunmuş rejimdə isə o, bilavasitə 16 Mbayt yaddaşı ünvanlaya bilir. Bundan başqa, <i>80286</i> mikroprosessoru qorunmuş rejimdə əməliyyat sistemini düzgün işləməyən tətbiqi proqramlardan qoruyur.",
+  "page": 14,
+  "pdf_page": 15,
+  "head": "80286 (= 286)"
+ },
+ {
+  "id": "80287",
+  "term": "80287",
+  "body": "Intel şirkətinin riyazi so-prosessoru (sürüşkən nöqtəli so-prosessor). <i>Bax</i>: <sc>FLOATING-POINT PROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOATING-POINT PROCESSOR",
+    "id": "floating-point-processor"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "80287"
+ },
+ {
+  "id": "80386-80486",
+  "term": "80386, 80486",
+  "body": "Intel 386 və Intel 486 mikroprosessorlarının qeyri-rəsmi adı. <i>Bax</i>: 386, 486.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "386",
+    "id": "386"
+   },
+   {
+    "type": "see",
+    "text": "486",
+    "id": "486"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "80386, 80486"
+ },
+ {
+  "id": "8080",
+  "term": "8080",
+  "body": "fərdi kompüter üçün baza ola biləcək ilk mikrosxemlərdən biri; Intel şirkətinin 1974-cü ildə təqdim etdiyi bu mikroprosessor Altair 8800 kompüterində istifadə olunub. <i>8080</i> prosessoru verilənlərlə 8-mərtəbəli əməliyyatlarla və 16-mərtəbəli ünvanlama ilə xarakterizə olunurdu; onun arxitekturasına Z80 mikrosxemi təsir edib. Sonradan IBM PC kompüterinin və onun bütün sələflərinin və analoqlarının əsasını təşkil edən 80x86 ailəsindən olan mikroprosessorlarda istifadə olunan registrlər yığını 8080 prosessorunda olduğu kimi təşkil olunmuşdu. <i>Bax</i>: <sc>ALTAIR 8800, Z80</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALTAIR 8800",
+    "id": "altair-8800"
+   },
+   {
+    "type": "see",
+    "text": "Z80",
+    "id": "z80"
+   }
+  ],
+  "page": 14,
+  "pdf_page": 15,
+  "head": "8080"
+ },
+ {
+  "id": "8086",
+  "term": "8086",
+  "body": "Intel şirkətinin 1978-ci ildə təqdim etdiyi 80´86 ailəsindən olan ilk mikroprosessor. <i>8086</i> prosessoru 16-mərtəbəli registrlərlə, 16-mərtəbəli verilənlər şini və 1 Mbayt yaddaşa müraciət etməyə imkan verən 20-mərtəbəli ünvanlama ilə xarakterizə olunur. Bu prosessorların sürəti 4.77–10 MHs aralığında idi. <i>Bax</i>: 8080.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "8080",
+    "id": "8080"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8086"
+ },
+ {
+  "id": "8087",
+  "term": "8087",
+  "body": "Intel şirkətinin sürüşkən nöqtəli so-prosessoru; 8086/8088 və 80186/80188 mikroprosessorları ilə istifadə olunmaq üçün işlənib hazırlanıb. <i>Bax</i>: 8086, 8088, <sc>FLOATING-POINT PROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "8086",
+    "id": "8086"
+   },
+   {
+    "type": "see",
+    "text": "8088",
+    "id": "8088"
+   },
+   {
+    "type": "see",
+    "text": "FLOATING-POINT PROCESSOR",
+    "id": "floating-point-processor"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8087"
+ },
+ {
+  "id": "8088-2",
+  "term": "8088",
+  "body": "ilk IBM PC kompüterinin bazası olan mikroprosessor. Intel şirkətinin 1978-ci ildə təqdim etdiyi <i>8088</i> prosessoru 8086 mikrosxemi ilə eyni idi, ancaq informasiyanın bir dəfəyə 16 bitini deyil (16-mərtəbəli verilənlər şini ilə), yalnız 8 bitini (8-mərtəbəli verilənlər şini ilə) ötürürdü. <i>Bax</i>: <sc>8086, BUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "8086",
+    "id": "8086"
+   },
+   {
+    "type": "see",
+    "text": "BUS",
+    "id": "bus"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8088"
+ },
+ {
+  "id": "80x86",
+  "term": "80x86",
+  "body": "<i>Bax</i>: 8086.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "8086",
+    "id": "8086"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "80x86"
+ },
+ {
+  "id": "8.3-filename",
+  "term": "8.3 filename",
+  "body": "DOS və Microsoft Windows'un Windows 95 əməliyyat sistemindən əvvəlki versiyalarında: səkkizədək hərfdən, yaxud rəqəmdən, nöqtədən və daha üçədək hərfdən, yaxud rəqəmdən ibarət fayl adı. Məsələn, “command.com”. <i>Tut</i>: <sc>LONG FILENAME</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LONG FILENAME",
+    "id": "long-filename"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8.3 filename"
+ },
+ {
+  "id": "8mm-tape",
+  "term": "8mm tape",
+  "body": "8-mm lent. Verilənləri arxivləşdirmək üçün nəzərdə tutulan və bəzi videokameralarda istifadə olunan lentlərlə eyni olan kasset lent formatı. Belə lentlərin həcmi 5 Gbayt və ya daha çox olur və onlara verilənlər ilkin və ya sıxılmış halda yazılır.",
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8mm tape"
+ },
+ {
+  "id": "8-n-1",
+  "term": "8-N-1",
+  "body": "\"8 bits, No parity, 1 stop bit\" (8 bit, bərabərlik yoxlamasının olmaması, 1 sonluq biti) ifadəsinin qısaltması<sc>.</sc> Ardıcıl rabitə (məsələn, modemlər vasitəsilə) sistemləri üçün səciyyəvi quraşdırmalar.",
+  "page": 15,
+  "pdf_page": 16,
+  "head": "8-N-1"
+ },
+ {
+  "id": "9600",
+  "term": "9600",
+  "body": "verilənlərin maksimal ötürülmə sürəti 9600 bit/saniyə olan modem. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 15,
+  "pdf_page": 16,
+  "head": "9600"
+ }
+]

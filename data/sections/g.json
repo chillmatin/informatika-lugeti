@@ -1,0 +1,2756 @@
+[
+ {
+  "id": "g",
+  "term": "G",
+  "body": "“giqa”nın qısaltması; 1 milyard və ya 10<sup>9</sup> deməkdir. <i>Bax</i>: <sc>GIGABYTE, GIGAFLOPS, GIGAHERTZ</sc>.\n<b>&lt;g&gt;</b> – e-poçtda “green” (“yaşıl”) sözünün abreviaturası.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GIGABYTE",
+    "id": "gigabyte"
+   },
+   {
+    "type": "see",
+    "text": "GIGAFLOPS",
+    "id": "gigaflops"
+   },
+   {
+    "type": "see",
+    "text": "GIGAHERTZ",
+    "id": "gigahertz"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "G"
+ },
+ {
+  "id": "g2b",
+  "term": "G2B",
+  "expansion": "government-to-business",
+  "body": "hökumət və biznesin qarşılıqlı əlaqəsi. Dövlət strukturları ilə özəl şirkətlər arasında elektron formada qarşılıqlı əlaqə metodlarının ümumi işarəsi. <i>Bax</i>: <sc>A2B, E-GOVERNMENT, G2C, G2G</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "A2B",
+    "id": "a2b"
+   },
+   {
+    "type": "see",
+    "text": "E-GOVERNMENT",
+    "id": "e-government"
+   },
+   {
+    "type": "see",
+    "text": "G2C",
+    "id": "g2c"
+   },
+   {
+    "type": "see",
+    "text": "G2G",
+    "id": "g2g"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "G2B (government-to-business)"
+ },
+ {
+  "id": "g2c",
+  "term": "G2C",
+  "expansion": "government-to-citizen",
+  "body": "hökumət və vətəndaşların qarşılıqlı əlaqəsi. <i>Bax</i>: <sc>A2C, E-GOVERNMENT, G2B, G2G</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "A2C",
+    "id": "a2c"
+   },
+   {
+    "type": "see",
+    "text": "E-GOVERNMENT",
+    "id": "e-government"
+   },
+   {
+    "type": "see",
+    "text": "G2B",
+    "id": "g2b"
+   },
+   {
+    "type": "see",
+    "text": "G2G",
+    "id": "g2g"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "G2C (government-to-citizen)"
+ },
+ {
+  "id": "g2g",
+  "term": "g2g",
+  "body": "gap otaqlarında “[<i>I've</i>] <b>g</b><i>ot</i> <b>to g</b><i>o</i>” (“<i>Mən getməliyəm</i>”) ifadəsinin abreviaturası. <i>Bax</i>: <sc>CHAT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHAT",
+    "id": "chat"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "g2g"
+ },
+ {
+  "id": "g2g-2",
+  "term": "G2G",
+  "expansion": "government-to-government",
+  "body": "hökumətin dövlət qulluqçuları ilə, hökumətin hökümətlə qarşılıqlı əlaqəsi. <i>Bax</i>: <sc>E-GOVERNMENT, G2B, G2C</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-GOVERNMENT",
+    "id": "e-government"
+   },
+   {
+    "type": "see",
+    "text": "G2B",
+    "id": "g2b"
+   },
+   {
+    "type": "see",
+    "text": "G2C",
+    "id": "g2c"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "G2G (government-to-government)"
+ },
+ {
+  "id": "gaas",
+  "term": "GaAs",
+  "body": "<i>Bax</i>: <sc>GALLIUM ARSENIDE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GALLIUM ARSENIDE",
+    "id": "gallium-arsenide"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "GaAs"
+ },
+ {
+  "id": "gadget",
+  "term": "gadget",
+  "ru": "гаджет",
+  "tr": "gadget",
+  "az": "qacet",
+  "body": "<b>1.</b> Yaxın zamanda bazara çıxarılmış və əsasən əyləncə üçün nəzərdə tutulmuş qurğu. Bu qurğuların, adətən, yığcam ölçüləri olur; məsələn, smartfonları, musiqi pleyerlərini, daşınabilir artırma oyun qurğularını <i>qacet</i> hesab etmək olar. <b>2.</b> Proqram təminatında: istifadəçiyə əlavə informasiya (məsələn, hava proqnozunu və ya valyuta məzənnəsini) verən kiçik tətbiqi proqram. <i>Bax</i>: <sc>WIDGET.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WIDGET",
+    "id": "widget"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "gadget ~ гаджет ~ gadget ~ qacet"
+ },
+ {
+  "id": "gain",
+  "term": "gain",
+  "ru": "усиление",
+  "tr": "kuvvetlendirme",
+  "az": "gücləndirmə",
+  "body": "gücləndirici dövrəsində siqnalın amplitudasının artırılması. Desibel ilə və ya əmsal şəklində ifadə oluna bilər (<i>gücləndirmə</i> əmsalının 100 olması siqnalın amplitudasının 100 dəfə artırıldığını bildirir). Bu termin gərginliyə, cərəyanın gücünə və ya gücə aid işlədilir.",
+  "page": 328,
+  "pdf_page": 329,
+  "head": "gain ~ усиление ~ kuvvetlendirme ~ gücləndirmə"
+ },
+ {
+  "id": "gallium-arsenide",
+  "term": "gallium arsenide",
+  "expansion": "GaAs",
+  "ru": "арсенид галлия",
+  "tr": "galyum arsenit",
+  "az": "qallium arsenid",
+  "body": "mikroelektronikada: yüksəksürətli mikrosxemlərin hazırlanmasında istifadə olunan kimyəvi birləşmə. <i>Qallium arsenid</i> əsasında hazırlanmış mikrosxemlər onların silisiumdan olan analoqlarından sürətli işləyir, temperatur dəyişikliklərinə daha dözümlüdür, daha az enerji istifadə edir və radiasiyaya daha dayanıqlıdır. Superkompüterlərdə və hərbi məqsədlər üçün istifadə olunan kompüterlərdə də bu texnologiya əsas götürülüb. <i>Bax</i>: <sc>GERMANIUM, SILICON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GERMANIUM",
+    "id": "germanium"
+   },
+   {
+    "type": "see",
+    "text": "SILICON",
+    "id": "silicon"
+   }
+  ],
+  "page": 328,
+  "pdf_page": 329,
+  "head": "gallium arsenide (GaAs) ~ арсенид галлия ~ galyum arsenit ~ qallium arsenid"
+ },
+ {
+  "id": "gambling",
+  "term": "gambling",
+  "ru": "азартная игра",
+  "tr": "kumar",
+  "az": "qumar",
+  "body": "<i>Bax</i>: <sc>INTERNET CASINO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET CASINO",
+    "id": "internet-casino"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "gambling ~ азартная игра ~ kumar ~ qumar"
+ },
+ {
+  "id": "game",
+  "term": "game",
+  "body": "<i>Bax</i>: <sc>COMPUTER GAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER GAME",
+    "id": "computer-game"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "game"
+ },
+ {
+  "id": "game-card",
+  "term": "game card",
+  "ru": "игровая карта",
+  "tr": "oyun kartı",
+  "az": "oyun kartı",
+  "body": "<i>Bax</i>: <sc>ROM CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROM CARD",
+    "id": "rom-card"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "game card ~ игровая карта ~ oyun kartı ~ oyun kartı"
+ },
+ {
+  "id": "game-cartridge",
+  "term": "game cartridge",
+  "ru": "игровой картридж",
+  "tr": "oyun kartuşu",
+  "az": "oyun kartrici",
+  "body": "<i>Bax</i>: <sc>ROM CARTRIDGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROM CARTRIDGE",
+    "id": "rom-cartridge"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "game cartridge ~ игровой картридж ~ oyun kartuşu ~ oyun kartrici"
+ },
+ {
+  "id": "gamer",
+  "term": "gamer",
+  "ru": "геймер",
+  "tr": "oyuncu",
+  "az": "geymer",
+  "body": "(<i>slenq</i>) müntəzəm olaraq kompüter oyunları oynayan kimsə. <i>Geymerlər</i> və onların sevdikləri oyun proqramları kompüterlərin aparat təminatının imkanlarının genişlənməsində başqa istifadəçilərin tələblərindən daha çox təsirli olur. <i>Bax</i>: <sc>GAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GAME",
+    "id": "game"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "gamer ~ геймер ~ oyuncu ~ geymer"
+ },
+ {
+  "id": "gaming-cafe",
+  "term": "gaming cafe",
+  "ru": "игровое кафе",
+  "tr": "oyun kafesi",
+  "az": "oyun kafesi",
+  "body": "İnternet-kafeni (<sc>INTERNET CAFE</sc>) xatırladan, ancaq vurğunun kompüter oyunlarına edildiyi kiçik biznes sahəsi. <i>Oyunlar</i> çox zaman şəbəkə oyunları olur və kafeyə gələnlər bir-birinə qarşı oynaya bilirlər.",
+  "page": 329,
+  "pdf_page": 330,
+  "head": "gaming cafe ~ игровое кафе ~ oyun kafesi ~ oyun kafesi"
+ },
+ {
+  "id": "gamma-testing",
+  "term": "gamma testing",
+  "ru": "гамма-тестирование",
+  "tr": "gama sınavı",
+  "az": "qamma testləmə",
+  "body": "proqram məhsulunun satışa buraxılmasından öncə testlənməsinin üçüncü mərhələsi. <i>Qamma testləmə</i> mərhələsində yalnız sənədləşmə və qablaşdırma son şəkildə olmaya bilər. <i>Bax</i>: <sc>ALPHA TESTING, BETA TESTING, COMPATIBILITY TESTING, CONFORMANCE TESTING, FUNCTIONAL TESTING, OPERATIONAL TESTING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALPHA TESTING",
+    "id": "alpha-testing"
+   },
+   {
+    "type": "see",
+    "text": "BETA TESTING",
+    "id": "beta-testing"
+   },
+   {
+    "type": "see",
+    "text": "COMPATIBILITY TESTING"
+   },
+   {
+    "type": "see",
+    "text": "CONFORMANCE TESTING"
+   },
+   {
+    "type": "see",
+    "text": "FUNCTIONAL TESTING"
+   },
+   {
+    "type": "see",
+    "text": "OPERATIONAL TESTING"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "gamma testing ~ гамма-тестирование ~ gama sınavı ~ qamma testləmə"
+ },
+ {
+  "id": "game-control-adapter",
+  "term": "Game Control Adapter",
+  "body": "oyun adapteri; IBM PC-uyumlu kompüterlərdə coystik və ya oyun pultlarını qoşmaq üçün giriş-çıxış portu. Belə adapterin nüvəsi analoq-rəqəm çeviricisidir (ADC). Coystik və ya idarəetmə pultu ilə manipulyasiya etdikdə bir və ya iki potensiometrin mövqeyi dəyişir ki, nəticədə gərginliyin səviyyəsinin şəkli dəyişir; sonra ADC bu gərginlikləri coystikin və ya pultun mövqeyini müəyyənləşdirən ədədi qiymətlərə çevirir. <i>Bax</i>: <sc>ANALOG-TO-DIGITAL CONVERTER, GAME PORT, POTENTIOMETER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANALOG-TO-DIGITAL CONVERTER",
+    "id": "analog-to-digital-converter"
+   },
+   {
+    "type": "see",
+    "text": "GAME PORT",
+    "id": "game-port"
+   },
+   {
+    "type": "see",
+    "text": "POTENTIOMETER"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "Game Control Adapter"
+ },
+ {
+  "id": "gang-punch",
+  "term": "gang punch",
+  "ru": "дублирующий перфоратор, дубликатор",
+  "tr": "takım delgi",
+  "az": "təkrarlayıcı perforator",
+  "body": "perfokartı oxuyan və başqa perfokartda onun kopiyasını edən qurğu. 1980-ci illərin əvvəllərinədək proqramçılar tərəfindən geniş istifadə olunurdu. <i>Bax</i>: <sc>KEYPUNCH, PUNCHCARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYPUNCH",
+    "id": "keypunch"
+   },
+   {
+    "type": "see",
+    "text": "PUNCHCARD",
+    "id": "punched-card"
+   }
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "gang punch ~ дублирующий перфоратор, дубликатор ~ takım delgi ~ təkrarlayıcı perforator"
+ },
+ {
+  "id": "gantt-chart",
+  "term": "Gantt chart",
+  "ru": "Диаграмма Ганта",
+  "tr": "Gantt çizelgesi",
+  "az": "Qant diaqramı",
+  "body": "sütunlu diaqramın populyar növü. Əsasən, layihələrin planını, işlərin qrafikini təsvir etmək üçün istifadə olunur. Layihələrin planlaşdırılması metodlarından biridir. Layihələrin idarəolunması üzrə həm masaüstü sistemlərdə, həm də veb-proqramlarda istifadə olunur. Diaqramın ilk formatı 1910-cu ildə Henri L.Qant (Henry Gantt) tərəfindən işlənib hazırlanıb. <i>Bax</i>: <sc>PROJECT MANAGEMENT.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PROJECT MANAGEMENT",
+    "id": "project-management"
+   }
+  ],
+  "figures": [
+   "p330-1",
+   "G-01"
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "Gantt chart ~ Диаграмма Ганта ~ Gantt çizelgesi ~ Qant diaqramı"
+ },
+ {
+  "id": "game-port",
+  "term": "game port",
+  "ru": "игровой порт",
+  "tr": "oyun bağlantı noktası",
+  "az": "oyun portu",
+  "body": "IBM PC-uyumlu kompüterlərdə coystikləri və ya oyun pultlarını qoşmaq üçün oyuq. İlk modellərdə adapterin hamısı oyun portu üçün ayrılırdı; hazırda belə kartlarda (xüsusən IBM şirkətinin istehsalı olmayan) oyun portları ilə yanaşı, digər portlar da (məsələn, əlavə ardıcıl və ya paralel port) olur. <i>Bax</i>: <sc>GAME CONTROL ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GAME CONTROL ADAPTER",
+    "id": "game-control-adapter"
+   }
+  ],
+  "figures": [
+   "G-02"
+  ],
+  "page": 329,
+  "pdf_page": 330,
+  "head": "game port ~ игровой порт ~ oyun bağlantı noktası ~ oyun portu"
+ },
+ {
+  "id": "game-theory",
+  "term": "game theory",
+  "ru": "теория игр",
+  "tr": "oyun kuramı",
+  "az": "oyunlar nəzəriyyəsi",
+  "body": "tətbiqi riyaziyyatın, daha dəqiqi, əməliyyatların tədqiqinin bölməsi. <i>Oyunlar nəzəriyyəsinin</i> müəllifi Con fon Neyman (John von Neumann) hesab edilir. Rəqabətli oyunda strategiya və uğur (uduş) ehtimalı məsələləri araşdırılır; rəqabətli oyunda hər bir iştirakçı oyuna qismən nəzarət edir və o biri iştirakçılara nisbətən daha uduşlu gedişlər etməyə çalışır. <i>Oyunlar nəzəriyyəsinin</i> metodları daha çox iqtisadiyyatda və başqa ictimai elmlərdə – sosiologiyada, politologiyada, psixologiyada, etikada və başqa sahələrdə tətbiq olunur. 1970-ci illərdən başlayaraq bioloqlar heyvanların davranışını və təkamül nəzəriyyəsini araşdırmaq üçün <i>oyunlar nəzəriyyəsindən</i> istifadə edirlər. Bu nəzəriyyə süni intellekt və kibernetika üçün çox böyük önəm daşıyır. <i>Bax</i>: <sc>COMPUTER GAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER GAME",
+    "id": "computer-game"
+   }
+  ],
+  "figures": [
+   "p331-2"
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "game theory ~ теория игр ~ oyun kuramı ~ oyunlar nəzəriyyəsi"
+ },
+ {
+  "id": "gap",
+  "term": "gap",
+  "body": "<i>Bax</i>: <sc>INTER-RECORD GAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTER-RECORD GAP",
+    "id": "inter-record-gap"
+   }
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "gap"
+ },
+ {
+  "id": "garbage",
+  "term": "garbage",
+  "ru": "мусор",
+  "tr": "çöp",
+  "az": "tullantı",
+  "body": "<b>dəyərsiz verilənlər</b>; yanlış və ya korlanmış verilənlər.",
+  "page": 330,
+  "pdf_page": 331,
+  "head": "garbage ~ мусор ~ çöp ~ tullantı"
+ },
+ {
+  "id": "garbage-collection",
+  "term": "garbage collection",
+  "expansion": "GC",
+  "ru": "сборка мусора",
+  "tr": "çöp toplama",
+  "az": "tullantı toplama",
+  "body": "yaddaşın istifadə olunmayan bloklarını boşaldan və onları “boş” kimi nişanlayan silmə üsulu. Bütün yaddaş sahəsi boyu səpələnmiş “boş” blokların yerdəyişmə yolu ilə iri “boş” blok şəklində bir yerə toplanması da belə adlandırılır. <i>Bax</i>: <sc>DEFRAGMENTATION, FRAGMENTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEFRAGMENTATION",
+    "id": "defragmentation"
+   },
+   {
+    "type": "see",
+    "text": "FRAGMENTATION",
+    "id": "fragmentation"
+   }
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "garbage collection (GC) ~ сборка мусора ~ çöp toplama ~ tullantı toplama"
+ },
+ {
+  "id": "garbage-in-garbage-out",
+  "term": "garbage in, garbage out",
+  "expansion": "GIGO",
+  "ru": "“мусор на входе, мусор на выходе”",
+  "tr": "çöp giren çöp çıkar",
+  "az": "“zibil girən zibil çıxar”",
+  "body": "hesablama texnikasında: kompüterin təbiətini və orada yerinə yetirilən prosesləri xarakterizə edən aksiomlardan biri; prosesin girişinə yanlış və ya korlanmış verilənlər daxil olduqda nəticə də yanlış və ya korlanmış alınır.",
+  "page": 330,
+  "pdf_page": 331,
+  "head": "garbage in, garbage out (GIGO) ~ “мусор на входе, мусор на выходе” ~ çöp giren çöp çıkar ~ “zibil girən zibil çıxar”"
+ },
+ {
+  "id": "gas-discharge-display",
+  "term": "gas-discharge display",
+  "ru": "газоразрядный дисплей",
+  "tr": "gaz deşarj ekranı",
+  "az": "qazboşalma displeyi",
+  "body": "çox kiçik neon lampalarının birləşməsindən ibarət olan yastı-ekran displey növü. Neon üfüqi və şaquli elektrod qrupları arasından keçir ki, onlar da hər bir elektrod cütünün kəsişməsindəki pikseli işıqlandırmaq üçün fərdi yüklənə bilər. <i>Sin</i>: <sc>GAS-PLASMA DISPLAY</sc>; <i>Bax</i>: <sc>FLAT-PANEL DISPLAY, PIXEL</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "GAS-PLASMA DISPLAY",
+    "id": "gas-plasma-display"
+   },
+   {
+    "type": "see",
+    "text": "FLAT-PANEL DISPLAY",
+    "id": "flat-panel-display"
+   },
+   {
+    "type": "see",
+    "text": "PIXEL",
+    "id": "pixel"
+   }
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "gas-discharge display ~ газоразрядный дисплей ~ gaz deşarj ekranı ~ qazboşalma displeyi"
+ },
+ {
+  "id": "gas-plasma-display",
+  "term": "gas-plasma display",
+  "ru": "плазменный дисплей",
+  "tr": "gaz plazma ekranı",
+  "az": "qaz-plazma displeyi",
+  "body": "<i>Bax</i>: <sc>GAS-DISCHARGE DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GAS-DISCHARGE DISPLAY",
+    "id": "gas-discharge-display"
+   }
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "gas-plasma display ~ плазменный дисплей ~ gaz plazma ekranı ~ qaz-plazma displeyi"
+ },
+ {
+  "id": "gate",
+  "term": "gate",
+  "ru": "вентиль",
+  "tr": "kapı",
+  "az": "qapı",
+  "body": "AND, OR, NOT (VƏ, VƏYA, DEYİL) kimi Bul operatorları ilə göstərilən və Bul məntiqinin qaydalarına uyğun işləyən elektron açar. <i>Qapı</i> yarımkeçirici qurğunun çox miniatür elementidir; o, bir və ya bir neçə giriş siqnalının durumu ilə məntiqi bağlı olan elektrik giriş siqnalı formalaşdırır; məsələn, giriş siqnalının tərsinə çevrilməsi (<sc>INVERT</sc>) üçün nəzərdə tutulmuş <i>qapı</i> ikilik vahidin elektron ekvivalentini sıfıra, ikilik sıfırın ekvivalentini isə vahidə çevirir. <i>Qapılar</i> ən çeşidli məntiqi funksiyaları yerinə yetirdiyindən onları müxtəlif yollarla elə birləşdirmək olar ki, toplama, çıxma, vurma, bölmə və s. əməlləri yerinə yetirmək mümkün olsun. <i>Sin</i>: <sc>LOGIC GATE</sc>; <i>Bax</i>: <sc>BOOLEAN OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "LOGIC GATE",
+    "id": "logic-gate"
+   },
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   }
+  ],
+  "page": 330,
+  "pdf_page": 331,
+  "head": "gate ~ вентиль ~ kapı ~ qapı"
+ },
+ {
+  "id": "gateway",
+  "term": "gateway",
+  "ru": "шлюз",
+  "tr": "ağ geçiti",
+  "az": "şəbəkə keçidi, şlüz",
+  "body": "ayrı-ayrı rabitə protokolları ilə işləyən müxtəlif tipli şəbəkələr arasında informasiya mübadiləsini gerçəkləşdirmək üçün birləşdirici qurğu. Eynitipli şəbəkələr arasında mübadilə zamanı informasiyanı çevirən körpüdən (<sc>BRIDGE</sc>) fərqli olaraq, <i>şlüz</i> təkcə ötürməni gerçəkləşdirmir, həm də verilənlərin formatını təyinat şəbəkəsinin protokoluna uyğunlaşdırır. <i>Bax</i>: <sc>BRIDGE, BROUTER, ROUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BRIDGE",
+    "id": "bridge"
+   },
+   {
+    "type": "see",
+    "text": "BROUTER",
+    "id": "brouter"
+   },
+   {
+    "type": "see",
+    "text": "ROUTER",
+    "id": "router"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "gateway ~ шлюз ~ ağ geçiti ~ şəbəkə keçidi, şlüz"
+ },
+ {
+  "id": "gb",
+  "term": "GB",
+  "body": "<i>Bax</i>: <sc>GIGABYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GIGABYTE",
+    "id": "gigabyte"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "GB"
+ },
+ {
+  "id": "gc",
+  "term": "GC",
+  "body": "<i>Bax</i>: <sc>GARBAGE COLLECTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GARBAGE COLLECTION",
+    "id": "garbage-collection"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "GC"
+ },
+ {
+  "id": "gcc",
+  "term": "gcc",
+  "body": "<i>Bax</i>: <sc>CC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CC",
+    "id": "cc"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "gcc"
+ },
+ {
+  "id": "geek",
+  "term": "geek",
+  "ru": "чокнутый",
+  "tr": "“inek”",
+  "az": "gicbəsər",
+  "body": "(<i>slenq</i>) kompüterdən başqa heç nə ilə maraqlanmayan kimsə. Bu termin, adətən, təhqir hesab edilmir. <i>Bax</i>: <sc>ALPHA GEEK</sc>; <i>Tut</i>: <sc>NERD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALPHA GEEK",
+    "id": "alpha-geek"
+   },
+   {
+    "type": "compare",
+    "text": "NERD",
+    "id": "nerd"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "geek ~ чокнутый ~ “inek” ~ gicbəsər"
+ },
+ {
+  "id": "gender-bender",
+  "term": "gender bender",
+  "body": "<i>Bax</i>: <sc>GENDER CHANGER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENDER CHANGER",
+    "id": "gender-changer"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "gender bender"
+ },
+ {
+  "id": "gender-changer",
+  "term": "gender changer",
+  "ru": "разнополый переходник",
+  "tr": "soket değiştirici",
+  "az": "“cins dəyişdirici”",
+  "body": "hər iki ucunda ya çəngəl, ya da yuva olan bağlayıcı (konnektor). O, çəngələ qoşulduqda rozet olur və tərsinə; bu qayda ilə iki çəngəli və ya iki rozeti birləşdirmək olar. <i>Sin</i>: <sc>GENDER BENDER, SEX CHANGER</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "GENDER BENDER",
+    "id": "gender-bender"
+   },
+   {
+    "type": "synonym",
+    "text": "SEX CHANGER",
+    "id": "sex-changer"
+   }
+  ],
+  "figures": [
+   "G-03"
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "gender changer ~ разнополый переходник ~ soket değiştirici ~ “cins dəyişdirici”"
+ },
+ {
+  "id": "general-purpose-computer",
+  "term": "general-purpose computer",
+  "ru": "универсальный компьютер",
+  "tr": "genel amaçlı bilgisayar",
+  "az": "çoxamaclı kompüter",
+  "body": "ümumi planlı istənilən məsələni yerinə yetirə bilən kompüter. Kompüterin gerçəkləşdirdiyi məsələlər çərçivəsini dəyişdirmək üçün başqa proqram təminatından istifadə etmək yetərlidir.",
+  "page": 331,
+  "pdf_page": 332,
+  "head": "general-purpose computer ~ универсальный компьютер ~ genel amaçlı bilgisayar ~ çoxamaclı kompüter"
+ },
+ {
+  "id": "general-purpose-controller",
+  "term": "general-purpose controller",
+  "ru": "универсальный контроллер",
+  "tr": "genel amaçlı denetleyici",
+  "az": "çoxamaclı kontroller",
+  "body": "çox məqsəd üçün nəzərdə tutulmuş kontroller. <i>Bax</i>: <sc>CONTROLLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONTROLLER",
+    "id": "controller"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "general-purpose controller ~ универсальный контроллер ~ genel amaçlı denetleyici ~ çoxamaclı kontroller"
+ },
+ {
+  "id": "general-purpose-interface-bus",
+  "term": "general-purpose interface bus",
+  "expansion": "GPIB",
+  "ru": "универсальная интерфейсная шина",
+  "tr": "genel amaçlı arayüzü veri yolu",
+  "az": "çoxamaclı interfeys şini",
+  "body": "kompüterlər və avtomatlaşdırılmış sənaye avadanlıqları arasında informasiya mübadiləsi üçün Hewlett-Packard şirkətinin işləyib hazırladığı şin konstruksiyası. Bu şinin texniki təsviri IEEE standartına daxil edilib. <i>Bax</i>: <sc>IEEE 488.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IEEE 488",
+    "id": "ieee-488"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "general-purpose interface bus (GPIB) ~ универсальная интерфейсная шина ~ genel amaçlı arayüzü veri yolu ~ çoxamaclı interfeys şini"
+ },
+ {
+  "id": "general-purpose-language",
+  "term": "general-purpose language",
+  "ru": "универсальный язык",
+  "tr": "genel amaçlı dil",
+  "az": "çoxamaclı dil",
+  "body": "Ada, Pascal, C, Forth və BASIC kimi ən müxtəlif məqsədlər və tətbiq sahələri üçün nəzərdə tutulmuş proqramlaşdırma dili. Bununla da universal dillər yalnız verilənlər bazasında istifadə üçün nəzərdə tutulmuş SQL kimi dillərdən fərqlənir.",
+  "page": 331,
+  "pdf_page": 332,
+  "head": "general-purpose language ~ универсальный язык ~ genel amaçlı dil ~ çoxamaclı dil"
+ },
+ {
+  "id": "general-purpose-register",
+  "term": "general-purpose register",
+  "ru": "регистр общего назначения",
+  "tr": "genel amaçlı yazmaç",
+  "az": "çoxamaclı registr, ümumi təyinatlı registr",
+  "body": "müxtəlif məqsədlərlə istifadə üçün nəzərdə tutulmuş registr və ya əməliyyat sistemi tərəfindən hər hansı konkret məqsəd üçün ayrılmamış registr. (registr – mikroprosessorda saxlanma yeri kimi istifadə edilən çox da böyük olmayan yüksəksürətli sxem). <i>Bax</i>: <sc>REGISTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REGISTER",
+    "id": "register"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "general-purpose register ~ регистр общего назначения ~ genel amaçlı yazmaç ~ çoxamaclı registr, ümumi təyinatlı registr"
+ },
+ {
+  "id": "generation",
+  "term": "generation",
+  "ru": "поколение",
+  "tr": "nesil",
+  "az": "nəsil",
+  "body": "<b>1.</b> Verilənlərin saxlanması sistemlərində: bir-biri ilə qarşılıqlı əlaqəli olan fayllar toplusunun ayrılması (xüsusiləşməsi) sxemi; ən əski variant “baba”, sonrakı “ata”, ən yeni isə “oğul” adlanır. <b>2.</b> Proqramlaşdırmada: proqramın çalışması gedişində yaranan proseslərin (məsələlərin) “nəsil” proseslərini təsvir etmək üçün istifadə olunan analoji terminlər çoxluğu (ulu baba, ata, övlad). <b>3.</b> Aparat təminatında: kompüterlərin, onlarda istifadə olunan texnoloji yeniliklərin növləri üzrə təsnifatı. <i>Nəsillərin</i> hesablanması elektron lampalar əsasında yaradılmış ilk kompüterlərdən başlayıb və hazırda beşinci nəslə çatıb. <i>Bax</i>: <sc>COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER",
+    "id": "computer"
+   }
+  ],
+  "page": 331,
+  "pdf_page": 332,
+  "head": "generation ~ поколение ~ nesil ~ nəsil"
+ },
+ {
+  "id": "geometry",
+  "term": "geometry",
+  "ru": "геометрия",
+  "tr": "geometri",
+  "az": "həndəsə",
+  "body": "araşdırma obyektləri nöqtələr, xətlər, bucaqlar, əyrilər, onların qurulması üsulları, riyazi xassələri, eləcə də fəzada qarşılıqlı münasibətləri olan riyazi fənn. <i>Həndəsə</i> avtomatlaşdırılmış layihələndirmənin və qrafik proqramların önəmli hissəsidir.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "geometry ~ геометрия ~ geometri ~ həndəsə"
+ },
+ {
+  "id": "geostationary",
+  "term": "geostationary",
+  "body": "<i>Bax</i>: <sc>GEOSYNCHRONOUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GEOSYNCHRONOUS",
+    "id": "geosynchronous"
+   }
+  ],
+  "page": 332,
+  "pdf_page": 333,
+  "head": "geostationary"
+ },
+ {
+  "id": "geosynchronous",
+  "term": "geosynchronous",
+  "ru": "геостационарный",
+  "tr": "Yer eşzamanlı",
+  "az": "geostasionar",
+  "body": "rabitə sistemlərində: peykin Yerə nəzərən tərpənməz vəziyyətinin saxlandığı orbit; buna peykin bucaq sürəti və fırlanma istiqamətinin Yerin bucaq sürəti və fırlanma istiqaməti ilə dəqiq üst-üstə salınması hesabına nail olunur.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "geosynchronous ~ геостационарный ~ Yer eşzamanlı ~ geostasionar"
+ },
+ {
+  "id": "germanium",
+  "term": "germanium",
+  "ru": "германий",
+  "tr": "germanyum",
+  "az": "germanium",
+  "body": "dövri sistemin 32-ci elementi; çox zaman yarımkeçiricilərin hazırlanmasında istifadə olunur. <i>Germanium</i> təmiz halda dielektrikdir, ancaq ona az miqdarda müəyyən qatışıq (<sc>DOPANT</sc>) əlavə etdikdə yarımkeçiriciyə çevrilir. <i>Germanium</i> bəzi diodlarda, tranzistorlarda və günəş batareyası elementlərində tətbiq olunur, ancaq müasir yarımkeçirici qurğularda, demək olar ki, hər yerdə onu silisium sıxışdırıb. <i>Germanium</i> qızmaya xüsusi həssas olduğundan hazırlama prosesində lehimləmə zamanı onu zədələmək olar.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "germanium ~ германий ~ germanyum ~ germanium"
+ },
+ {
+  "id": "gesture-recognition",
+  "term": "gesture recognition",
+  "ru": "распознавание жестов",
+  "tr": "jest tanıma",
+  "az": "jestin tanınması",
+  "body": "istifadəçinin başının, bədəninin, əllərinin vəziyyəti və hərəkəti vasitəsilə kompüterə komandaların daxil edilməsi texnikası.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "gesture recognition ~ распознавание жестов ~ jest tanıma ~ jestin tanınması"
+ },
+ {
+  "id": "gibi",
+  "term": "gibi-",
+  "body": "2<sup>30</sup>-u (= 1 073 741 824) bildirən ikilik önşəkilçi (prefiks). Onluq <i>giqa-</i> (10<sup>9</sup>) önşəkilçisinin ekvivalentidir. <i>Bax</i>: <sc>BINARY PREFIXES, GIGA-, METRIC PREFIXES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY PREFIXES",
+    "id": "binary-prefixes"
+   },
+   {
+    "type": "see",
+    "text": "GIGA-",
+    "id": "giga"
+   },
+   {
+    "type": "see",
+    "text": "METRIC PREFIXES",
+    "id": "metric-prefixes"
+   }
+  ],
+  "page": 332,
+  "pdf_page": 333,
+  "head": "gibi-"
+ },
+ {
+  "id": "gibibyte",
+  "term": "gibibyte",
+  "ru": "гибибайт",
+  "tr": "gibibayt",
+  "az": "gibibayt",
+  "body": "1 073 741 824 bayt.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "gibibyte ~ гибибайт ~ gibibayt ~ gibibayt"
+ },
+ {
+  "id": "giclée-print",
+  "term": "giclée print",
+  "ru": "печать жикле",
+  "tr": "jikle baskı",
+  "az": "jikle çapı",
+  "body": "kətan və kağız üzərində rəsm əsərlərinin orijinaldan fərqlənməyən çapı. Fransızca “Le gicleur” (çiləmək, səpmək, sıçratmaq) sözündən götürülüb. <i>Jikle</i> texnologiyası şırnaqlı printerlərin iş prinsipinə əsaslanır. Bu texnologiya ölməz sənət incilərini təbii kətan üzərində tamamilə yenidən yaratmağa, ən kiçik rəng və işıq-kölgə nüanslarını təkrarlamağa, yaxılmış boyanın xarakterini və fakturasını ifadə etməyə imkan verir. Peşəkar surət çıxaran rəssamlar tərəfindən kətan üzərində yağlı boya ilə işlənmiş bədii kopiyalardan fərqli olaraq, rəqəmsal bədii reproduksiya olan <i>jikle</i> əsl əsərin imitasiyası deyil, onun dəqiq faksimile təkrarıdır.",
+  "page": 332,
+  "pdf_page": 333,
+  "head": "giclée print ~ печать жикле ~ jikle baskı ~ jikle çapı"
+ },
+ {
+  "id": "gif",
+  "term": "GIF",
+  "pron": "cif, yaxud gif",
+  "expansion": "Graphics Interchange Format",
+  "body": "qrafik görüntülərin populyar formatı. Aparat təminatından asılı olmayan <i>GIF</i> formatı 1987-ci ildə (GIF87a) CompuServe şirkəti tərəfindən rastr görüntüləri şəbəkədə ötürmək məqsədilə işlənib hazırlanıb. 1989-cu ildə format dəyişdirilib (GIF89a), şəffaflıq və animasiya imkanları artırılıb. Görüntüdə 256 rəng, ölçüsü isə 65536×65536 piksel ola bilər. <i>GIF</i> formatından vebsəhəfələrdə geniş istifadə olunur. <i>Bax</i>: <sc>FILE FORMAT, JPEG, PCX, TIFF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILE FORMAT",
+    "id": "file-format"
+   },
+   {
+    "type": "see",
+    "text": "JPEG",
+    "id": "jpeg"
+   },
+   {
+    "type": "see",
+    "text": "PCX",
+    "id": "pcx"
+   },
+   {
+    "type": "see",
+    "text": "TIFF",
+    "id": "tiff"
+   }
+  ],
+  "page": 332,
+  "pdf_page": 333,
+  "head": "GIF (Graphics Interchange Format) <cif>, yaxud <gif>"
+ },
+ {
+  "id": "gif89a",
+  "term": "GIF89a",
+  "body": "<i>Bax</i>: <sc>GIF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GIF",
+    "id": "gif"
+   }
+  ],
+  "page": 332,
+  "pdf_page": 333,
+  "head": "GIF89a"
+ },
+ {
+  "id": "giga",
+  "term": "giga-",
+  "ru": "гига-",
+  "tr": "giga-",
+  "az": "giqa-",
+  "body": "1 milyard və ya 10<sup>9</sup>-u bildirən önşəkilçi. <i>Bax</i>: <sc>METRIC PREFIXES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "METRIC PREFIXES",
+    "id": "metric-prefixes"
+   }
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "giga- ~ гига- ~ giga- ~ giqa-"
+ },
+ {
+  "id": "gigabit-ethernet",
+  "term": "Gigabit Ethernet",
+  "aliases": [
+   "GbE",
+   "GigE"
+  ],
+  "body": "verilənlərin lokal şəbəkədə 1 Gbit/san sürətlə ötürülməsi texnologiyasının ümumi adı. <i>Bax</i>: <sc>1000BASECX, 1000BASELX, 1000BASESX, 1000BASET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "1000BASECX"
+   },
+   {
+    "type": "see",
+    "text": "1000BASELX"
+   },
+   {
+    "type": "see",
+    "text": "1000BASESX"
+   },
+   {
+    "type": "see",
+    "text": "1000BASET",
+    "match": "fuzzy",
+    "id": "1000base-t"
+   }
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "Gigabit Ethernet (= GbE, GigE)"
+ },
+ {
+  "id": "gigabyte",
+  "term": "gigabyte",
+  "expansion": "GB",
+  "ru": "гигабайт",
+  "tr": "gigabayt",
+  "az": "giqabayt",
+  "body": "dəqiq anlamda: bir milyard bayt. Dəqiq qiyməti çox zaman kontekstdən asılı olaraq dəyişir: kompüterlərdə baytların miqdarı çox zaman ikinin qüvvəti olan ədədlə ifadə olunur, buna görə də <i>giqabayt</i> həm 1000 Mbayt, həm də 1024 Mbayt, yəni 2<sup>20</sup> (1 048 576) bayt kimi göstərilə bilər. <i>Bax</i>: <sc>KILO-</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KILO-",
+    "id": "kilo"
+   }
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "gigabyte (GB) ~ гигабайт ~ gigabayt ~ giqabayt"
+ },
+ {
+  "id": "gigaflops",
+  "term": "gigaflops",
+  "body": "bir saniyədə sürüşkən nöqtəli bir milyard əməliyyat; kompüterin məhsuldarlığının ölçü vahidi. <i>Bax</i>: <sc>FLOATING-POINT OPERATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOATING-POINT OPERATION",
+    "id": "floating-point-operation"
+   }
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "gigaflops"
+ },
+ {
+  "id": "gigahertz",
+  "term": "gigahertz",
+  "expansion": "GHz",
+  "ru": "гигагерц",
+  "tr": "gigahertz",
+  "az": "giqahers",
+  "body": "1000 meqahersə və ya bir saniyədə 1000 milyon dövrə bərabər olan tezlik vahidi; 1 GHs = 1000 MHs = 10<sup>9</sup> Hs.",
+  "page": 333,
+  "pdf_page": 334,
+  "head": "gigahertz (GHz) ~ гигагерц ~ gigahertz ~ giqahers"
+ },
+ {
+  "id": "gigo",
+  "term": "GIGO",
+  "body": "<i>Bax</i>: <sc>GARBAGE IN, GARBAGE OUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GARBAGE IN, GARBAGE OUT",
+    "id": "garbage-in-garbage-out"
+   }
+  ],
+  "figures": [
+   "p334-1"
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "GIGO"
+ },
+ {
+  "id": "gimp",
+  "term": "GIMP",
+  "pron": "gimp",
+  "expansion": "GNU Image Manipulation Program",
+  "body": "rastr qrafikası ilə işləmək üçün proqram; qismən vektor qrafikasını da dəstəkləyir. Layihənin əsası 1995-ci ildə qoyulub və hazırda könüllülər qrupu tərəfindən dəstəklənir. GNU General Public License şərtləri əsasında yayılır.",
+  "page": 333,
+  "pdf_page": 334,
+  "head": "GIMP <gimp> (GNU Image Manipulation Program)"
+ },
+ {
+  "id": "gis",
+  "term": "GIS",
+  "expansion": "Geographic Information System",
+  "ru": "географическая информационная система, геоинформационная система, ГИС",
+  "tr": "Coğrafi Bilgi Sistemi, CBS",
+  "az": "coğrafi informasiya sistemi",
+  "body": "yerin xəritələri, planlar, sxemlər və s. kimi fəza verilənlərinin (<sc>SPATIAL DATA</sc>) daxiledilməsi, emalı, saxlanması və əks etdirilməsi ilə bağlı proqram sistemləri sinfi. <i>Bax</i>: <sc>AVL, GPS, INFORMATION SYSTEM.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AVL",
+    "id": "avl"
+   },
+   {
+    "type": "see",
+    "text": "GPS",
+    "id": "gps"
+   },
+   {
+    "type": "see",
+    "text": "INFORMATION SYSTEM",
+    "id": "information-system"
+   }
+  ],
+  "figures": [
+   "G-04"
+  ],
+  "page": 333,
+  "pdf_page": 334,
+  "head": "GIS (Geographic Information System ~ географическая информационная система, геоинформационная система, ГИС ~ Coğrafi Bilgi Sistemi, CBS ~ coğrafi informasiya sistemi)"
+ },
+ {
+  "id": "gks",
+  "term": "GKS",
+  "body": "<i>Bax</i>: <sc>GRAPHICAL KERNEL SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL KERNEL SYSTEM",
+    "id": "graphical-kernel-system"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "GKS"
+ },
+ {
+  "id": "glare-filter",
+  "term": "glare filter",
+  "ru": "противобликовый фильтр",
+  "tr": "parlama süzgeci",
+  "az": "parıltı süzgəci",
+  "body": "şüşədən, şəffaf polimerdən və ya tordan hazırlanmış və elektron-şüa borusunun şüşə səthinin əks etdirdiyi parıltıları azaltmaq və ya yox etmək məqsədilə displeyin ekranının qabağına quraşdırılan süzgəc.",
+  "page": 334,
+  "pdf_page": 335,
+  "head": "glare filter ~ противобликовый фильтр ~ parlama süzgeci ~ parıltı süzgəci"
+ },
+ {
+  "id": "glitch",
+  "term": "glitch",
+  "ru": "неожиданная поломка, сбой",
+  "tr": "aksaklık",
+  "az": "gözlənilməz qəza",
+  "body": "kompüterin proqram təminatında, yaxud avadanlıqda yaranan anlaşılmaz və ya təsadüfi xəta. <i>Bax</i>: <sc>BUG, GOTCHA, MALFUNCTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUG",
+    "id": "bug"
+   },
+   {
+    "type": "see",
+    "text": "GOTCHA",
+    "id": "gotcha"
+   },
+   {
+    "type": "see",
+    "text": "MALFUNCTION"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "glitch ~ неожиданная поломка, сбой ~ aksaklık ~ gözlənilməz qəza"
+ },
+ {
+  "id": "g.lite",
+  "term": "G.lite",
+  "pron": "ci-dot-layt",
+  "body": "DSL texnologiyası üçün Beynəlxalq Telekommunikasiya İttifaqının (<sc>INTERNATIONAL TELECOMMUNICATIONS UNION, ITU</sc>) müəyyən etdiyi standart; bu standart verilənlərin əsas trafik istiqamətində 1.5 Mbit/san sürətlə ötürülməsini nəzərdə tutur. <i>Bax</i>: <sc>ADSL, DSL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ADSL",
+    "id": "adsl"
+   },
+   {
+    "type": "see",
+    "text": "DSL"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "G.lite <ci-dot-layt>"
+ },
+ {
+  "id": "global",
+  "term": "global",
+  "ru": "глобальный",
+  "tr": "evrensel, genel",
+  "az": "qlobal",
+  "body": "universal, yəni bütün fayla, sənədə, proqrama və ya başqa obyektə aid olan; məsələn, <i>qlobal</i> əvəzləməli axtarış əməli axtarış üçün örnək kimi mətn fraqmentini taparaq həmin fraqmenti hər yerdə başqa sözlə əvəz edəcək; proqramda <i>qlobal</i> dəyişən elə dəyişəndir ki, ona təkcə təyin olunduğu moduldan deyil, başqa proqram modullarından da erişmək mümkündür. <i>Tut</i>: <sc>LOCAL, LOCAL VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOCAL",
+    "id": "local"
+   },
+   {
+    "type": "compare",
+    "text": "LOCAL VARIABLE",
+    "id": "local-variable"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "global ~ глобальный ~ evrensel, genel ~ qlobal"
+ },
+ {
+  "id": "global-operation",
+  "term": "global operation",
+  "ru": "глобальная операция",
+  "tr": "genel operasyon",
+  "az": "qlobal əməliyyat",
+  "body": "bütöv sənədə, proqrama və ya diskə təsir edən əməliyyat.",
+  "page": 334,
+  "pdf_page": 335,
+  "head": "global operation ~ глобальная операция ~ genel operasyon ~ qlobal əməliyyat"
+ },
+ {
+  "id": "global-positioning-system",
+  "term": "Global Positioning System",
+  "body": "<i>Bax</i>: <sc>GPS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GPS",
+    "id": "gps"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "Global Positioning System"
+ },
+ {
+  "id": "global-search-and-replace",
+  "term": "global search and replace",
+  "ru": "глобальный поиск с заменой",
+  "tr": "genel arama ve değiştirme",
+  "az": "qlobal axtarış və əvəzləmə",
+  "body": "bütün sənədi bütövlükdə emal edən axtarış və əvəzləmə əməliyyatı. <i>Bax</i>: <sc>GLOBAL, SEARCH AND REPLACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GLOBAL",
+    "id": "global"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH AND REPLACE",
+    "id": "search-and-replace"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "global search and replace ~ глобальный поиск с заменой ~ genel arama ve değiştirme ~ qlobal axtarış və əvəzləmə"
+ },
+ {
+  "id": "global-variable",
+  "term": "global variable",
+  "ru": "глобальнaя переменная",
+  "tr": "genel değişken",
+  "az": "qlobal dəyişən",
+  "body": "fəaliyyət sahəsi proqramın bütün blokları və ya modulları olan dəyişən. <i>Global dəyişən</i>, adətən, proqramın əsas (yuxarı səviyyəli) blokunda elan olunur. Onun qiyməti proqramın istənilən deyimi (<sc>STATEMENT</sc>) tərəfindən istifadə edilə və dəyişdirilə bilir. Bu hal proqramın sazlanmasını və dəyişdirilməsini çətinləşdirdiyindən <i>qlobal dəyişənlərin</i> sayını mümkün qədər məhdudlaşdırmaq lazımdır. <i>Tut</i>: <sc>LOCAL VARIABLE, SCOPE, SIDE EFFECT, VARIABLE</sc>; <i>Bax</i>: <sc>GLOBAL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOCAL VARIABLE",
+    "id": "local-variable"
+   },
+   {
+    "type": "compare",
+    "text": "SCOPE",
+    "id": "scope"
+   },
+   {
+    "type": "compare",
+    "text": "SIDE EFFECT",
+    "id": "side-effect"
+   },
+   {
+    "type": "compare",
+    "text": "VARIABLE",
+    "id": "variable"
+   },
+   {
+    "type": "see",
+    "text": "GLOBAL",
+    "id": "global"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "global variable ~ глобальнaя переменная ~ genel değişken ~ qlobal dəyişən"
+ },
+ {
+  "id": "glue-logic",
+  "term": "glue logic",
+  "ru": "связующая логика",
+  "tr": "yapıştırıcı mantık",
+  "az": "yapışdırıcı məntiq",
+  "body": "kompüterin bir əsas hissəsini başqa bir hissə ilə birləşdirmək üçün zəruri olan nisbətən sadə məntiqi sxemlər; məsələn, mikroprosessorların bir çoxu mərkəzi prosessor (<sc>CPU</sc>) ilə yaddaş (<sc>MEMORY</sc>) arasında <i>yapışdırıcı məntiqin</i> olmasını tələb edir. <i>Bax</i>: <sc>LOGIC CIRCUITS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC CIRCUITS",
+    "match": "fuzzy",
+    "id": "logic-circuit"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "glue logic ~ связующая логика ~ yapıştırıcı mantık ~ yapışdırıcı məntiq"
+ },
+ {
+  "id": "glyph",
+  "term": "glyph",
+  "ru": "глиф",
+  "tr": "glif",
+  "az": "qlif",
+  "body": "hər hansı çap simvolu; bir simvolun çap olunmuş görünüşü.",
+  "page": 334,
+  "pdf_page": 335,
+  "head": "glyph ~ глиф ~ glif ~ qlif"
+ },
+ {
+  "id": "gmta",
+  "term": "GMTA",
+  "expansion": "Great minds think alike",
+  "ru": "Великие умы мыслят одинаково",
+  "tr": "Büyük beyinler aynı düşünür",
+  "az": "Böyük beyinlər eyni düşünür",
+  "body": "elektron poçtda, telekonfranslarda və gap-forumlarda qəbul olunmuş abreviatura. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "GMTA (Great minds think alike ~ Великие умы мыслят одинаково ~ Büyük beyinler aynı düşünür ~ Böyük beyinlər eyni düşünür)"
+ },
+ {
+  "id": "gnss",
+  "term": "GNSS",
+  "expansion": "Global Navigation Satellite Systems",
+  "ru": "глобальная навигационная спутниковая система",
+  "tr": "Küresel uydu seyrüsefer sistemi",
+  "az": "Qlobal peyk naviqasiya sistemi",
+  "body": "<i>Bax</i>: <sc>AVL, GPS, NAVIGATION SATELLITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AVL",
+    "id": "avl"
+   },
+   {
+    "type": "see",
+    "text": "GPS",
+    "id": "gps"
+   },
+   {
+    "type": "see",
+    "text": "NAVIGATION SATELLITE",
+    "id": "navigation-satellite"
+   }
+  ],
+  "figures": [
+   "p336-3"
+  ],
+  "page": 334,
+  "pdf_page": 335,
+  "head": "GNSS (Global Navigation Satellite Systems ~ глобальная навигационная спутниковая система ~ Küresel uydu seyrüsefer sistemi ~ Qlobal peyk naviqasiya sistemi)"
+ },
+ {
+  "id": "gnu",
+  "term": "GNU",
+  "expansion": "GNU is Not Unix – “GNU UNIX deyil” rekursiv akronimi",
+  "body": "FCF (Free Software Foundation) tərəfindən işlənib hazırlanan Unix-uyumlu əməliyyat sistemi. Layihənin icrasına 1983-cü ildə Massaçusets Texnologiya İnstitutunda Riçard Stolman (Richard Stallman) tərəfindən UNIX sisteminə sərbəst (havayı) yayılan əvəz yaratmaq məqsədilə başlanılıb. Layihə çərçivəsində kompilyatorlar və başqa proqram təminatları da hazırlanır. İlk <i>GNU</i> proqramı EMACS mətn redaktoru olub. Veb-ünvanı: <i>http://www.gnu.org</i>. <i>Bax</i>: <sc>FREEWARE, LINUX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FREEWARE",
+    "id": "freeware"
+   },
+   {
+    "type": "see",
+    "text": "LINUX",
+    "id": "linux"
+   }
+  ],
+  "figures": [
+   "p336-5",
+   "p336-7"
+  ],
+  "page": 335,
+  "pdf_page": 336,
+  "head": "GNU (GNU is Not Unix – “GNU UNIX deyil” rekursiv akronimi)"
+ },
+ {
+  "id": "go",
+  "term": "Go",
+  "body": "kompilyasiya olunan, çoxaxınlı proqramlaşdırma dili. Google şirkəti tərəfindən 2007-2009-cu illərdə işlənib hazırlanıb. FreeBSD, OpenBSD, Linux, Mac OS X, Windows əməliyyat sistemlərində işləyir. Go dilinin sintaksisi C dilinin sintaksisinə bənzəyir, ayrı-ayrı elementləri isə Oberon dilindən və skriptli dillərdən (<sc>SCRIPTING LANGUAGE</sc>) götürülüb.",
+  "page": 335,
+  "pdf_page": 336,
+  "head": "Go"
+ },
+ {
+  "id": "gooey",
+  "term": "gooey",
+  "pron": "qui",
+  "body": "“yapışqan”, “xoşagələn”; GUI-nin tələffüzü. <i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "figures": [
+   "G-05"
+  ],
+  "page": 335,
+  "pdf_page": 336,
+  "head": "gooey <qui>"
+ },
+ {
+  "id": "google",
+  "term": "Google",
+  "pron": "quql",
+  "body": "<b>1.</b> İnternetdə axtarış, buludlu hesablamalar (<sc>CLOUD COMPUTING</sc>) və reklam texnologiyaları sahələrinə investisiya qoyan transmilli şirkət. Mənzil-qərargahı Mountain View şəhərində (Kaliforniya, ABŞ) yerləşir. 1998-ci ildə Stenford Universitetinin məzunları Larri Peyc (Larry Page) və Sergey Brin tərəfindən yaradılıb. Sistem və uyğun şirkət öz adını qiyməti 10<sup>100</sup> olan “quqol” (googol) riyazi kəmiyyətindən alıb; bu termin ötən əsrin 30-cu illərində amerikalı riyaziyyatçı Edvard Kasner tərəfindən daxil edilib. Şirkət, əsasən, özünün nəhəng Google axtarış sistemi ilə məşhurlaşıb. Şirkətin Gmail poçt xidməti, Google+ və Google Buzz sosial alətlər kimi onlayn-məhsulları da vardır. Bundan başqa, <i>Google</i> özünün Google Chrome brauzeri, fotoqrafiyalarla işləmək üçün Picasa proqramı və Hangouts ani məlumat mübadiləsi proqramı ilə tanınır. Smartfonlarda istifadə olunan Android mobil əməliyyat sistemi də <i>Google</i> şirkətinin məhsuludur. <b>2.</b> İnternetdə ən populyar nəhəng axtarış sistemi. Google Inc şirkətinə məxsusdur. 1996-cı ildə Stenford Universitetinin tələbələri Larri Peyc (Larry Page) və Sergey Brin tərəfindən tədris layihəsi kimi yaradılıb. BackRub adlanan bu layihənin əsasında onlar 1998-ci ildə yeni <i>Google</i> axtarış sistemini yaratmışlar. <i>Google</i> PDF, RTF, PostScript, Microsoft Word, Microsoft Excel, Microsoft PowerPoint və başqa formatlı sənədlərdə axtarışı dəstəkləyir. Axtarış sisteminin belə populyar olması ingilis dilində yeni sözün yaranmasına səbəb olub: “<i>to google</i>”, yaxud “<i>to Google</i>” – “quqllamaq”. Bu feil İnternetdə <i>Google</i> sisteminin köməyi ilə axtarış aparmağı bildirmək üçün istifadə olunur. <i>Bax</i>: <sc>SEARCH ENGINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SEARCH ENGINE",
+    "id": "search-engine"
+   }
+  ],
+  "figures": [
+   "p336-1",
+   "p336-2",
+   "p336-4"
+  ],
+  "page": 335,
+  "pdf_page": 336,
+  "head": "Google <quql>"
+ },
+ {
+  "id": "google-doodle",
+  "term": "Google doodle",
+  "body": "bayramlarla, yubileylərlə, məşhur elm və sənət adamlarının həyatı ilə və başqa əlamətdar hadisələrlə bağlı Google loqotipinə edilən dəyişiklik.",
+  "figures": [
+   "G-06"
+  ],
+  "page": 335,
+  "pdf_page": 336,
+  "head": "Google doodle"
+ },
+ {
+  "id": "googlewhack",
+  "term": "Googlewhack",
+  "pron": "quql-vək",
+  "body": "(<i>slenq</i>) Google sisteminin axtarış sətrində dırnaqdan istifadə etmədən iki “qanuni” söz yığıb yeganə nəticə almaqdan ibarət olan oyun. Bu oyunun son məqsədi ekranda axtarışın nəticəsi olaraq belə bir bildirişi görməkdir: Results 1-1 of 1 Belə sorğu “<i>quqlvək</i>” adlanır. Əgər tapılmış <i>Googlewhack</i> şəbəkədə dərc olunarsa, tezliklə o, böyük ehtimalla, bu kateqoriyaya aid olmayacaq, çünki bu söz birləşməsinə görə axtarış nəticələrinin sayı artacaq. Hesab edilir ki, bu oyun Google sistemində nadir axtarış sorğularının araşdırılması zamanı Qeri Stok (Gary Stock) tərəfindən düşünülüb. <i>Googlewhack</i> 2002-ci ildə xüsusilə populyar idi. <i>http://googlewhack.com</i> saytında ən məşhur “<i>quqlvək</i>”lərlə tanış olmaq olar (əlbəttə, onlar indi belə deyillər).",
+  "figures": [
+   "p337-1"
+  ],
+  "page": 336,
+  "pdf_page": 337,
+  "head": "Googlewhack <quql-vək>"
+ },
+ {
+  "id": "gopher",
+  "term": "Gopher",
+  "body": "Usenet kompüter şəbəkəsində 1991-ci ildə Minnesota Universitetində işlənib hazırlanmış xəbər qruplarından biri. Bir versiyaya görə, adını Minnesota ştatının sakinlərinin zarafatla işlədilən ayamasından götürüb (“<i>gopher</i>” – “<i>sünbülqıran</i>”). Başqa bir versiyaya görə isə “<i>gopher</i>” adı “go for it” (“bunu axtar”) ifadəsindən yaranıb. <i>Gopher</i>-serverlərdə mətnlərlə yanaşı, audio və qrafika da olur ki, onları başqalarına göndərmək və çalışdırmaq olur. Başqa sözlə, onlar “Dünya hörümçək toru”nun (<sc>WWW</sc>) birbaşa sələfləridir. 1993-cü ildə dünyada 1700 <i>Gopher</i>-server var idi. <i>Bax</i>: <sc>USENET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USENET",
+    "id": "usenet"
+   }
+  ],
+  "page": 336,
+  "pdf_page": 337,
+  "head": "Gopher"
+ },
+ {
+  "id": "gotcha",
+  "term": "gotcha",
+  "body": "“<b>qóça”</b>; proqramda, sistemdə istənilən kimi işləməyən nəsnə. C dilində “<i>qoça</i>”ya klassik nümunə:\n<code>if (a=b) code;</code>\nsintaktik cəhətdən düzgündür. O, <code>b</code> dəyişəninin qiymətini <code>a</code>-ya mənimsədir və sonra <code>a</code> sıfır deyilsə, <code>code</code> hesablanır. Əslində isə proqramçı, yəqin ki, bunu nəzərdə tutmuşdu:\n<code>if (a==b) code;</code>\nyəni əgər <code>a</code> və <code>b</code> dəyişənlərinin qiymətləri bərabərdirsə, <code>code</code> hesablansın. Müasir kompilyatorlar belə konstruksiyaya rast gəldikdə xəbərdarlıq edir. Bu “<i>qoça</i>”dan qaçmaq üçün bəzi proqramçılar konstantları müqayisə işarəsinin solunda saxlamağı, məsələn, <code>х == 42</code> deyil, <code>42 == х</code> yazmağı tövsiyyə edir. Beləliklə, == operatorunun əvəzinə = operatorundan istifadə olunması kompilyator xətasına səbəb olur. Başqaları isə belə yazılışın kodun oxunuşunu çətinləşdirdiyini hesab edir. <i>Bax</i>: <sc>GLITCH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GLITCH",
+    "id": "glitch"
+   }
+  ],
+  "page": 336,
+  "pdf_page": 337,
+  "head": "gotcha"
+ },
+ {
+  "id": "goto-statement",
+  "term": "GOTO statement",
+  "ru": "оператор GOTO",
+  "tr": "GOTO deyimi",
+  "az": "GOTO deyimi",
+  "body": "Fortran, BASIC və başqa proqramlaşdırma dillərində: idarəetməni proqramın başqa bir hissəsinə ötürən idarəedici deyim; məsələn, BASIC dilindəki aşağıdakı proqram 1000 dəfə “Hello” kəlməsini çap edir:\n<code>10 LET X=0</code>\n<code>20 PRINT “HELLO”</code>\n<code>30 LET X=X+1</code>\n<code>40 IF X&lt;1000 THEN GO TO 20</code>\nProqramlaşdırmanın bir çox nəzəriyyəçiləri və praktikləri proqramlarda <i>GOTO deyimindən</i> istifadə etməməyi məsləhət görürlər, bəzi proqlamlaşdırma dillərində isə (məsələn: Modula-2) belə deyim ümumiyyətlə yoxdur. Bu ona görə edilir ki, <i>GOTO deyimi</i> bir tərəfdən proqramın daha əyani olan bloklu quruluşunu pozur, digər tərəfdən kompilyatorun optimal kod generasiya etməsini çətinləşdirir. <i>Bax</i>: <sc>BRANCH INSTRUCTION, JUMP INSTRUCTION, SPAGHETTI CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BRANCH INSTRUCTION",
+    "id": "branch-instruction"
+   },
+   {
+    "type": "see",
+    "text": "JUMP INSTRUCTION",
+    "id": "jump-instruction"
+   },
+   {
+    "type": "see",
+    "text": "SPAGHETTI CODE",
+    "id": "spaghetti-code"
+   }
+  ],
+  "page": 336,
+  "pdf_page": 337,
+  "head": "GOTO statement ~ оператор GOTO ~ GOTO deyimi ~ GOTO deyimi"
+ },
+ {
+  "id": "gov",
+  "term": ".gov",
+  "body": "hökumət qurumlarına aid veb və ya elektron poçt ünvanlarını göstərən suffiks (<i>gov</i>ernment – hökumət). <i>Bax</i>: <sc>TOP-LEVEL DOMAIN, ICANN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   },
+   {
+    "type": "see",
+    "text": "ICANN",
+    "id": "icann"
+   }
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": ".gov"
+ },
+ {
+  "id": "gpf",
+  "term": "GPF",
+  "expansion": "general protection fault",
+  "ru": "общее нарушение защиты",
+  "tr": "genel koruma hatası",
+  "az": "ümumi qoruma xətası",
+  "body": "Windows əməliyyat sistemində: verilmiş proqram tərəfindən ayrılmayan yaddaş sahəsinə prosessorun aşkarladığı müraciət xətası. Adətən, proqramda olan yanlışlıq və ya onun düzgün olmayan konfiqurasiyası səbəbindən yaranır.",
+  "page": 337,
+  "pdf_page": 338,
+  "head": "GPF (general protection fault ~ общее нарушение защиты ~ genel koruma hatası ~ ümumi qoruma xətası)"
+ },
+ {
+  "id": "gpib",
+  "term": "GPIB",
+  "body": "<i>Bax</i>: <sc>GENERAL-PURPOSE INTERFACE BUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENERAL-PURPOSE INTERFACE BUS",
+    "id": "general-purpose-interface-bus"
+   }
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": "GPIB"
+ },
+ {
+  "id": "gpos",
+  "term": "GPOS",
+  "expansion": "general purpose operating system",
+  "ru": "операционная система общего назначения",
+  "tr": "genel amaçlı işletim sistemi",
+  "az": "ümumi təyinatlı əməliyyat sistemi",
+  "body": "gerçək zamanlı əməliyyat sistemlərindən fərqli system. Belə əməliyyat sistemləri kompüterin resurslarının paylanması ilə məşğul olur və istifadəçilərə tətbiqi proqramlarla işləməyə imkan verən inkişaf etmiş qrafik interfeysə malikdir. <i>Bax</i>: <sc>OPERATING SYSTEM, RTOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "RTOS",
+    "id": "real-time-operating-system"
+   }
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": "GPOS (general purpose operating system ~ операционная система общего назначения ~ genel amaçlı işletim sistemi ~ ümumi təyinatlı əməliyyat sistemi)"
+ },
+ {
+  "id": "gps",
+  "term": "GPS",
+  "pron": "ci-pi-es",
+  "expansion": "Global Positioning System",
+  "ru": "Глобальная система позиционирования",
+  "tr": "Küresel Konumlama Sistemi",
+  "az": "Qlobal mövqetəyinetmə sistemi",
+  "body": "xüsusi qəbuledicinin köməyi ilə dünyanın istənilən nöqtəsində koordinatların (dəqiqlik 1–100 metr aralığında dəyişə bilər), eləcə də Yer səthində və fəzada müxtəlif obyektlərin hərəkət sürətinin avtomatik olaraq tez təyin olunmasına imkan verən peyk sistemi. ABŞ hökumətinə məxsus 24 geostasionar peykdən ibarətdir. Mülki məqsədlər üçün 1575.42 MHs, hərbi məqsədlər üçünsə 1227.6 MHs tezliyindən istifadə edir. <i>GPS</i> qəbulediciləri avtomobillər üçün naviqasiya sistemləri, eləcə də cib kompüterləri və hücrəsəl telefonlarda quraşdırılan modullar şəklində istehsal olunur. <i>Bax</i>: <sc>AVL, GIS, GNSS, NAVIGATION SATELLITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AVL",
+    "id": "avl"
+   },
+   {
+    "type": "see",
+    "text": "GIS",
+    "id": "gis"
+   },
+   {
+    "type": "see",
+    "text": "GNSS",
+    "id": "gnss"
+   },
+   {
+    "type": "see",
+    "text": "NAVIGATION SATELLITE",
+    "id": "navigation-satellite"
+   }
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": "GPS <ci-pi-es> (Global Positioning System ~ Глобальная система позиционирования ~ Küresel Konumlama Sistemi ~ Qlobal mövqetəyinetmə sistemi)"
+ },
+ {
+  "id": "gr8-gr8t",
+  "term": "gr8, gr8t",
+  "body": "gap otaqlarında “<i>great</i>” (“<i>əla, çox gözəl!</i>”) sözünün abreviaturası.",
+  "page": 337,
+  "pdf_page": 338,
+  "head": "gr8, gr8t"
+ },
+ {
+  "id": "grabber",
+  "term": "grabber",
+  "ru": "средство захвата",
+  "tr": "yakalayıcı",
+  "az": "yaxalayıcı, qapağan",
+  "body": "<b>1.</b> Verilənləri toplamaq üçün qurğu. Çox zaman bu termin kompüterin videoadapterinin videokameradan və ya başqa videoinformasiya mənbəyindən görüntünü qəbul edən xüsusi növünü bildirir; belə verilənləri qəbul edən və onları yaddaşda yerləşdirən aparat vasitəsi kadryaxalama qurğusu (<sc>FRAME GRABBER</sc>) və ya video dicitayzer adlanır <sc>(VIDEO DIGITIZER)</sc>. Cari anda ekranda olan görüntünün “ani şəklini çəkən” proqram təminatını göstərmək üçün də bu termin işlədilir. <b>2.</b> Siçan göstəricisinin “yaxalamaq” üçün əli xatırladan xüsusi forması.",
+  "figures": [
+   "p338-1"
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": "grabber ~ средство захвата ~ yakalayıcı ~ yaxalayıcı, qapağan"
+ },
+ {
+  "id": "graceful-exit",
+  "term": "graceful exit",
+  "ru": "элегантный выход",
+  "tr": "zarif çıkış",
+  "az": "zərif çıxış",
+  "body": "əməliyyat sisteminə və ya prosesə yenidən idarəetməni qəbul etməyə və işi normal rejimdə davam etdirməyə imkan vermək üçün prosesin dayandırılması. Əgər proqram sistemin sabitliyini pozmadan işini dayandırarsa, onun <i>zərif çıxış</i> etdiyi deyilir. İdeal halda bütün proqramlar istənilən şəraitdə <i>zərif çıxışı</i> təmin etməlidir. Praktikada OS/2 və Windows kimi inkişaf etmiş əməliyyat sistemləri proqramlarda qəzalı çıxışların nəticələrindən qorunmanı təmin edir ki, həmin anda çalışan başqa proqramlar ziyan görməsin. <i>Bax</i>: <sc>FAIL-SOFT SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAIL-SOFT SYSTEM",
+    "id": "fail-soft-system"
+   }
+  ],
+  "page": 337,
+  "pdf_page": 338,
+  "head": "graceful exit ~ элегантный выход ~ zarif çıkış ~ zərif çıxış"
+ },
+ {
+  "id": "grade",
+  "term": "grade",
+  "ru": "уровень",
+  "tr": "düzey",
+  "az": "səviyyə",
+  "body": "rabitə sistemlərində: bir kanalla ötürülə bilən tezliklər diapazonu; məsələn, danışıq <i>səviyyəli</i> telefon rabitəsi 300– 3400 Hs aralığındakı tezlikləri əhatə edir.",
+  "page": 338,
+  "pdf_page": 339,
+  "head": "grade ~ уровень ~ düzey ~ səviyyə"
+ },
+ {
+  "id": "grade-of-service",
+  "term": "grade of service",
+  "ru": "уровень обслуживания",
+  "tr": "hizmet niteliği",
+  "az": "xidmət səviyyəsi",
+  "body": "kütləvi telefon şəbəkəsi kimi kollektiv istifadəli rabitə şəbəkələrində trafikin emalının keyfiyyət göstəricisi. <i>Xidmət səviyyəsi</i> istifadəçinin “bütün kanallar tutulub” siqnalını alma ehtimalının 1-ə tamamlanma əmsalıdır; məsələn, <i>xidmətin səviyyəsinin</i> 0.002 olması onu göstərir ki, normal şəraitdə bütün çağırışların 99.8 faizində bağlantı alınır.",
+  "page": 338,
+  "pdf_page": 339,
+  "head": "grade of service ~ уровень обслуживания ~ hizmet niteliği ~ xidmət səviyyəsi"
+ },
+ {
+  "id": "gradient-fill",
+  "term": "gradient fill",
+  "ru": "градиентная заливка",
+  "tr": "gradyan doldurma",
+  "az": "qradiyent doldurma, dərəcəli doldurma",
+  "body": "kompüter qrafikasında: qrafik obyektin müəyyən (açar) nöqtələrinin rəngini və şəffaflığını verməklə qalan nöqtələrin rənginin və şəffaflığının riyazi alqoritmlər vasitəsilə onlara nəzərən hesablanmasından ibarət doldurma növü. Bu yolla başlanğıc və son nöqtələrin koordinatlarını verməklə bir rəngdən başqa bir rəngə rəvan keçidlər almaq olar. Dərəcəli doldurmanın əsas növləri bunlardır: xətti – açar nöqtələr bir düz xətt boyunca yerləşir; dairəvi – birinci açar nöqtəyə nəzərən konsentrik çevrələr qurulur ki, onların da rəngi qalan açar nöqtələrin yerləşməsindən asılı olur; künc – açar nöqtələr çevrə boyunca yerləşir; əksolunmuş – xəttiyə bənzəyir və iki hissədən (xətti qradiyentdən və onun güzgüdə xəyali əksindən) ibarət olur; almaz – almazı xatırladır. <i>Sin</i>: <sc>FOUNTAIN FILL;</sc> <i>Tut</i>: <sc>RADIAL FILL, UNIFORM FILL</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "FOUNTAIN FILL",
+    "id": "fountain-fill"
+   },
+   {
+    "type": "compare",
+    "text": "RADIAL FILL",
+    "id": "radial-fill"
+   },
+   {
+    "type": "compare",
+    "text": "UNIFORM FILL",
+    "id": "uniform-fill"
+   }
+  ],
+  "figures": [
+   "G-07"
+  ],
+  "page": 338,
+  "pdf_page": 339,
+  "head": "gradient fill ~ градиентная заливка ~ gradyan doldurma ~ qradiyent doldurma, dərəcəli doldurma"
+ },
+ {
+  "id": "graftal",
+  "term": "graftal",
+  "ru": "графталь",
+  "tr": "graftal",
+  "az": "qraftal",
+  "body": "həndəsi fiqurlar ailəsinin fraktallara oxşayan, ancaq onlara nisbətən daha asan hesablanan nümayəndəsi. <i>Qraftallardan</i> çox zaman xüsusi effektlərin yaradılmasında, məsələn, mürəkkəb ağac və ya bitki görüntülərinin qurulmasında istifadə olunur. <i>Bax</i>: <sc>FRACTAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FRACTAL",
+    "id": "fractal"
+   }
+  ],
+  "page": 338,
+  "pdf_page": 339,
+  "head": "graftal ~ графталь ~ graftal ~ qraftal"
+ },
+ {
+  "id": "grammar-checker",
+  "term": "grammar checker",
+  "ru": "cистема проверки грамматики",
+  "tr": "dilbilgisi denetleyicisi",
+  "az": "qrammatika yoxlayıcısı",
+  "body": "cümlələrin qrammatik düzgünlüyünü yoxlayan proqram. Uğursuz ifadələri, buraxılmış vergülləri, hallanma səhvlərini və s. yanlışlıqları tapa, qeyd edə və dəyişdirməyi tövsiyə edə bilər. İnkişaf etmiş mətn prosessorlarının əksəriyyətində belə imkan var. <i>Bax</i>: <sc>SPELLING CHECKER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPELLING CHECKER",
+    "id": "spell-checker"
+   }
+  ],
+  "page": 338,
+  "pdf_page": 339,
+  "head": "grammar checker ~ cистема проверки грамматики ~ dilbilgisi denetleyicisi ~ qrammatika yoxlayıcısı"
+ },
+ {
+  "id": "grandfather",
+  "term": "grandfather",
+  "ru": "дед",
+  "tr": "dede",
+  "az": "baba",
+  "body": "<i>Bax</i>: <sc>GENERATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENERATION",
+    "id": "generation"
+   }
+  ],
+  "page": 338,
+  "pdf_page": 339,
+  "head": "grandfather ~ дед ~ dede ~ baba"
+ },
+ {
+  "id": "grandfatherfatherson",
+  "term": "grandfather/father/son",
+  "ru": "дед-отецсын",
+  "tr": "dede/baba/oğul",
+  "az": "baba-ata-oğul",
+  "body": "<i>Bax</i>: <sc>GENERATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENERATION",
+    "id": "generation"
+   }
+  ],
+  "page": 339,
+  "pdf_page": 340,
+  "head": "grandfather/father/son ~ дед-отецсын ~ dede/baba/oğul ~ baba-ata-oğul"
+ },
+ {
+  "id": "grandparent",
+  "term": "grandparent",
+  "ru": "предок",
+  "tr": "büyükbaba",
+  "az": "ulu baba",
+  "body": "<i>Bax</i>: <sc>GENERATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENERATION",
+    "id": "generation"
+   }
+  ],
+  "page": 339,
+  "pdf_page": 340,
+  "head": "grandparent ~ предок ~ büyükbaba ~ ulu baba"
+ },
+ {
+  "id": "granularity",
+  "term": "granularity",
+  "ru": "степень детализации, грануляция",
+  "tr": "inceleme, granülasyon",
+  "az": "xırdalama, qranulyasiya",
+  "body": "verilmiş iş rejiminin məna dəyəri daşıyan müəyyən standart elementin ölçüsü ilə ifadə olunan xarakteristikası. Kompüter proseslərinin <i>xırdalanması</i> şəkərin, duzun, daşın xırdalanması kimidir: parçalar nə qədər böyük olarsa, <i>qranulyasiya</i> da o qədər kobud alınır. Bu termindən ekranın çözümlülüyünün təsvirində, verilənlər bazasına baxış və çeşidləmə meyarlarının təsvirində, eləcə də mikroprosessorun konkret əməliyyata, məsələn, fon rejimində çapa ayırdığı zaman intervalının təsvirində istifadə olunur.",
+  "page": 339,
+  "pdf_page": 340,
+  "head": "granularity ~ степень детализации, грануляция ~ inceleme, granülasyon ~ xırdalama, qranulyasiya"
+ },
+ {
+  "id": "graph",
+  "term": "graph",
+  "ru": "граф",
+  "tr": "çizge",
+  "az": "qraf",
+  "body": "proqramlaşdırmada: öz aralarında ixtiyari qaydada birləşmiş (tillər vasitəsilə) müəyyən sayda (sıfır da ola bilər) təpədən ibarət olan verilənlər strukturu. <i>Qrafın</i> istənilən iki təpəsi (düyün) tillə birləşdirilə və ya birləşdirilməyə bilər. <i>Qrafın</i> bütün təpələrinin birləşməsi vacib deyil, ancaq qrafın istənilən iki təpəsi arasında “yol” varsa, onda belə qraf rabitəli adlanır. <i>Qrafin</i> təpələrinin və tillərinin hər hansı altçoxluğuna altqraf deyilir. <i>Qrafların</i> çoxlu növləri vardır: çəkili <i>qraflar</i> – hər bir tilinə müəyyən əmsal (çəki) təyin olunur; yönəldilmiş (oriyentasiyalı) <i>qraflar</i> və ya diqraflar – hər bir tilin müəyyən istiqaməti olur, yəni til B təpəsindən A təpəsinə yox, A təpəsindən B təpəsinə gedir. <i>Bax</i>: <sc>NODE, TREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NODE",
+    "id": "node"
+   },
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "figures": [
+   "G-08",
+   "p340-2",
+   "p340-3"
+  ],
+  "page": 339,
+  "pdf_page": 340,
+  "head": "graph ~ граф ~ çizge ~ qraf"
+ },
+ {
+  "id": "graph-a-bets-soup",
+  "term": "graph-a-bets soup",
+  "body": "(<i>slenq</i>) CGA, EGA, VGA və bu kimi müxtəlif qrafik kompüter standartlarının adı.",
+  "page": 339,
+  "pdf_page": 340,
+  "head": "graph-a-bets soup"
+ },
+ {
+  "id": "graphical-interface",
+  "term": "graphical interface",
+  "body": "<i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 339,
+  "pdf_page": 340,
+  "head": "graphical interface"
+ },
+ {
+  "id": "graphical-kernel-system",
+  "term": "Graphical Kernel System",
+  "expansion": "GKS",
+  "body": "kompüter qrafikasının beynəlxalq standartı; Amerika Milli Standartlar İnstitutu (ANSI) və Beynəlxalq Standartlaşdırma Təşkilatı (ISO) tərəfindən rəsmən tanınır. <i>GKS</i> qrafik görüntülərin təsviri, manipulyasiyası, saxlanması və ötürülməsinin standart üsullarını proqramçıların ixtiyarına verən interfeysdir. <i>GKS</i> aparat deyil, tətbiqi səviyyədə fəaliyyət göstərir və ayrı-ayrı qurğularla deyil, “məntiqi iş stansiyaları” – giriş və çıxış qurğularının kombinasiyaları ilə (məsələn, klaviatura, siçan və monitor) işləyir. Bunun sayəsində görüntüləri müxtəlif qurğular vasitəsilə daxil etmək, çıxarmaq və onları heç bir çətinlik çəkmədən ötürmək olar. 1978-ci ildə buraxılmış <i>GKS</i> standartı ilkin olaraq ikiölçülü qrafiklərin emalı üçün nəzərdə tutulmuşdu; sonrakı <i>GKS</i>-3D modifikasiyasında üçölçülü qrafiklərlə işləmək imkanları yarandı. <i>Bax</i>: <sc>ANSI, ISO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANSI",
+    "id": "ansi"
+   },
+   {
+    "type": "see",
+    "text": "ISO",
+    "id": "iso"
+   }
+  ],
+  "page": 339,
+  "pdf_page": 340,
+  "head": "Graphical Kernel System (GKS)"
+ },
+ {
+  "id": "graphical-user-interface",
+  "term": "graphical user interface",
+  "pron": "qui",
+  "expansion": "GUI",
+  "ru": "графический интерфейс пользователя",
+  "tr": "çizgesel kullanıcı arayüzü",
+  "az": "qrafik istifadəçi interfeysi",
+  "body": "istifadəçi interfeysinin bir növü; bu interfeysdə istifadəçiyə displeyin ekranında təqdim olunan interfeys elementləri (menyu, düymələr, simgələr, siyahılar və s.) qrafik görüntülər şəklində olur. Komanda sətri interfeysindən (<sc>COMMANDLINE INTERFACE</sc>) fərqli olaraq, <i>GUI</i>-də istifadəçi ekranda görünən bütün obyektlərə (interfeys elementlərinə) giriş qurğuları (klaviatura, siçan, coystik və s.) vasitəsilə ixtiyari qaydada erişə və onlarla birbaşa manipulyasiya edə bilir. Hazırda <i>GUI</i> mövcud əməliyyat sistemlərinin və tətbiqi proqramların əksəriyyətində tətbiq olunur; məsələn, Mac OS, GEM, Atari TOS, Microsoft Windows, Solaris, GNU/Linux, NeXTSTEP, OS/2, BeOS, Android, iOS, Bada, MeeGo kimi sistemlər <i>qrafik istifadəçi interfeysinə</i> əsaslanır. Tətbiqi proqram gəlişdiricilərinə <i>GUI</i>-interfeyslər elə mühit verir ki, kompüterlə qarşılıqlı əlaqəni həmin mühit öz üzərinə götürür. Bunun da sayəsində gəlişdirici ekrana çıxarmağın və klaviatura, yaxud siçanla daxil etməyin detallarına varmadan fikrini proqramın işlənib hazırlanmasına cəmləşdirə bilər. Bundan başqa, proqramçılar tez-tez rastlaşılan məsələləri (məsələn: verilənlər faylının saxlanması) həmişə eyni qaydada emal edən proqramlar yaratmaq imkanı əldə edirlər, çünki interfeys pəncərələr və dialoqlar şəklində olan standart nəzarət mexanizmlərini nəzərdə tutur. <i>GUI</i>-interfeysin başqa üstünlüyü ondan ibarətdir ki, onun üçün yazılmış tətbiqi proqramlar qurğulardan asılı olmur: interfeysə yeni giriş və çıxış qurğularının (məsələn, böyük ekranlı monitor və ya optik yaddasaxlama qurğusu) dəstəklənməsi əlavə edilirsə, tətbiqi proqram heç bir dəyişiklik olmadan bu qurğulardan istifadə edə bilər. <i>Bax</i>: <sc>USER INTERFACE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER INTERFACE",
+    "id": "user-interface"
+   }
+  ],
+  "figures": [
+   "G-09"
+  ],
+  "page": 340,
+  "pdf_page": 341,
+  "head": "graphical user interface (GUI) <qui> ~ графический интерфейс пользователя ~ çizgesel kullanıcı arayüzü ~ qrafik istifadəçi interfeysi"
+ },
+ {
+  "id": "graphic-character",
+  "term": "graphic character",
+  "ru": "графический символ",
+  "tr": "grafik karakter",
+  "az": "qrafik simvol",
+  "body": "vizual (əyani) işarəsi olan hər hansı simvol, məsələn, istənilən ASCII simvolu. <i>Qrafik simvol</i> görüntü simvolu (<sc>GRAPHICS CHARACTER</sc>) ilə eyni şey deyil.",
+  "page": 340,
+  "pdf_page": 341,
+  "head": "graphic character ~ графический символ ~ grafik karakter ~ qrafik simvol"
+ },
+ {
+  "id": "graphic-limits",
+  "term": "graphic limits",
+  "ru": "границы рисунка",
+  "tr": "grafik sınırları",
+  "az": "şəklin sərhədi",
+  "body": "kompüter ekranında: qrafik proqramda qrafik görüntünün sərhədi. Bəzi qrafik mühitlərdə şəklin sərhədinə (onu tam əhatə edən minimal düzbucaqlıya) çox zaman sərhəd düzbucaqlısı və ya sərhəd çərçivəsi deyilir.",
+  "page": 340,
+  "pdf_page": 341,
+  "head": "graphic limits ~ границы рисунка ~ grafik sınırları ~ şəklin sərhədi"
+ },
+ {
+  "id": "graphics",
+  "term": "graphics",
+  "ru": "графика, компьютерная графика",
+  "tr": "çizgeleme, bilgisayar grafiği",
+  "az": "qrafika, kompüter qrafikası",
+  "body": "kompüter vasitəsilə yaradılan, saxlanan və ya emal olunan hər hansı görüntü və ya bununla bağlı olan xüsusi avadanlıqlar, proqram təminatı və proqramlaşdırma. İlk kompüterlərdə qrafik obyektlər yaratmaq üçün, demək olar ki, heç bir vasitə yox idi. O zamanlar ekrana yalnız simvollar – hərflər, rəqəmlər və xüsusi işarələr çıxarmaq olurdu. Ancaq elə onda da proqramçılar kompüterdən “rəsm aləti” kimi istifadə etməyə cəhd edirdilər. Sonrakı kompüterlər artıq sadə görüntüləri – nöqtəni, düz xətti, çevrəni çəkə bilirdi. Ozamankı monitorlar ağ-qara olduğundan kompüterdə yaradılan görüntülərin hamısı qrafik-rəssamların işlərini xatırladırdı. Rəssamlığın başqa janrlarından fərqli olaraq, qrafik-rəssamların əsərləri, hər şeydən öncə, cizgilərin aydın çəkilişi ilə səciyyələnir. Məhz buna görə də o dövrün kompüterlərinin təsvir imkanlarını <i>kompüter qrafikası</i> (<i>computer graphics</i>) adlandırmağa başladılar. Ancaq indi kompüterin köməyi ilə rəssamlar müxtəlif janrlarda əsərlər yarada bilsələr də, “kompüter qrafikası” anlayışı yenə də istifadə olunur. Görüntülərin formalaşma prinsiplərinə görə <i>kompüter qrafikasını</i> üç növə ayırırlar: • rastr qrafikası (<sc>RASTER GRAPHICS</sc>); • vektor qrafikası (<sc>VECTOR GRAPHICS</sc>); • fraktal qrafika (<sc>FRACTAL GRAPHICS</sc>).\n<i>Kompüter qrafikasını</i> başqa cür də təsnif etmək olar: • ikiölçülü qrafika (2D-qrafika); • üçölçülü qrafika (3D-qrafika).\nBu gün <i>kompüter qrafikasından</i> bir çox sahələrdə istifadə olunur. • <b>Elmi qrafika</b><i>.</i> Bu, <i>kompüter qrafikasının</i> tətbiq olunduğu ilk sahədir. Burada başlıca məqsəd elmi tədqiqat obyektlərini vizuallaşdırmaq (əyani göstərmək), hesablamaların nəticələrini qrafik emal etmək, nəticələri əyani göstərməklə hesablama eksperimentləri aparmaq olmuşdur. Müasir riyazi proqram paketlərinin əksəriyyəti (məsələn: Maple, MatLab, MathCAD) hər hansı hesablamlar əsasında qrafiklər, səthlər və üçölçülü cisimlər qurmaq imkanına malikdir. • <b>İşgüzar qrafika</b><i>. Kompüter qrafikasının</i> bu sahəsi müxtəlif müəssisələrin işində tez-tez istifadə olunan illüstrasiyaların yaradılması üçün nəzərdə tutulub. Plan göstəricilərinin, hesabat sənədləşmələrinin, statistik məlumatların hazırlanmasında işgüzar qrafikadan istifadə olunur. Çox zaman bunlar qrafiklər, dairəvi və zolaqlı diaqramlar olur. • <b>Konstruktor qrafikası</b><i>.</i> Mühəndiskonstruktorların işlərində istifadə olunur. <i>Kompüter qrafikasının</i> bu növü avtomatlaşdırılmış layihələndirmə (<sc>COMPUTER-AIDED DESIGN</sc>, CAD) sistemlərinin başlıca elementidir. CAD sistemlərində qrafikadan layihələndirilən qurğuların texniki sxemlərinin hazırlanmasında istifadə olunur. Hesablamalarla əlaqəli qrafika əyani formada optimal konstruksiyanın, detalların ən münasib tərtibatının axtarışını aparmağa, konstruksiyadakı dəyişikliklərin nəticələrini proqnozlaşdırmağa imkan verir. Konstruktor qrafikası vasitəsi ilə istər ikiölçülü (proyeksiyalar, kəsiklər), istərsə də üçölçülü fəza görüntüləri almaq mümkündür. • <b>Obrazların tanınması</b><i>.</i> Qrafik informasiyanın tanınması və təsnif olunması məsələsinin həlli süni intellektin yaradılmasında əsas problemlərdən biridir. Bu gün kompüterlər vasitəsilə obrazların tanınmasına çox yerdə rast gəlmək olar: stadionların girişində futbol xuliqanlarının tanınması sistemləri; aero- və kosmik fotoşəkillərin analizi; çeşidləmə sistemləri və s. Mətnlərin skanerdən keçirilməsi və onların “fotoqrafiyasının” ayrı-ayrı simvollar yığınına çevrilməsi obrazların tanınmasına ən gözəl örnək ola bilər. • <b>Təsviri incəsənət</b><i>.</i> Bu sahəyə qrafik reklamları, kompüter videofilmlərini, fotoqrafiyaların emalını, rəsmlərin, multiplikasiyanın yaradılmasını və s.-ni aid etmək olar. <i>Kompüter qrafikasının</i> bu sahəsində Adobe Photoshop (rastr görüntülərin emalı), CorelDRAW (vektor qrafikasının yaradılması), 3ds max (üçölçülü modelləşdirmə) kimi proqramlar daha populyardır. • <b>Virtual reallıq</b><i>.</i> Texniki vasitələrin köməyi ilə yaradılan və ətraf aləmi imitasiya edən sistemlər hələ ötən əsrdə mövcud idi. Hazırda virtual reallıq sistemlərindən müxtəlif trenajorlarda (avtomobil, təyyarə və kosmik trenajorlarda, mürəkkəb qurğularla işləməyi öyrənmək üçün trenajorlarda, döyüş trenajorlarında), mürəkkəb situasiyalı kompüter oyunlarında, eləcə də mürəkkəb, tez dəyişilən şəraitdə qərar qəbuletmənin strategiya və taktikasını mənimsəmək üçün nəzərdə tutulmuş öyrədici sistemlərdə istifadə olunur. • <b>Rəqəmsal video</b><i>.</i> Rəqəmli formatda yazılmış canlandırılmış (animasiyalı) görüntülər getdikcə daha geniş yayılır. Buraya, ilk növbədə, kompüter şəbəkələri vasitəsilə ötürülən filmlər, eləcə də videodisklər (DVD), rəqəmsal kabel və peyk televiziyaları aiddir. <i>Bax</i>: <sc>GRAPHICS PRIMITIVE</sc>; <i>Sin</i>: <sc>COMPUTER GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS PRIMITIVE",
+    "id": "graphics-primitive"
+   },
+   {
+    "type": "synonym",
+    "text": "COMPUTER GRAPHICS",
+    "id": "computer-graphics"
+   }
+  ],
+  "page": 340,
+  "pdf_page": 341,
+  "head": "graphics ~ графика, компьютерная графика ~ çizgeleme, bilgisayar grafiği ~ qrafika, kompüter qrafikası"
+ },
+ {
+  "id": "graphics-adapter",
+  "term": "graphics adapter",
+  "ru": "графический адаптер",
+  "tr": "grafik bağdaştırıcı",
+  "az": "qrafik adapter",
+  "body": "ekranda hərf-rəqəm verilənləri ilə yanaşı, qrafik görüntüləri də əks etdirə bilən videoadapter. Hazırda geniş tətbiq olunan videoadapterlərin, demək olar ki, hamısı qrafikdir; ən gözəçarpan istisna <sc>IBM MDA (MONOCHROME DISPLAY ADAPTER)</sc> adapteridir.",
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics adapter ~ графический адаптер ~ grafik bağdaştırıcı ~ qrafik adapter"
+ },
+ {
+  "id": "graphics-card",
+  "term": "graphics card",
+  "ru": "графическая плата",
+  "tr": "grafik kartı",
+  "az": "qrafik kart",
+  "body": "ekrana çıxarılan görüntüləri formalaşdırmağa xidmət edən genişləndirmə lövhəsi. Funksional əlamətlərinə görə üç qrupa ayrılır: 2D-kartlar, 3D-akseleratorlar və birləşdirilmiş kartlar (2D/3D). İkiölçülü qrafika ilə işləmək üçün nəzərdə tutulmuş 2D-kartlar artıq istehsal olunmur. <i>Bax</i>: <sc>AGP, GRAPHICS ADAPTER, GRAPHICS CHIP</sc>; <i>Sin</i>: <sc>GRAPHIC BOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AGP",
+    "id": "agp"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICS ADAPTER",
+    "id": "graphics-adapter"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICS CHIP"
+   },
+   {
+    "type": "synonym",
+    "text": "GRAPHIC BOARD"
+   }
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics card ~ графическая плата ~ grafik kartı ~ qrafik kart"
+ },
+ {
+  "id": "graphics-character",
+  "term": "graphics character",
+  "ru": "символ изображения",
+  "tr": "görüntü karakteri",
+  "az": "görüntü simvolu",
+  "body": "özünə oxşar simvollarla kombinasiyada çox sadə qrafik görüntülər verə bilən simvol. <i>Tut</i>: <sc>GRAPHIC CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "GRAPHIC CHARACTER",
+    "id": "graphic-character"
+   }
+  ],
+  "figures": [
+   "G-10"
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics character ~ символ изображения ~ görüntü karakteri ~ görüntü simvolu"
+ },
+ {
+  "id": "graphics-controller",
+  "term": "graphics controller",
+  "ru": "графический контроллер",
+  "tr": "grafik denetleyicisi",
+  "az": "qrafik kontroller",
+  "body": "<i>Bax</i>: <sc>GRAPHICS CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS CARD",
+    "id": "graphics-card"
+   }
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics controller ~ графический контроллер ~ grafik denetleyicisi ~ qrafik kontroller"
+ },
+ {
+  "id": "graphics-coprocessor",
+  "term": "graphics coprocessor",
+  "ru": "графический сопроцессор",
+  "tr": "grafik ek işlemci",
+  "az": "qrafik so-prosessor",
+  "body": "bəzi videoadapter kartlarında quraşdırılan xüsusi mikroprosessor; o, kompüterin verdiyi komandalara əsasən qrafik görüntülər (xətlər, rənglənmiş sahələr) generasiya edə bilər və bu da kompüterin resurslarını başqa işlər üçün azad edir.",
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics coprocessor ~ графический сопроцессор ~ grafik ek işlemci ~ qrafik so-prosessor"
+ },
+ {
+  "id": "graphics-data-structure",
+  "term": "graphics data structure",
+  "ru": "структура данных изображения",
+  "tr": "grafik veri yapısı",
+  "az": "görüntü verilənlərinin strukturu",
+  "body": "xüsusi olaraq qrafik görüntünün bir və ya bir neçə elementinin təsviri üçün düzəldilmiş verilənlər strukturu.",
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics data structure ~ структура данных изображения ~ grafik veri yapısı ~ görüntü verilənlərinin strukturu"
+ },
+ {
+  "id": "graphics-interchange-format",
+  "term": "Graphics Interchange Format",
+  "body": "<i>Bax</i>: <sc>GIF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GIF",
+    "id": "gif"
+   }
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "Graphics Interchange Format"
+ },
+ {
+  "id": "graphics-interface",
+  "term": "graphics interface",
+  "body": "<i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics interface"
+ },
+ {
+  "id": "graphics-mode",
+  "term": "graphics mode",
+  "ru": "графический режим",
+  "tr": "grafik kipi",
+  "az": "qrafik rejim",
+  "body": "IBM PC-uyumlu kompüterlərdə: displeyin ekranında xətlərin və simvolların piksel-piksel çəkildiyi iş rejimi. <i>Qrafik rejimdə</i> görüntülər ekranda ayrı-ayrı nöqtələrdən qurulduğundan o, mətn rejiminə (<sc>TEXT MODE</sc>) nisbətən geniş rəsm imkanları verir. Belə ki, siçanın göstəricisi, sadəcə, yanıb-sönən düzbucaqlı və ya cizgi şəklində deyil, ox və ya başqa formada ola bilər; bundan başqa, yarımqalın və ya kursiv atributlu simvollar şərti işarələrlə (altdan işıqlanma, altdan xətçəkmə və ya hərfin rəngini dəyişdirmə) deyil, onların çapda görünəcəkləri şəkildə göstərilə bilər. <i>Tut</i>: <sc>TEXT MODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TEXT MODE",
+    "id": "text-mode"
+   }
+  ],
+  "page": 342,
+  "pdf_page": 343,
+  "head": "graphics mode ~ графический режим ~ grafik kipi ~ qrafik rejim"
+ },
+ {
+  "id": "graphics-primitive",
+  "term": "graphics primitive",
+  "ru": "графический примитив",
+  "tr": "grafik ilkel",
+  "az": "qrafik primitiv",
+  "body": "kompüter qrafikasında: mətn simvolu, qövs, sınıq xətt kimi çəkilmiş element; belə elementlərin kombinasiyasından görüntü qurmaq olar. <i>Qrafik primitiv</i> bir tam kimi çəkilir və emal edilir. Avtomatlaşdırılmış layihələndirmə proqramlarında (<sc>CAD</sc>) nöqtələr, xətlər, qövslər, mətn və analoji elementar strukturlar, adətən, obyektlər (<sc>ENTITY</sc>) adlanır. Belə obyektləri həm proqram təminatının hazır funksiyalarının köməyi ilə, həm də istifadəçinin yaradıcılığının məhsulu kimi müstəqil yaratmaq olar.",
+  "figures": [
+   "G-11"
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "graphics primitive ~ графический примитив ~ grafik ilkel ~ qrafik primitiv"
+ },
+ {
+  "id": "graphics-printer",
+  "term": "graphics printer",
+  "ru": "графический принтер",
+  "tr": "grafik yazıcı",
+  "az": "qrafik printer",
+  "body": "adətən, təkcə mətn deyil, həm də görüntü və qrafika çap edə bilən bütün printerlərə aid edilən termin. Mikrokompüterlər üçün olan printerlərin əksəriyyəti (ləçəkli printerlərdən başqa) qrafik imkanlara malikdir. <i>Tut</i>: <sc>CHARACTER PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CHARACTER PRINTER",
+    "id": "character-printer"
+   }
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "graphics printer ~ графический принтер ~ grafik yazıcı ~ qrafik printer"
+ },
+ {
+  "id": "graphics-processor",
+  "term": "graphics processor",
+  "ru": "графический процессор",
+  "tr": "grafik işlemci",
+  "az": "qrafik prosessor",
+  "body": "<i>Bax</i>: <sc>GRAPHICS COPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICS COPROCESSOR",
+    "id": "graphics-coprocessor"
+   }
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "graphics processor ~ графический процессор ~ grafik işlemci ~ qrafik prosessor"
+ },
+ {
+  "id": "graphics-tablet",
+  "term": "graphics tablet",
+  "ru": "графический планшет",
+  "tr": "grafik tablet",
+  "az": "qrafik planşet",
+  "body": "plastikdən hazırlanmış və səthinin altında elektron içlik olan yastı düzbucaqlı; koordinat qurğusu (məsələn, siçan, trekbol və s.) ilə birlikdə mühəndis və konstruksiya işlərinin yerinə yetirilməsində, eləcə də şəkillərin yaradılması və onlarla işləmək üçün istifadə edilir. Koordinat qurğusunu <i>planşetin</i> səthi üzərində hərəkət etdirdikdə qurğunun yeri (mövqeyi) sistem tərəfindən izlənir və ekranda göstəricinin mövqeyinə çevrilir. <i>Qrafik planşetlə</i> işləmək üçün, adətən, qələmdən (<sc>STYLUS</sc>) istifadə olunur. <i>Sin</i>: <sc>DIGITIZING TABLET</sc>; <i>Bax</i>: <sc>PUCK, STYLUS</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DIGITIZING TABLET",
+    "id": "digitizing-tablet"
+   },
+   {
+    "type": "see",
+    "text": "PUCK"
+   },
+   {
+    "type": "see",
+    "text": "STYLUS",
+    "id": "stylus"
+   }
+  ],
+  "figures": [
+   "G-12"
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "graphics tablet ~ графический планшет ~ grafik tablet ~ qrafik planşet"
+ },
+ {
+  "id": "graphics-terminal",
+  "term": "graphics terminal",
+  "ru": "графический терминал",
+  "tr": "grafik uçbirim",
+  "az": "qrafik terminal",
+  "body": "qrafik verilənləri əks etdirə və emal edə bilən “ağıllı” terminal. Belə terminallar, adətən, görüntünü yenidən yaratmaq üçün qrafikin idarəedici kodlarını interpretasiya edir. <i>Bax</i>: <sc>TERMINAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERMINAL",
+    "id": "terminal"
+   }
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "graphics terminal ~ графический терминал ~ grafik uçbirim ~ qrafik terminal"
+ },
+ {
+  "id": "grave-accent",
+  "term": "grave accent",
+  "body": "<i>Bax</i>: <sc>BACK QUOTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BACK QUOTE",
+    "id": "back-quote"
+   }
+  ],
+  "page": 343,
+  "pdf_page": 344,
+  "head": "grave accent"
+ },
+ {
+  "id": "gravesite",
+  "term": "gravesite",
+  "ru": "мертвый узел",
+  "tr": "ölü site",
+  "az": "ölü sayt",
+  "body": "<b>1.</b> Fəaliyyət göstərən, ancaq heç bir dəstəyi olmayan veb-sayt. <b>2.</b> İstifadəçilər arasında qabaqcadan nəzərdə tutulmuş populyarlığı olmayan veb-sayt.",
+  "page": 343,
+  "pdf_page": 344,
+  "head": "gravesite ~ мертвый узел ~ ölü site ~ ölü sayt"
+ },
+ {
+  "id": "gray-code",
+  "term": "Gray code",
+  "ru": "код Грея",
+  "tr": "Gray kodu",
+  "az": "Qrey kodu",
+  "body": "<i>Bax</i>: <sc>CYCLIC BINARY CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CYCLIC BINARY CODE",
+    "id": "cyclic-binary-code"
+   }
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "Gray code ~ код Грея ~ Gray kodu ~ Qrey kodu"
+ },
+ {
+  "id": "grayed",
+  "term": "grayed",
+  "ru": "“серый”",
+  "tr": "soluk",
+  "az": "soluq",
+  "body": "<i>Bax</i>: <sc>DIMMED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIMMED",
+    "id": "dimmed"
+   }
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "grayed ~ “серый” ~ soluk ~ soluq"
+ },
+ {
+  "id": "grayscale",
+  "term": "grayscale",
+  "aliases": [
+   "gray scale"
+  ],
+  "ru": "оттенки серого",
+  "tr": "gri ölçeği",
+  "az": "boz şkala",
+  "body": "boz rəngin qaradan ağa aralığında çalarlarının ardıcıllığı. <i>Boz şkaladan</i> kompüter qrafikasında qrafik görüntülərin detallaşdırılmasında istifadə olunur. Bozun çalarlarının sayı görüntünün hər bir pikselinin intensivliyini göstərmək üçün istifadə olunan bitlərin sayından asılı olur. Bozun çalarlarının kodlaşdırılmasında nə qədər çox bit iştirak edərsə, mümkün dərəcələmə sırası da bir o qədər çox alınır; məsələn, ekranın hər bir pikseli üçün iki bitdən istifadə edilsə, bozun dörd unikal çaları alınacaq; bir pikselə altı bit <i>boz şkalada</i> 64, səkkiz bit isə 256 müxtəlif çalar verəcək. Kodlaşdırma bitlərinin sayı artdıqca bunun üçün gərəkli olan yaddaşın miqdarı da artır: bozun 256 çaları olan halda görüntünün hər bir pikseli üçün yaddaşın bir baytı tələb olunur, yəni eni və hündürlüyü 100 piksel olan kiçik görüntü üçün 10 000 bayt gərəkli olacaq. Buna görə də şəklin detallaşdırılmasını və yaddaşın tutumunu balanslaşdırmaq lazımdır ki, kiçik yaddaş sərfi hesabına yaxşı görüntü almaq mümkün olsun. <i>Bax</i>: <sc>DITHERING, HALFTONE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DITHERING",
+    "id": "dithering"
+   },
+   {
+    "type": "see",
+    "text": "HALFTONE",
+    "id": "halftone"
+   }
+  ],
+  "figures": [
+   "G-13"
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "grayscale (= gray scale) ~ оттенки серого ~ gri ölçeği ~ boz şkala"
+ },
+ {
+  "id": "greater-than",
+  "term": "greater than",
+  "ru": "больше",
+  "tr": "büyüktür",
+  "az": "böyükdür",
+  "body": "<i>Bax</i>: <sc>RELATIONAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL OPERATOR",
+    "id": "relational-operator"
+   }
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "greater than ~ больше ~ büyüktür ~ böyükdür"
+ },
+ {
+  "id": "greater-than-or-egual-to",
+  "term": "greater than or egual to",
+  "ru": "больше или равно",
+  "tr": "büyük veya eşittir",
+  "az": "böyükdür və ya bərabərdir",
+  "body": "<i>Bax</i>: <sc>RELATIONAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL OPERATOR",
+    "id": "relational-operator"
+   }
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "greater than or egual to ~ больше или равно ~ büyük veya eşittir ~ böyükdür və ya bərabərdir"
+ },
+ {
+  "id": "greedy-algorithm",
+  "term": "greedy algorithm",
+  "ru": "жадный алгоритм",
+  "tr": "açgözlü algoritma",
+  "az": "acgöz alqoritm",
+  "body": "hər bir mərhələdə lokal optimal qərarlar (həllər) qəbul edən və son həllin də optimal olacağı gümanına əsaslanan alqoritm.\nMəsələ. Hər hansı dövlətin pul sistemi dəyəri <i>a</i><sub>1</sub> = 1 &lt; <i>a</i><sub>2</sub> &lt; … &lt; <i>a</i><sub><i>n</i></sub> olan qəpiklərdən ibarətdir. <i>S</i> məbləğini mümkün qədər az sayda qəpiklə vermək tələb olunur.\nBu məsələnin həllinin <i>acgöz alqoritmi</i> belə olacaq. Dəyəri <i>a</i><sub><i>n</i></sub> olan qəpiklərdən maksimal mümkün olan sayda götürülür: <i>x</i><sub><i>n</i></sub> = <i>S</i>/<i>a</i><sub><i>n</i></sub>. Eyni qayda ilə kiçik nominallı neçə qəpik lazım olduğu müəyyənləşdirilir və proses belə davam etdirilir. Bu məsələ üçün <i>acgöz alqoritm</i> həmişə optimal həlli vermir; məsələn, 1, 5 və 7 qəpik vasitəsilə 24 məbləğini <i>acgöz alqoritm</i> belə xırdalayar: 7 qəp. – 3 ədəd, 1 qəp. – 3 ədəd. Ancaq düzgün həll başqadır: 7 qəp. – 2 ədəd, 5 qəp. – 2 ədəd. Buna baxmayaraq, bütün gerçək pul sistemlərində <i>acgöz alqoritm</i> düzgün həlli verir. Buna səbəb istənilən iki kiçik nominalın cəmi həmişə böyük nominaldan kiçikdir və ya bərabərdir: Nom<sub><i>i-</i>2</sub> + Nom &lt; Nom. <i>Bax</i>: <sc>ALGORITHM</sc>.\n36–20=16\n16–10=6\n6–5=1\n1–1=0",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALGORITHM",
+    "id": "algorithm"
+   }
+  ],
+  "figures": [
+   "G-14"
+  ],
+  "page": 344,
+  "pdf_page": 345,
+  "head": "greedy algorithm ~ жадный алгоритм ~ açgözlü algoritma ~ acgöz alqoritm"
+ },
+ {
+  "id": "greek",
+  "term": "Greek",
+  "body": "<b>yunan əlifbası</b>; qədim və çağdaş Yunanıstanda istifadə olunan əlifba: Α, Β, Γ, Δ ... Ω və α, β, γ, δ ... ω. Yunan hərflərindən çox zaman riyazi simvollar kimi istifadə olunur. <i>Tut</i>: <sc>CYRILLIC, LATIN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CYRILLIC",
+    "id": "cyrillic"
+   },
+   {
+    "type": "compare",
+    "text": "LATIN",
+    "id": "latin"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "Greek"
+ },
+ {
+  "id": "greeking",
+  "term": "greeking",
+  "ru": "“китайская грамота”, грикинг",
+  "tr": "greeking",
+  "az": "“moltanı dili”, qrikinq",
+  "body": "<b>1.</b> Ekrana verilərkən həddindən artıq kiçik və ya oxunmaz olan mətnin əks etdirilməsi üçün boz rəngli düzbucaqlıların və ya qondarma simvolların tətbiqi. Bu üsuldan, məsələn, masaüstü nəşriyyat sistemlərində istifadə olunur; belə ki, istifadəçi bir və ya iki səhifənin strukturuna baxmaq istəyir, ancaq verilmiş çözümlülükdə mətnin özünü dəqiq vermək mümkün olmur. <b>2.</b> Qrafik mühitdə: sənədin strukturunu göstərmək üçün onun tərkibini nəzərə almadan maketdə qondarma mətndən istifadə edilməsi.",
+  "figures": [
+   "G-15"
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "greeking ~ “китайская грамота”, грикинг ~ greeking ~ “moltanı dili”, qrikinq"
+ },
+ {
+  "id": "greek-text",
+  "term": "greek text",
+  "body": "<i>Bax</i>: <sc>GREEKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GREEKING",
+    "id": "greeking"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "greek text"
+ },
+ {
+  "id": "green-book",
+  "term": "Green Book",
+  "ru": "“Зеленая книга”",
+  "tr": "Yeşil Kitap",
+  "az": "“Yaşıl Kitab”",
+  "body": "CD-I formatlı “interaktiv” kompakt disklər üçün Philips şirkətinin müəyyən etdiyi standart. <i>Bax</i>: <sc>ORANGE BOOK, RED BOOK, WHITE BOOK, YELLOW BOOK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ORANGE BOOK",
+    "id": "orange-book"
+   },
+   {
+    "type": "see",
+    "text": "RED BOOK",
+    "id": "red-book"
+   },
+   {
+    "type": "see",
+    "text": "WHITE BOOK"
+   },
+   {
+    "type": "see",
+    "text": "YELLOW BOOK",
+    "id": "yellow-book"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "Green Book ~ “Зеленая книга” ~ Yeşil Kitap ~ “Yaşıl Kitab”"
+ },
+ {
+  "id": "green-pc",
+  "term": "green PC",
+  "ru": "зелёный ПК",
+  "tr": "yeşil bilgisayar",
+  "az": "yaşıl kompüter",
+  "body": "ABŞ-ın EPA agentliyinin standartlarına uyğun olaraq, həm işçi rejimdə, həm də gözləmə rejimində az enerji işlədən (“yatma” rejimində təxminən 30 vatt) fərdi kompüter. <i>Bax</i>: <sc>ENERGY STAR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENERGY STAR",
+    "id": "energy-star"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "green PC ~ зелёный ПК ~ yeşil bilgisayar ~ yaşıl kompüter"
+ },
+ {
+  "id": "gregorian-calendar",
+  "term": "Gregorian calendar",
+  "ru": "Григорианский календарь",
+  "tr": "Miladi takvim, Gregoryen takvim",
+  "az": "Qriqori təqvimi",
+  "body": "bizim eradan öncə 46-cı ildə Yuli Sezar tərəfindən həyata keçirilmiş Yuli təqvimindəki (<sc>JULIAN CALENDAR</sc>) nöqsanları aradan qaldırmaq üçün 1582-ci ildə papa XIII Qriqorinin təklif etdiyi təqvim. <i>Qriqori təqvimində</i> 1582-ci ilin oktyabrında 10 gün çıxarılıb ki, o, yenidən ilin fəsillərinə uyğun gəlsin, yaz bərabərliyi isə (pasxa həmin tarixə görə müəyyənləşdirilir) martın 21-nə düşsün. Britaniyada və Amerika müstəmləkələrində <i>Qriqori təqvimi</i> 1752-ci ildə qəbul olunub (o vaxt 11 gün azaldılıb). Bu təqvimə görə, sonu 00 olan il yalnız o halda uzun il olur ki, 400-ün misli olsun; məsələn, 1900-cu il uzun il deyil, 2000-ci il isə uzundur. 14 fevral 1918-ci il tarixində Sovet Rusiyası <i>Qriqori təqviminə</i> keçmişdir. 1 may 1918-ci il tarixində isə Zaqafqaziya Demokratik Federativ Respublikasında <i>Qriqori təqviminə</i> keçilir (daha dəqiqi, aprelin 18-də elan olunur ki, artıq mayın 1-dir). <i>Tut</i>: <sc>JULIAN CALENDAR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "JULIAN CALENDAR",
+    "id": "julian-calendar"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "Gregorian calendar ~ Григорианский календарь ~ Miladi takvim, Gregoryen takvim ~ Qriqori təqvimi"
+ },
+ {
+  "id": "grid",
+  "term": "grid",
+  "ru": "сетка, решетка",
+  "tr": "ızgara",
+  "az": "tor, şəbəkə",
+  "body": "düzbucaq altında kəsişən iki xətlər qrupu; məsələn, elektron cədvəl sətirlər və sütunlar şəklində olan <i>tordan</i> ibarətdir; displeyin ekranı şaquli və üfüqi nöqtələrin (piksellərin) <i>torudur</i>. Simvolların optik tanınması sistemlərində simvolların ölçülməsində və ya onların verilməsində <i>tordan</i> istifadə olunur. <i>Bax</i>: <sc>CARTESIAN COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTESIAN COORDINATES",
+    "id": "cartesian-coordinates"
+   }
+  ],
+  "page": 345,
+  "pdf_page": 346,
+  "head": "grid ~ сетка, решетка ~ ızgara ~ tor, şəbəkə"
+ },
+ {
+  "id": "grid-computing",
+  "term": "grid computing",
+  "ru": "грид-вычисления",
+  "tr": "grid computing",
+  "az": "qrid-hesablamalar",
+  "body": "(<i>ingiliscə</i> “grid” – tor, şəbəkə); hesablama baxımından çətin problemlərin həlli üçün onların bir hissəsinin İnternetə bağlanmış və geniş ərazidə paylanmış kompüterlər yığınının istifadə olunmayan resursları arasında bölüşdürülməsi prosesi. <i>Bax</i>: <sc>SETI@HOME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SETI@HOME",
+    "id": "setihome"
+   }
+  ],
+  "page": 346,
+  "pdf_page": 347,
+  "head": "grid computing ~ грид-вычисления ~ grid computing ~ qrid-hesablamalar"
+ },
+ {
+  "id": "griefer",
+  "term": "griefer",
+  "body": "(<i>slenq</i>) “mərdimazar” oyunçu. Onlayn oyunlarda: udmaq üçün deyil, başqa oyunçuların oyununu qəsdən korlamaq üçün oynayan oyunçu. <i>Bax</i>: <sc>TROLL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TROLL",
+    "id": "troll"
+   }
+  ],
+  "page": 346,
+  "pdf_page": 347,
+  "head": "griefer"
+ },
+ {
+  "id": "grounding",
+  "term": "grounding",
+  "ru": "заземление",
+  "tr": "topraklama",
+  "az": "yerə birləşdirmə, torpaqlama",
+  "body": "elektrik dövrəsinin hissələrinin bilərəkdən “yer” adlandırılan ümumi təməl naqilə birləşdirilməsi. “Yer”, demək olar ki, həmişə sıfır potensiallı olur və dövrədəki başqa gərginliklər üçün hesablama sistemi rolunu oynayır. Montaj lövhələrində “yer”-mis folqa qatı olur; televiziya və başqa qurğularda “yerə”, üzərinə elektron komponentlər bərkidilmiş metal karkas (şassi) bərkidilir. Müasir məişət elektrik şəbəkəsində yerlə qapanan üçüncü naqildən istifadə olunur. Bu sonuncu halda “yer” termini əsl mənasında işlədilir: dövrə məhz yerlə birləşdirilir.",
+  "page": 346,
+  "pdf_page": 347,
+  "head": "grounding ~ заземление ~ topraklama ~ yerə birləşdirmə, torpaqlama"
+ },
+ {
+  "id": "group",
+  "term": "group",
+  "ru": "Группировать",
+  "tr": "gruplamak",
+  "az": "qruplaşdırmaq",
+  "head_sense": 1,
+  "body": "rəsm proqramlarında: obyektlər çoxluğunu bir tam kimi yeri dəyişdirilə və şəkli dəyişdirilə bilən bir obyektə (qrupa) çevirmək (transformasiya etmək). <i>Bax</i>: <sc>DRAWING PROGRAM</sc>; <i>Tut</i>: <sc>UNGROUP</sc>. <b>2. Группа</b> ~ <b>grup</b> ~ <b>qrup</b> – Microsoft Windows NT sistemində: qrupun üzvləri adlandırılan başqa büdcələri özündə saxlayan büdcə. Qrupun icazəsi və hüquqları onun üzvlərinə də verilir; beləliklə, qrupdan istifadə etməklə birdəfəyə bir neçə istifadəçi büdcəsinə eyni imkanlar vermək olar. <i>Bax</i>: <sc>BUILTIN GROUPS, GLOBAL GROUP, LOCAL GROUP, USER ACCOUNT</sc>. Verilənlər bazalarında: qorunan sistemdə istifadəçi büdcələrinin yığını. Verilənlər bazası hesabatlarında: yazılar çoxluğu.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DRAWING PROGRAM",
+    "id": "drawing-program"
+   },
+   {
+    "type": "compare",
+    "text": "UNGROUP",
+    "id": "ungroup"
+   },
+   {
+    "type": "see",
+    "text": "BUILTIN GROUPS"
+   },
+   {
+    "type": "see",
+    "text": "GLOBAL GROUP"
+   },
+   {
+    "type": "see",
+    "text": "LOCAL GROUP"
+   },
+   {
+    "type": "see",
+    "text": "USER ACCOUNT",
+    "id": "user-account"
+   }
+  ],
+  "page": 346,
+  "pdf_page": 347,
+  "head": "group ~ 1. Группировать ~ gruplamak ~ qruplaşdırmaq"
+ },
+ {
+  "id": "gsm",
+  "term": "GSM",
+  "body": "(<b>Global System for Mobile Communications</b> ~ <b>глобальная система для мобильной связи</b> ~ <b>mobil iletişim için küresel sistem</b> ~ <b>Mobil rabitə üçün qlobal sistem</b>) – kanalların zamana (TDMA) və tezliyə (FDMA) görə ayrılmasına əsaslanan rəqəmsal mobil rabitənin qlobal standartı. Ötən əsrin 80-ci illərinin sonunda Avropa Telekommunikasiya Standartları İnstitutunun (European Telecommunications Standards Institute, ETSI) himayəsi altında işlənib hazırlanıb. <i>SM</i> ikinci nəsil (2 Generation) şəbəkələrə aiddir (1G – analoq hücrəsəl rabitə, 2G – rəqəmsal hücrəsəl rabitə, 3G – çoxamaclı kompüter şəbəkləri, o cümlədən İnternet vasitəsilə kommutasiya olunan genişzolaqlı rəqəmsal hücrəsəl rabitə). Hücrəsəl telefonlar 4 tezlik diapazonu üçün buraxılır: 850 MHs, 900 MHs, 1800 MHs, 1900 MHs. <i>Tut</i>: <sc>CDMA</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CDMA"
+   }
+  ],
+  "figures": [
+   "p347-1"
+  ],
+  "page": 346,
+  "pdf_page": 347,
+  "head": "GSM"
+ },
+ {
+  "id": "gtg",
+  "term": "GTG",
+  "body": "gap otaqlarında: “[<i>I've</i>] <i>got to go</i>” (“[<i>Mən</i>] <i>getməliyəm</i> ”) ifadəsinin abreviaturası.",
+  "page": 346,
+  "pdf_page": 347,
+  "head": "GTG"
+ },
+ {
+  "id": "gui",
+  "term": "GUI",
+  "pron": "qui",
+  "body": "<i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 346,
+  "pdf_page": 347,
+  "head": "GUI <qui>"
+ },
+ {
+  "id": "guid",
+  "term": "GUID",
+  "expansion": "Globally Unique Identifier",
+  "body": "128-bitlik unikal identifikator. Onun başlıca özəlliyi üst-üstə düşmə səbəbindən yaranan toqquşmalar təhlükəsindən çəkinmədən genişlənən servislər və tətbiqi proqramlar yaratmağa imkan verən bənzərsizlikdir. Hər bir ayrıca <i>GUID</i> üçün unikallığa zəmanət verilməsə də, bənzərsiz açarların ümumi sayı o qədər böyükdür ki, (2<sup>128</sup> və ya 3.4028×10<sup>38</sup>) dünyada bir-birindən asılı olmadan üst-üstə düşən iki açarın generasiya olunması ehtimalı son dərəcə azdır. Bununla belə, üst-üstə düşmə halı olmuşdur: Windows 95 əməliyyat sistemində DOS-proqramların (.pif) və ZipMagic 2000 proqramının başlatma simgəsinin <i>GUID</i>-ləri üstə-üstə düşmüşdür. Mətndə <i>GUID</i> defislərlə qruplara bölünmüş və fiqurlu mötərizəyə alınmış 32 ədəd onaltılıq rəqəmdən ibarət sətir şəklində yazılır; məsələn:\n<code>{6F9619FF-8B86-D011-B42D-</code>\n<code>-00CF4FC964FF}</code>",
+  "page": 346,
+  "pdf_page": 347,
+  "head": "GUID (Globally Unique Identifier)"
+ },
+ {
+  "id": "guide",
+  "term": "guide",
+  "ru": "руководство",
+  "tr": "kılavuz",
+  "az": "qılavuz",
+  "body": "<i>Bax</i>: <sc>USER GUIDE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER GUIDE",
+    "id": "user-guide"
+   }
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "guide ~ руководство ~ kılavuz ~ qılavuz"
+ },
+ {
+  "id": "guideline",
+  "term": "guideline",
+  "ru": "направляющая линия",
+  "tr": "yönerge",
+  "az": "yönəltmə xətti",
+  "body": "masaüstü nəşriyyat sistemlərində və kompüter qrafikasında: üfüqi və ya şaquli yönəldici; ekranda səhifəkənarı boşluqların, sütunlar arasındakı aralıqların və səhifələmə şablonunun başqa elementlərinin yerini göstərən və çap olunmayan nöqtəli xətt. <i>Bax</i>: <sc>DOTTED LINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOTTED LINE",
+    "id": "dotted-line"
+   }
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "guideline ~ направляющая линия ~ yönerge ~ yönəltmə xətti"
+ },
+ {
+  "id": "guiltware",
+  "term": "guiltware",
+  "body": "(<i>ingiliscə</i> “guilt” – “suç”) suçluluq hissi yaradan proqram təminatı. Şərti-havayı olan belə proqram istifadəçiyə məhsulun haqqının ödənilməsini xatırladır. <i>Bax</i>: <sc>CAREWARE, SHAREWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CAREWARE",
+    "id": "careware"
+   },
+   {
+    "type": "see",
+    "text": "SHAREWARE",
+    "id": "shareware"
+   }
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "guiltware"
+ },
+ {
+  "id": "gun",
+  "term": "gun",
+  "ru": "электронная пушка",
+  "tr": "elektron tabancası",
+  "az": "elektron top",
+  "body": "elektron-şüa borusunda (<sc>CRT</sc>) ekranın daxili səthini elektronlarla “atəşə tutan” komponent. Nəticədə lüminofor örtüyü işıqlanır. <i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "gun ~ электронная пушка ~ elektron tabancası ~ elektron top"
+ },
+ {
+  "id": "guru",
+  "term": "guru",
+  "ru": "гуру",
+  "tr": "guru",
+  "az": "quru",
+  "body": "(<i>slenq</i>) kompüterdən çox yaxşı başı çıxan kimsə. O, yaranan problemləri həll edə, suallara cavab verə və demək olar ki, çıxılmaz vəziyyətlərdə çox dəyərli məsləhətlər verə bilər. <i>Quru</i> sanskrit kökənli bir <i>termin</i> olub hinduizm və buddizm mistisizmində “mürşid”, “ustad” anlamına gəlir). <i>Tut</i>: <sc>LAMER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LAMER",
+    "id": "lamer"
+   }
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "guru ~ гуру ~ guru ~ quru"
+ },
+ {
+  "id": "gutter",
+  "term": "gutter",
+  "ru": "поле переплета",
+  "tr": "cilt payı",
+  "az": "cildləmə sahəsi",
+  "body": "sənədin iki qonşu səhifəsi arasında cildləmə üçün nəzərdə tutulmuş boşluq və ya iç sahə. <i>Bax</i>: <sc>MARGIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MARGIN",
+    "id": "margin"
+   }
+  ],
+  "figures": [
+   "G-16"
+  ],
+  "page": 347,
+  "pdf_page": 348,
+  "head": "gutter ~ поле переплета ~ cilt payı ~ cildləmə sahəsi"
+ }
+]

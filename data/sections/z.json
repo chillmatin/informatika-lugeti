@@ -1,0 +1,351 @@
+[
+ {
+  "id": "z1",
+  "term": "Z1",
+  "body": "hesablama qurğusu. 1938-ci ildə alman mühəndisi Konrad Zuse tərəfindən yaradılan bu qurğu ilk məhdud proqramlaşdırılabilən hesablama maşını idi. Verilənlər qurğuya onluq say sistemində, sürüşkən nöqtəli ədədlər şəklində daxil edilirdi və həmin formada çıxışa verilirdi. Komandalar və verilənlər yazı makinası əsasında düzəldilmiş klaviatura vasitəsilə daxil edilirdi, çıxış isə lampalardan qurulmuş kiçik panelə verilirdi. Yaddaş isə növbələnən şüşə qatları və metal lövhələrdən ibarət kondensator vasitəsilə təşkil olunmuşdu. Belə konstruksiya 64 sayda 22-bitlik həqiqi ədədi saxlamağa imkan verirdi; 14 bit mantissaya, 8 bit isə işarəyə və mərtəbəyə ayrılırdı. Prosessor 2 ədəd 22-bitlik registrdən ibarət idi. Takt tezliyi 1 Hs, sürət isə orta hesabla 5 saniyədə 1 vurma əməlinə bərabər idi. Maşın perfokartları oxuyan qurğu ilə təchiz olunmuşdu və gücü 1 kilovat olan tozsoran vasitəsilə hərəkətə gətirilirdi. Vurma və bölmə vaxtilə Blez Paskalın özünün “Paskalina” (<sc>PASCALINE</sc>) adı ilə tanınan hesab maşınında (<sc>ARITHMETIC MACHINE</sc>) istifadə etdiyi təkrar toplama və çıxma prosedurlarının köməyi ilə yerinə yetirilirdi. Proqramın oxunan komandaları yaddaşa yüklənmədən dərhal icra olunurdu. <i>Z1</i> etibarlı işləmirdi, çünki onun hissələrinin işi yetərincə dəqiq deyildi. Bu maşın praktik hesablamalarda istifadə olunmayıb. Buna baxmayaraq Zuse yaratdığı maşının işindən razı idi. Onun sonradan işləyib hazırladığı proqramlaşdırılabilən başqa maşınlar – Z2, Z3, Z4 məhz <i>Z1</i> maşınına əsaslanırdı. II Dünya müharibəsinin gedişində Berlinin bombalanması zamanı <i>Z1</i> maşınının orijinalı və ona aid bütün sənədlər məhv oldu. Ancaq 1987–89-cu illərdə Zuse Siemens və beş başqa şirkətin maliyyə dəstəyi ilə <i>Z1</i> maşınını yenidən qurdu. Bu model 30 komponentdən ibarət idi.",
+  "figures": [
+   "p829-1",
+   "Z-01"
+  ],
+  "page": 828,
+  "pdf_page": 829,
+  "head": "Z1"
+ },
+ {
+  "id": "z80",
+  "term": "Z80",
+  "body": "8-bitli mikroprosessor. Zilog şirkətinin istehsalı olan bu mikroprosessordan 1980-ci illərin başlanğıcında CP/M əməliyyat sistemi ilə işləyən mikrokompüterlərdə istifadə olunurdu. <i>Bax</i>: <sc>MICROPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROPROCESSOR",
+    "id": "microprocessor"
+   }
+  ],
+  "page": 828,
+  "pdf_page": 829,
+  "head": "Z80"
+ },
+ {
+  "id": "zap",
+  "term": "zap",
+  "ru": "уничтожать, затирать",
+  "tr": "silmek",
+  "az": "silmək, yox etmək",
+  "body": "faylın uzaqlaşdırılması, məsələn, onun bütün informasiyasının fiziki <i>yox edilməsi</i>; informasiya daşıyıcısının, adətən, statik elektrik yükü ilə zədələnməsi.",
+  "page": 828,
+  "pdf_page": 829,
+  "head": "zap ~ уничтожать, затирать ~ silmek ~ silmək, yox etmək"
+ },
+ {
+  "id": "z-axis",
+  "term": "z-axis",
+  "ru": "ось z",
+  "tr": "z-ekseni",
+  "az": "z-oxu",
+  "body": "üçölçülü koordinat sistemində, adətən, dərinliyi göstərən ox. <i>Bax</i>: <sc>CARTESIAN COORDINATES, X-Y-Z COORDINATE SYSTEM;</sc> <i>Tut</i>: <sc>X-AXIS, Y-AXIS.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTESIAN COORDINATES",
+    "id": "cartesian-coordinates"
+   },
+   {
+    "type": "see",
+    "text": "X-Y-Z COORDINATE SYSTEM",
+    "id": "x-y-z-coordinate-system"
+   },
+   {
+    "type": "compare",
+    "text": "X-AXIS",
+    "id": "x-axis"
+   },
+   {
+    "type": "compare",
+    "text": "Y-AXIS",
+    "id": "y-axis"
+   }
+  ],
+  "page": 828,
+  "pdf_page": 829,
+  "head": "z-axis ~ ось z ~ z-ekseni ~ z-oxu"
+ },
+ {
+  "id": "z-buffer",
+  "term": "z-buffer",
+  "aliases": [
+   "depth buffer"
+  ],
+  "ru": "z-буфер, буфер глубины",
+  "tr": "z-arabellek, derinlik arabelleği",
+  "az": "z-bufer, dərinlik buferi",
+  "body": "üçölçülü kompüter qrafikasında: görüntünün elementlərinin uzaqlığının qeydə alınması üsulu. “Görünmə problemi”nin həll variantlarından biridir. Əgər texniki (aparat) baxımdan reallaşdırmaq olursa, çox effektlidir və praktik olaraq heç bir çatışmazlığı yoxdur. Proqram baxımından isə <i>z-bufer</i> ilə rəqabət apara biləcək başqa metodlar da vardır: z-çeşidləmə (“rəssam alqoritmi”) və fəzanın ikilik bölünməsi (BSP). <i>Z-bufer</i> metodunun başlıca çatışmazlığı çox böyük həcmdə yaddaşdan istifadə etməsidir. <i>Z-bufer</i> ikiölçülü massiv şəklində olur ki, onun da hər bir elementi ekranın bir pikselinə uyğun gəlir. Videokart pikseli çəkən zaman onun uzaqlığı hesablanır və z-buferin xanasına yazılır. Əgər çəkilən iki obyektin pikselləri bir-birini örtürsə, onda onların dərinlik (uzaqlıq) qiymətləri tutuşdurulur və daha yaxında olan çəkilir, onun uzaqlıq qiyməti isə buferdə saxlanılır. <i>Bax</i>: <sc>BUFFER, Z-AXIS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUFFER",
+    "id": "buffer"
+   },
+   {
+    "type": "see",
+    "text": "Z-AXIS",
+    "id": "z-axis"
+   }
+  ],
+  "figures": [
+   "p830-2",
+   "Z-02"
+  ],
+  "page": 829,
+  "pdf_page": 830,
+  "head": "z-buffer (= depth buffer) ~ z-буфер, буфер глубины ~ z-arabellek, derinlik arabelleği ~ z-bufer, dərinlik buferi"
+ },
+ {
+  "id": "zero",
+  "term": "zero",
+  "ru": "Нуль",
+  "tr": "sıfır",
+  "az": "sıfır",
+  "head_sense": 1,
+  "body": "arifmetik simvol (0); heç bir kəmiyyəti yoxdur. <b>2. Обнуление</b> ~ <b>sıfırlama</b> ~ <b>sıfırlama</b> – yaddaş sahəsini, yaxud başqa strukturu sıfırlarla doldurma, əvəzləmə.",
+  "page": 829,
+  "pdf_page": 830,
+  "head": "zero ~ 1. Нуль ~ sıfır ~ sıfır"
+ },
+ {
+  "id": "zero-divide",
+  "term": "zero divide",
+  "ru": "деление на нуль",
+  "tr": "sıfıra bölme",
+  "az": "sıfıra bölmə",
+  "body": "bölənin sıfır olduğu bölmə əməli. Riyaziyyatda <i>sıfıra bölmə</i> hesablana bilməyən qeyri-müəyyən nəticə verir, buna görə də hesablama texnikasında o, həll edilə bilmir və xəta kimi qəbul edilir. <i>Bax</i>: <sc>DIVISION BY ZERO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIVISION BY ZERO",
+    "id": "division-by-zero"
+   }
+  ],
+  "page": 829,
+  "pdf_page": 830,
+  "head": "zero divide ~ деление на нуль ~ sıfıra bölme ~ sıfıra bölmə"
+ },
+ {
+  "id": "zero-out",
+  "term": "zero out",
+  "ru": "обнулить",
+  "tr": "sıfırlama",
+  "az": "sıfırlama",
+  "body": "dəyişənin, yaxud bitlər ardıcıllığının qiymətinin sıfıra bərabərləşdirilməsi.",
+  "page": 829,
+  "pdf_page": 830,
+  "head": "zero out ~ обнулить ~ sıfırlama ~ sıfırlama"
+ },
+ {
+  "id": "zero-suppression",
+  "term": "zero suppression",
+  "ru": "подавление нулей",
+  "tr": "sıfırların kaldırılması",
+  "az": "sıfırların sıxışdırılması",
+  "body": "ədədin önündəki qiymətsiz sıfırların uzaqlaşdırılması, məsələn, 000123.456 ədədi <i>sıfırları sıxışdırdıqdan</i> sonra 123.456 şəklinə düşəcək.",
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zero suppression ~ подавление нулей ~ sıfırların kaldırılması ~ sıfırların sıxışdırılması"
+ },
+ {
+  "id": "zero-wait-state",
+  "term": "zero wait state",
+  "ru": "с нулевым временем ожидания",
+  "tr": "sıfır bekleme durumlu",
+  "az": "sıfır gözləmə durumlu",
+  "body": "prosessorun sorğularına gözləmə durumunda olmadan dərhal cavab verən sürətli operativ yaddaş. Adətən, sistem “90% <i>sıfır gözləmə durumlu</i>” kimi reklam olunur ki, bu da keşləmə, yaxud növbələnmə metodlarından istifadə edildiyini və <i>sıfır gözləmə durumu</i> müddətinin sistemin ümumi iş müddətinin göstərilən faizinə bərabər olduğunu bildirir. <i>Bax</i>: <sc>WAIT STATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WAIT STATE",
+    "id": "wait-state"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zero wait state ~ с нулевым временем ожидания ~ sıfır bekleme durumlu ~ sıfır gözləmə durumlu"
+ },
+ {
+  "id": "zetta",
+  "term": "zetta-",
+  "body": "10<sup>21</sup>-i bildirən metrik prefiks. Göründüyü kimi, <i>zetta</i> sözünün bir mənası yoxdur. <i>Bax</i>: <sc>METRIC PREFIXES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "METRIC PREFIXES",
+    "id": "metric-prefixes"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zetta-"
+ },
+ {
+  "id": "z-fold-paper",
+  "term": "z-fold paper",
+  "ru": "z-фальцованная бумага",
+  "tr": "z-katlamalı kağıt",
+  "az": "z-qatlanmış kağız",
+  "body": "<i>Bax</i>: <sc>FANFOLD PAPER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FANFOLD PAPER",
+    "id": "fanfold-paper"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "z-fold paper ~ z-фальцованная бумага ~ z-katlamalı kağıt ~ z-qatlanmış kağız"
+ },
+ {
+  "id": "zip",
+  "term": "zip",
+  "ru": "zip diski (tutumu 100 Mbaytdan 250 Mbaytadək olan disk). Bax: ZIP DRIVE. 2. “Зиповать”",
+  "tr": "sıkıştırma",
+  "az": "sıxmaq",
+  "head_sense": 1,
+  "body": "(<i>slenq</i>) informasiyanı ZIP arxivatoru vasitəsilə sıxmaq.",
+  "figures": [
+   "Z-03"
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zip ~ 1. zip diski (tutumu 100 Mbaytdan 250 Mbaytadək olan disk). Bax: ZIP DRIVE. 2. “Зиповать” ~ sıkıştırma ~ sıxmaq"
+ },
+ {
+  "id": "zip-drive",
+  "term": "zip drive",
+  "ru": "zip-дисковод",
+  "tr": "zip sürücüsü",
+  "az": "zip qurğusu",
+  "body": "verilənləri arxivləşdirmək üçün nəzərdə tutulmuş və tutumu 100 Mbaytdan 250 Mbaytadək olan disklərlə işləyən qurğu. Ötən əsrin sonlarında Iomega şirkəti tərəfindən işlənib hazırlanıb.",
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zip drive ~ zip-дисковод ~ zip sürücüsü ~ zip qurğusu"
+ },
+ {
+  "id": "zip-file",
+  "term": "ZIP file",
+  "aliases": [
+   "zipped file"
+  ],
+  "ru": "архивный файл",
+  "tr": "sıkıştırılmış dosya",
+  "az": "arxiv faylı",
+  "body": "ZIP arxivatoru vasitəsilə sıxılmış fayl.",
+  "page": 830,
+  "pdf_page": 831,
+  "head": "ZIP file (= zipped file) ~ архивный файл ~ sıkıştırılmış dosya ~ arxiv faylı"
+ },
+ {
+  "id": "zmodem",
+  "term": "ZMODEM",
+  "body": "faylların bir kompüterdən başqasına Xmodem-ə nisbətən daha böyük bloklarla və daha etibarlı ötürülməsini təmin edən kommunikasiya protokolu. Bu protokol ən populyar və effektli kommunikasiya protokolu olmaqla faylları ötürmək üçün, demək olar ki, bütün kommunikasiya proqramları tərəfindən istifadə edilir. <i>ZMODEM</i> protokolu faylları telefon xəttiylə sürətlə və etibarlı ötürür. Bu protokolun bir özəlliyi də ondadır ki, ötürülmə zamanı rabitə kəsilərsə, faylın ötürülməsi başlanğıcdan deyil, kəsilmə nöqtəsindən başlayaraq davam edir. Bundan başqa, <i>ZMODEM</i> protokolu faylın adını və başqa xidməti informasiyaları göndərir və faylı avtomatik olaraq diskdə saxlayır ki, bu da istifadəçini əlavə işlərdən azad edir. <i>Bax</i>: <sc>XMODEM, YMODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XMODEM",
+    "id": "xmodem"
+   },
+   {
+    "type": "see",
+    "text": "YMODEM",
+    "id": "ymodem"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "ZMODEM"
+ },
+ {
+  "id": "zombie-computer",
+  "term": "zombie computer",
+  "ru": "компьютерзомби",
+  "tr": "zombi bilgisayar",
+  "az": "zombi-kompüter",
+  "body": "(<i>slenq</i>) şəbəkədə olan və sahibinin xəbəri olmadan üçüncü şəxslərin istifadə etdiyi, məsələn, qapalı və ya kommersiya şəbəkəsinə (məsələn, İnternetə) çıxdığı, spam göndərdiyi kompüter. Dünyada spam trafikinin 50–80%-i <i>zombi-kompüterlərin</i> payına düşür. Adətən, “zombiləşdirmə” üçün Troya proqramından istifadə olunur. <i>Bax</i>: <sc>SPAM, TROJAN HORSE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPAM",
+    "id": "spam"
+   },
+   {
+    "type": "see",
+    "text": "TROJAN HORSE",
+    "id": "trojan-horse"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zombie computer ~ компьютерзомби ~ zombi bilgisayar ~ zombi-kompüter"
+ },
+ {
+  "id": "zool",
+  "term": "zool",
+  "body": "<i>Bax</i>: <sc>XUL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XUL",
+    "id": "xul"
+   }
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zool"
+ },
+ {
+  "id": "zoom",
+  "term": "zoom",
+  "ru": "масштабирование",
+  "tr": "yakınlaştırma, büyütme",
+  "az": "böyüdüb-kiçiltmə",
+  "body": "<b>1.</b> Obyektin ekranda böyüdülməsi, yaxud kiçildilməsi. <b>2.</b> Görüntünün ölçülərinin (məsələn, pəncərədə əks olunan sənədin ölçülərinin) böyüdülməsi, yaxud kiçildilməsi komandası.",
+  "page": 830,
+  "pdf_page": 831,
+  "head": "zoom ~ масштабирование ~ yakınlaştırma, büyütme ~ böyüdüb-kiçiltmə"
+ },
+ {
+  "id": "z-order",
+  "term": "z-order",
+  "ru": "z-порядок",
+  "tr": "z-sırası",
+  "az": "z-sırası",
+  "body": "qrafik obyektlərin müşahidəçiyə nəzərən yerləşmə ardıcıllığını bildirən termin. <i>Z-sırası</i> hansı obyektin o birilərlə müqayisədə öndə, yaxud arxada olduğunu təyin edir. Əsasən, kompüter qrafikasında və qrafik interfeyslərin proqramlaşdırılmasında, o cümlədən veb-dizaynda tətbiq olunur.",
+  "figures": [
+   "Z-04"
+  ],
+  "page": 830,
+  "pdf_page": 831,
+  "head": "z-order ~ z-порядок ~ z-sırası ~ z-sırası"
+ },
+ {
+  "id": "zos",
+  "term": "z/OS",
+  "body": "IBM şirkətinin öz istehsalı olan meynfreymlər üçün işləyib hazırladığı 64-bitlik əməliyyat sistemi.",
+  "figures": [
+   "Z-05"
+  ],
+  "page": 831,
+  "pdf_page": 832,
+  "head": "z/OS"
+ },
+ {
+  "id": "zulu-time",
+  "term": "Zulu time",
+  "ru": "зулусское время",
+  "tr": "Zulu saati",
+  "az": "Zulu vaxtı",
+  "body": "(<i>slenq</i>) zamanın Qrinviç meridianına görə qiymətini bildirən ifadə.",
+  "page": 831,
+  "pdf_page": 832,
+  "head": "Zulu time ~ зулусское время ~ Zulu saati ~ Zulu vaxtı"
+ }
+]

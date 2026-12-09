@@ -1,0 +1,584 @@
+[
+ {
+  "id": "x",
+  "term": "x",
+  "body": "hər hansı ədədi bildirən əvəzləyici; məsələn, MS-DOS 6.<i>x</i> yazılışı MS-DOS əməliyyat sisteminin 6-cı versiyasının bütün buraxılışlarını (6.0, 6.1, 6.2, 6.22 və s.) bildirir.",
+  "page": 820,
+  "pdf_page": 821,
+  "head": "x"
+ },
+ {
+  "id": "x.25",
+  "term": "X.25",
+  "body": "Beynəlxalq Telekommunikasiya İttifaqının (<sc>ITU</sc>) paket kommutasiyalı şəbəkələrə erişməyin kommunikasiya protokolları üçün standartları müəyyənləşdirən tövsiyələri. Bu kommunikasiya protokolu verilənlərin paketlər şəklində elə təşkilini nəzərdə tutur ki, hər bir paketdə verilənləri göndərən və alanın idendifikatoru olur. Başqa sözlə, hər bir paketdə göndərən-kompüter və alan-kompüter haqqında informasiya olur. <i>Bax</i>: <sc>AX.25, NETWORK, PROTOCOL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AX.25",
+    "id": "ax.25"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "PROTOCOL",
+    "id": "protocol"
+   }
+  ],
+  "page": 820,
+  "pdf_page": 821,
+  "head": "X.25"
+ },
+ {
+  "id": "x86",
+  "term": "x86",
+  "aliases": [
+   "80x86"
+  ],
+  "body": "IBM PC-uyumlu kompüterlərdə istifadə olunan Intel mikroprosessorları ailəsi (x = 1, ..., 5 və 8086 üçün olmaya bilər). Bu ailəyə 086, 186, 286, 386, 486, Pentium, Pentium Pro, Pentium II aiddir. <i>х86</i> arxitekturası prosessorun dörd iş rejimini dəstəkləyir: “real mode”, “protected mode”, “virtual x86 mode” və “user mode”.",
+  "page": 820,
+  "pdf_page": 821,
+  "head": "x86 (= 80x86)"
+ },
+ {
+  "id": "x86-based-computer",
+  "term": "x86-based computer",
+  "ru": "компьютер с процессором x86",
+  "tr": "x86 tabanlı bilgisayar",
+  "az": "x86 əsaslı kompüter",
+  "body": "8086, 80286, 80386, 80486 və ya Pentium prosessorunun bazasında hər hansı kompüter. Nömrələr müəlliflik hüququnun təsirinə düşmədiyindən Intel şirkəti rəqibləri ilə mübarizə aparmaq üçün öz prosessorlarına adlar verməyə başladı.",
+  "page": 820,
+  "pdf_page": 821,
+  "head": "x86-based computer ~ компьютер с процессором x86 ~ x86 tabanlı bilgisayar ~ x86 əsaslı kompüter"
+ },
+ {
+  "id": "x-axis",
+  "term": "x-axis",
+  "ru": "ось x",
+  "tr": "x ekseni",
+  "az": "x oxu",
+  "body": "qrafikdə, diaqramda üfüqi koordinat oxu. <i>Bax</i>: <sc>CARTESIAN COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTESIAN COORDINATES",
+    "id": "cartesian-coordinates"
+   }
+  ],
+  "page": 820,
+  "pdf_page": 821,
+  "head": "x-axis ~ ось x ~ x ekseni ~ x oxu"
+ },
+ {
+  "id": "xbase",
+  "term": "xBase",
+  "body": "dBASE proqramının verilənlər bazasının fayllarını oxuya, yaza, redaktə edə, dəyişdirə və hətta silə bilən istənilən proqramı ifadə edən ümumiləşdirilmiş termin. Ən populyar <i>xBase</i>-proqramları Microsoft FoxPro, CA-Clipper və Alpha Four-dur. <i>Bax</i>: <sc>DATA BASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA BASE",
+    "match": "fuzzy",
+    "id": "database"
+   }
+  ],
+  "page": 820,
+  "pdf_page": 821,
+  "head": "xBase"
+ },
+ {
+  "id": "xbrl",
+  "term": "XBRL",
+  "body": "(e<b>X</b>tensible <b>B</b>usiness <b>R</b>eporting <b>L</b>anguage). Maliyyə hesabatlarını elektron şəkildə təqdim etmək üçün açıq standart. <i>XBRL</i> formatı XML dilinə əsaslanır. <i>XBRL</i> dilinin spesifikasiyası müstəqil beynəlxalq qurum olan XBRL International tərəfindən işlənib hazırlanır və dərc olunur. <i>Bax</i>: <sc>XML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XML",
+    "id": "xml"
+   }
+  ],
+  "page": 820,
+  "pdf_page": 821,
+  "head": "XBRL"
+ },
+ {
+  "id": "xcopy",
+  "term": "Xcopy",
+  "body": "faylları və altkataloqları köçürmək üçün DOS və OS/2 əməliyyat sistemlərində utilit (komanda); məsələn, aşağıdakı komanda mövcud kataloqun (kataloqda olan “gizli” (\"hidden\"), yaxud “sistem” (\"system\") atributlu bütün faylların və altkataloqların, o cümlədən boş altkataloqların) üzünü köçürməklə yeni kataloq yaradır:\n<code>xcopy e:\\existing e:\\newcopy</code>\n<code>/s /e /i /h</code>",
+  "page": 820,
+  "pdf_page": 821,
+  "head": "Xcopy"
+ },
+ {
+  "id": "xdsl",
+  "term": "xDSL",
+  "body": "DSL rəqəmsal abunəçi xəttinin yeni texnologiyalar qrupunun toplu adı. İki böyük qrupa bölünür: asimmetrik (ADSL, ADSL Lite, RADSL, VDSL) və simmetrik (HDSL, HDSL2, IDSL, MSDSL, SDSL, wDSL). Qəbuletməni 32 Mbit/san, verilişi isə 1 Mbit/san ilə yerinə yetirməyə imkan verir. Veb-ünvanı: <i>http://www.xdsl.com</i>.",
+  "page": 821,
+  "pdf_page": 822,
+  "head": "xDSL"
+ },
+ {
+  "id": "xenix",
+  "term": "XENIX",
+  "pron": "kseniks",
+  "body": "Intel firmasının mikroprosessorları əsasında yaradılmış kompüterlər üçün UNIX sisteminin Microsoft firması tərəfindən uyğunlaşdırılmış biristifadəçi versiyası. <i>Bax</i>: <sc>UNIX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNIX",
+    "id": "unix"
+   }
+  ],
+  "figures": [
+   "X-01",
+   "p822-2"
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "XENIX <kseniks>"
+ },
+ {
+  "id": "xeon",
+  "term": "Xeon",
+  "pron": "zi-on",
+  "body": "Intel şirkətinin istehsalı olan server mikroprosessorlarının sırası. Bu ad prosessorların bir neçə nəsli üçün dəyişməz qalıb. 2002-ci ildə Pentium 4 prosessorunun “xələfi” kimi təqdim olunub. Intel Xeon prosessorlarından IBM, Dell, Hewlett-Packard, Sun Microsystems, Fujitsu serverlərində və başqa istehsalçıların serverlərində istifadə olunur. <i>Bax</i>: <sc>PENTIUM, PIPELINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PENTIUM",
+    "id": "pentium"
+   },
+   {
+    "type": "see",
+    "text": "PIPELINE",
+    "id": "pipeline"
+   }
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "Xeon <zi-on>"
+ },
+ {
+  "id": "xerography",
+  "term": "xerography",
+  "ru": "ксерография, ксерокопирование",
+  "tr": "kserografi",
+  "az": "kseroqrafiya",
+  "body": "<i>Bax</i>: <sc>ELECTROPHOTOGRAPHY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROPHOTOGRAPHY",
+    "id": "electrophotography"
+   }
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "xerography ~ ксерография, ксерокопирование ~ kserografi ~ kseroqrafiya"
+ },
+ {
+  "id": "xerox-parc",
+  "term": "Xerox PARC",
+  "body": "Xerox şirkətinin Palo Altodakı (Kaliforniya, ABŞ) tədqiqat mərkəzinin əvvəlki adı. <i>Bax</i>: <sc>PARC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PARC",
+    "id": "parc"
+   }
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "Xerox PARC"
+ },
+ {
+  "id": "xga",
+  "term": "XGA",
+  "expansion": "Extended Graphics Array – genişlənmiş qrafik matris",
+  "body": "PS/2 maşınları ailəsində videoqrafika standartı; bu standartı reallaşdıran adapter, yaxud mikrosxem. 1990-cı ildə IBM firması tərəfindən təqdim olunub. VGA ilə müqayisədə daha yüksək çözümlülüyü dəstəkləyir (1024×768, 256 rəng). <i>Bax</i>: <sc>PS/2, VGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PS/2"
+   },
+   {
+    "type": "see",
+    "text": "VGA",
+    "id": "vga"
+   }
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "XGA (Extended Graphics Array – genişlənmiş qrafik matris)"
+ },
+ {
+  "id": "x-height",
+  "term": "x-height",
+  "ru": "x-высота",
+  "tr": "x-yükseklik",
+  "az": "xhündürlük",
+  "body": "poliqrafiyada: sətri (adi) hərflərin əsas hissəsinin hündürlüyü. <i>xhündürlük</i> qiymətinə simvolların sətiraltı və sətirüstü elementlərinin ölçüləri daxil deyil. Adətən, hərflərin bir çoxunda uzun, yaxud qısa üst və alt çıxıntılar olduğundan “x”, yaxud “z” hərfinin hündürlüyü şriftin ölçüsü haqqında daha gerçək təsəvvür yaradır. <i>Bax</i>: <sc>ASCENDER, DESCENDER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCENDER",
+    "id": "ascender"
+   },
+   {
+    "type": "see",
+    "text": "DESCENDER",
+    "id": "descender"
+   }
+  ],
+  "figures": [
+   "X-02"
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "x-height ~ x-высота ~ x-yükseklik ~ xhündürlük"
+ },
+ {
+  "id": "xhtml",
+  "term": "XHTML",
+  "expansion": "eXtensible HTML",
+  "body": "HTML 4 dilinin imkanlarını təkrarlayan və genişləndirən, XML əsasında qurulmuş veb-səhifələrin nişanlanması dillərinin ailəsi. Bu dilin W3C (Dünya Hörümçək Toru Konsorsiumu) tərəfindən işlənib hazırlanmış spesifikasiyası 2000-ci ildə qəbul olunub. <i>Bax</i>: <sc>HTML, XML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "XML",
+    "id": "xml"
+   }
+  ],
+  "page": 821,
+  "pdf_page": 822,
+  "head": "XHTML (eXtensible HTML)"
+ },
+ {
+  "id": "xjack",
+  "term": "Xjack",
+  "body": "çox zaman portativ (dizüstü) kompüterlərdə rast gəlinən telefon tipli yuvanın qeyd olunmuş ticarət markası. Bəzən bu termin bütövlükdə baş hərflərlə yazılır: XJACK. PC Card kartında yerləşdirilən <i>Xjack</i> yuvası kiçik plastik parçasından ibarət olur və yığılıb-açılır. <i>Bax</i>: <sc>RJ-11 CONNECTOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RJ-11 CONNECTOR",
+    "id": "rj-11-connector"
+   }
+  ],
+  "figures": [
+   "X-03"
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "Xjack"
+ },
+ {
+  "id": "xml",
+  "term": "XML",
+  "pron": "eks-em-el",
+  "expansion": "Extensible Markup Language – genişlənəbilən nişanlama dili",
+  "body": "World-Wide Web sənədlərini formatlamaq üçün metadil, SGML dilinin altçoxluğu. Con Bosakın (Jon Bosak) rəhbərliyi altında işlənib hazırlanıb və 1998-ci ildə W3C tərəfindən təklif olunub. <i>XML</i> verilmiş mövzu sahəsinin sənədlərinin xüsusiyyətlərini nəzərə alan nişanlama dilləri yaratmağa imkan verir (məsələn: MathML, XLink, SMIL, XSL və s.). <i>XML</i>-sənədi iki hissədən ibarətdir: istifadə olunan dilin təyinindən və sənədin özündən. Dilin təyini DTD şablonları vasitəsilə verilir və istər sənədin olduğu faylda, istərsə də ayrıca saxlanıla bilər. Veb-ünvanı: <i>http://www.w3c.org</i>. <i>Bax</i>: <sc>HTML, IML (2), VOICEXML, WIDL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "IML (2)"
+   },
+   {
+    "type": "see",
+    "text": "VOICEXML"
+   },
+   {
+    "type": "see",
+    "text": "WIDL"
+   }
+  ],
+  "figures": [
+   "p823-2"
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XML <eks-em-el> (Extensible Markup Language – genişlənəbilən nişanlama dili)"
+ },
+ {
+  "id": "xmodem",
+  "term": "XMODEM",
+  "body": "faylların bir kompüterdən başqasına 128 baydan ibarət bloklarla sinxron ötürülməsini (çox zaman telefon xətti ilə) təmin edən və belə ötürülmədə qaçılmaz olan xətaları “tutan” kommunikasiya protokolu. Bu protokol alınan faylın göndərilən faylla eyni olmasına zəmanət verir. Çox zaman “veteran” istifadəçilər <i>XMODEM</i> protokoluna onun yaradıcısı Uord Kristensenin (Ward Chiristensen) şərəfinə “Kristensen protokolu” da deyirlər. <i>Bax</i>: <sc>CHECKSUM, KERMIT, YMODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHECKSUM",
+    "id": "checksum"
+   },
+   {
+    "type": "see",
+    "text": "KERMIT",
+    "id": "kermit"
+   },
+   {
+    "type": "see",
+    "text": "YMODEM",
+    "id": "ymodem"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XMODEM"
+ },
+ {
+  "id": "xmodem-1k",
+  "term": "XMODEM-1K",
+  "body": "XMODEM protokolunun növü. <i>XMODEM-1K</i> protokolunda verilənlər hər birində 128 bayt olmaqla 1 Kbayt paketlərlə ötürülur. <i>Bax</i>: <sc>XMODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XMODEM",
+    "id": "xmodem"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XMODEM-1K"
+ },
+ {
+  "id": "xms",
+  "term": "XMS",
+  "body": "<i>Bax</i>: <sc>EXTENDED MEMORY SPECIFICATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXTENDED MEMORY SPECIFICATION",
+    "id": "extended-memory-specification"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XMS"
+ },
+ {
+  "id": "xmt",
+  "term": "XMT",
+  "expansion": "Transmit",
+  "body": "ardıcıl rabitədə verilənlərin ötürülməsini bildirmək üçün istifadə olunan siqnal.",
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XMT (Transmit)"
+ },
+ {
+  "id": "xonxoff",
+  "term": "XON/XOFF",
+  "body": "asinxron rabitə protokolunun adı; bu protokolda qəbuledici qurğu, yaxud kompüter alınan verilənlər selini idarə etmək üçün xüsusi simvollardan istifadə edir. Buferin aşırı dolması halında qəbuledici kompüter verilənləri ala bilmirsə, o bu halda göndərənə verilişi dayandırdığını bildirən <i>XOFF</i> idarəedici simvolunu göndərir; veriliş davam etdirilə bilərsə, qəbuledici kompüter göndərənə <i>XON</i> simvolunu yollayır. <i>Bax</i>: <sc>HANDSHAKE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HANDSHAKE",
+    "id": "handshake"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XON/XOFF"
+ },
+ {
+  "id": "xor",
+  "term": "XOR",
+  "expansion": "Exclusive OR",
+  "body": "<i>Bax</i>: <sc>EXCLUSIVE OR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXCLUSIVE OR",
+    "id": "exclusive-or"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XOR (Exclusive OR)"
+ },
+ {
+  "id": "xp",
+  "term": "XP",
+  "body": "<i>Bax</i>: <sc>EXTREME PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXTREME PROGRAMMING",
+    "id": "extreme-programming"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XP"
+ },
+ {
+  "id": "xparc",
+  "term": "XPARC",
+  "expansion": "Xerox Palo Alto Research Center",
+  "body": "<i>Bax</i>: <sc>XEROX PARC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XEROX PARC",
+    "id": "parc"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XPARC (Xerox Palo Alto Research Center)"
+ },
+ {
+  "id": "xref",
+  "term": "XREF",
+  "body": "<i>Bax</i>: <sc>CROSS-REFERENCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CROSS-REFERENCE",
+    "id": "cross-reference"
+   }
+  ],
+  "page": 822,
+  "pdf_page": 823,
+  "head": "XREF"
+ },
+ {
+  "id": "x-series",
+  "term": "X series",
+  "body": "<i>Bax</i>: <sc>CCITT X SERIES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CCITT X SERIES"
+   }
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "X series"
+ },
+ {
+  "id": "xt",
+  "term": "XT",
+  "body": "“e<b>X</b>tended <b>T</b>echnology” (“Genişləndirilmiş texnologiya”) sözlərinin qısaltması. <i>Bax</i>: <sc>IBM PC/XT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IBM PC/XT",
+    "id": "ibm-pcxt"
+   }
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "XT"
+ },
+ {
+  "id": "xt-keyboard",
+  "term": "XT keyboard",
+  "body": "<i>Bax</i>: <sc>PC/XT KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PC/XT KEYBOARD",
+    "id": "pcxt-keyboard"
+   }
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "XT keyboard"
+ },
+ {
+  "id": "xul",
+  "term": "XUL",
+  "pron": "zu:l",
+  "expansion": "Extensible User-interface Language",
+  "body": "dinamik istifadəçi interfeyslərini yaratmaq üçün XML-əsaslı nişanlama dili. <i>XUL</i> dili brauzerlər, poçt müştəriləri və bu kimi proqramlarda interfeyslərin yaradılması üçün işlənib hazırlanıb. Ancaq veb-resurslarla aktiv qarşılıqlı əlaqədə olan istənilən tətbiqi proqramın yaradılmasında <i>XUL</i> effektli istifadə oluna bilər. Veb-ünvanı: <i>https://developer.mozilla.org/En/XUL</i>.",
+  "figures": [
+   "p824-2"
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "XUL <zu:l> (Extensible User-interface Language)"
+ },
+ {
+  "id": "x-window-system",
+  "term": "X Window System",
+  "body": "1984-cü ildə Massaçusets Texnologiya İnstitutunda (Massachusetts Institute of Technology, MIT) yaradılmış və UNIX əməliyyat sistemində işləyən pəncərələrin idarəolunması sistemi. <i>X Window</i> istifadəçiyə imkan verir ki, proqramı şəbəkənin başqa kompüterlərində başlatsın, sonra isə nəticəni öz kompüterinin ekranında alsın.",
+  "page": 823,
+  "pdf_page": 824,
+  "head": "X Window System"
+ },
+ {
+  "id": "x-y-display",
+  "term": "X-Y display",
+  "body": "<i>Bax</i>: <sc>VECTOR DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VECTOR DISPLAY",
+    "id": "vector-display"
+   }
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "X-Y display"
+ },
+ {
+  "id": "x-y-matrix",
+  "term": "x-y matrix",
+  "ru": "матрица x-y (двумерная)",
+  "tr": "x-y matrisi",
+  "az": "x-y matrisi",
+  "body": "matrisin sətir və sütunlarının üfüqi (x) və şaquli (y) koordinat oxlarına uyğun olaraq yerləşməsi.",
+  "page": 823,
+  "pdf_page": 824,
+  "head": "x-y matrix ~ матрица x-y (двумерная) ~ x-y matrisi ~ x-y matrisi"
+ },
+ {
+  "id": "x-y-plotter",
+  "term": "x-y plotter",
+  "ru": "плоттер x-y (двухкоординатный)",
+  "tr": "x-y çizici",
+  "az": "x-y plotteri",
+  "body": "Dekart koordinatlarına görə nöqtələri quran plotter. <i>Bax</i>: <sc>PLOTTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PLOTTER",
+    "id": "plotter"
+   }
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "x-y plotter ~ плоттер x-y (двухкоординатный) ~ x-y çizici ~ x-y plotteri"
+ },
+ {
+  "id": "x-y-z-coordinate-system",
+  "term": "x-y-z coordinate system",
+  "ru": "трехмерная система координат x-y-z",
+  "tr": "x-y-z koordinat sistemi",
+  "az": "x-y-z koordinat sistemi",
+  "body": "üçüncü z oxunun üfüqi x və şaquli y oxuna perpendikulyar olduğu Dekart koordinat sistemi. <i>x-y-z koordinat sistemindən</i> kompüter qrafikasında həcmli, yəni uzunluğu, eni və dərinliyi olan modellər yaratmaq, eləcə də modelləri üçölçülü fəzada hərəkət etdirmək üçün istifadə olunur. <i>Bax</i>: <sc>CARTESIAN COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTESIAN COORDINATES",
+    "id": "cartesian-coordinates"
+   }
+  ],
+  "figures": [
+   "X-04"
+  ],
+  "page": 823,
+  "pdf_page": 824,
+  "head": "x-y-z coordinate system ~ трехмерная система координат x-y-z ~ x-y-z koordinat sistemi ~ x-y-z koordinat sistemi"
+ }
+]

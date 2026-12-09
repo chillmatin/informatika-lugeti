@@ -1,0 +1,2757 @@
+[
+ {
+  "id": "n",
+  "term": "N",
+  "body": "<i>Bax</i>: <sc>NANO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NANO",
+    "id": "nano"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": "N"
+ },
+ {
+  "id": "n-2",
+  "term": "\\n",
+  "body": "C və ona qohum dillərdə: simvollar sətrində (string) yeni sətrin (line) başlanmasını bildirən simvol. Belə ki, <code>“hello\\nworld”</code> sətri çapa verildikdə aşağıdakı kimi görünəcək:\n<code>hello</code>\n<code>world</code>",
+  "page": 518,
+  "pdf_page": 519,
+  "head": "\\n"
+ },
+ {
+  "id": "nm-nt",
+  "term": "n/m, n/t",
+  "body": "“no message” (“mesaj yoxdur”), yaxud “no text” (“mətn yoxdur”) üçün abreviatura; elektron yazışmalarda istifadə olunur.",
+  "page": 518,
+  "pdf_page": 519,
+  "head": "n/m, n/t"
+ },
+ {
+  "id": "nagware",
+  "term": "nagware",
+  "body": "<i>Bax</i>: <sc>ANNOYWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANNOYWARE",
+    "id": "annoyware"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": "nagware"
+ },
+ {
+  "id": "nak",
+  "term": "NAK",
+  "expansion": "negative acknowledgment",
+  "ru": "отрицательное подтверждение",
+  "tr": "olumsuz alındılama",
+  "az": "mənfi təsdiqləmə",
+  "body": "qəbuledici qurğunun göndərən stansiyaya informasiyanın qəbulunda uğursuzluq haqqında bildiriş kimi qaytardığı ASCII simvolu (21, onaltılıq kodu – 15h). Bu simvol təxminən o deməkdir ki, “Mən sizin məlumatı başa düşdüm, ancaq sizinlə razı deyiləm”. Nəzarət siqnallarının verilib-alınması imkanı kommunikasiya proqram təminatında gerçəkləşdirilib, buna görə də onların göndərilməsi və ya alınması istifadəçiləri rahatsız etməyə bilər. <i>Tut</i>: <sc>ACK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ACK",
+    "id": "ack"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": "NAK (negative acknowledgment ~ отрицательное подтверждение ~ olumsuz alındılama ~ mənfi təsdiqləmə)"
+ },
+ {
+  "id": "name",
+  "term": ".name",
+  "body": "veb, yaxud e-poçt domen ünvanının (istənilən ölkədən olan) fərdi şəxsə məxsus olduğunu bildirən suffiks. <i>Tut</i>: <sc>.COM</sc>; <i>Bax</i>: <sc>TOP-LEVEL DOMAIN, ICANN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": ".COM",
+    "id": "com"
+   },
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   },
+   {
+    "type": "see",
+    "text": "ICANN",
+    "id": "icann"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": ".name"
+ },
+ {
+  "id": "nameserver",
+  "term": "nameserver",
+  "aliases": [
+   "name server"
+  ],
+  "ru": "сервер имён",
+  "tr": "ad sunucusu",
+  "az": "ad serveri",
+  "body": "İnternetdə başqa kompüterlərin istifadə edə bilməsi üçün domen adlarını IP-ünvanlara çevirən kompüter. <i>Ad serverlərində</i> başqa serverlərin göstəricilərindən ibarət verilənlər bazası olur. Onlar bütün dünyaya səpələnib və mürəkkəb iyerarxik struktura malikdir. <i>Ad serverləri</i> üç qrupa bölünür: lokal, kök və səlahiyyətli ad serverləri. Lokal <i>ad serverləri</i> hər bir İnternet provayderində var. Sayı onlarca olan kök <i>ad serverləri</i> lokal <i>ad serverlərinin</i> emal edə bilmədiyi sorğuları emal edir. Səlahiyyətli <i>ad serverində</i> verilmiş host qeydiyyata alınıb. Etibarlılığı yüksəltmək üçün host təkcə lokal serverdə deyil, bir neçə səlahiyyətli serverdə də qeydiyyatdan keçirilir. <i>Bax</i>: <sc>DNS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DNS",
+    "id": "dns"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": "nameserver (= name server) ~ сервер имён ~ ad sunucusu ~ ad serveri"
+ },
+ {
+  "id": "namespace",
+  "term": "namespace",
+  "ru": "пространство имён",
+  "tr": "ad boşluğu, aduzayı",
+  "az": "ad fəzası",
+  "body": "<b>1.</b> Proqramda obyektlərin, yaxud kompüter şəbəkəsində host-kompüterlərin görünməsini tənzimləyən adlandırma qaydaları toplusu. <i>Ad fəzası</i> yastı (<sc>FLAT NAMESPACE</sc>) və iyerarxik (<sc>HIERARCHICAL NAMESPACE</sc>) ola bilər. <i>Ad fəzasında</i> bütün adların bənzərsiz (unikal) olması nəzərdə tutulur. <i>Bax</i>: <sc>URL</sc>. <b>2.</b> C++ və C# dillərində: proqramçıya istifadə olunan dəyişənin tipini aşkar dəqiqləşdirməməyə imkan verən açar söz. <i>Ad fəzasında</i> təyin olunmuş identifikator həmin fəza ilə assosiasiya olunur. Eyni bir identifikator bir neçə fəzada təyin oluna bilər. Beləliklə, bir <i>ad fəzasında</i> təyin olunmuş identifikatorun qiyməti başqa bir <i>ad fəzasında</i> təyin olunmuş belə bir identifikatorun qiyməti ilə eyni də, fərqli də ola bilər. <i>Ad fəzasını</i> dəstəkləyən proqramlaşdırma dillərində identifikatorun hansı <i>ad fəzasına</i> aid olduğunu göstərən qayda müəyyən olunur. <i>Ad fəzası</i> aşağıdakı göstərişlər bloku kimi təyin olunur:\n<code>namespace foo {</code>\n<code>int bar;</code>\n<code>}</code>\nBu blokun daxilində identifikatorlar məhz təyin olunduqları kimi çağırıla bilər. Lakin blokun xaricində identifikatorun önündə onun aid olduğu <i>ad fəzasının</i> adını göstərmək lazımdır; məsələn, <code>bar</code> identifikatoru <code>namespace foo</code> fəzasından kənarda <code>foo::bar</code> kimi göstərilməlidir. C++ dilində buna bənzər tələbləri vacib etməyən bəzi başqa konstruksiyalar vardır; məsələn, proqram koduna\n<code>using namespace foo;</code>\nsətrini artırdıqda <code>foo::</code> prefiksini göstərməyə daha gərək qalmır.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 518,
+  "pdf_page": 519,
+  "head": "namespace ~ пространство имён ~ ad boşluğu, aduzayı ~ ad fəzası"
+ },
+ {
+  "id": "nand-gate",
+  "term": "NAND gate",
+  "ru": "вентиль И-НЕ",
+  "tr": "VE-DEĞİL kapısı",
+  "az": "VƏ DEYİL qapısı",
+  "body": "girişdəki A və B-dən hər hansı biri 1 olduqda, yaxud heç biri 1 olmadıqda çıxışı 1 olan rəqəmsal sxem. Başqa sözlə, A və B hər ikisi 1 olduqda çıxış 0 olur. <i>Bax</i>: <sc>AND GATE, BOOLEAN ALGEBRA, LOGIC CIRCUIT, NOR GATE, NOT GATE, XOR GATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AND GATE",
+    "id": "and-gate"
+   },
+   {
+    "type": "see",
+    "text": "BOOLEAN ALGEBRA",
+    "id": "boolean-algebra"
+   },
+   {
+    "type": "see",
+    "text": "LOGIC CIRCUIT",
+    "id": "logic-circuit"
+   },
+   {
+    "type": "see",
+    "text": "NOR GATE",
+    "id": "nor-gate"
+   },
+   {
+    "type": "see",
+    "text": "NOT GATE",
+    "id": "not-gate"
+   },
+   {
+    "type": "see",
+    "text": "XOR GATE"
+   }
+  ],
+  "figures": [
+   "N-01"
+  ],
+  "page": 519,
+  "pdf_page": 520,
+  "head": "NAND gate ~ вентиль И-НЕ ~ VE-DEĞİL kapısı ~ VƏ DEYİL qapısı"
+ },
+ {
+  "id": "nano",
+  "term": "nano-",
+  "expansion": "n",
+  "body": "10<sup>-9</sup> qiymətini bildirən prefiks; milyardda bir.",
+  "page": 519,
+  "pdf_page": 520,
+  "head": "nano- (n)"
+ },
+ {
+  "id": "nanosecond",
+  "term": "nanosecond",
+  "expansion": "ns",
+  "ru": "наносекунда, нс",
+  "tr": "nanosaniye",
+  "az": "nanosaniyə",
+  "body": "saniyənin milyardda biri (10<sup>-9</sup>); kompüterdə hesablananın sürətinin və elektrik siqnallarının sxemlərdən keçməsinin zaman ölçüsü.",
+  "page": 519,
+  "pdf_page": 520,
+  "head": "nanosecond (ns) ~ наносекунда, нс ~ nanosaniye ~ nanosaniyə"
+ },
+ {
+  "id": "nap",
+  "term": "NAP",
+  "expansion": "Network Access Point",
+  "body": "İnternet xidməti provayderlərinin, yaxud başqa şəbəkələrin İnternetə çıxışını təmin etmək üçün baş yola (<sc>BACKBONE</sc>) qoşulduğu yer. Daha aşağı səviyyəli şəbəkələr, adətən, POP nöqtələri vasitəsilə birləşdirilir. <i>Bax</i>: <sc>MAE, PEERING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MAE",
+    "id": "mae"
+   },
+   {
+    "type": "see",
+    "text": "PEERING",
+    "id": "peering"
+   }
+  ],
+  "figures": [
+   "p520-2"
+  ],
+  "page": 519,
+  "pdf_page": 520,
+  "head": "NAP (Network Access Point)"
+ },
+ {
+  "id": "napster",
+  "term": "Napster",
+  "body": "fayl mübadiləsi üçün nəzərdə tutulmuş və 1999-cu ilin iyunundan 2001-ci ilin iyulunadək fəaliyyət göstərmiş “tay-tuşlar” şəbəkəsi. <i>Napster</i> fayl mübadiləsinin aparıldığı geniş istifadə olunan ilk p2p (<sc>PEER-TO-PEER</sc>) xidməti idi və İnternetdən istifadə edən insanlara güclü təsir göstərdi. Bu xidmət çox asanca musiqi fayllarını başqaları ilə paylaşmağa imkan verirdi ki, bunu da musiqi sənayesi müəlliflik hüququnun pozulması kimi elan etdi. Xidmət məhkəmənin qərarı ilə bağlansa da, <i>Napster</i> nəzarət edilməsi çox çətin olan mərkəzləşməmiş “tay-tuşlar” şəbəkələrinin yaranmasına səbəb oldu. <i>Bax</i>: <sc>PEER-TO-PEER NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PEER-TO-PEER NETWORK"
+   }
+  ],
+  "page": 519,
+  "pdf_page": 520,
+  "head": "Napster"
+ },
+ {
+  "id": "national-characters",
+  "term": "national characters",
+  "ru": "национальные символы",
+  "tr": "ulusal karakterler",
+  "az": "milli simvollar",
+  "body": "bəzi kod cədvəllərində, məsələn, ISO-7 cədvəlində ölkədən asılı olaraq görünüşü dəyişilən simvollar; məsələn, IBM meynfreymlərində $, # və @ <i>milli simvollar</i> adlanır, çünki ABŞ-dan kənarda onlar £, yaxud ¥ kimi simvollarla əvəz oluna bilər.",
+  "page": 520,
+  "pdf_page": 521,
+  "head": "national characters ~ национальные символы ~ ulusal karakterler ~ milli simvollar"
+ },
+ {
+  "id": "national-television-system-committee",
+  "term": "National Television System Committee",
+  "body": "<i>Bax</i>: <sc>NTSC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NTSC",
+    "id": "ntsc"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "National Television System Committee"
+ },
+ {
+  "id": "native",
+  "term": "native",
+  "ru": "“родной”",
+  "tr": "yerli",
+  "az": "“doğma”",
+  "body": "<b>1.</b> Konkret aparat və ya proqram mühiti üçün nəzərdə tutulmuş. <i>Bax</i>: <sc>CROSS-PLATFORM, NATIVE COMPILER</sc>. <b>2.</b> Proqramın interpretasiya etdiyi kodlardan deyil, əsasən, maşın komandalarından ibarət olan.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CROSS-PLATFORM",
+    "id": "cross-platform"
+   },
+   {
+    "type": "see",
+    "text": "NATIVE COMPILER",
+    "id": "native-compiler"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "native ~ “родной” ~ yerli ~ “doğma”"
+ },
+ {
+  "id": "native-compiler",
+  "term": "native compiler",
+  "ru": "“родной” компилятор",
+  "tr": "yerli derleyici",
+  "az": "“doğma” kompilyator",
+  "body": "işlədiyi sistem üçün icra kodu generasiya edən kompilyator növü; bundan fərqli olaraq, çarpaz-kompilyator (kross-kompilyator) başqa sistem və ya prosessor üçün kod generasiya edir. <i>Tut</i>: <sc>CROSS COMPILER</sc>; <i>Bax</i>: <sc>COMPILER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CROSS COMPILER",
+    "id": "cross-compiler"
+   },
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "native compiler ~ “родной” компилятор ~ yerli derleyici ~ “doğma” kompilyator"
+ },
+ {
+  "id": "native-file-format",
+  "term": "native file format",
+  "ru": "собственный (“родной”) формат файла",
+  "tr": "yerli dosya biçimi",
+  "az": "doğma fayl formatı",
+  "body": "hər hansı tətbiqi proqramın öz fayllarının formatı. Sənədlərin, rəsmlərin və başqa faylların saxlanması üçün istifadə olunur. Tətbiqi proqram başqa proqramlardan idxal edilmiş faylları öz <i>doğma formatına</i> çevirir. <i>Bax</i>: <sc>FILE FORMAT, FORMAT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILE FORMAT",
+    "id": "file-format"
+   },
+   {
+    "type": "see",
+    "text": "FORMAT",
+    "id": "format"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "native file format ~ собственный (“родной”) формат файла ~ yerli dosya biçimi ~ doğma fayl formatı"
+ },
+ {
+  "id": "native-language",
+  "term": "native language",
+  "body": "<i>Bax</i>: <sc>HOST LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HOST LANGUAGE",
+    "id": "host-language"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "native language"
+ },
+ {
+  "id": "native-method",
+  "term": "native method",
+  "ru": "собственный метод",
+  "tr": "yerli yöntem",
+  "az": "doğma metod",
+  "body": "özü işləyən xüsusi kompüterdə maşın dilinə kompilyasiya olunmuş proqram: məsələn, Java proqramı, adətən, Java bayt-koduna kompilyasiya olunur, ancaq bəzi hallarda o, C++ kimi dildə yazılmış və maşın koduna kompilyasiya olunmuş <i>doğma metoda</i> istinad edə bilər.",
+  "page": 520,
+  "pdf_page": 521,
+  "head": "native method ~ собственный метод ~ yerli yöntem ~ doğma metod"
+ },
+ {
+  "id": "natural-language",
+  "term": "natural language",
+  "ru": "естественный язык",
+  "tr": "doğal dil",
+  "az": "təbii dil",
+  "body": "proqramlaşdırma və ya maşın dilləri kimi dillərin əksinə olan adi danışıq dili. <i>Təbii dilin</i> “başa düşülməsi” və hesablama vasitələrinin ona yaxınlaşdırılması süni intellekt sahəsində araşdırılmaların başlıca məqsədlərindən biridir.",
+  "page": 520,
+  "pdf_page": 521,
+  "head": "natural language ~ естественный язык ~ doğal dil ~ təbii dil"
+ },
+ {
+  "id": "natural-language-processing",
+  "term": "natural language processing",
+  "expansion": "NLP",
+  "ru": "обработка естественного языка",
+  "tr": "doğal dil işleme",
+  "az": "təbii dilin emalı",
+  "body": "süni intellekt və riyazi dilçiliyin ümumi istiqaməti; danışıq, yaxud mətn şəklində təqdim olunan təbii dillərin kompüterin köməyi ilə analiz və sintezi problemlərini öyrənir. Analiz dedikdə dilin başa düşülməsi, sintez dedikdə isə savadlı mətnin generasiyası nəzərdə tutulur. Bu problemlərin həlli kompüter və insan arasında qarşılıqlı təsirin daha əlverişli formasının yaradıldığını bildirəcək. <i>Bax</i>: <sc>AI, NATURAL LANGUAGE, SPEECH RECOGNITION.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AI",
+    "id": "ai"
+   },
+   {
+    "type": "see",
+    "text": "NATURAL LANGUAGE",
+    "id": "natural-language"
+   },
+   {
+    "type": "see",
+    "text": "SPEECH RECOGNITION",
+    "id": "speech-recognition"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "natural language processing (NLP) ~ обработка естественного языка ~ doğal dil işleme ~ təbii dilin emalı"
+ },
+ {
+  "id": "natural-logarithm",
+  "term": "natural logarithm",
+  "ru": "натуральный логарифм",
+  "tr": "doğal logaritma",
+  "az": "natural loqarifm",
+  "body": "əsası e (e≈2,718) olan loqarifm. <i>Bax</i>: <sc>E, LOGARITHM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E",
+    "id": "e"
+   },
+   {
+    "type": "see",
+    "text": "LOGARITHM",
+    "id": "logarithm"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "natural logarithm ~ натуральный логарифм ~ doğal logaritma ~ natural loqarifm"
+ },
+ {
+  "id": "navigation",
+  "term": "navigation",
+  "ru": "навигация",
+  "tr": "dolaşma",
+  "az": "dolaşma, naviqasiya",
+  "body": "<b>1.</b> İstifadəçi interfeysinin köməyi ilə mürəkkəb menyu sistemində yolun, məlumat fayllarının və ya hər hansı başqa obyektlərin tapılması prosesi, yaxud metodu. <b>2.</b> İnternetdə bir obyektdən başqa obyektə keçmə. <i>Bax</i>: <sc>BROWSER, HYPERTEXT, INTERNET, WWW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "HYPERTEXT",
+    "id": "hypertext"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "WWW",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "navigation ~ навигация ~ dolaşma ~ dolaşma, naviqasiya"
+ },
+ {
+  "id": "navigation-satellite",
+  "term": "navigation satellite",
+  "ru": "навигационный спутник",
+  "tr": "seyrüsefer uydu",
+  "az": "naviqasiya peyki",
+  "body": "Yer səthində və fəzada müxtəlif obyektlərin koordinatlarını və sürətini avtomatik təyin etmək üçün istifadə olunan peyk. <i>Bax</i>: <sc>AVL, GIS, GNSS, GPS, NAVIGATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AVL",
+    "id": "avl"
+   },
+   {
+    "type": "see",
+    "text": "GIS",
+    "id": "gis"
+   },
+   {
+    "type": "see",
+    "text": "GNSS",
+    "id": "gnss"
+   },
+   {
+    "type": "see",
+    "text": "GPS",
+    "id": "gps"
+   },
+   {
+    "type": "see",
+    "text": "NAVIGATION",
+    "id": "navigation"
+   }
+  ],
+  "page": 520,
+  "pdf_page": 521,
+  "head": "navigation satellite ~ навигационный спутник ~ seyrüsefer uydu ~ naviqasiya peyki"
+ },
+ {
+  "id": "navigator",
+  "term": "Navigator",
+  "body": "<i>Bax</i>: <sc>NETSCAPE NAVIGATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETSCAPE NAVIGATOR",
+    "id": "netscape-navigator"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "Navigator"
+ },
+ {
+  "id": "ncr-paper",
+  "term": "NCR paper",
+  "expansion": "no carbon required",
+  "ru": "бумага NCR",
+  "tr": "NCR kağıtı",
+  "az": "NCR kağızı",
+  "body": "sənədin üzünü almaq üçün istifadə olunan xüsisi növ kağız. <i>NCR kağızı</i> vərəqələrinin arxa tərəfi xüsusi tərkibli maddə ilə örtülüb ki, printer (avtoqələm, karandaş) belə vərəqin üst üzünə çap etdikdə onun altına qoyulmuş vərəqə iz salır. <i>Bax</i>: <sc>MULTIPART FORMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTIPART FORMS",
+    "id": "multipart-forms"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "NCR (no carbon required) paper ~ бумага NCR ~ NCR kağıtı ~ NCR kağızı"
+ },
+ {
+  "id": "near-letter-quality",
+  "term": "near-letter-quality",
+  "expansion": "NLQ",
+  "ru": "качественная печать",
+  "tr": "kaliteli baskıya yakın",
+  "az": "keyfiyyətli çapa yaxın",
+  "body": "yüksək- keyfiyyətli matrisli printerlərdə adi və ya qaralama çapa nisbətən aydın, tünd simvollar verən, ancaq simvolların tam formalaşdırıldığı printerlərdəki, məsələn, ləçəkli printerlərdəki kimi keyfiyyətli olmayan çap rejimi. <i>Tut</i>: <sc>LETTER-QUALITY</sc>; <i>Bax</i>: <sc>CORRESPONDENCE QUALITY, LETTER-QUALITY PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LETTER-QUALITY",
+    "id": "letter-quality"
+   },
+   {
+    "type": "see",
+    "text": "CORRESPONDENCE QUALITY",
+    "id": "correspondence-quality"
+   },
+   {
+    "type": "see",
+    "text": "LETTER-QUALITY PRINTER",
+    "id": "letter-quality-printer"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "near-letter-quality (NLQ) ~ качественная печать ~ kaliteli baskıya yakın ~ keyfiyyətli çapa yaxın"
+ },
+ {
+  "id": "negation",
+  "term": "negation",
+  "ru": "отрицание",
+  "tr": "inkâr",
+  "az": "inkar",
+  "body": "ikilik siqnalın və ya bitlər yığınının əks duruma çevrilməsi, məsələn, 1001-in 0110-a çevrilməsi.",
+  "page": 521,
+  "pdf_page": 522,
+  "head": "negation ~ отрицание ~ inkâr ~ inkar"
+ },
+ {
+  "id": "negative",
+  "term": "negative",
+  "ru": "Отрицательный",
+  "tr": "negatif",
+  "az": "mənfi",
+  "head_sense": 1,
+  "body": "sıfırdan kiçik ədəd. <i>Tut</i>: <sc>POSITIVE</sc>. <b>2. Негативный</b> ~ <b>negatif</b> ~ <b>neqativ</b> – görüntünün tərsi; qara rəng ağ olur, ağ rəng qara, qalan rənglər isə öz tamamlayıcıları ilə əvəzlənir. Masaüstü nəşriyyat sistemlərində qara fonda verilən ağ hərflərə, adətən, “tərs üz” (<sc>REVERSE</sc>) deyilir. <i>Bax</i>: <sc>REVERSE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "POSITIVE"
+   },
+   {
+    "type": "see",
+    "text": "REVERSE",
+    "id": "reverse"
+   }
+  ],
+  "figures": [
+   "N-02"
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "negative ~ 1. Отрицательный ~ negatif ~ mənfi"
+ },
+ {
+  "id": "negative-acknowledgment",
+  "term": "Negative Acknowledgment",
+  "body": "<i>Bax</i>: <sc>NAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NAK",
+    "id": "nak"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "Negative Acknowledgment"
+ },
+ {
+  "id": "nerd",
+  "term": "nerd",
+  "ru": "нерд",
+  "tr": "“inek”",
+  "az": "sarsaq",
+  "body": "(<i>slenq</i>) bütün vaxtını (çox zaman əsassız şövqlə) kompüter qarşısında keçirən insan haqqında işlədilən söz. <i>Tut</i>: <sc>GEEK</sc>; <i>Bax</i>: <sc>YAUN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "GEEK",
+    "id": "geek"
+   },
+   {
+    "type": "see",
+    "text": "YAUN",
+    "id": "yaun"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": "nerd ~ нерд ~ “inek” ~ sarsaq"
+ },
+ {
+  "id": "nesting",
+  "term": "nesting",
+  "ru": "вложение",
+  "tr": "yuvalama",
+  "az": "iç-içə qoyma, yuvalama",
+  "body": "bir strukturun onunla eyni növdən olan başqa strukturun içərisinə qoyulması; məsələn, BASIC dilində üç <i>iç-içə qoyulmuş</i> FOR dövrəsi (<sc>FOR LOOP</sc>) aşağıdakı kimi olur:\n<code>FOR I=1 TO 100</code>\n<code>FOR J=1 TO 100</code>\n<code>FOR K=1 TO 100</code>\n<code>... təkrarlanası deyimlər</code>\n<code>burada yerləşdirilir...</code>\n<code>NEXT K</code>\n<code>NEXT J</code>\n<code>NEXT I</code>",
+  "page": 521,
+  "pdf_page": 522,
+  "head": "nesting ~ вложение ~ yuvalama ~ iç-içə qoyma, yuvalama"
+ },
+ {
+  "id": "net",
+  "term": ".net",
+  "body": "elektron poçt (<sc>E-MAIL</sc>) ünvanının və ya veb-saytın (<sc>WEB SITE</sc>) müəyyən adlı şəbəkədə yerləşməsini göstərən suffiks. Uzantısı <i>.net</i> olan adlar başqa şəbəkələrə İnternet bağlantısını təmin edən saytları göstərmək üçün nəzərdə tutulmuşdu, ancaq son illər <i>.net</i> uzantısından heç bir fərq qoymadan <i>.com</i> uzantısına alternativ kimi istifadə olunur.",
+  "page": 521,
+  "pdf_page": 522,
+  "head": ".net"
+ },
+ {
+  "id": "net-2",
+  "term": ".NET",
+  "body": "<i>Bax</i>: <sc>.NET FRAMEWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": ".NET FRAMEWORK",
+    "id": "net-framework"
+   }
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": ".NET"
+ },
+ {
+  "id": "net-framework",
+  "term": ".NET Framework",
+  "body": "2002-ci ildə Microsoft şirkəti tərəfindən buraxılmış proqram platforması. Hesab edilir ki, Sun Microsystems şirkətinin (indi Oracle şirkətinin tərkibindədir) həmin dövrdə böyük populyarlıq qazanan Java platformasına cavab olaraq hazırlanıb. Platformanın əsasını həm adi proqramları, həm də server veb-proqramlarını yerinə yetirə bilən Common Language Run-time (CLR) icra mühiti təşkil edir. <i>NET Framework</i> müxtəlif proqramlaşdırma dillərində yazılmış proqramların yaradılmasını dəstəkləyir.",
+  "figures": [
+   "p522-2"
+  ],
+  "page": 521,
+  "pdf_page": 522,
+  "head": ".NET Framework"
+ },
+ {
+  "id": "net-3",
+  "term": "net",
+  "ru": "сеть",
+  "tr": "ağ",
+  "az": "şəbəkə",
+  "body": "İnternetin və şəbəkənin (<sc>NETWORK</sc>) qısa adı. <i>Bax</i>: <sc>NETWORK</sc>, <sc>LAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "net ~ сеть ~ ağ ~ şəbəkə"
+ },
+ {
+  "id": "net-the",
+  "term": "Net, the",
+  "ru": "Сеть",
+  "tr": "Ağ",
+  "az": "Şəbəkə",
+  "body": "adi kompüter şəbəkəsindən (<sc>NETWORK</sc>) fərqli olaraq, adətən, İnternet və ya başqa böyük kompüter şəbəkəsi; məsələn: Usenet. <i>Bax</i>: <sc>INTERNET, INET, I-NET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "INET"
+   },
+   {
+    "type": "see",
+    "text": "I-NET",
+    "id": "i-net"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "Net, the ~ Сеть ~ Ağ ~ Şəbəkə"
+ },
+ {
+  "id": "net-address",
+  "term": "Net address",
+  "ru": "сетевой адрес",
+  "tr": "Ağ adresi",
+  "az": "Şəbəkə ünvanı",
+  "body": "hər hansı bir şeyin İnternetdə yerini bildirən müəyyən formatlı simvollar yığını; məsələn, <i>www.ikt.az</i> Azərbaycan Milli Elmlər Akademiyasının İnformasiya Texnologiyaları İnstitutunun veb-saytının <i>Şəbəkə ünvanıdır</i> (İnternet ünvanıdır). <i>Bax</i>: <sc>ADDRESS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ADDRESS",
+    "id": "address"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "Net address ~ сетевой адрес ~ Ağ adresi ~ Şəbəkə ünvanı"
+ },
+ {
+  "id": "netbeui",
+  "term": "NetBEUI",
+  "expansion": "NetBIOS Extended User Interface",
+  "body": "Microsoft firmasının şəbəkə əməliyyat sistemlərində (Windows 9x, Windows NT, Windows 2000 və Windows XP) istifadə olunan nəqliyyat protokolu. Məhz bu protokolun köməyi ilə şəbəkədə informasiyanın ötürülməsi gerçəkləşdirilir. 1990-cı illərin ortasında çox da böyük olmayan lokal şəbəkələrdə geniş istifadə olunurdu. TCP/IP tərəfindən sıxışdırılıb çıxarıldı.",
+  "page": 522,
+  "pdf_page": 523,
+  "head": "NetBEUI (NetBIOS Extended User Interface)"
+ },
+ {
+  "id": "netbios",
+  "term": "NetBIOS",
+  "expansion": "Network Basic Input/Output System",
+  "body": "şəbəkənin bir bəndindən başqa bəndinə verilənlərin ötürülməsi zamanı aşağı səviyyəli şəbəkə əməliyyatlarını yerinə yetirmək üçün proqram interfeysi (API). De-fakto standart olan <i>NetBIOS</i> IBM və Sytek şirkətləri tərəfindən 1984-cü ildə işlənib hazırlanıb. <i>Bax</i>: <sc>APPLICATION PROGRAMMING INTERFACE, BIOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION PROGRAMMING INTERFACE",
+    "id": "application-programming-interface"
+   },
+   {
+    "type": "see",
+    "text": "BIOS",
+    "id": "bios"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "NetBIOS (Network Basic Input/Output System)"
+ },
+ {
+  "id": "netcafe",
+  "term": "netcafe",
+  "body": "<i>Bax</i>: <sc>INTERNET CAFE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET CAFE",
+    "id": "internet-cafe"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "netcafe"
+ },
+ {
+  "id": "netcam",
+  "term": "netcam",
+  "body": "<i>Bax</i>: <sc>WEBCAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WEBCAM",
+    "id": "webcam"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "netcam"
+ },
+ {
+  "id": "netiquette",
+  "term": "netiquette",
+  "expansion": "network etiquette",
+  "ru": "сетевой этикет",
+  "tr": "ağ görgü kuralları",
+  "az": "şəbəkə etiketi",
+  "body": "elektron yazışmalarda, şəbəkə konfranslarında, İnternetdə və texnika ilə iş zamanı (yazılmamış) davranış qaydaları. Hər bir şəbəkə ünsiyyəti üsulunun öz qaydaları vardır. Gənclər arasında çox geniş yayılmış gap (<sc>CHAT</sc>) xidməti ən demokratik şəbəkə ünsiyyət üsulu olsa da, orada da müəyyən qaydalara əməl etmək məsləhətdir: • Gapa daxil olanda salamlaşın. • İştirakçıların əksəriyyətinin ünsiyyətdə olduğu dildən istifadə edin. Bu həm xarici dillərə, həm də slenqə aiddir. • Özünüzü ağıllı göstərməyə çalışmayın. Bu, həmsöhbətinizi sizin əleyhinizə çevirə bilər. Sadə və aydın məlumatlar göndərin. • Hər hansı səbəbdən həmsöhbətləriniz sizi qane etmirsə, gapdan uzaqlaşmağınız daha yaxşı olar. • Müəyyən mövzu üzrə ixtisaslaşan gap-serverdəsinizsə, söhbətin mövzusundan kənara çıxmayın. Sözün həqiqi mənasında gap etmək istəyənlər üçün xüsusi serverlər mövcuddur. • Qeyri-normativ leksikadan istifadə etməyin. Gapların əksəriyyəti izlənilir və xuliqanlar, “ağzıyavalar” serverdən uzaqlaşdırılır. • Qondarma addan (<sc>NICKNAME</sc>) istifadə edin, çünki gaplar qeyri-rəsmi ünsiyyət üçündür. • Bu növ ünsiyyətdən tez-tez istifadə edirsinizsə, qondarma adınızı dəyişməyin. • Replikanıza cavab verilmirsə, onu bir neçə dəfə təkrarlamayın, çünki haqqınızda hövsələsiz, yaxud zəhlətökən təəssüratı yarana bilər. Ola bilsin, cavab bir az gec verilsin. <i>Bax</i>: <sc>COMPUTER ETHICS, FLAME, PROBLEM USER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER ETHICS",
+    "id": "computer-ethics"
+   },
+   {
+    "type": "see",
+    "text": "FLAME",
+    "id": "flame"
+   },
+   {
+    "type": "see",
+    "text": "PROBLEM USER"
+   }
+  ],
+  "page": 522,
+  "pdf_page": 523,
+  "head": "netiquette (network etiquette) ~ сетевой этикет ~ ağ görgü kuralları ~ şəbəkə etiketi"
+ },
+ {
+  "id": "netizen",
+  "term": "netizen",
+  "ru": "сетянин",
+  "tr": "ağ vatandaşı",
+  "az": "“şəbəkədaş”",
+  "body": "( inter<b>net</b> + cit<b>izen</b>) şəbəkə sakini; öz vaxtını şəbəkə konfranslarında, gaplarda və başqa onlayn xidmətlərdə keçirən insan. <i>Bax</i>: <sc>CHAT FORUM, INTERNET, LURKER, WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHAT FORUM"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "LURKER"
+   },
+   {
+    "type": "see",
+    "text": "WEB",
+    "id": "web"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "netizen ~ сетянин ~ ağ vatandaşı ~ “şəbəkədaş”"
+ },
+ {
+  "id": "netscape",
+  "term": "Netscape",
+  "body": "<b>1.</b> Netscape Navigator brauzerinin qısa adı. <i>Bax</i>: <sc>NETSCAPE NAVIGATOR</sc>. <b>2.</b> <i>Bax</i>: <sc>NETSCAPE COMMUNICATIONS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETSCAPE NAVIGATOR",
+    "id": "netscape-navigator"
+   },
+   {
+    "type": "see",
+    "text": "NETSCAPE COMMUNICATIONS",
+    "id": "netscape-communications"
+   }
+  ],
+  "figures": [
+   "p524-1"
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "Netscape"
+ },
+ {
+  "id": "netscape-communications",
+  "term": "Netscape Communications",
+  "body": "şəbəkə proqram təminatı istehsalçısı, eləcə də ona məxsus ticarət nişanı. Əvvəllər Mosaic Communications Corporation adlanırdı. Əsası 1994-cü ildə Silicon Graphics şirkətinin qurucusu Ceyms Klark (James H. Clark) və Mosaic brauzerinin yaradıcısı Mark Andrissen (Marc Andreessen) tərəfindən qoyulub. <i>Netscape Communications</i> şirkəti 1998-ci ildə “brauzerlər savaşı”nda (<sc>BROWSER WARS</sc>) Microsoft şirkətinə uduzdu və America Online şirkəti tərəfindən alındı. Veb ünvanı: <i>http:// www.netscape.com</i>.",
+  "figures": [
+   "p524-2",
+   "p524-3"
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "Netscape Communications"
+ },
+ {
+  "id": "netscape-navigator",
+  "term": "Netscape Navigator",
+  "body": "Netscape Communications şirkətinin işləyib hazırladığı tanınmış veb-brauzer. İlk versiyası 1994-cü ildə buraxılıb. Havayı yayılan bu proqram Netscape şirkətinə ucuz başa gəlməsə də, burada əsas məqsəd Internet provayderlərinin diqqətini Netscape Web Server proqram təminatına cəlb etmək idi. 1998-ci ildə <i>Netscape Navigator</i> brauzerlər savaşında Microsoft Explorer brauzerinə uduzduqdan sonra AOL şirkətinə satılıb. 2008-ci ildə AOL bu brauzerin dəstəklənməsini dayandırıb. <i>Bax</i>: <sc>BROWSER WARS, MOZILLA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER WARS",
+    "id": "browser-wars"
+   },
+   {
+    "type": "see",
+    "text": "MOZILLA"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "Netscape Navigator"
+ },
+ {
+  "id": "net-surfing",
+  "term": "Net surfing",
+  "body": "<i>Bax</i>: <sc>SURFING, INTERNET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SURFING",
+    "id": "surfing"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "Net surfing"
+ },
+ {
+  "id": "netware",
+  "term": "NetWare",
+  "body": "Novell şirkətinin istehsalı olan (bu səbəbdən, həm də Novell NetWare adı ilə tanınır) şəbəkə əməliyyat sistemi. <i>Bax</i>: <sc>NOVELL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NOVELL",
+    "id": "novell"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "NetWare"
+ },
+ {
+  "id": "network",
+  "term": "network",
+  "ru": "(вычислительная) сеть",
+  "tr": "ağ",
+  "az": "şəbəkə",
+  "body": "rabitə vasitələri ilə birləşdirilmiş kompüterlər və onlarla bağlı qurğular qrupu. <i>Şəbəkə</i> birləşmələri həm daimi (məsələn, kabellər vasitəsilə), həm də müvəqqəti (telefon və ya başqa müvəqqəti kommutasiya olunan rabitə xətləri vasitəsilə) ola bilər; nisbətən məhdud ərazidə (müəssisədə) yerləşmiş müəyyən sayda kompüterlərdən, printerlərdən və başqa qurğulardan ibarət yerli <i>şəbəkə</i> (<sc>LOCAL AREA NETWORK</sc>) kimi ölçüləri (miqyası) çox da böyük olmaya bilər. Yetərincə böyük <i>şəbəkələr</i> də var, məsələn, geniş coğrafi sahədə yerləşmiş çoxlu sayda müxtəlif kompüterlərdən ibarət olan genişmiqyaslı <i>şəbəkə</i> (<sc>WIDE AREA NETWORK</sc>). Bir neçə istifadəçinin birgə istifadə etdikləri resurslar, məsələn, verilənlər və ya printerlər olduqda <i>şəbəkələr</i> xüsusən gərəkli olur. <i>Bax</i>: <sc>BACKBONE, LAN, SEGMENT (6), WAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BACKBONE",
+    "id": "backbone"
+   },
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "SEGMENT (6)",
+    "id": "segment"
+   },
+   {
+    "type": "see",
+    "text": "WAN",
+    "id": "wan"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "network ~ (вычислительная) сеть ~ ağ ~ şəbəkə"
+ },
+ {
+  "id": "network-adapter",
+  "term": "network adapter",
+  "ru": "сетевой адаптер",
+  "tr": "ağ bağdaştırıcısı",
+  "az": "şəbəkə adapteri",
+  "body": "kompüteri lokal hesablama şəbəkəsi ilə birləşdirmək üçün istifadə olunan genişləndirmə lövhəsi və ya başqa bir qurğu.",
+  "page": 523,
+  "pdf_page": 524,
+  "head": "network adapter ~ сетевой адаптер ~ ağ bağdaştırıcısı ~ şəbəkə adapteri"
+ },
+ {
+  "id": "network-administrator",
+  "term": "network administrator",
+  "ru": "администратор сети",
+  "tr": "ağ yöneticisi",
+  "az": "şəbəkə inzibatçısı, şəbəkə administratoru",
+  "body": "paylaşdırılmış və ya lokal hesablama şəbəkəsində əməliyyatlara cavabdeh olan şəxs. <i>Şəbəkə administratorunun</i> iş rejimi çoxçeşidli ola bilər: yeni avtomatlaşdırılmış iş yerləri və başqa qurğuların quraşdırılması, istifadəçilərin şəbəkəyə erişiminin (çıxışının) açılması və qapadılması, arxivləşdirmə, mühafizə sisteminin qurulması, ortaq (ümumi) resurslara cari nəzarət, nasaz avadanlıqların təmiri və s. <i>Sin</i>: <sc>SYSTEM ADMINISTRATOR</sc>; <i>Bax</i>: <sc>ADMINISTRATOR, LOG</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "SYSTEM ADMINISTRATOR",
+    "id": "system-administrator"
+   },
+   {
+    "type": "see",
+    "text": "ADMINISTRATOR",
+    "id": "administrator"
+   },
+   {
+    "type": "see",
+    "text": "LOG",
+    "id": "log"
+   }
+  ],
+  "page": 523,
+  "pdf_page": 524,
+  "head": "network administrator ~ администратор сети ~ ağ yöneticisi ~ şəbəkə inzibatçısı, şəbəkə administratoru"
+ },
+ {
+  "id": "network-architecture",
+  "term": "network architecture",
+  "ru": "сетевая архитектура",
+  "tr": "ağ mimarisi",
+  "az": "şəbəkə arxitekturası",
+  "body": "aparat vasitələri, funksional səviyyələr, interfeyslər və rabitə protokolları da daxil olmaqla kompüter şəbəkəsinin iç quruluşu. <i>Şəbəkə arxitekturaları</i> etibarlı rabitənin qurulması və informasiyanın ötürülməsinə zəmanət verməklə həm terminoloji, həm də fiziki standartların təmin olunması üçün hazırlanıb. <i>Şəbəkə arxitekturaları</i> arasında bütün dünyada qəbul olunmuş yeddi səviyyəli ISO/OSI modeli və IBM firmasının Systems Network Architecture (<sc>SNA</sc>) arxitekturası seçilir. Bu və ya başqa <i>şəbəkə arxitekturalarının</i> son məqsədi çeşidli kompüterlərin sərbəst informasiya mübadiləsinə imkan verən rabitə standartlarının yaradılmasıdır. <i>Bax</i>: <sc>ISO/OSI MODEL, SNA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISO/OSI MODEL"
+   },
+   {
+    "type": "see",
+    "text": "SNA"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network architecture ~ сетевая архитектура ~ ağ mimarisi ~ şəbəkə arxitekturası"
+ },
+ {
+  "id": "network-database",
+  "term": "network database",
+  "ru": "сетевая база данных",
+  "tr": "ağ veritabanı",
+  "az": "şəbəkə verilənlər bazası",
+  "body": "yazıları bir neçə yolla quraşdırıla (bir-biri ilə əlaqələnə) bilən verilənlər bazası növü. İyerarxik verilənlər bazasında olduğu kimi, ş<i>əbəkə verilənlər bazasında</i> da bir yazıdan başqasına marşrut olur, ancaq onun strukturu o qədər də sərt olmur: hər hansı ayrıca yazı bir neçə başqa yazını göstərə bilər və ona bir neçə yazı istinad edə bilər. <i>Şəbəkə verilənlər bazası</i> faktik olaraq istənilən iki yazı arasında çoxlu marşrutların olmasına imkan verir, iyerarxik verilənlər bazasında isə yalnız bir marşrut ola bilər. <i>Tut</i>: <sc>HIERERCHICAL DATABASE, RELATIONAL DATABASE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HIERERCHICAL DATABASE",
+    "match": "fuzzy",
+    "id": "hierarchical-database"
+   },
+   {
+    "type": "compare",
+    "text": "RELATIONAL DATABASE",
+    "id": "relational-database"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network database ~ сетевая база данных ~ ağ veritabanı ~ şəbəkə verilənlər bazası"
+ },
+ {
+  "id": "network-directory",
+  "term": "network directory",
+  "ru": "сетевой каталог",
+  "tr": "ağ dizini",
+  "az": "şəbəkə kataloqu",
+  "body": "lokal hesablama şəbəkəsində: verilmiş istifadəçinin kompüterinə yox, başqa kompüterə aid diskdə olan kataloq. <i>Şəbəkə kataloqunun</i> şəbəkə disksürənindən (<sc>NETWORK DRIVE</sc>) fərqi ondadır ki, istifadəçinin yalnız kataloqa erişimi olur, diskdə saxlanılan qalan informasiya isə, əgər onun erişim hüququ yoxdursa, əlçatmaz olur. <i>Şəbəkə kataloquna</i> “birgə kataloq” (<sc>SHARED DIRECTORY</sc>), yaxud “birgə qovluq” (<sc>SHARED FOLDER</sc>) da deyirlər. <i>Bax</i>: <sc>NETWORK DRIVE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK DRIVE",
+    "id": "network-drive"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network directory ~ сетевой каталог ~ ağ dizini ~ şəbəkə kataloqu"
+ },
+ {
+  "id": "network-drive",
+  "term": "network drive",
+  "ru": "сетевой дисковый накопитель",
+  "tr": "ağ disk sürücüsü",
+  "az": "şəbəkə disksürəni",
+  "body": "lokal şəbəkədə: şəbəkənin başqa bəndlərindən erişiləbilən disksürən. İstifadəçi üçün <i>şəbəkə disksürəni</i> onun öz kompüterinin disksürəni kimi bir şeydir. Lakin heç də şəbəkənin bütün istifadəçilərinə şəbəkə disksürəninə erişməyə imkan vermək vacib deyil, ona görə də şəbəkə əməliyyat sistemlərinin əksəriyyəti şəbəkənin resurslarını qorumaq və onları idarə etmək vasitələrinə malik olur. <i>Bax</i>: <sc>NETWORK DIRECTORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK DIRECTORY",
+    "id": "network-directory"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network drive ~ сетевой дисковый накопитель ~ ağ disk sürücüsü ~ şəbəkə disksürəni"
+ },
+ {
+  "id": "network-interface-card",
+  "term": "network interface card",
+  "expansion": "NIC",
+  "ru": "сетевая интерфейсная плата",
+  "tr": "ağ arabirim kartı",
+  "az": "şəbəkə interfeys kartı",
+  "body": "lokal şəbəkədə iş zamanı verilənləri qəbul etmək və ötürmək üçün nəzərdə tutulmuş xüsusi genişləndirmə lövhəsi. <i>Bax</i>: <sc>ETHERNET, EXPANSION BOARD, LAN, NAC, NETWORK ADAPTER</sc>; <i>Sin</i>: <sc>NETWORK INTERFACE CONTROLLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ETHERNET",
+    "id": "ethernet"
+   },
+   {
+    "type": "see",
+    "text": "EXPANSION BOARD",
+    "id": "expansion-board"
+   },
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "NAC"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK ADAPTER",
+    "id": "network-adapter"
+   },
+   {
+    "type": "synonym",
+    "text": "NETWORK INTERFACE CONTROLLER",
+    "id": "network-interface-controller"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network interface card (NIC) ~ сетевая интерфейсная плата ~ ağ arabirim kartı ~ şəbəkə interfeys kartı"
+ },
+ {
+  "id": "network-interface-controller",
+  "term": "network interface controller",
+  "expansion": "NIC",
+  "body": "<i>Bax</i>: <sc>NETWORK INTERFACE CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK INTERFACE CARD",
+    "id": "network-interface-card"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network interface controller (NIC)"
+ },
+ {
+  "id": "network-layer",
+  "term": "network layer",
+  "ru": "сетевой уровень",
+  "tr": "ağ katmanı",
+  "az": "şəbəkə səviyyəsi",
+  "body": "kompüter-kompüter rabitəsini standartlaşdıran ISO/OSI modelinin yeddi səviyyəsindən üçüncüsü. Məlumdur ki, informasiya göndərəndən alana həmişə birbaşa marşrutla ötürülmür, yolda o, bir sxemdən başqasına yönələ bilər və ya bir adresata müxtəlif marşrutlarla göndərilən paketlərə bölünə bilər. <i>Şəbəkə səviyyəsinin</i> məqsədi informasiyanın verilməsi üçün marşrutu qurmaq, dəstəkləmək və açıq saxlamaq, eləcə də digər səviyyələrin aktiv marşrutuna çıxışı qapamaqdır. <i>Bax</i>: <sc>APPLICATION LAYER, DATA LINK LAYER, ISO/OSI MODEL, PACKET, PHYSICAL LAYER, PRESENTATION LAYER, SESSION LAYER, TRANSPORT LAYER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION LAYER",
+    "id": "application-layer"
+   },
+   {
+    "type": "see",
+    "text": "DATA LINK LAYER",
+    "id": "data-link-layer"
+   },
+   {
+    "type": "see",
+    "text": "ISO/OSI MODEL"
+   },
+   {
+    "type": "see",
+    "text": "PACKET",
+    "id": "packet"
+   },
+   {
+    "type": "see",
+    "text": "PHYSICAL LAYER",
+    "id": "physical-layer"
+   },
+   {
+    "type": "see",
+    "text": "PRESENTATION LAYER",
+    "id": "presentation-layer"
+   },
+   {
+    "type": "see",
+    "text": "SESSION LAYER",
+    "id": "session-layer"
+   },
+   {
+    "type": "see",
+    "text": "TRANSPORT LAYER",
+    "id": "transport-layer"
+   }
+  ],
+  "page": 524,
+  "pdf_page": 525,
+  "head": "network layer ~ сетевой уровень ~ ağ katmanı ~ şəbəkə səviyyəsi"
+ },
+ {
+  "id": "network-operating-system",
+  "term": "network operating system",
+  "expansion": "NOS",
+  "ru": "сетевая операционная система",
+  "tr": "ağ işletim sistemi",
+  "az": "şəbəkə əməliyyat sistemi",
+  "body": "lokal hesablama şəbəkəsində olan bütün kompüterlərə və başqa qurğulara xidməti uzlaşdıran stansiyada quraşdırılmış əməliyyat sistemi. Yalnız kompüterin işləməsi üçün əsas məsələləri yerinə yetirən biristifadəçi əməliyyat sistemidən fərqli olaraq, <i>şəbəkə əməliyyat sistemi</i> şəbəkəyə çıxışı təmin etməklə çoxlu sayda avtomatlaşdırılmış iş yerlərinin sorğularını təsdiqləməli və cavablandırmalı, resursları paylaşdırmalı və onlardan birgə istifadəni təmin etməli, verilənlərin qorunmasını və xətalara nəzarəti həyata keçirməlidir. <i>Bax</i>: <sc>LAN, NETWARE, NETWORK, OPERATING SYSTEM, PEER-TO-PEER LAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "NETWARE",
+    "id": "netware"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "PEER-TO-PEER LAN"
+   }
+  ],
+  "page": 525,
+  "pdf_page": 526,
+  "head": "network operating system (NOS) ~ сетевая операционная система ~ ağ işletim sistemi ~ şəbəkə əməliyyat sistemi"
+ },
+ {
+  "id": "network-server",
+  "term": "network server",
+  "body": "<i>Bax</i>: <sc>SERVER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SERVER",
+    "id": "server"
+   }
+  ],
+  "page": 525,
+  "pdf_page": 526,
+  "head": "network server"
+ },
+ {
+  "id": "network-solutions-inc",
+  "term": "Network Solutions, Inc.",
+  "body": "İnternetdə domen adlarının qeydiyyatı ilə məşğul olan şirkət. Veb ünvanı: <i>http://www.nsi.com</i>. <i>Bax</i>: <sc>DOMAIN NAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOMAIN NAME",
+    "id": "domain-name"
+   }
+  ],
+  "page": 525,
+  "pdf_page": 526,
+  "head": "Network Solutions, Inc."
+ },
+ {
+  "id": "network-topology",
+  "term": "network topology",
+  "ru": "топология сети",
+  "tr": "ağ topolojisi (ilingesi)",
+  "az": "şəbəkə topologiyası",
+  "body": "<i>Bax</i>: <sc>TOPOLOGY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOPOLOGY",
+    "id": "topology"
+   }
+  ],
+  "page": 525,
+  "pdf_page": 526,
+  "head": "network topology ~ топология сети ~ ağ topolojisi (ilingesi) ~ şəbəkə topologiyası"
+ },
+ {
+  "id": "neural-network",
+  "term": "neural network",
+  "ru": "нейронная сеть",
+  "tr": "sinir ağı",
+  "az": "neyron şəbəkəsi",
+  "body": "insan beynindəki bir-biri ilə birləşmiş sinir hüceyrələrini (neyronları) modelləşdirən kompüter proqramı. <i>Neyron şəbəkələri</i> kompüterə özünü təlim etməklə şablonları tanımağa imkan verir. <i>Neyron şəbəkələri</i> də insan beyni kimi yalnız təxmini nəticələr verir, ancaq onların edə bildiyi işləri başqa növ kompüter proqramlarının heç biri effektiv yerinə yetirə bilmir. Şəkildə <i>neyron şəbəkələrinin</i> quruluşu göstərilib. Hər bir neyronun bir neçə girişi və yalnız bir çıxışı olur. Girişlərin bəzisi neyronu həyəcanlandırır (aktivləşdirir), başqaları isə buna mane olur (hər biri müəyyən qüvvə ilə). İdeya ondan ibarətdir ki, girişdə konkret bir növ şablon mövcud olduqda çıxış neyronu aktivləşəcək. Kompüterdə neyronlar və onlar arasındakı birləşmələr ədədlər massivi şəklində təsvir olunur. <i>Neyron şəbəkələrinin</i> təlimi heyvanların təliminə bənzəyir. Şablonlar girişə tətbiq olunur və arzuedilən nəticəni almaq üçün sadə alqoritm birləşmələrin çəkisini tənzimləyir. Bir sıra fərqli şablonlardan istifadə etməklə çoxlu təlimlər apardıqdan sonra <i>neyron şəbəkəsi</i> müəyyən növ şablonları tanımağı “öyrənir”. Proqramçı hətta bu şablonları dəqiq bilməyə bilər, çünki şablonları <i>neyron şəbəkəsinin</i> özü təhlil edir. <i>Neyron şəbəkələrinin</i> müxtəlif sinifləri mövcuddur: çoxqatlı perseptronlar, radial, rekurrent və assosiativ şəbəkələr, özütəşkilatlanan və bulanıq neyron şəbəkələri və s. <i>Neyron şəbəkələrinin</i> köməyi ilə obrazların tanınması, təsnifetmə, proqnozlaşdırma və başqa məsələlər həll edilir.",
+  "figures": [
+   "N-03"
+  ],
+  "page": 525,
+  "pdf_page": 526,
+  "head": "neural network ~ нейронная сеть ~ sinir ağı ~ neyron şəbəkəsi"
+ },
+ {
+  "id": "new",
+  "term": "new",
+  "body": "yeni; C++, C# və Java dillərində: sinfin yeni obyektini yaratmaq üçün sinfin konstruktorunu (<sc>CONSTRUCTOR</sc>) çağıran komanda. <i>Bax</i>: <sc>OBJECT-ORIENTED PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "new"
+ },
+ {
+  "id": "newbie",
+  "term": "newbie",
+  "body": "(“new boy” – “yeni oğlan”) (<i>slenq</i>) kiberfəzada yeni istifadəçi; başlıca olaraq kompüter və İnternetlə bağlı hər hansı texnologiyanın incəliklərini öyrənməyə başlayan. <i>Tut</i>: <sc>OLDBIE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OLDBIE",
+    "id": "oldbie"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "newbie"
+ },
+ {
+  "id": "newline-character",
+  "term": "newline character",
+  "expansion": "NL",
+  "ru": "символ новой строки",
+  "tr": "yeni satır karakteri",
+  "az": "yeni sətir simvolu",
+  "body": "displeydə kursoru və ya printerin çap başçığını növbəti sətrin başlanğıcına keçməyə məcbur edən idarəedici simvol. Funksional olaraq o, karetin dönüşü (CR) və sətir keçirmə (LF) simvollarının kombinasiyası ilə eynidir. <i>Bax</i>: <sc>CARRIAGE RETURN, LINE-FEED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARRIAGE RETURN",
+    "id": "carriage-return"
+   },
+   {
+    "type": "see",
+    "text": "LINE-FEED",
+    "id": "line-feed"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "newline character (NL) ~ символ новой строки ~ yeni satır karakteri ~ yeni sətir simvolu"
+ },
+ {
+  "id": "new-media",
+  "term": "new media",
+  "ru": "новые медиа",
+  "tr": "yeni medya",
+  "az": "yeni media",
+  "body": "İnternet və telekommunikasiyanın başqa postindustrial formaları. <i>Tut</i>: <sc>OLD MEDIA</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OLD MEDIA",
+    "id": "old-media"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "new media ~ новые медиа ~ yeni medya ~ yeni media"
+ },
+ {
+  "id": "newsfeed",
+  "term": "newsfeed",
+  "body": "veb-səhifədə olan və cari informasiya ilə avtomatik olaraq yenilənən istinad. <i>Bax</i>: <sc>RSS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RSS",
+    "id": "rss"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "newsfeed"
+ },
+ {
+  "id": "newsgroup",
+  "term": "newsgroup",
+  "ru": "группа новостей",
+  "tr": "haber grubu",
+  "az": "xəbərlər qrupu",
+  "body": "İnternetdə eyni bir predmet sahəsinə aid olan məlumatların toplusu. <i>Bax</i>: <sc>USENET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USENET",
+    "id": "usenet"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "newsgroup ~ группа новостей ~ haber grubu ~ xəbərlər qrupu"
+ },
+ {
+  "id": "newspaper-columns",
+  "term": "newspaper columns",
+  "ru": "газетные колонки",
+  "tr": "gazete sütunları",
+  "az": "qəzet sütunları",
+  "body": "mətn prosessorunun qəzetdə olduğu kimi, mətnin bir sütundan sonrakı sütuna keçməsini dəstəkləyən rejimi. <i>Tut</i>: <sc>PARALLEL COLUMNS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PARALLEL COLUMNS",
+    "id": "parallel-columns"
+   }
+  ],
+  "figures": [
+   "N-04"
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "newspaper columns ~ газетные колонки ~ gazete sütunları ~ qəzet sütunları"
+ },
+ {
+  "id": "next",
+  "term": "NeXT",
+  "body": "<b>1.</b> Apple Computer şirkətinin təsisçilərindən olan Stiv Cobs'un (Steve Jobs) Direktorlar Şurasından uzaqlaşdırıldıqdan sonra 1985-ci ildə yaratdığı yeni kompüterin və şirkətin adı. <i>NeXT</i> şirkəti UNIX işçi stansiyalarının satışı ilə məşğul olurdu, əsas alıcıları isə universitetlər idi. Zaman ötdükcə şirkət aparat təminatının satışını dayandırdı, ancaq öz əməliyyat sistemi olan NeXTstep'in yayılması ilə məşğul oldu. <i>Bax</i>: <sc>NEXTSTEP</sc>. <b>2.</b> <i>Bax</i>: <sc>NEAR-END CROSSTALK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEXTSTEP",
+    "id": "nextstep"
+   },
+   {
+    "type": "see",
+    "text": "NEAR-END CROSSTALK"
+   }
+  ],
+  "figures": [
+   "N-05"
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "NeXT"
+ },
+ {
+  "id": "next-generation-internet",
+  "term": "Next Generation Internet",
+  "expansion": "NGI",
+  "ru": "Интернет следующего поколения",
+  "tr": "Yeni Nesil İnternet",
+  "az": "Yeni Nəsil İnternet)",
+  "body": "<i>Sin</i>: <sc>INTERNET2</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INTERNET2"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "Next Generation Internet (NGI) ~ Интернет следующего поколения ~ Yeni Nesil İnternet ~ Yeni Nəsil İnternet)"
+ },
+ {
+  "id": "nextstep",
+  "term": "NeXTstep",
+  "body": "UNIX əsasında yaradılmış qrafik əməliyyat sistemi. İlkin olaraq NeXT şirkətinin buraxdığı kompüterlər üçün nəzərdə tutulsa da, güclü PC-lərdə də işləyə bilirdi. <i>Bax</i>: <sc>NEXT (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEXT (1)",
+    "id": "next"
+   }
+  ],
+  "figures": [
+   "N-06"
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "NeXTstep"
+ },
+ {
+  "id": "nfs",
+  "term": "NFS",
+  "expansion": "Network File System",
+  "ru": "сетевая файловая система",
+  "tr": "ağ dosya sistemi",
+  "az": "şəbəkə fayl sistemi",
+  "body": "UDP (User Datagram Protocol) nəqliyyat protokoluna əsaslanan fayl sisteminə erişmək üçün protokollar toplusu. UNIX-maşınlara, PC fərdi kompüterlərinə (Windows NT altında işləyən) və Macintosh fərdi kompüterlərinə, yəni müxtəlif əməliyyat sistemləri altında işləyən maşınlara lokal şəbəkədə faylları birgə istifadə etməyə imkan verir; bu isə faylların çoxlu sayda kopiyasını ayrı-ayrı kompüterlərin lokal disklərində saxlamaq zərurətini aradan qaldırır. <i>NFS</i> SUN Microsystems şirkəti tərəfindən 1984-cü ildə işlənib hazırlanıb və RFC 1094 (versiya 2) və RFC 1813 (versiya 3) sənədlərində açıq standart kimi müəyyən olunub. <i>Bax</i>: <sc>FILE SYSTEM, PROTOCOL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILE SYSTEM",
+    "id": "file-system"
+   },
+   {
+    "type": "see",
+    "text": "PROTOCOL",
+    "id": "protocol"
+   }
+  ],
+  "page": 526,
+  "pdf_page": 527,
+  "head": "NFS (Network File System ~ сетевая файловая система ~ ağ dosya sistemi ~ şəbəkə fayl sistemi)"
+ },
+ {
+  "id": "ngi",
+  "term": "NGI",
+  "expansion": "Next Generation Internet",
+  "ru": "Интернет следующего поколения",
+  "tr": "Yeni Nesil İnternet",
+  "az": "Yeni Nəsil İnternet",
+  "body": "<i>Sin</i>: <sc>INTERNET2</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INTERNET2"
+   }
+  ],
+  "page": 527,
+  "pdf_page": 528,
+  "head": "NGI (Next Generation Internet ~ Интернет следующего поколения ~ Yeni Nesil İnternet ~ Yeni Nəsil İnternet)"
+ },
+ {
+  "id": "nib",
+  "term": "NIB",
+  "body": "satış üçün malların təsvirində: “<b>n</b>ew, <b>i</b>n <b>b</b>ox” (“yenidir, qutudadır”) ifadəsinin qısaltması.",
+  "page": 527,
+  "pdf_page": 528,
+  "head": "NIB"
+ },
+ {
+  "id": "nibble",
+  "term": "nibble",
+  "ru": "полубайт, нибл",
+  "tr": "yarım bayt",
+  "az": "yarımbayt",
+  "body": "baytın yarısı (4 bit). <i>Bax</i>: <sc>BYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BYTE",
+    "id": "byte"
+   }
+  ],
+  "page": 527,
+  "pdf_page": 528,
+  "head": "nibble ~ полубайт, нибл ~ yarım bayt ~ yarımbayt"
+ },
+ {
+  "id": "nic",
+  "term": "NIC",
+  "body": "<b>1.</b> <i>Bax</i>: <sc>NETWORK INTERFACE CARD</sc>. <b>2.</b> (<b>Network Information Center</b> ~ <b>информационный центр сети</b> ~ <b>ağ bilgi merkezi</b> ~ <b>şəbəkə informasiya mərkəzi</b>) – Şəbəkə haqqında informasiyanı təqdim və emal edən sistem (və onu dəstəkləyən şöbə). FTP-arxivlərdən, RFC sənədlərindən, İnternetdən istifadə təlimatından və başqa sənədlərdən ibarətdir. Çoxlu sayda belə mərkəzlər mövcuddur. <i>Bax:</i> <sc>INTERNIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK INTERFACE CARD",
+    "id": "network-interface-card"
+   },
+   {
+    "type": "see",
+    "text": "INTERNIC"
+   }
+  ],
+  "page": 527,
+  "pdf_page": 528,
+  "head": "NIC"
+ },
+ {
+  "id": "nickname",
+  "term": "nickname",
+  "ru": "прозвище",
+  "tr": "takma ad",
+  "az": "ayama",
+  "body": "<b>1.</b> <i>Sin</i>: <sc>ALIAS</sc>. <b>2.</b> Gap-forum iştirakçısının ayaması. <i>Bax</i>: <sc>CHAT FORUM</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ALIAS",
+    "id": "alias"
+   },
+   {
+    "type": "see",
+    "text": "CHAT FORUM"
+   }
+  ],
+  "page": 527,
+  "pdf_page": 528,
+  "head": "nickname ~ прозвище ~ takma ad ~ ayama"
+ },
+ {
+  "id": "nigerian-scam",
+  "term": "Nigerian scam",
+  "ru": "Нигерийские письма, Нигерийская афера",
+  "tr": "Nijerya dolandırıcılığı",
+  "az": "Nigeriya fırıldağı",
+  "body": "elektron poçtla kütləvi göndərişlərin (spamların) meydana çıxması ilə geniş inkişaf edən fırıldaqçılıq növü. Məktubların belə adlandırılmasına səbəb bu növ fırıldaqçılığın Nigeriyada, xüsusilə də İnternetin geniş yayılmasından öncə adi poçtla yayılması olub. Ancaq <i>Nigeriya fırıldağı</i> başqa Afrika ölkələrindən, eləcə də Nigeriya diasporunun böyük olduğu şəhərlərdən də (London, Amsterdam, Madrid, Dubay kimi) gəlir. Məktubların kütləvi göndərilməsi 1980-ci illərin ortasında başlanıb. 2005-ci ildə nigeriyalı spamerlərə ədəbiyyat üzrə Antinobel (Ig Nobel) mükafatı təsis edilib. Belə məktublarda məktubu alanın böyük məbləğdə pul əldə etmək imkanının olduğu və bu işdə məktub göndərənin ona yardım edə biləcəyi bildirilir. Sonra məktub göndərən guya sənədləşmə və ya bank hesabı açmaq üçün onun hesabına azacıq pul göndərilməsini xahiş edir. Fırıldaqçıların əsas məqsədi də məhz bu məbləği qoparmaqdır. <i>Bax</i>: <sc>SPAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPAM",
+    "id": "spam"
+   }
+  ],
+  "page": 527,
+  "pdf_page": 528,
+  "head": "Nigerian scam ~ Нигерийские письма, Нигерийская афера ~ Nijerya dolandırıcılığı ~ Nigeriya fırıldağı"
+ },
+ {
+  "id": "nil-pointer",
+  "term": "nil pointer",
+  "body": "<i>Bax</i>: <sc>NULL POINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NULL POINTER",
+    "id": "null-pointer"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "nil pointer"
+ },
+ {
+  "id": "nines-complement",
+  "term": "nine's complement",
+  "ru": "дополнение до девяти",
+  "tr": "dokuza tamamlayıcı",
+  "az": "doqquza tamamlayıcı",
+  "body": "onluq say sistemində: ədədin hər bir rəqəmini say sisteminin əsasından 1 əskik olan ədədə (9-a) tamamlamaq yolu ilə alınan ədəd; məsələn, 64 ədədinin <i>doqquza tamamlayıcısı</i> 9-dan 6 və 9-dan 4 çıxmaq yolu ilə alınan 35-dir. <i>Bax</i>: <sc>COMPLEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPLEMENT",
+    "id": "complement"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "nine's complement ~ дополнение до девяти ~ dokuza tamamlayıcı ~ doqquza tamamlayıcı"
+ },
+ {
+  "id": "nl",
+  "term": "NL",
+  "body": "<i>Bax</i>: <sc>NEWLINE CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEWLINE CHARACTER",
+    "id": "newline-character"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "NL"
+ },
+ {
+  "id": "nlq",
+  "term": "NLQ",
+  "body": "<i>Bax</i>: <sc>NEAR-LETTER-QUALITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEAR-LETTER-QUALITY",
+    "id": "near-letter-quality"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "NLQ"
+ },
+ {
+  "id": "nmi",
+  "term": "NMI",
+  "body": "<i>Bax</i>: <sc>NONMASKABLE INTERRUPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NONMASKABLE INTERRUPT",
+    "id": "nonmaskable-interrupt"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "NMI"
+ },
+ {
+  "id": "node",
+  "term": "node",
+  "ru": "узел",
+  "tr": "düğüm",
+  "az": "bənd, buğum",
+  "body": "hər hansı növ qovuşuq, birləşmə. <b>1.</b> Lokal şəbəkələrdə: şəbəkənin tərkibinə daxil olan və onun başqa qurğularına informasiya ötürə bilən qurğu. <b>2.</b> Ağacşəkilli verilənlər strukturlarında (bazalarının idarəolunmasında və obyekt-yönlü proqramlaşdırmada istifadə olunan): informasiyanın yerləşdirilməsi strukturunda özündən aşağıda yerləşən bir və ya bir bir neçə <i>buğumla</i> (qız) əlaqəsi olan element. Bəzi müəlliflər “<i>bənd</i>” və “element” anlayışlarını fərqləndirirlər; element verilənlər tipidir, <i>buğum</i> isə bir və ya bir neçə elementdən və ya başqa yardımçı verilənlər strukturundan (məsələn, göstəricilərdən) ibarət olur. <i>Bax</i>: <sc>ELEMENT, GRAPH, POINTER, QUEUE, STACK, TREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELEMENT",
+    "id": "element"
+   },
+   {
+    "type": "see",
+    "text": "GRAPH",
+    "id": "graph"
+   },
+   {
+    "type": "see",
+    "text": "POINTER",
+    "id": "pointer"
+   },
+   {
+    "type": "see",
+    "text": "QUEUE",
+    "id": "queue"
+   },
+   {
+    "type": "see",
+    "text": "STACK",
+    "id": "stack"
+   },
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "node ~ узел ~ düğüm ~ bənd, buğum"
+ },
+ {
+  "id": "noice",
+  "term": "noice",
+  "ru": "шум",
+  "tr": "uğultu",
+  "az": "uğultu",
+  "body": "geniş anlamda: qurğunun normal işinə hər hansı müdaxilə. Rabitədə: rabitə kanalının keyfiyyətini və ya effektivliyini azaldan (korlayan) ixtiyari elektrik siqnalları. <i>Uğultu</i> təbii də ola bilər, sxemin özü tərəfindən generasiya oluna da bilər. <i>Bax</i>: <sc>DISTORTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DISTORTION",
+    "id": "distortion"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "noice ~ шум ~ uğultu ~ uğultu"
+ },
+ {
+  "id": "non-breaking-hyphen",
+  "term": "non-breaking hyphen",
+  "aliases": [
+   "nonbreaking hyphen"
+  ],
+  "ru": "неразрывающий дефис",
+  "tr": "bölünemez tire",
+  "az": "qırılmaz defis",
+  "body": "<i>Bax</i>: <sc>HARD HYPHEN</sc>; <i>Tut</i>: <sc>SOFT HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD HYPHEN",
+    "id": "hard-hyphen"
+   },
+   {
+    "type": "compare",
+    "text": "SOFT HYPHEN",
+    "id": "soft-hyphen"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "non-breaking hyphen (= nonbreaking hyphen) ~ неразрывающий дефис ~ bölünemez tire ~ qırılmaz defis"
+ },
+ {
+  "id": "non-breaking-space",
+  "term": "non-breaking space",
+  "ru": "неразрываемый пробел",
+  "tr": "bölünemez boşluk",
+  "az": "qırılmaz boşluq",
+  "body": "mətn emalı proqramlarında və ya nəşriyyat sistemlərində: standart boşluq simvolunu əvəz edən, ancaq iki sözün bir sətirdə qalması üçün onları bir-birinə bağlayan, yəni onların sətirdən-sətrə keçirilməsinə icazə verməyən simvol; məsələn, sətrin sonunda “M.F.Axundzadə” kimi ifadələrdə inisialların bir sətirdə qalması, soyadın isə yeni sətrə keçirilməsi arzuolunan deyil. Bəzi tətbiqi proqramlarda <i>qırılmaz boşluğun</i> ölçüsü dəyişməz olur, yəni hətta mətnin səhifənin qıraqlarına nəzərən düzləndirilməsi zamanı da o dəyişmir. <i>Sin</i>: <sc>REQUIRED SPACE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "REQUIRED SPACE",
+    "id": "required-space"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "non-breaking space ~ неразрываемый пробел ~ bölünemez boşluk ~ qırılmaz boşluq"
+ },
+ {
+  "id": "nonconductor",
+  "term": "nonconductor",
+  "body": "<i>Bax</i>: <sc>INSULATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INSULATOR",
+    "id": "insulator"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "nonconductor"
+ },
+ {
+  "id": "noncontiguous-data-structure",
+  "term": "noncontiguous data structure",
+  "ru": "несмежная структура данных",
+  "tr": "bitişik olmayan veri yapısı",
+  "az": "yanaşı olmayan verilənlər strukturu",
+  "body": "proqramlaşdırmada: elementləri yaddaşda ardıcıl saxlanılmayan verilənlər strukturu; məsələn, ağacşəkilli verilənlər strukturlarının və qrafların (<sc>GRAPHS</sc>) elementləri bağlarla birləşib, çünki onların verilənlər strukturunun elementlərində müəyyən verilənlər sahələrinə göstəricilər (<sc>POINTERS</sc>) olur. <i>Bax</i>: <sc>CONTIGUOUS DATA STRUCTURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONTIGUOUS DATA STRUCTURE",
+    "id": "contiguous-data-structure"
+   }
+  ],
+  "page": 528,
+  "pdf_page": 529,
+  "head": "noncontiguous data structure ~ несмежная структура данных ~ bitişik olmayan veri yapısı ~ yanaşı olmayan verilənlər strukturu"
+ },
+ {
+  "id": "nonexecutable-statement",
+  "term": "nonexecutable statement",
+  "ru": "невыполняемый оператор",
+  "tr": "işlenemez deyim",
+  "az": "çalışdırılabilməyən deyim, icra olunabilməyən deyim",
+  "body": "proqramın yerinə yetirilə (çalışdırıla) bilməyən deyimi, çünki o, proqramın icra selindən qıraqda yerləşir; məsələn, C dilində proqramın eyni bir modulunda <code>return()</code>deyimindən bilavasitə sonra gələn deyim. Verilənlərin tiplərinin təyini, dəyişənlərin elanı deyimləri, ön-uc prosessorunun (<sc>FRONT-END PROCESSOR</sc>) komandaları, şərhlər və çalışdırılabilən maşın koduna translyasiya edilməyən başqa deyimlər də <i>çalışdırılabilməyən deyimlərə</i> aiddir.",
+  "page": 529,
+  "pdf_page": 530,
+  "head": "nonexecutable statement ~ невыполняемый оператор ~ işlenemez deyim ~ çalışdırılabilməyən deyim, icra olunabilməyən deyim"
+ },
+ {
+  "id": "nonimpact-printer",
+  "term": "nonimpact printer",
+  "ru": "устройство бесконтактной печати",
+  "tr": "vuruşsuz yazıcı",
+  "az": "vuruşsuz printer",
+  "body": "simvolları mexaniki yolla formatlaşdırılmayan printer. Ən geniş yazılmış növləri şırnaqlı, termik və lazerli printerlərdir. Şırnaqlı printerlərdə mürəkkəb çap başcığından kağıza püskürdülür; termoprinterlərdə qızdırıldıqda lazım olan yerləri qaralan xüsusi istiliyə həssas kağızdan istifadə olunur; lazerli printerlərdə (eləcə də fotokopiya qurğularında) lazer şüası görüntünü fotohəssas barabana çıxarır ki, o da kağız üzərində elektrostatik yükə çevrilməklə tozşəkilli boyağı (toneri) özünə çəkir və saxlayır, sonra isə tonerin kağızda əriməsi üçün boyaq maddəsi olan kağız qızdırılır. <i>Tut</i>: <sc>IMPACT PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "IMPACT PRINTER",
+    "id": "impact-printer"
+   }
+  ],
+  "page": 529,
+  "pdf_page": 530,
+  "head": "nonimpact printer ~ устройство бесконтактной печати ~ vuruşsuz yazıcı ~ vuruşsuz printer"
+ },
+ {
+  "id": "noninterlaced",
+  "term": "noninterlaced",
+  "ru": "без чередования",
+  "tr": "binişmesiz",
+  "az": "növbələnməyən",
+  "body": "rastr monitorun görüntüsünün açılma üsulu; burada elektron şüası hər regenerasiya dönüşündə (<sc>CYCLE</sc>) ekranın hər bir sətrini generasiya edir. Açılması <i>növbələnməyən</i> displeylər gerçəkdən ekranın bütün sətirlərinin hər bir pikselinə “diqqət yetirir”, çünki elektron şüası ekranın daxili səthi boyunca köndələninə və aşağıya hərəkət edərək görüntünü saniyədə onlarca dəfə yenidən generasiya edir. <i>Tut</i>: <sc>INTERLACING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERLACING",
+    "id": "interlacing"
+   }
+  ],
+  "page": 529,
+  "pdf_page": 530,
+  "head": "noninterlaced ~ без чередования ~ binişmesiz ~ növbələnməyən"
+ },
+ {
+  "id": "nonmaskable-interrupt",
+  "term": "nonmaskable interrupt",
+  "expansion": "NMI",
+  "ru": "немаскируемое прерывание",
+  "tr": "maskelenemez kesme",
+  "az": "maskalanmayan kəsilmə",
+  "body": "proqram, klaviatura və başqa oxşar kəsilmələr üzərində öncüllüyü (prioriteti) olan aparat kəsilməsi (xidmət üçün sorğu); onu özgə xidməti sorğu ilə ləğv etmək (maskalamaq) olmaz. <i>NMI</i> yalnız ağır şəraitlərdə, məsələn, ciddi yaddaş xətası və ya cərəyanın kəsilməsi zamanı generasiya olunur.",
+  "page": 529,
+  "pdf_page": 530,
+  "head": "nonmaskable interrupt (NMI) ~ немаскируемое прерывание ~ maskelenemez kesme ~ maskalanmayan kəsilmə"
+ },
+ {
+  "id": "nonprocedural-language",
+  "term": "nonprocedural language",
+  "ru": "непроцедурный язык",
+  "tr": "yordamsal olmayan dil",
+  "az": "prosedursuz dil",
+  "body": "proqramda yerinə yetirilən əməllərin ardıcıllığını təyin etməyən, ancaq obyektlər və kəmiyyətlər arasında bağlantıları və münasibətləri verən proqramlaşdırma dili. <i>Prosedursuz dilə</i> “deklarativ dil” də deyilir. Dilin “deklarativlik” dərəcəsi nisbi anlayışdır: PROLOG dili assembler dili ilə müqayisədə deklarativ dildir, ancaq biliklərin təsviri dilləri ilə müqayisədə ona prosedurlu dil kimi baxılmalıdır. <i>Tut</i>: <sc>PROCEDURAL LANGUAGE</sc>; <i>Bax</i>: <sc>DECLARATIVE LANGUAGE</sc>, <sc>PROLOG</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PROCEDURAL LANGUAGE",
+    "id": "procedural-language"
+   },
+   {
+    "type": "see",
+    "text": "DECLARATIVE LANGUAGE",
+    "id": "declarative-language"
+   },
+   {
+    "type": "see",
+    "text": "PROLOG",
+    "id": "prolog"
+   }
+  ],
+  "page": 529,
+  "pdf_page": 530,
+  "head": "nonprocedural language ~ непроцедурный язык ~ yordamsal olmayan dil ~ prosedursuz dil"
+ },
+ {
+  "id": "nonreturn-to-zero",
+  "term": "nonreturn to zero",
+  "expansion": "NRZ",
+  "ru": "без возвращения к нулю",
+  "tr": "sıfıra dönüşsüz",
+  "az": "sıfıra dönüşsüz",
+  "body": "rabitə sahəsində: verilənlərin kodlaşdırılması üsulu; bu kodlaşdırmada ikilik rəqəmləri daşıyan siqnal 1-i təqdim edəndə müsbət qiymət, 0-ı təqdim edəndə isə mənfi qiymət (və ya əksinə) alır, yəni hər bir biti ötürəndən sonra siqnal sıfıra və ya neytral səviyyəyə qayıtmır, həm də bitləri ayırmaq üçün onların hər biri müəyyən zaman aralığında ötürülür. Verilənləri maqnit daşıyıcısına yazanda <i>NRZ</i> oxşar metoda aid olur, belə ki, müəyyən maqnit vəziyyəti 1-i, əks vəziyyət isə 0-ı ifadə edir; verilənlərin ötürülməsində olduğu kimi dayaq, “neytral” vəziyyət olmur. <i>Tut</i>: <sc>RETURN TO ZERO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RETURN TO ZERO",
+    "id": "return-to-zero"
+   }
+  ],
+  "page": 529,
+  "pdf_page": 530,
+  "head": "nonreturn to zero (NRZ) ~ без возвращения к нулю ~ sıfıra dönüşsüz ~ sıfıra dönüşsüz"
+ },
+ {
+  "id": "nontrivial",
+  "term": "nontrivial",
+  "ru": "нетривиальный",
+  "tr": "kolay olmayan",
+  "az": "asan olmayan, trivial olmayan",
+  "body": "çətin və ya xüsusi anlamı olan bir şeyi ifadə edən termin.",
+  "page": 530,
+  "pdf_page": 531,
+  "head": "nontrivial ~ нетривиальный ~ kolay olmayan ~ asan olmayan, trivial olmayan"
+ },
+ {
+  "id": "nonvolatile-memory",
+  "term": "nonvolatile memory",
+  "expansion": "NVM, NVRAM",
+  "ru": "энергонезависимая память",
+  "tr": "kalıcı bellek",
+  "az": "enerjidən asılı olmayan yaddaş",
+  "body": "hətta cərəyan kəsildikdə belə veriləri saxlayan yaddaş, məsələn: ROM, EPROM, fləş-yaddaş, silindrik maqnit domenli yaddaş; bəzən diskləri də belə adlandırırlar. <i>Tut</i>: <sc>VOLATILE MEMORY</sc>; <i>Bax</i>: <sc>BUBBLE MEMORY, CMOS RAM, CORE, EPROM, FLASH MEMORY, ROM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VOLATILE MEMORY",
+    "id": "volatile-memory"
+   },
+   {
+    "type": "see",
+    "text": "BUBBLE MEMORY",
+    "id": "bubble-memory"
+   },
+   {
+    "type": "see",
+    "text": "CMOS RAM"
+   },
+   {
+    "type": "see",
+    "text": "CORE",
+    "id": "core"
+   },
+   {
+    "type": "see",
+    "text": "EPROM",
+    "id": "eprom"
+   },
+   {
+    "type": "see",
+    "text": "FLASH MEMORY",
+    "id": "flash-memory"
+   },
+   {
+    "type": "see",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "nonvolatile memory (NVM, NVRAM) ~ энергонезависимая память ~ kalıcı bellek ~ enerjidən asılı olmayan yaddaş"
+ },
+ {
+  "id": "no-op",
+  "term": "NO-OP",
+  "body": "<i>Bax</i>: <sc>NO-OPERATION INSTRUCTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NO-OPERATION INSTRUCTION",
+    "id": "no-operation-instruction"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "NO-OP"
+ },
+ {
+  "id": "no-operation-instruction",
+  "term": "no-operation instruction",
+  "pron": "nou-op",
+  "expansion": "NOP, NO-OP",
+  "ru": "пустая команда",
+  "tr": "boş komut",
+  "az": "boş komanda",
+  "body": "heç bir nəticəsi olmayan, yalnız prosessorun bir və ya iki takt dövrəsinin buraxılmasına səbəb olan maşın komandası. <i>Boş komandalar</i> müəyyən hallarda, məsələn, altproqrama müraciəti söndürmək (müraciət komandasını NOP ilə əvəzləmək), dövrün emalı müddətini uzatmaq və ya komandalar ardıcıllığını yaddaşın müəyyən hüdudlarında yerləşdirmək üçün faydalı olur. <i>Bax</i>: <sc>MACHINE INSTRUCTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MACHINE INSTRUCTION",
+    "id": "machine-instruction"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "no-operation instruction (NOP, NO-OP) <nou-op> ~ пустая команда ~ boş komut ~ boş komanda"
+ },
+ {
+  "id": "nop",
+  "term": "NOP",
+  "body": "<i>Bax</i>: <sc>NO-OPERATION INSTRUCTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NO-OPERATION INSTRUCTION",
+    "id": "no-operation-instruction"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "NOP"
+ },
+ {
+  "id": "nor-gate",
+  "term": "NOR gate",
+  "ru": "вентиль ИЛИ-НЕ",
+  "tr": "VEYA DEĞİL kapısı",
+  "az": "VƏYA DEYİL qapısı",
+  "body": "girişdəki A və B-dən hər hansı biri 1 olduqda çıxışı 0 olan rəqəmsal sxem. Başqa sözlə, A və B hər ikisi 0 olduqda çıxış 1 olur. <i>Bax</i>: <sc>AND GATE, BOOLEAN ALGEBRA, LOGIC CIRCUIT, NAND GATE, NOT GATE, XOR GATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AND GATE",
+    "id": "and-gate"
+   },
+   {
+    "type": "see",
+    "text": "BOOLEAN ALGEBRA",
+    "id": "boolean-algebra"
+   },
+   {
+    "type": "see",
+    "text": "LOGIC CIRCUIT",
+    "id": "logic-circuit"
+   },
+   {
+    "type": "see",
+    "text": "NAND GATE",
+    "id": "nand-gate"
+   },
+   {
+    "type": "see",
+    "text": "NOT GATE",
+    "id": "not-gate"
+   },
+   {
+    "type": "see",
+    "text": "XOR GATE"
+   }
+  ],
+  "figures": [
+   "p531-2"
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "NOR gate ~ вентиль ИЛИ-НЕ ~ VEYA DEĞİL kapısı ~ VƏYA DEYİL qapısı"
+ },
+ {
+  "id": "normal-form",
+  "term": "normal form",
+  "ru": "нормальная форма",
+  "tr": "normal form",
+  "az": "normal forma",
+  "body": "relyasiyalı verilənlər bazasında: informasiyanın strukturlaşdırılması üsulunu müəyyənləşdirən, artıqlığın və uzlaşmamanın olmaması ilə xarakterizə olunan element; informasiyanın səmərəli işlənməsini, saxlanmasını və yenilənməsini təmin edir. Adətən, üç formada istifadə olunur: birinci normal forma (1NF), ikinci normal forma (2NF) və üçüncü normal forma (3NF). Birinci <i>normal forma</i> (ən az strukturlaşdırılmış) hər bir sahəsi (sütunu) unikal informasiyadan ibarət olan yazılar qrupudur (məsələn, işçilərin siyahısı). İkinci və üçüncü <i>normal formalar</i> birinciləri ayrı-ayrı cədvəllərə bölür və ardıcıl olaraq sahələr arasında daha incə qarşılıqlı ələqələr müəyyənləşdirir. İkinci <i>normal formada</i> ilkin açar sahəsi istisna olmaqla başqa sahələrin altçoxluğu olan sahələr olmur. Üçüncü <i>normal formada</i> açar olmayan sahələr haqqında informasiyaların yerləşdiyi sahələr olmur. Daha mükəmməl normallaşmada Boys-Kodd <i>normal forması</i> (BCNF), dördüncü <i>normal forma</i> (4NF) və birləşmiş proyeksiya – beşinci <i>normal forma</i> (PJ/NF və ya 5NF) olur. Proqramlaşdırmada: <i>normal forma</i> başqa dillərin sintaksisini təsvir etmək üçün istifadə olunan metadildir. Bəzən Bekus <i>normal forması</i> (Bekus-Naur forması) da adlanır. <i>Bax</i>: <sc>BACKUS-NAUR FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BACKUS-NAUR FORM",
+    "id": "backus-naur-form"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "normal form ~ нормальная форма ~ normal form ~ normal forma"
+ },
+ {
+  "id": "normal-hyphen",
+  "term": "normal hyphen",
+  "body": "<i>Bax</i>: <sc>HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 530,
+  "pdf_page": 531,
+  "head": "normal hyphen"
+ },
+ {
+  "id": "normalize",
+  "term": "normalize",
+  "ru": "нормализовать",
+  "tr": "normalleştirmek",
+  "az": "normallaşdırmaq",
+  "body": "<b>1.</b> Proqramlaşdırmada: müəyyən diapazona nail olmaq üçün ədədin onluq nöqtəsinin və ya sürüşkən nöqtəli ədədin eksponensial hissəsinin yerinin düzənlənməsi. <b>2.</b> Relyasiyalı verilənlər bazalarının idarəolunmasında: informasiyanın təkrarlamasını minimallaşdırmaq üçün üsullar toplusunun tətbiqi. <i>Normallaşdırma</i> sorğuların yerinə yetirilməsini və informasiyaların yenilənməsinin idarəolunmasını, eləcə də onların bütövlüyünün yoxlanmasını və qorunmasını önəmli dərəcədə asanlaşdırır. Ancaq <i>normallaşdırma</i> hökmən proyeksiya adlanan əməlin olmasını, yəni cədvəllərin (münasibətlərin) iki və ya daha artıq sayda cədvələ bölünməsini nəzərdə tutduğundan sadələşdirməyə çoxlu sayda cədvəlin yaradılması hesabına nail olunur. <i>Bax</i>: <sc>NORMAL FORM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NORMAL FORM",
+    "id": "normal-form"
+   }
+  ],
+  "page": 531,
+  "pdf_page": 532,
+  "head": "normalize ~ нормализовать ~ normalleştirmek ~ normallaşdırmaq"
+ },
+ {
+  "id": "norton-utilities",
+  "term": "Norton Utilities",
+  "body": "kompüteri konfiqurasiya etmək, optimallaşdırmaq və xidmət etmək üçün utilitlər toplusu. Peter Norton Computing və Symantec şirkətləri tərəfindən işlənib hazırlanıb. İlk versiyası 1982-ci ildə DOS 1.x. əməliyyat sistemi üçün buraxılıb. Bu paketə 14 utilit, o cümlədən təsadüfən silinmiş faylları bərpa etmək üçün populyar Unerase utiliti daxil idi. Üç disketdən ibarət bu paket 80 ABŞ dollarına satılırdı. 1991-ci ildə buraxılmış 6.0 versiyası DOS mühitində yerinə yetirilsə də, Windows 3.x əməliyyat sistemi tərəfindən dəstəklənirdi. Sonuncu Symantec <i>Norton Utilities</i> 15.0 versiyası 2010-cu ilin dekabrında buraxılıb. Bu versiyaya Norton Speed Disk, Norton Disk Doctor, Norton UnErase, Registry Restore, Registry Defragmenter, Registry Cleaner, Disk Cleaner, Disk Defragmenter, Startup Manager, Service Manager, Restore Center, System Optimizer, Process Viewer və Performance Test kimi utilitlər daxildir. <i>Bax</i>: <sc>UTILITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UTILITY",
+    "id": "utility"
+   }
+  ],
+  "figures": [
+   "N-08a",
+   "N-08b"
+  ],
+  "page": 531,
+  "pdf_page": 532,
+  "head": "Norton Utilities"
+ },
+ {
+  "id": "nos",
+  "term": "NOS",
+  "body": "<i>Bax</i>: <sc>NETWORK OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK OPERATING SYSTEM",
+    "id": "network-operating-system"
+   }
+  ],
+  "page": 531,
+  "pdf_page": 532,
+  "head": "NOS"
+ },
+ {
+  "id": "not",
+  "term": "NOT",
+  "ru": "НЕ",
+  "tr": "DEĞİL",
+  "az": "DEYİL",
+  "body": "məntiqi inkar (Bul inkarı) operatoru. Bul cəbri terminləriylə: DEYİL DOĞRU = YALAN (NOT TRUE = FALSE) və DEYİL YALAN = DOĞRU (NOT FALSE = TRUE). Məntiqi şərt yerinə yetirilərkən əgər “value” dəyişəni, məsələn, ikilik qiymətlərindən ibarətdirsə, DEYİL “value” (NOT “value”) hər bir sıfır biti 1 qiyməti ilə, hər bir vahid biti isə 0 qiyməti ilə əvəz edir. <i>Bax</i>: <sc>BOOLEAN OPERATOR, LOGICAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   },
+   {
+    "type": "see",
+    "text": "LOGICAL OPERATOR",
+    "id": "logical-operator"
+   }
+  ],
+  "figures": [
+   "N-07"
+  ],
+  "page": 531,
+  "pdf_page": 532,
+  "head": "NOT ~ НЕ ~ DEĞİL ~ DEYİL"
+ },
+ {
+  "id": "notation",
+  "term": "notation",
+  "ru": "запись",
+  "tr": "gösterim",
+  "az": "yazı",
+  "body": "proqramlaşdırmada: proqram elementlərini, riyazi və ya elmi ifadələri təsvir etmək üçün istifadə olunan simvollar və formatlar toplusu. Proqramlaşdırma dilinin deyimlərini, sabitləri, ifadələri təsvir etdiyindən <i>yazı</i> qismən dilin sintaksisini müəyyənləşdirir. <i>Bax</i>: <sc>BNF, EBNF, INFIX NOTATION, POSTFIX NOTATION, PREFIX NOTATION, RPN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BNF",
+    "id": "backus-naur-form"
+   },
+   {
+    "type": "see",
+    "text": "EBNF"
+   },
+   {
+    "type": "see",
+    "text": "INFIX NOTATION",
+    "id": "infix-notation"
+   },
+   {
+    "type": "see",
+    "text": "POSTFIX NOTATION",
+    "id": "postfix-notation"
+   },
+   {
+    "type": "see",
+    "text": "PREFIX NOTATION",
+    "id": "prefix-notation"
+   },
+   {
+    "type": "see",
+    "text": "RPN",
+    "id": "rpn"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "notation ~ запись ~ gösterim ~ yazı"
+ },
+ {
+  "id": "notebook-computer",
+  "term": "notebook computer",
+  "body": "<i>Bax</i>: <sc>PORTABLE COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTABLE COMPUTER",
+    "id": "portable-computer"
+   }
+  ],
+  "figures": [
+   "p533-1"
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "notebook computer"
+ },
+ {
+  "id": "not-gate",
+  "term": "NOT gate",
+  "ru": "вентиль НЕ",
+  "tr": "DEĞİL kapısı",
+  "az": "DEYİL qapısı",
+  "body": "girişinə 1 qiyməti (doğru) verildikdə çıxışında 0 qiyməti və əksinə alınan rəqəmsal sxem. <i>Bax</i>: <sc>LOGIC CIRCUITS.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC CIRCUITS",
+    "match": "fuzzy",
+    "id": "logic-circuit"
+   }
+  ],
+  "figures": [
+   "N-09"
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NOT gate ~ вентиль НЕ ~ DEĞİL kapısı ~ DEYİL qapısı"
+ },
+ {
+  "id": "novell",
+  "term": "Novell",
+  "body": "əsas fəaliyyət sahəsi şəbəkə əməliyyat sistemlərinin buraxılışı olan şirkət. ABŞ-ın Yuta ştatında yerləşir. Əməliyyat sistemləri ilə yanaşı, çeşid- li proqramlar da buraxır, həmçinin UNIX-in və başqa proqram təminatlarının lisenziyasına sahibdir.",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "Novell"
+ },
+ {
+  "id": "novell-dos",
+  "term": "Novell DOS",
+  "body": "Novell şirkəti Digital Research şirkətini aldıqdan sonra DR DOS əməliyyat sisteminə verdiyi ad.",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "Novell DOS"
+ },
+ {
+  "id": "novell-netware",
+  "term": "Novell NetWare",
+  "body": "lokal şəbəkələr (<sc>LAN</sc>) üçün şəbəkə əməliyyat sistemləri (<sc>NOS</sc>) ailəsi. Novell, Inc firması tərəfindən IBM PC və Apple Macintosh tipli kompüterlərdə istifadə olunmaq üçün yaradılmışdır.",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "Novell NetWare"
+ },
+ {
+  "id": "np-complete-problem",
+  "term": "NP-complete problem",
+  "ru": "NP-полная задача",
+  "tr": "NP-tam sorunu",
+  "az": "NP-tam məsələ",
+  "body": "alqoritmlər nəzəriyyəsində: NP sinfindən olan məsələnin polinomial zaman müddətində aparılıb çıxarıldığı NP sinfindən olan məsələ. Beləliklə, <i>NP-tam məsələlər</i> müəyyən mənada NP sinfində “ən mürəkkəb” məsələlərin altçoxluğunu əmələ gətirir; və əgər onlardan hər hansı birinin “sürətli” həll alqoritmi tapılarsa, onda NP sinfindən olan istənilən başqa məsələ də belə “sürətlə” həll edilə bilər .",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NP-complete problem ~ NP-полная задача ~ NP-tam sorunu ~ NP-tam məsələ"
+ },
+ {
+  "id": "npn",
+  "term": "NPN",
+  "aliases": [
+   "n-p-n"
+  ],
+  "body": "(“<b>n</b>egative-<b>p</b>ositive<b>n</b>egative” – “mənfi-müsbət-mənfi”) bipolyar tranzistorun iki növündən biri. <i>Tut</i>: <sc>PNP, TRANSISTOR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PNP",
+    "id": "pnp"
+   },
+   {
+    "type": "compare",
+    "text": "TRANSISTOR",
+    "id": "transistor"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NPN (= n-p-n)"
+ },
+ {
+  "id": "nrfb",
+  "term": "NRFB",
+  "body": "“<b>n</b>ever <b>r</b>emoved <b>f</b>rom <b>b</b>ox” – “heç qutusu açılmayıb”; satış üçün nəzərdə tutulmuş malların təsvirində istifadə olunur. <i>Bax</i>: <sc>MIB, EBAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MIB"
+   },
+   {
+    "type": "see",
+    "text": "EBAY",
+    "id": "ebay"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NRFB"
+ },
+ {
+  "id": "nrz",
+  "term": "NRZ",
+  "body": "<i>Bax</i>: <sc>NONRETURN TO ZERO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NONRETURN TO ZERO",
+    "id": "nonreturn-to-zero"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NRZ"
+ },
+ {
+  "id": "ns",
+  "term": "ns",
+  "body": "<i>Bax</i>: <sc>NANOSECOND</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NANOSECOND",
+    "id": "nanosecond"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "ns"
+ },
+ {
+  "id": "nsfw",
+  "term": "NSFW",
+  "body": "(<b>N</b>ot <b>s</b>uitable/<b>s</b>afe <b>f</b>or <b>w</b>ork – “iş üçün münasib/etibarlı deyil”) şəbəkə jarqonu və ya stenoqrafiya. <i>NSFW</i> teqindən elektron poçt yazışmalarında, şəbəkə video çarxlarında, internet-forumlarda, bloqlarda çılpaq bədən, pornoqrafiya və ədəbsiz leksika kimi materiallara istinadları seçdirmək üçün istifadə olunur (belə materiallara iş yoldaşlarının, yaxud kənar şəxslərin yanında baxmaq problem yarada bilər).",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NSFW"
+ },
+ {
+  "id": "nsi",
+  "term": "NSI",
+  "body": "<i>Bax</i>: <sc>NETWORK SOLUTIONS INC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NETWORK SOLUTIONS INC",
+    "id": "network-solutions-inc"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NSI"
+ },
+ {
+  "id": "nt",
+  "term": "NT",
+  "body": "(<b>N</b>ew <b>T</b>echnology – “yeni texnologiya”) Microsoft şirkətinin 32-mərtəbəli Windows NT əməliyyat sisteminin qısa adı.",
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NT"
+ },
+ {
+  "id": "nt-file-system",
+  "term": "NT file system",
+  "body": "<i>Bax</i>: <sc>NTFS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NTFS",
+    "id": "ntfs"
+   }
+  ],
+  "page": 532,
+  "pdf_page": 533,
+  "head": "NT file system"
+ },
+ {
+  "id": "ntfs",
+  "term": "NTFS",
+  "body": "(<b>N</b>ew <b>T</b>echnology <b>F</b>ile <b>S</b>ystem – “yeni texnologiya fayl sistemi”) xüsusi olaraq Microsoft Windows NT ailəsindən olan əməliyyat sistemləri üçün işlənib hazırlanmış təkmilləşdirilmiş fayl sistemi. <i>NTFS</i> fayl sistemi MS-DOS və Microsoft Windows əməliyyat sistemlərində istifadə olunan FAT fayl sistemini əvəz edib. O, uzun (8 simvoldan artıq) adlı faylları, erişimin mühafizəsinin tam idarəolunmasını, fayl sisteminin bərpasını, verilənlərin saxlanması vasitələrinin çoxlu çeşidlərini və Windows NT POSIX altsisteminin müxtəlif funksiyalarını dəstəkləyir. Bundan başqa, <i>NTFS</i> bütün faylları həm istifadəçi, həm də sistem tərəfindən təyin olunan atributlu obyektlər kimi emal etməklə obyekt-yönlü tətbiqi proqramları dəstəkləyir. <i>Bax</i>: <sc>FAT, FILE SYSTEM, HPFS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAT",
+    "id": "fat"
+   },
+   {
+    "type": "see",
+    "text": "FILE SYSTEM",
+    "id": "file-system"
+   },
+   {
+    "type": "see",
+    "text": "HPFS",
+    "id": "hpfs"
+   }
+  ],
+  "page": 533,
+  "pdf_page": 534,
+  "head": "NTFS"
+ },
+ {
+  "id": "ntsc",
+  "term": "NTSC",
+  "expansion": "National Television Standards Committee",
+  "ru": "Национальный комитет по телевизионным стандартам",
+  "tr": "Ulusal Televizyon Sistemi Komitesi",
+  "az": "Milli Televiziya Standartları Komitəsi",
+  "body": "ABŞ-da televiziya və video sahələrində standartlar üzrə qurum; qara-ağ görüntü ilə ABŞ-da ilk rəngli televiziya sisteminin uzlaşmasını təmin edən rəng kodlaşdırması üçün <i>NTSC</i> standartının sponsoru. Dünyada ilk dəfə rəngli televiziya yayımına 1953-cü il dekabrın 18-də məhz bu sistemin tətbiqi ilə başlanılıb.",
+  "figures": [
+   "N-10"
+  ],
+  "page": 533,
+  "pdf_page": 534,
+  "head": "NTSC (National Television Standards Committee ~ Национальный комитет по телевизионным стандартам ~ Ulusal Televizyon Sistemi Komitesi ~ Milli Televiziya Standartları Komitəsi)"
+ },
+ {
+  "id": "nu",
+  "term": ".nu",
+  "body": "Sakit okeanın cənubunda yerləşən Niue adası (Niue Island) üçün üst səviyyəli milli domen. Bəzi başqa adadövlətlərdə olduğu kimi, bu domen də, əsasən, “ixrac edilir”, yəni Niue ilə heç bir əlaqəsi olmayan saytlar tərəfindən istifadə olunur. <i>.nu</i> domeni İsveç, Danimarka və Niderland istifadəçiləri arasında çox populyardır, çünki həmin dillərdə “<i>nu</i>” sözü “<i>indi</i>” kimi tərcümə olunur. Eləcə də “böyüklər üçün” mövzulu saytlarda istifadə olunur (fransız dilində “<i>nu</i>” sözü “<i>çılpaq</i>” deməkdir). <i>Bax</i>: <sc>TOP-LEVEL DOMAIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   }
+  ],
+  "page": 533,
+  "pdf_page": 534,
+  "head": ".nu"
+ },
+ {
+  "id": "nudge",
+  "term": "nudge",
+  "ru": "подталкивание",
+  "tr": "dürtmek",
+  "az": "“dürtmələmək”",
+  "body": "seçdirilmiş obyektin siçan vasitəsilə deyil, klaviaturanın ox klavişlərinin köməyi ilə kiçik addımlarla yerinin dəyişdirilməsi. <i>Bax</i>: <sc>ARROW KEYS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARROW KEYS",
+    "id": "arrow-keys"
+   }
+  ],
+  "page": 533,
+  "pdf_page": 534,
+  "head": "nudge ~ подталкивание ~ dürtmek ~ “dürtmələmək”"
+ },
+ {
+  "id": "nul",
+  "term": "NUL",
+  "ru": "нуль",
+  "tr": "boş",
+  "az": "boş, sıfır",
+  "body": "qiyməti olmayan simvolun kodu. <i>NUL</i> simvolunun kompüter üçün mənası var: yaddaşda yer tutur, simvol kimi göndərilir və ötürülür, ancaq heç nə bildirmir, ekranda və ya kağızda yer tutmur və heç nə etmir. Verilən sahələrini tamamlamaq, sətirləri başa çatdırmaq və informasiya bloklarını bir-birindən ayırmaq üçün <i>NUL</i> çox tez-tez istifadə olunur. Kompüterlərin əksəriyyətində istifadə olunan ASCII yığınında <i>NUL</i>-un kodu 0 olur. Kompüter əməliyyatlarında <i>NUL</i> həm də ona göndərilən istənilən informasiyanı “tullayan” qurğu kimi istifadə oluna bilər, yəni kompüter üçün belə qurğu ekran və ya printer kimi fiziki “görünə” bilsə də, <i>NUL</i> alınmış lazımsız və ya test informasiyasını göndərmək üçün “zibil qabıdır”. <i>Bax</i>: <sc>ASCII</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCII",
+    "id": "ascii"
+   }
+  ],
+  "page": 533,
+  "pdf_page": 534,
+  "head": "NUL ~ нуль ~ boş ~ boş, sıfır"
+ },
+ {
+  "id": "null-character",
+  "term": "null character",
+  "body": "<i>Bax</i>: <sc>NUL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NUL",
+    "id": "nul"
+   }
+  ],
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null character"
+ },
+ {
+  "id": "null-cycle",
+  "term": "null cycle",
+  "ru": "пустой цикл",
+  "tr": "değersiz çevrim",
+  "az": "boş dövrə",
+  "body": "proqramın açılması (yerinə yetirilməsi) üçün gərəkli olan ən qısa zaman aralığı; yəni proqramın yeni verilənlər və ya göstərişlər (komandalar) yığınını emal etmədən “dövr keçməsi” üçün gərəkli olan zaman.",
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null cycle ~ пустой цикл ~ değersiz çevrim ~ boş dövrə"
+ },
+ {
+  "id": "null-modem",
+  "term": "null modem",
+  "aliases": [
+   "null modem cable"
+  ],
+  "ru": "нуль-модем",
+  "tr": "boş modem",
+  "az": "boş-modem (sıfır-modem)",
+  "body": "iki yanaşı duran kompüteri birləşdirmək üçün istifadə olunan xüsusi kabel; modemdən istifadə etmədən iki kompüter arasında faylların ötürülməsi məqsədilə tətbiq olunur. <i>Bax</i>: <sc>SERIAL PORT</sc>; <i>Tut</i>: <sc>MODEM ELIMINATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SERIAL PORT",
+    "id": "serial-port"
+   },
+   {
+    "type": "compare",
+    "text": "MODEM ELIMINATOR",
+    "id": "modem-eliminator"
+   }
+  ],
+  "figures": [
+   "N-11"
+  ],
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null modem (= null modem cable) ~ нуль-модем ~ boş modem ~ boş-modem (sıfır-modem)"
+ },
+ {
+  "id": "null-pointer",
+  "term": "null pointer",
+  "ru": "пустой указатель",
+  "tr": "boş göstergeç",
+  "az": "boş göstərici",
+  "body": "proqramlaşdırmada: sıfıra istinad. Göstəricinin belə qiyməti, məsələn, funksiyanın işinin uğursuz nəticəsini bildirə bilər. Bu qiymət çox zaman göstəriciyə başlanğıc, yaxud susqunluq qiyməti kimi mənimsədilir. <i>Bax</i>: <sc>POINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POINTER",
+    "id": "pointer"
+   }
+  ],
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null pointer ~ пустой указатель ~ boş göstergeç ~ boş göstərici"
+ },
+ {
+  "id": "null-string",
+  "term": "null string",
+  "ru": "пустая строка, нуль-строка",
+  "tr": "boş dizgi",
+  "az": "boş sətir",
+  "body": "heç bir simvolu olmayan sətir; uzunluğu sıfır olan sətir.",
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null string ~ пустая строка, нуль-строка ~ boş dizgi ~ boş sətir"
+ },
+ {
+  "id": "null-terminated-string",
+  "term": "null-terminated string",
+  "ru": "строка с завершающим нулём",
+  "tr": "boş karakter sonlandırmalı dizgi",
+  "az": "sıfır-sonluqlu sətir",
+  "body": "sonunda '0' terminal simvolu olan simvollar sətri (<sc>CHARACTER STRING</sc>). <i>Sıfır-sonluqlu sətirlərdən</i> C proqramlaşdırma dilində, UNIX və Windows əməliyyat sistemlərinin bir çox sistem proqramlarında istifadə olunur. <i>Bax</i>: <sc>ASCIIZ STRING, STRING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCIIZ STRING",
+    "id": "asciiz-string"
+   },
+   {
+    "type": "see",
+    "text": "STRING",
+    "id": "string"
+   }
+  ],
+  "page": 534,
+  "pdf_page": 535,
+  "head": "null-terminated string ~ строка с завершающим нулём ~ boş karakter sonlandırmalı dizgi ~ sıfır-sonluqlu sətir"
+ },
+ {
+  "id": "number-crunching",
+  "term": "number crunching",
+  "ru": "“молотилка чисел”, перемалывание чисел",
+  "tr": "yoğun hesap",
+  "az": "ədədlərin “üyüdülməsi”",
+  "body": "ədədi verilənlərin böyük massivinin emal olunması. <i>Ədədlərin “üyüdülməsi”</i> təkrar aparıla bilər və riyazi cəhətdən mürəkkəb ola bilər. O, ümumiyyətlə, giriş-çıxış funksiyaları ilə müqayisədə daxili emal üçün daha çox vaxt tələb edir. Böyük elektron cədvəllərdə hesablamalar zamanı, elmi-tətbiqi proqramlarda, mürəkkəb qrafik proqramlarda <i>ədədlərin “üyüdülməsinə”</i> daha çox ehtiyac var. Belə məsələləri yerinə yetirmək üçün ədədi so-prosessorlar kompüterin imkanlarını əhəmiyyətli dərəcədə artırır.",
+  "page": 534,
+  "pdf_page": 535,
+  "head": "number crunching ~ “молотилка чисел”, перемалывание чисел ~ yoğun hesap ~ ədədlərin “üyüdülməsi”"
+ },
+ {
+  "id": "numerical-analysis",
+  "term": "numerical analysis",
+  "ru": "численный анализ",
+  "tr": "sayısal analiz",
+  "az": "ədədi analiz",
+  "body": "riyaziyyatın riyazi formalaşdırılmış problemlərin həll üsullarının tapılmasına həsr olunmuş bölməsi; mücərrəd riyazi məsələlərin dəqiq və ya tətbiqi həllərinin tapılması üsullarının axtarılması. Kompüterlər öz sürətləri və hesablama imkanları hesabına belə araşdırmaları əhəmiyyətli dərəcədə genişləndirir və tezləşdirir.",
+  "page": 534,
+  "pdf_page": 535,
+  "head": "numerical analysis ~ численный анализ ~ sayısal analiz ~ ədədi analiz"
+ },
+ {
+  "id": "numeric-coprocessor",
+  "term": "numeric coprocessor",
+  "ru": "числовой сопроцессор",
+  "tr": "sayısal yardımcı işlemci",
+  "az": "ədədi so-prosessor",
+  "body": "<i>Sin</i>: <sc>FLOATING-POINT PROCESSOR, MATH COPROCESSOR</sc>; <i>Bax</i>: <sc>COPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "FLOATING-POINT PROCESSOR",
+    "id": "floating-point-processor"
+   },
+   {
+    "type": "synonym",
+    "text": "MATH COPROCESSOR",
+    "id": "math-coprocessor"
+   },
+   {
+    "type": "see",
+    "text": "COPROCESSOR",
+    "id": "coprocessor"
+   }
+  ],
+  "page": 535,
+  "pdf_page": 536,
+  "head": "numeric coprocessor ~ числовой сопроцессор ~ sayısal yardımcı işlemci ~ ədədi so-prosessor"
+ },
+ {
+  "id": "numeric-keypad",
+  "term": "numeric keypad",
+  "ru": "цифровая клавиатура",
+  "tr": "sayısal tuş takımı",
+  "az": "rəqəm klaviaturası",
+  "body": "klaviaturanın sağ hissəsində olan və ədədləri rahat daxil etmək üçün istifadə oluna bilən əlavə klavişlər bloku. <i>Rəqəm klaviaturası</i>, adətən, kompüter klaviaturalarının əksəriyyətində olur, ancaq ayrıca blok kimi də mövcuddur. Onun tərkibinə rəqəm klavişlərindən savayı, toplama, çıxma, vurma, bölmə və hətta ENTER klavişi də (adətən, klaviaturanın əsas hissəsində olan eyniadlı klavişdən fərqlənən) əlavə olunub. Çox zaman <i>rəqəm klaviaturasının</i> bir çox klavişlərinin ikili təyinatı olur; Num Lock indikatoru yananda bu klavişlərin ikili təyinatı olur: onlardan kursoru hərəkət etdirmək, sənədi aşağı-yuxarı səhifələmək, mətni artırmaq və uzaqlaşdırmaq üçün istifadə etmək olar.",
+  "figures": [
+   "N-12"
+  ],
+  "page": 535,
+  "pdf_page": 536,
+  "head": "numeric keypad ~ цифровая клавиатура ~ sayısal tuş takımı ~ rəqəm klaviaturası"
+ },
+ {
+  "id": "num-lock-key",
+  "term": "Num Lock key",
+  "expansion": "Numeric Lock key",
+  "ru": "клавиша Num Lock",
+  "tr": "Num Lock tuşu",
+  "az": "Num Lock klavişi",
+  "body": "IBM-uyumlu kompüterlərin klaviaturasında olan və rəqəm klaviaturasını ədədlərin daxil edilməsi rejimindən kursorun idarəolunması rejiminə və əksinə keçirən klaviş. Kursorun idarəolunması rejimi qoşulduqda rəqəm klavişləri ədədləri daxil etmək, söndürüldükdə isə kursoru idarə etmək üçün istifadə olunur. <i>Bax</i>: <sc>NUMERIC KEYPAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NUMERIC KEYPAD",
+    "id": "numeric-keypad"
+   }
+  ],
+  "page": 535,
+  "pdf_page": 536,
+  "head": "Num Lock key (Numeric Lock key) ~ клавиша Num Lock ~ Num Lock tuşu ~ Num Lock klavişi"
+ },
+ {
+  "id": "nvm",
+  "term": "NVM",
+  "body": "<i>Bax</i>: <sc>NONVOLATILE MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NONVOLATILE MEMORY",
+    "id": "nonvolatile-memory"
+   }
+  ],
+  "page": 535,
+  "pdf_page": 536,
+  "head": "NVM"
+ },
+ {
+  "id": "nvram",
+  "term": "NVRAM",
+  "body": "<i>Bax</i>: <sc>NONVOLATILE MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NONVOLATILE MEMORY",
+    "id": "nonvolatile-memory"
+   }
+  ],
+  "page": 535,
+  "pdf_page": 536,
+  "head": "NVRAM"
+ }
+]

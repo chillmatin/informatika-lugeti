@@ -1,0 +1,5414 @@
+[
+ {
+  "id": "r",
+  "term": "R",
+  "body": "<b>1.</b> Elektron poçtda: “are” kəlməsinin abreviaturası; məsələn: “U R wrong” (“Siz yanılırsınız”). <b>2.</b> <i>Bax</i>: <sc>RESISTANCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RESISTANCE",
+    "id": "resistance"
+   }
+  ],
+  "page": 616,
+  "pdf_page": 617,
+  "head": "R"
+ },
+ {
+  "id": "race-condition",
+  "term": "race condition",
+  "aliases": [
+   "race hazard"
+  ],
+  "ru": "состояние гонок",
+  "tr": "yarış durumu",
+  "az": "yarış durumu",
+  "body": "çoxaxınlı sistem və ya tətbiqi proqramın düzgün layihələndirilməməsi nəticəsində yaranan xəta; belə ki, sistemin, yaxud tətbiqi proqramın işi kodun hissələrinin hansı ardıcıllıqla yerinə yetirilməsindən asılı olur; məsələn, Java dilindəki aşağıdakı kod nümunəsinə baxaq: <code>int x;</code>\n<code><i>// Axın 1:</i></code>\n<code>while (!stop)</code>\n<code>{</code>\n<code>x++;</code>\n<code>…</code>\n<code>}</code>\n<code><i>// Axın 2:</i></code>\n<code>while (!stop)</code>\n<code>{</code>\n<code>if (x%2 == 0)</code>\n<code>System.out.println(\"x=\" + x);</code>\n<code>…</code>\n<code>}</code>\nTutaq ki, <code>x = 0</code>. Fərz edək ki, proqramın icrası bu ardıcıllıqla baş verir: 1. Axın 2-də <code>if</code> operatoru <code>x</code>-in cüt olub-olmadığını yoxlayır. 2. Axın 1-də <code>x++</code> operatoru <code>x</code>-i bir vahid artırır. 3. Axın 2-də çıxış operatoru çıxışa <code>\"x=1\"</code> verir, baxmayaraq ki cütlük yoxlamasından keçdiyindən çıxış tək ədəd olmamalı idi.\nBelə vəziyyətdən çıxmağın ən sadə yolu <code>x</code> dəyişənini başqa bir lokal dəyişənə köçürməkdir. <code><i>// Axın 2:</i></code>\n<code>while (!stop)</code>\n<code>{</code>\n<code>int cached_x = x;</code>\n<code>if (cached_x%2 == 0)</code>\n<code>System.out.println(\"x=\" +</code>\n<code>cached_x);</code>\n<code>…</code>\n<code>}</code>",
+  "page": 616,
+  "pdf_page": 617,
+  "head": "race condition (= race hazard) ~ состояние гонок ~ yarış durumu ~ yarış durumu"
+ },
+ {
+  "id": "rack",
+  "term": "rack",
+  "ru": "стойка",
+  "tr": "raf",
+  "az": "rəf",
+  "body": "kompüter və (və ya) şəbəkə avadanlıqlarını quraşdırmaq üçün metal konstruksiya. Taxçaların eni, adətən, 19 və ya 23 düym olur (19 düym = 48.26 sm, 23 düym = 58.42 sm). <i>Bax</i>: <sc>RACK-MOUNTED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RACK-MOUNTED",
+    "id": "rack-mounted"
+   }
+  ],
+  "figures": [
+   "R-01"
+  ],
+  "page": 616,
+  "pdf_page": 617,
+  "head": "rack ~ стойка ~ raf ~ rəf"
+ },
+ {
+  "id": "rack-mounted",
+  "term": "rack-mounted",
+  "ru": "смонтированный в стойке",
+  "tr": "raf yapısında",
+  "az": "rəfə quraşdırılmış",
+  "body": "standar enli metal karkasa, yaxud bölməyə quraşdırılmaq üçün düzəldilmiş avadanlıq elementi. <i>Bax</i>: <sc>RACK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RACK",
+    "id": "rack"
+   }
+  ],
+  "page": 616,
+  "pdf_page": 617,
+  "head": "rack-mounted ~ смонтированный в стойке ~ raf yapısında ~ rəfə quraşdırılmış"
+ },
+ {
+  "id": "radial-fill",
+  "term": "radial fill",
+  "ru": "радиальная заливка",
+  "tr": "radyal doldurma",
+  "az": "radial doldurma",
+  "body": "qrafik obyektin iki rənglə elə doldurulma üsuludur ki, bu halda bir mərkəzdə olan rənglərdən biri tədricən ətrafdakı o biri rəngə keçir. <i>Bax</i>: <sc>FOUNTAIN FILL</sc>; <i>Tut</i>: <sc>LINEAR FILL, UNIFORM FILL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FOUNTAIN FILL",
+    "id": "fountain-fill"
+   },
+   {
+    "type": "compare",
+    "text": "LINEAR FILL",
+    "id": "linear-fill"
+   },
+   {
+    "type": "compare",
+    "text": "UNIFORM FILL",
+    "id": "uniform-fill"
+   }
+  ],
+  "figures": [
+   "R-02"
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radial fill ~ радиальная заливка ~ radyal doldurma ~ radial doldurma"
+ },
+ {
+  "id": "radian",
+  "term": "radian",
+  "ru": "радиан",
+  "tr": "radyan",
+  "az": "radian",
+  "body": "triqonometriyada: uzunluğu radiusa bərabər qövs ayıran iki radius arasındakı bucağın ölçü vahidi. 1 <i>radian</i> təqribən 57.2958 dərəcəyə, π/2 radian isə düz bucağa bərabərdir. <i>Tut</i>: <sc>DEGREE MEASURE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DEGREE MEASURE",
+    "id": "degree-measure"
+   }
+  ],
+  "figures": [
+   "R-03"
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radian ~ радиан ~ radyan ~ radian"
+ },
+ {
+  "id": "radio-button",
+  "term": "radio button",
+  "ru": "кнопка-переключатель",
+  "tr": "radyo düğmesi",
+  "az": "radio düyməsi",
+  "body": "qrafik istifadəçi interfeysində: adətən, dialoq boksunun bölümündə parametrlərdən birinin seçilməsi vasitəsi; bu halda siyahıdakı parametrlərdən yalnız birini seçmək olar. Başqa seçim vasitəsi olan yoxlama bokslarında <sc>(CHECK BOX)</sc> birdəfəyə bir neçə parametri aktivləşdirmək olar. Adi halda kiçik dairəcik şəklində olan <i>radio düyməsini</i> aktivləşdirdikdə dairəciyin içərisində nöqtə əmələ gəlir. <i>Radio düyməsi</i> radioaparatura düymələrinə bənzədiyinə görə belə adlandırılıb: hər hansı düymənin seçilməsi ondan qabaq seçilmiş düyməni “söndürür”. <i>Bax</i>: <sc>BUTTON, CHECK BOX;</sc> <i>Sin</i>: <sc>OPTION BUTTON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUTTON",
+    "id": "button"
+   },
+   {
+    "type": "see",
+    "text": "CHECK BOX",
+    "id": "check-box"
+   },
+   {
+    "type": "synonym",
+    "text": "OPTION BUTTON",
+    "match": "fuzzy",
+    "id": "option-buttons"
+   }
+  ],
+  "figures": [
+   "R-04"
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radio button ~ кнопка-переключатель ~ radyo düğmesi ~ radio düyməsi"
+ },
+ {
+  "id": "radio-frequency",
+  "term": "radio frequency",
+  "expansion": "RF",
+  "ru": "диапазон радиоволн",
+  "tr": "yüksek frekans, yüksek sıklık",
+  "az": "radio tezliyi",
+  "body": "tezliyi 10 kHs-dən 3000 GHs-ə kimi və uyğun olaraq dalğa uzunluğu 30 km-dən 1 mm-dək olan elektromaqnit spektrinin diapazonu. <i>Bax</i>: <sc>ELECTROMAGNETIC SPECTRUM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROMAGNETIC SPECTRUM",
+    "id": "electromagnetic-spectrum"
+   }
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radio frequency (RF) ~ диапазон радиоволн ~ yüksek frekans, yüksek sıklık ~ radio tezliyi"
+ },
+ {
+  "id": "radius",
+  "term": "RADIUS",
+  "expansion": "Remote Authentication in Dial-In User Service",
+  "body": "mərkəzləşdirilmiş tanımanı (<sc>AUTHENTICATION</sc>), yetkiləndirməni (<sc>AUTHORIZATION</sc>) və uçotu (<sc>ACCOUNTING</sc>) həyata keçirmək üçün nəzərdə tutulmuş şəbəkə protokolu. Məlumatların mərkəzi platforma və avadanlıq arasında ötürülməsi üçün işlənib hazırlanıb. Bu protokoldan konkret istifadəçinin (abunəçinin) istifadə etdiyi resursların tarifikasiyası sistemində istifadə olunur. <i>Bax</i>: <sc>AAA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AAA",
+    "id": "aaa"
+   }
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "RADIUS (Remote Authentication in Dial-In User Service)"
+ },
+ {
+  "id": "radix",
+  "term": "radix",
+  "ru": "основание системы счисления",
+  "tr": "sayı sisteminin tabanı",
+  "az": "say sisteminin əsası",
+  "body": "konkret say sisteminin əsası olan ədəd, məsələn, ikilik say sistemində <i>əsas</i> 2, onluqda 10, səkkizlikdə 8, onaltılıqda 16-dır. <i>Bax</i>: <sc>BASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASE",
+    "id": "base"
+   }
+  ],
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radix ~ основание системы счисления ~ sayı sisteminin tabanı ~ say sisteminin əsası"
+ },
+ {
+  "id": "radix-point",
+  "term": "radix point",
+  "ru": "разделитель целой и дробной части числа",
+  "tr": "taban noktası",
+  "az": "ədədin tam və kəsr hissələrini ayıran nöqtə",
+  "body": "ədədin tam hissəsini kəsr hissəsindən ayıran nöqtə, yaxud başqa işarə. Azərbaycanda belə <i>ayırıcı</i> olaraq vergül işlədilsə də, bu kitabda beynəlxalq praktikaya uyğun olaraq nöqtə istifadə edilib (məsələn: 1.33).",
+  "page": 617,
+  "pdf_page": 618,
+  "head": "radix point ~ разделитель целой и дробной части числа ~ taban noktası ~ ədədin tam və kəsr hissələrini ayıran nöqtə"
+ },
+ {
+  "id": "radix-sort",
+  "term": "radix sort",
+  "ru": "поразрадная сортировка",
+  "tr": "taban sıralaması",
+  "az": "mərtəbəli çeşidləmə",
+  "body": "<i>Bax</i>: <sc>DIGITAL SORT, RADIX SORTING ALGORITHM.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITAL SORT",
+    "id": "digital-sort"
+   },
+   {
+    "type": "see",
+    "text": "RADIX SORTING ALGORITHM",
+    "id": "radix-sorting-algorithm"
+   }
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "radix sort ~ поразрадная сортировка ~ taban sıralaması ~ mərtəbəli çeşidləmə"
+ },
+ {
+  "id": "radix-sorting-algorithm",
+  "term": "radix sorting algorithm",
+  "ru": "алгоритм поразрядной сортировки",
+  "tr": "taban sıralaması algoritması",
+  "az": "mərtəbəli çeşidləmə alqoritmi",
+  "body": "çeşidləməni qruplaşdırılan elementlərlə onların açarlarının ardıcıl komponentlərinə görə gerçəkləşdirən çeşidləmə alqoritmi; məsələn, 0-dan 999-dək ədədlərin çeşidlənməsinə baxaq: birinci siyahı yüzlük mərtəbələrinə görə çeşidlənərək 10 siyahıya ayrılır, sonra bu siyahıların hər biri eyni zamanda onluq mərtəbələrinə görə çeşidlənərək 10 siyahıya ayrılır və nəhayət, bu siyahıların hər biri təklik mərtəbəsinə görə çeşidlənir. Bu alqoritm, adətən, ikilik ədədlərin çeşidlənməsində daha səmərəli olur, çünki siyahılara ayırma, sadəcə, ədədlərin böyük bitlərinin müəyyənləşdirilməsiylə aparılır, siyahıların sayı isə heç vaxt ikidən artıq olmur.",
+  "figures": [
+   "R-05"
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "radix sorting algorithm ~ алгоритм поразрядной сортировки ~ taban sıralaması algoritması ~ mərtəbəli çeşidləmə alqoritmi"
+ },
+ {
+  "id": "rag",
+  "term": "rag",
+  "body": "<i>Bax</i>: <sc>RAGGED MARGIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RAGGED MARGIN",
+    "id": "ragged-margin"
+   }
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "rag"
+ },
+ {
+  "id": "ragged-left",
+  "term": "ragged left",
+  "body": "<i>Sin</i>: <sc>RIGHT-JUSTIFIED</sc>; <i>Bax</i>: <sc>RAGGED MARGIN</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "RIGHT-JUSTIFIED"
+   },
+   {
+    "type": "see",
+    "text": "RAGGED MARGIN",
+    "id": "ragged-margin"
+   }
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "ragged left"
+ },
+ {
+  "id": "ragged-margin",
+  "term": "ragged margin",
+  "ru": "рваный край",
+  "tr": "düzensiz kenar",
+  "az": "cırılmış qıraq",
+  "body": "səhifənin sol, yaxud sağ qırağına görə düzləndirilməmiş sətir. Adətən, mətnin hər iki qırağa görə düzləndirilməsindən istifadə olunsa da, bəzən <i>cırılmış qıraqdan</i> da (məsələn, reklamlarda) istifadə olunur. <i>Bax</i>: <sc>CENTER, LEFT-JUSTIFY, RIGHT-JUSTIFY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CENTER",
+    "id": "center"
+   },
+   {
+    "type": "see",
+    "text": "LEFT-JUSTIFY",
+    "id": "left-justify"
+   },
+   {
+    "type": "see",
+    "text": "RIGHT-JUSTIFY",
+    "id": "right-justify"
+   }
+  ],
+  "figures": [
+   "R-06"
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "ragged margin ~ рваный край ~ düzensiz kenar ~ cırılmış qıraq"
+ },
+ {
+  "id": "ragged-right",
+  "term": "ragged right",
+  "body": "<i>Sin</i>: <sc>LEFT-JUSTIFIED</sc>; <i>Bax</i>: <sc>RAGGED MARGIN</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "LEFT-JUSTIFIED"
+   },
+   {
+    "type": "see",
+    "text": "RAGGED MARGIN",
+    "id": "ragged-margin"
+   }
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "ragged right"
+ },
+ {
+  "id": "raid",
+  "term": "RAID",
+  "pron": "reyd",
+  "expansion": "Redundant Array of Independent Disks",
+  "ru": "избыточный массив независимых дисков",
+  "tr": "bağımsız disklerin artıklıklı dizisi",
+  "az": "asılı olmayan disklərin artıqlıqlı massivi",
+  "body": "bir neçə diskdən (yaddasaxlama qurğusundan) ibarət olan, kontroller tərəfindən idarə edilən, bir-biri ilə sürətli kanallarla bağlı olan və xarici sistem tərəfindən vahid tam kimi qəbul edilən massiv. <i>RAID</i> termini ilk dəfə 1987-ci ildə Kaliforniya Universitetinin (Berkli) əməkdaşları David A.Patterson və Randy H.Katz tərəfindən təklif olunub. “RAID” abreviaturası ilk çağlar “redundant array of inexpensive disks” (“baha olmayan disklərin artıqlıqlı massivi”) kimi yozulurdu, çünki onlar RAM-dan xeyli ucuz idi. Sonradan massivlər üçün bahalı avadanlıqlardan da istifadə olunduğundan termin “redundant array of independent disks” (“asılı olmayan disklərin artıqlıqlı massivi”) kimi yozulmağa başlandı. Sıradançıxmalara dayanıqlılığı və məhsuldarlığı təmin etmək üçün <i>RAID</i> massivlərindən istifadə olunur. Belə ki, disklərdən hər hansı biri sıradan çıxdıqda digər sərt disk işləyir, yaxud disklərin birində korlanmış verilənlər o biri disklər vasitəsilə avtomatik bərpa olunur. <i>RAID-</i>in 8 səviyyəsi müəyyən edilib (müxtəlif kombinasiyalar da mövcuddur) və standart kimi qəbul olunub:\n1. RAID 0 2. RAID 1 3. RAID 2 4. RAID 3 5. RAID 4 6. RAID 5 7. RAID 6 8. RAID 7\n<b>RAID 0</b>. Bu səviyyədə massiv iki sərt diskdən ibarət olur və onlara informasiya eyni zamanda daxil olur. İnformasiyanın yazılışı isə belə baş verir: verilənlər bloklara ayrılır (A1, A2, ...) və növbələnməklə eyni zamanda iki diskə (A1 birinci, A2 ikinci, A3 birinci və s.) yazılır. Bu səviyyə təhlükəsizlik baxımından etibarsız olsa da, məhsuldarlıq baxımından bir disklə müqayisədə üstündür. <b>RAID 1</b>. İki sərt diskin bu massivini Mirroring (Güzgülü) də adlandırırlar, çünki bir diskdəki verilənlər digər diskdə də təkrarlanır, sanki bir disk o birinin güzgü əksidir. Bu halda sərt disklərdən biri sıradan çıxarsa, o, ikincidən istifadə etməklə başqa disklə əvəzlənir.\n<b>RAID 2</b>. Bu massivdə disklər iki qrupa bölünür: verilənlər üçün disklər və səhvlərin düzəldilməsi kodları üçün disklər. Əgər verilənlər <i>N</i> diskdə saxlanırsa, səhvlərin düzəldilməsi kodları üçün <i>N</i>–1 sayda disk lazım gələcək. Verilənlər, RAID 0 massivində olduğu kimi, verilənlər üçün nəzərdə tutulmuş disklərə yazılır. Qəza baş verdikdə səhvlərin düzəldilməsi kodları üçün disklərdə saxlanılan kodlardan istifadə edilməklə informasiya bərpa olunur. Bunun üçün Hemminq metodundan istifadə edilir. RAID 2 massivi xətaları dərhal düzəltməyə imkan verir, məhz buna görə də bu massivdə belə “israfçılığ”a yol verilir.",
+  "figures": [
+   "p620-2",
+   "p620-3",
+   "R-07"
+  ],
+  "page": 618,
+  "pdf_page": 619,
+  "head": "RAID <reyd> (Redundant Array of Independent Disks ~ избыточный массив независимых дисков ~ bağımsız disklerin artıklıklı dizisi ~ asılı olmayan disklərin artıqlıqlı massivi)"
+ },
+ {
+  "id": "railroad-diagram",
+  "term": "railroad diagram",
+  "ru": "железнодорожная диаграмма",
+  "tr": "demiryolu diyagramı",
+  "az": "dəmiryolu diaqramı",
+  "body": "<i>Bax</i>: <sc>SYNTAX DIAGRAM</sc><b>.</b>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SYNTAX DIAGRAM",
+    "id": "syntax-diagram"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "railroad diagram ~ железнодорожная диаграмма ~ demiryolu diyagramı ~ dəmiryolu diaqramı"
+ },
+ {
+  "id": "ram",
+  "term": "RAM",
+  "expansion": "random access memory",
+  "ru": "оперативная память, оперативное запоминающее устройство (ОЗУ), память прямого доступа, память с произвольной выборкой",
+  "tr": "rastgele erişimli bellek",
+  "az": "ixtiyari erişimli yaddaş, operativ yaddaş",
+  "body": "birbaşa mərkəzi prosessorla bağlı olan və onun əməliyyatlarında bilavasitə iştirak edən, verilənləri saxlamaq üçün nəzərdə tutulmuş yaddasaxlama qurğusu. Kompüterin <i>operativ yaddaşına</i> informasiyanı yazmaq, sonra isə yazılmış verilənləri oxumaq olar. “İxtiyari” (random) sözü kompüterin istənilən an ardıcıl olaraq bütün yaddaşı “gözdən keçirmədən” yaddaşın ixtiyari ünvanlanan vahidinə müraciət edə bilməsini göstərir. <i>Operativ yaddaş</i> dedikdə çox zaman kompüterin içərisində olan və tutumu kilobaytlarla, yaxud meqabaytlarla ölçülən mikrosxem nəzərdə tutulur. Ancaq <i>ixtiyari erişimli yaddaş</i> terminindən maqnit diskləri kimi istənilən yaddasaxlama qurğusunu və hətta insan beynini bildirmək üçün istifadə etmək olar. <i>İxtiyari erişimli yaddaş</i>, adətən, yüksəksürətli olur və verilənləri, proqram kodlarını müvəqqəti saxlamaq üçün nəzərdə tutulub. Kompüteri yenidən yüklədikdə verilənlərin itməməsi üçün onları <i>ixtiyari erişimli yaddaşdan</i> sərt diskə köçürmək lazımdır. <i>Tut</i>: <sc>CORE, EPROM, FLASH MEMORY, PROM, ROM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CORE",
+    "id": "core"
+   },
+   {
+    "type": "compare",
+    "text": "EPROM",
+    "id": "eprom"
+   },
+   {
+    "type": "compare",
+    "text": "FLASH MEMORY",
+    "id": "flash-memory"
+   },
+   {
+    "type": "compare",
+    "text": "PROM",
+    "id": "prom"
+   },
+   {
+    "type": "compare",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM (random access memory) ~ оперативная память, оперативное запоминающее устройство (ОЗУ), память прямого доступа, память с произвольной выборкой ~ rastgele erişimli bellek ~ ixtiyari erişimli yaddaş, operativ yaddaş"
+ },
+ {
+  "id": "rambus",
+  "term": "Rambus",
+  "body": "<i>Bax</i>: <sc>RDRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RDRAM",
+    "id": "rdram"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "Rambus"
+ },
+ {
+  "id": "ram-card",
+  "term": "RAM card",
+  "ru": "плата оперативной памяти",
+  "tr": "REB kartı",
+  "az": "operativ yaddaş kartı",
+  "body": "kompüterin operativ yaddaşının və yaddaş ünvanlarının kodunu açmaq üçün gərəkli məntiqi interfeysin yerləşdiyi yardımçı lövhə.",
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM card ~ плата оперативной памяти ~ REB kartı ~ operativ yaddaş kartı"
+ },
+ {
+  "id": "ram-cartridge",
+  "term": "RAM cartridge",
+  "body": "<i>Bax</i>: <sc>MEMORY CARTRIDGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MEMORY CARTRIDGE",
+    "id": "memory-cartridge"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM cartridge"
+ },
+ {
+  "id": "ram-chip",
+  "term": "RAM chip",
+  "ru": "микросхема оперативной памяти",
+  "tr": "REB yongası",
+  "az": "operativ yaddaş mikrosxemi",
+  "body": "yarımkeçirici dinamik və statik yaddasaxlama qurğusu. <i>Bax</i>: <sc>DYNAMIC RAM, STATIC RAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DYNAMIC RAM",
+    "id": "dynamic-ram"
+   },
+   {
+    "type": "see",
+    "text": "STATIC RAM",
+    "id": "sram"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM chip ~ микросхема оперативной памяти ~ REB yongası ~ operativ yaddaş mikrosxemi"
+ },
+ {
+  "id": "ram-disk",
+  "term": "RAM disk",
+  "ru": "виртуальный диск",
+  "tr": "REB diski",
+  "az": "virtual disk",
+  "body": "əslində operativ yaddaşın bir hissəsi olan, ancaq xüsusi proqramın (virtual disk drayverlərinin) köməyi ilə əməliyyat sistemi tərəfindən əlavə disk qurğusu kimi qəbul edilən yaddaş sahəsi. Əməliyyat sistemi belə disksürəndən verilənləri adi qaydada oxuyur və yazır, proqram isə verilənləri yaddaşa yazır və onların yaddaşdan seçilməsini gerçəkləşdirir. <i>Virtual disk</i> çox sürətlə işləyir, lakin operativ yaddaşın müəyyən hissəsini tutur. Operativ yaddaş isə enerjidən asılı olduğundan orada verilənlər enerji kəsilənədək qalır. Portativ kompüterlərin əksər istehsalçıları batareyadan qidalanan operativ yaddaşdan istifadə edən <i>virtual disk</i> təklif edirlər ki, bu da göstərilən problemdən qaçmağa imkan verir. <i>Tut</i>: <sc>DISK CACHE</sc>; <i>Bax</i>: <sc>CMOS RAM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DISK CACHE",
+    "id": "disk-cache"
+   },
+   {
+    "type": "see",
+    "text": "CMOS RAM"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM disk ~ виртуальный диск ~ REB diski ~ virtual disk"
+ },
+ {
+  "id": "ram-refresh",
+  "term": "RAM refresh",
+  "body": "<i>Bax</i>: <sc>REFRESH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REFRESH",
+    "id": "refresh"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM refresh"
+ },
+ {
+  "id": "ram-resident-program",
+  "term": "RAM-resident program",
+  "body": "<i>Bax</i>: <sc>TERMINATE-AND-STAY-RESIDENT PROGRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERMINATE-AND-STAY-RESIDENT PROGRAM",
+    "id": "terminate-and-stay-resident-program"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "RAM-resident program"
+ },
+ {
+  "id": "random-access",
+  "term": "random access",
+  "ru": "произвольный доступ",
+  "tr": "rastgele erişim",
+  "az": "ixtiyari erişim",
+  "body": "verilənlərin bütün elementlərinə (sözlər, yazılar, bloklar) eyni cür erişilən və göstərilmiş elementə erişmək üçün başqa elementlərə baxmağa gərək olmadığı erişmə üsulu. Başqa sözlə, bu elə erişmədir ki, müraciət müddəti ünvandan, yəni verilənlərin yerləşmə yerindən asılı olmur. <i>İxtiyari erişimdə</i> infomasiya istənilən ardıcıllıqla oxuna bilər; məsələn, kompakt-diskdən hər hansı mahnının seçilib səsləndirilməsi <i>ixtiyari erişimli</i> olur. Əksinə, kasetli maqnitofonda hər hansı mahnıya çatmaq üçün kaset başlanğıcdan “gözdən keçirilməlidir”. <i>Sin</i>: <sc>DIRECT ACCESS, IMMEDIATE ACCESS</sc>; <i>Tut</i>: <sc>INDEXED SEQUENTIAL ACCESS METHOD, SEQUENTIAL ACCESS</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DIRECT ACCESS",
+    "id": "direct-access"
+   },
+   {
+    "type": "synonym",
+    "text": "IMMEDIATE ACCESS",
+    "id": "immediate-access"
+   },
+   {
+    "type": "compare",
+    "text": "INDEXED SEQUENTIAL ACCESS METHOD",
+    "id": "indexed-sequential-access-method"
+   },
+   {
+    "type": "compare",
+    "text": "SEQUENTIAL ACCESS",
+    "id": "sequential-access"
+   }
+  ],
+  "page": 620,
+  "pdf_page": 621,
+  "head": "random access ~ произвольный доступ ~ rastgele erişim ~ ixtiyari erişim"
+ },
+ {
+  "id": "random-access-memory",
+  "term": "random access memory",
+  "ru": "оперативное запоминающее устройство",
+  "tr": "rastgele erişimli bellek",
+  "az": "ixtiyari erişimli yaddaş",
+  "body": "<i>Bax</i>: <sc>RAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RAM",
+    "id": "ram"
+   }
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "random access memory ~ оперативное запоминающее устройство ~ rastgele erişimli bellek ~ ixtiyari erişimli yaddaş"
+ },
+ {
+  "id": "random-noise",
+  "term": "random noise",
+  "ru": "случайный шум",
+  "tr": "rastgele uğultu",
+  "az": "təsadüfi uğultu",
+  "body": "amplitudası ilə zaman arasında əlaqənin olmadığı və təsadüfi tezliklər çoxluğundan ibarət olan siqnal. <i>Bax</i>: <sc>NOICE, PINK NOICE, WHITE NOICE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NOICE",
+    "id": "noice"
+   },
+   {
+    "type": "see",
+    "text": "PINK NOICE",
+    "match": "fuzzy",
+    "id": "pink-noise"
+   },
+   {
+    "type": "see",
+    "text": "WHITE NOICE",
+    "match": "fuzzy",
+    "id": "white-noise"
+   }
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "random noise ~ случайный шум ~ rastgele uğultu ~ təsadüfi uğultu"
+ },
+ {
+  "id": "random-number-generation",
+  "term": "random number generation",
+  "ru": "генерирование случайных чисел",
+  "tr": "rasgele sayı üretimi",
+  "az": "təsadüfi ədədlərin generasiyası",
+  "body": "qabaqcadan bilinməyən ədədlər ardıcıllığının, yaxud sırasının yaradılması; verilmiş zaman anında və verilmiş yerdə istənilən ədədin meydana çıxması eyni ehtimallıdır. Buna görə də <i>təsadüfi ədədlərin generasiyası</i> praktik olaraq mümkün deyil, bu prosesi isə <i>psevdo-təsadüfi ədədlərin generasiyası</i> adlandırmaq daha düzgün olardı.",
+  "page": 621,
+  "pdf_page": 622,
+  "head": "random number generation ~ генерирование случайных чисел ~ rasgele sayı üretimi ~ təsadüfi ədədlərin generasiyası"
+ },
+ {
+  "id": "range",
+  "term": "range",
+  "ru": "диапазон, интервал",
+  "tr": "aralık",
+  "az": "diapazon, aralıq",
+  "body": "elektron cədvəllərdə: eyni cür işlənmə üçün seçilmiş xanalar bloku. Xanalar <i>diapazon</i> bir neçə sütunun sətirlərini əhatə edə bilər, ancaq onun bütün xanaları qonşu olmalı, yaxud, heç olmasa, ortaq sərhədləri olmalıdır. <i>Diapazon</i> bir əməliyyatla bir neçə xananı emal etməyə imkan verir, məsələn, xanaları eyni cür formatlamaq, onlara eyni verilənləri daxil etmək, onları bir blokda qruplaşdırmaq, yaxud düsturla birləşdirmək. Ümumi anlamda: <i>diapazon</i>, göstərilmiş aşağı və yuxarı qiymətlər arasındakı elementlər yığınıdır.",
+  "page": 621,
+  "pdf_page": 622,
+  "head": "range ~ диапазон, интервал ~ aralık ~ diapazon, aralıq"
+ },
+ {
+  "id": "raster",
+  "term": "raster",
+  "ru": "растр",
+  "tr": "ızgara",
+  "az": "rastr",
+  "body": "ekranda və ya kağız daşıyıcıda piksellər matrisi şəklində təqdim olunmuş diskret görüntü. Piksellərin fəzada yerləşməsindən asılı olaraq, <i>rastrların</i> müxtəlif növləri var: kvadrat, düzbucaqlı, heksaqonal və s. Piksellərin yerini təsvir etmək üçün, adətən, başlanğıcı ekranın sol yuxarı küncündə olan koordinat sistemindən istifadə olunur. <i>Rastr</i> çözümlülük (<sc>RESOLUTION</sc>), yəni vahid uzunluğa düşən piksellərin sayı (<sc>DPI</sc>), rəng dərinliyi (<sc>COLOR DEPTH</sc>) və başqa parametrlərlə xarakterizə olunur. <i>Bax</i>: <sc>PALETTE, RASTER DISPLAY, RASTER GRAPHICS, RASTER IMAGE, RASTERIZATION.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PALETTE",
+    "id": "palette"
+   },
+   {
+    "type": "see",
+    "text": "RASTER DISPLAY",
+    "id": "raster-display"
+   },
+   {
+    "type": "see",
+    "text": "RASTER GRAPHICS",
+    "id": "raster-graphics"
+   },
+   {
+    "type": "see",
+    "text": "RASTER IMAGE",
+    "id": "raster-image"
+   },
+   {
+    "type": "see",
+    "text": "RASTERIZATION",
+    "id": "rasterization"
+   }
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "raster ~ растр ~ ızgara ~ rastr"
+ },
+ {
+  "id": "raster-display",
+  "term": "raster display",
+  "ru": "растровый дисплей",
+  "tr": "ızgara görüntü birimi",
+  "az": "rastr displeyi",
+  "body": "ekranda görüntünü yuxarıdan aşağıya, hündürlüyü ekranın əks edilən ən kiçik elementinə bərabər olan üfüqi darama sətirlərinin sırası şəklində göstərən, hər bir darama sətrinin içərisində isə ayrı-ayrı pikselləri işıqlana bilən displey (elektron-şüa borusu). Kompüterlərin əksəriyyətinin displeyi və televizor monitorları <i>rastr displeyləridir</i>. <i>Tut</i>: <sc>VECTOR DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VECTOR DISPLAY",
+    "id": "vector-display"
+   }
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "raster display ~ растровый дисплей ~ ızgara görüntü birimi ~ rastr displeyi"
+ },
+ {
+  "id": "raster-graphics",
+  "term": "raster graphics",
+  "ru": "растровая графика",
+  "tr": "ızgara grafik",
+  "az": "rastr qrafikası",
+  "body": "görüntünün sətirlər və sütunlar boyunca paylanmış tünd və açıq nöqtələr (piksellər) yığını şəklində yaradılması üsulu. <i>Tut</i>: <sc>VECTOR GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VECTOR GRAPHICS",
+    "id": "vector-graphics"
+   }
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "raster graphics ~ растровая графика ~ ızgara grafik ~ rastr qrafikası"
+ },
+ {
+  "id": "raster-image",
+  "term": "raster image",
+  "ru": "растровое изображение",
+  "tr": "ızgara görüntü",
+  "az": "rastr görüntüsü",
+  "body": "ekranda, yaxud faylda müxtəlif rəngə və parlaqlığa malik düzbucaqlı piksellərin kombinasiyasından ibarət olan görüntü. <i>Bax</i>: <sc>RASTER GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RASTER GRAPHICS",
+    "id": "raster-graphics"
+   }
+  ],
+  "figures": [
+   "R-08"
+  ],
+  "page": 621,
+  "pdf_page": 622,
+  "head": "raster image ~ растровое изображение ~ ızgara görüntü ~ rastr görüntüsü"
+ },
+ {
+  "id": "raster-image-processor",
+  "term": "raster image processor",
+  "expansion": "RIP",
+  "ru": "процессор растрового изображения",
+  "tr": "ızgara görüntü işlemcisi",
+  "az": "rastr görüntüsü prosessoru",
+  "body": "vektor qrafikasını və mətni rastr görüntüsünə çevirmək üçün nəzərdə tutulmuş xüsusi proqram təminatının idarəsi altında işləyən hesablayıcı mikroelektron qurğu. <i>Rastr görüntüsü prosessorundan</i> səhifəli çap qurğularında, fotoyığım maşınlarında və elektrostatik plotterlərdə istifadə olunur; onlar səhifədəki hər bir nöqtəni müəyyənləşdirir və ya nöqtəni boş saxlayır, ya da doldurur.",
+  "page": 621,
+  "pdf_page": 622,
+  "head": "raster image processor (RIP) ~ процессор растрового изображения ~ ızgara görüntü işlemcisi ~ rastr görüntüsü prosessoru"
+ },
+ {
+  "id": "rasterization",
+  "term": "rasterization",
+  "ru": "растеризация",
+  "tr": "ızgaralama",
+  "az": "pikselləşdirmə, rasterləşdirmə",
+  "body": "vektor qrafikasının, bitlər yığını kimi yazıla və emal edilə bilən nöqtələrdən (piksellərdən) ibarət olan ekvivalent rastr qrafikalarına çevrilməsi. <i>Bax</i>: <sc>PIXEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PIXEL",
+    "id": "pixel"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "rasterization ~ растеризация ~ ızgaralama ~ pikselləşdirmə, rasterləşdirmə"
+ },
+ {
+  "id": "raster-scan-display",
+  "term": "raster-scan display",
+  "ru": "дисплей с растровой разверткой",
+  "tr": "çizgi tarama",
+  "az": "rastr-darama displeyi",
+  "body": "<i>Bax</i>: <sc>RASTER DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RASTER DISPLAY",
+    "id": "raster-display"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "raster-scan display ~ дисплей с растровой разверткой ~ çizgi tarama ~ rastr-darama displeyi"
+ },
+ {
+  "id": "raw",
+  "term": "RAW",
+  "body": "(ingiliscə: <b>raw</b> – xam, emal olunmamış) rəqəmsal fotoaparatlarda görüntüləri saxlamaq üçün istifadə olunan format. Bu zaman verilənlər fotohəssas matrisdən alındıqları şəkildə saxlanılır. Ona görə də <i>RAW</i>-görüntülərin keyfiyyəti JPEG-görüntülərin keyfiyyətindən çox yüksək olur, ancaq onlar daha çox yer tutur. Bundan başqa, bu format müxtəlif fotoaparatlarda müxtəlif cür reallaşdırıldığından onların uyğunsuzluğu problemi var. <i>Bax</i>: <sc>DIGITAL CAMERA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITAL CAMERA",
+    "id": "digital-camera"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "RAW"
+ },
+ {
+  "id": "raw-data",
+  "term": "raw data",
+  "ru": "необработанные данные",
+  "tr": "ham veri",
+  "az": "xam verilənlər",
+  "body": "işlənməmiş, adətən, formatlanmamış verilənlər. Daha geniş anlamda: toplanmış, ancaq qiymətləndirilməmiş informasiya. <i>Tut</i>: <sc>COOKED MODE</sc>; <i>Bax</i>: <sc>RAW MODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COOKED MODE",
+    "id": "cooked-mode"
+   },
+   {
+    "type": "see",
+    "text": "RAW MODE",
+    "id": "raw-mode"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "raw data ~ необработанные данные ~ ham veri ~ xam verilənlər"
+ },
+ {
+  "id": "raw-mode",
+  "term": "raw mode",
+  "ru": "“сырой” режим",
+  "tr": "ham kipi",
+  "az": "“çiy” rejim",
+  "body": "UNIX və MS-DOS əməliyyat sistemlərinin mətn qurğusundan verilənləri qəbul etdiyi iki üsuldan biri. Emal <i>çiy rejimdə</i> aparılırsa, əməliyyat sistemi daxil edilən simvolları süzgəcləmir, yaxud tabulyasiya, karetin dönüşü (<sc>CARRIAGE RETURN</sc>), sətir keçirmə (<sc>LINEFEED</sc>) simvollarını və faylların sonluq nişanlarını xüsusi şəkildə interpretasiya edir. <i>Tut</i>: <sc>COOKED MODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COOKED MODE",
+    "id": "cooked-mode"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "raw mode ~ “сырой” режим ~ ham kipi ~ “çiy” rejim"
+ },
+ {
+  "id": "ray-tracing",
+  "term": "ray tracing",
+  "ru": "трассировка лучей",
+  "tr": "işın izleme",
+  "az": "şüa izləmə",
+  "body": "görüntünün renderinq (<sc>RENDERING</sc>) olunmasının iki əsas üsulundan biri. Kompüter qrafikasında: görüntünün hər bir obyektinin parlaqlığının, şəffaflıq səviyyəsinin və əksetdirmə imkanının hesablanması üçün istifadə olunan alqoritm. Bu atributlar müəyyən işıq mənbəyindən hər bir elementə və sonra müşahidəçinin gözünədək olan yolda ayrı-ayrı əks olunmuş işıq şüalarındakı dəyişikliklərin izlənməsi yoluyla hesablanır. Bundan sonra obyektin atributlarından ekranda görüntünü əmələ gətirən piksellərin rəngini və intensivliyini ölçmək üçün istifadə olunur. <i>Şüa izləmə</i> hər bir pikselin atributlarını müşahidəçiyə, görüntünün elementlərinə və işıq mənbəyinə nəzərən hesablamağa imkan verir. <i>Bax</i>: <sc>HIDDEN SURFACE, RENDERING, SCANLINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIDDEN SURFACE",
+    "id": "hidden-surface"
+   },
+   {
+    "type": "see",
+    "text": "RENDERING",
+    "id": "rendering"
+   },
+   {
+    "type": "see",
+    "text": "SCANLINE",
+    "match": "fuzzy",
+    "id": "scan-line"
+   }
+  ],
+  "figures": [
+   "R-09"
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "ray tracing ~ трассировка лучей ~ işın izleme ~ şüa izləmə"
+ },
+ {
+  "id": "rca-connector",
+  "term": "RCA connector",
+  "pron": "ar-si-ey",
+  "ru": "RCA-разъем",
+  "tr": "RCA bağlayıcısı",
+  "az": "RCA bağlayıcısı",
+  "body": "audio və video qurğuları kompüterin videoadapterinə qoşmaq üçün bağlayıcı. Bu bağlayıcılar ilk dəfə 1940-cı illərin başlanğıcında fonoqrafları gücləndiricilərə qoşmaq üçün <i>Radio Corporation of America</i> tərəfindən təklif olunub və <i>RCA</i> adı da oradan yaranıb. <i>Tut</i>: <sc>PHONO CONNECTOR</sc>; <i>Bax</i>: <sc>COMPOSITE VIDEO DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PHONO CONNECTOR",
+    "match": "fuzzy",
+    "id": "phone-connector"
+   },
+   {
+    "type": "see",
+    "text": "COMPOSITE VIDEO DISPLAY"
+   }
+  ],
+  "figures": [
+   "R-10"
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "RCA connector <ar-si-ey> ~ RCA-разъем ~ RCA bağlayıcısı ~ RCA bağlayıcısı"
+ },
+ {
+  "id": "rca-plug",
+  "term": "RCA plug",
+  "body": "<i>Bax</i>: <sc>RCA CONNECTOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RCA CONNECTOR",
+    "id": "rca-connector"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "RCA plug"
+ },
+ {
+  "id": "rdbms",
+  "term": "RDBMS",
+  "expansion": "Relational Database Management System",
+  "body": "relyasiyalı verilənlərin idarəolunması sistemi; belə verilənlər bazalarında informasiya <i>əlaqələr</i> (<sc>RELATIONS</sc>) adlandırılan ikiölçülü cədvəllərdə saxlanılır. Cədvəlin sətirləri <i>yazılar</i> (<sc>TUPLE</sc>), sütunları isə <i>atributlar</i> (<sc>ATTRIBUTE</sc>) adlanır. Cədvəllər bir-biri ilə açar sahələrə görə bağlı olur. Relyasiyalı verilənlər bazaları konsepsiyası IBM şirkətinin əməkdaşı Edqar Kodd (Edgar F. Codd) tərəfindən 12 qayda şəklində ifadə olunub. <i>Bax</i>: <sc>DBMS, HDBMS, ORDBMS, RELATIONAL MODEL, SQL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "HDBMS",
+    "id": "hierarchical-database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "ORDBMS"
+   },
+   {
+    "type": "see",
+    "text": "RELATIONAL MODEL",
+    "id": "relational-model"
+   },
+   {
+    "type": "see",
+    "text": "SQL",
+    "id": "sql"
+   }
+  ],
+  "page": 622,
+  "pdf_page": 623,
+  "head": "RDBMS (Relational Database Management System)"
+ },
+ {
+  "id": "rdram",
+  "term": "RDRAM",
+  "expansion": "Rambus DRAM",
+  "body": "Rambus şirkətinin Intel şirkəti ilə əməkdaşlıqda 1996-cı ildə işləyib hazırladığı operativ yaddaş standartı. PlayStation 2 və PlayStation 3 video oyun konsollarında <i>RDRAM</i> istifadə olunub. <i>Tut</i>: <sc>SDRAM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SDRAM",
+    "id": "sdram"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "RDRAM (Rambus DRAM)"
+ },
+ {
+  "id": "read",
+  "term": "read",
+  "ru": "чтение",
+  "tr": "okuma",
+  "az": "oxuma",
+  "body": "informasiyanın qaynaqdan alınması; kompüterin informasiyanı başlıca olaraq diskürənlərdən alması üsulu; bunun “əks” prosesi olan yazma informasiyanın yaddasaxlama qurğusuna (məsələn, diskə), printerə, ekrana, yaxud lent qurğusuna verilməsidir. Diskdən <i>oxuma</i> dedikdə informasiyanın diskdən yaddaşa ötürülməsi başa düşülür. Klaviaturadan simvolların alınmasını da kompüter üçün <i>oxuma</i> əməli hesab etmək olar.",
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read ~ чтение ~ okuma ~ oxuma"
+ },
+ {
+  "id": "reader",
+  "term": "reader",
+  "body": "<i>Bax</i>: <sc>CARD READER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARD READER",
+    "id": "card-reader"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "reader"
+ },
+ {
+  "id": "read-error",
+  "term": "read error",
+  "ru": "ошибка чтения",
+  "tr": "okumada hata",
+  "az": "oxuma xətası",
+  "body": "kompüterin informasiyanı yaddasaxlama qurğusundan, yaxud başqa qaynaqdan (məsələn, xarici daşıyıcıdan) alması prosesində yaranan xəta. <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read error ~ ошибка чтения ~ okumada hata ~ oxuma xətası"
+ },
+ {
+  "id": "readme",
+  "term": "readme",
+  "body": "(“məni oxu”) istifadəçiyə gərəkli olan, ancaq verilmiş proqram məhsulunun sənədlər toplusuna daxil edilməmiş, yaxud satışa buraxılma anında meydana çıxmış informasiyaların olduğu faylın adı. <i>README</i> faylları diskdə adi formatlanmamış mətn şəklində yerləşdirilir ki, onları istənilən proqramda – mətn redaktorunda asanca açmaq olsun. Bu fayllar READ.ME, README.1ST, README.NFO, README.TXT, READ_ME.TXT, yaxud README.DOC kimi də adlana bilər.",
+  "page": 623,
+  "pdf_page": 624,
+  "head": "readme"
+ },
+ {
+  "id": "read-only",
+  "term": "read-only",
+  "ru": "только для чтения",
+  "tr": "salt okunur",
+  "az": "yalnız oxuma üçün",
+  "body": "dəyişdirilə, yaxud üzü köçürülə bilməyən, yalnız oxuna və baxıla bilən informasiya. <i>Yalnız oxuma üçün</i> atributu (dəyişdirilməsinə icazə verilməyən, ancaq oxuna və çap oluna bilən) fayla, yaxud sənədə, daimi yaddaşı (ROM) dəstəkləyən və dəyişdiriməsinə izin verilməyən dürlü proqramlara mənimsədilə bilər; bu termin informasiyanın yazıla bilmədiyi, ancaq oxuna bildiyi yaddasaxlama qurğularına da (məsələn: CD-ROM) aid işlədilir. <i>Bax</i>: <sc>AUTHORIZATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AUTHORIZATION",
+    "id": "authorization"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read-only ~ только для чтения ~ salt okunur ~ yalnız oxuma üçün"
+ },
+ {
+  "id": "read-only-memory",
+  "term": "read-only memory",
+  "ru": "постоянное запоминающее устройство",
+  "tr": "yalnızca okunabilen bellek, salt okunur bellek",
+  "az": "yalnızca oxunabilən yaddaş, daimi yaddaş",
+  "body": "<i>Bax</i>: <sc>ROM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read-only memory ~ постоянное запоминающее устройство ~ yalnızca okunabilen bellek, salt okunur bellek ~ yalnızca oxunabilən yaddaş, daimi yaddaş"
+ },
+ {
+  "id": "read-only-terminal",
+  "term": "read-only terminal",
+  "ru": "неизменяемый терминал",
+  "tr": "salt okunur uçbirim",
+  "az": "yalnızca oxunan terminal",
+  "body": "<i>Bax</i>: <sc>RO TERMINAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RO TERMINAL",
+    "id": "ro-terminal"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read-only terminal ~ неизменяемый терминал ~ salt okunur uçbirim ~ yalnızca oxunan terminal"
+ },
+ {
+  "id": "readwrite",
+  "term": "read/write",
+  "expansion": "R/W",
+  "ru": "чтение-запись",
+  "tr": "okuma yazma",
+  "az": "oxuma-yazma",
+  "body": "yaddaşın, yaxud informasiyanın oxunduğu və yazıldığı hər hansı başqa qurğunun xarakteristikası. <i>Oxuma-yazma</i> faylla aparılan əməliyyatlara da aid ola bilər: bu halda həm oxuma, həm də yazma əksliklər kimi çıxış edir.",
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read/write (R/W) ~ чтение-запись ~ okuma yazma ~ oxuma-yazma"
+ },
+ {
+  "id": "readwrite-channel",
+  "term": "read/write channel",
+  "ru": "канал чтения-записи",
+  "tr": "okuma-yazma kanalı",
+  "az": "oxuma-yazma kanalı",
+  "body": "<i>Bax</i>: <sc>INPUT/OUTPUT CHANNEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INPUT/OUTPUT CHANNEL",
+    "id": "inputoutput-channel"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read/write channel ~ канал чтения-записи ~ okuma-yazma kanalı ~ oxuma-yazma kanalı"
+ },
+ {
+  "id": "readwrite-head",
+  "term": "read/write head",
+  "ru": "головка чтения-записи",
+  "tr": "okuma-yazma kafası",
+  "az": "oxuma-yazma başcığı",
+  "body": "<i>Bax</i>: <sc>HEAD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEAD",
+    "id": "head"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read/write head ~ головка чтения-записи ~ okuma-yazma kafası ~ oxuma-yazma başcığı"
+ },
+ {
+  "id": "readwrite-memory",
+  "term": "read/write memory",
+  "ru": "память с оперативной записью-чтением",
+  "tr": "okuma-yazma belleği",
+  "az": "oxuma-yazma yaddaşı",
+  "body": "verilənlərin oxunduğu və yazıldığı yaddaş. Belə yaddaşdan proqramların və verilənlərin müvəqqəti (operativ) saxlanması üçün isifadə olunur. <i>Tut</i>: <sc>ROM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "page": 623,
+  "pdf_page": 624,
+  "head": "read/write memory ~ память с оперативной записью-чтением ~ okuma-yazma belleği ~ oxuma-yazma yaddaşı"
+ },
+ {
+  "id": "real-address",
+  "term": "real address",
+  "ru": "действительный адрес, реальный адрес",
+  "tr": "gerçek adres",
+  "az": "gerçək ünvan",
+  "body": "mütləq ünvan, yaddaşın gerçək (müəyyən) oyuğu. <i>Tut</i>: <sc>RELATIVE ADDRESS, VIRTUAL ADDRESS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RELATIVE ADDRESS",
+    "id": "relative-address"
+   },
+   {
+    "type": "compare",
+    "text": "VIRTUAL ADDRESS",
+    "id": "virtual-address"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real address ~ действительный адрес, реальный адрес ~ gerçek adres ~ gerçək ünvan"
+ },
+ {
+  "id": "realaudio",
+  "term": "RealAudio",
+  "body": "səs siqnallarını İnternet üzərindən yayımlamağa imkan verən kommunikasiya protokolu. RealNetworks şirkəti tərəfindən 1995-ci ildə işlənib hazırlanıb. Bu zaman istifadəçi siqnalları real zamanda eşidir (səs faylı öncə endirilib, sonra səsləndirilmir). <i>RealAudio</i> radio yayımlarında istifadə olunur. <i>Bax</i>: <sc>INTERNET RADIO, PROTOCOL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET RADIO",
+    "id": "internet-radio"
+   },
+   {
+    "type": "see",
+    "text": "PROTOCOL",
+    "id": "protocol"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "RealAudio"
+ },
+ {
+  "id": "real-estate",
+  "term": "real estate",
+  "ru": "недвижимость",
+  "tr": "emlak",
+  "az": "mülk",
+  "body": "(<i>slenq</i>) müstəvi səthdə, məsələn, ana lövhədə, yaxud ekranda məhdud ölçülü boş sahə. <i>Tut</i>: <sc>SCREEN ESTATE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SCREEN ESTATE",
+    "id": "screen-estate"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real estate ~ недвижимость ~ emlak ~ mülk"
+ },
+ {
+  "id": "real-mode",
+  "term": "real mode",
+  "ru": "реальный режим",
+  "tr": "gerçek kip",
+  "az": "gerçək rejim",
+  "body": "IBM-uyumlu və Intel 80×86 mikroprosessorlar ailəsinin bazasında olan başqa kompüterlərin “doğma”, yəni susqunluqla qəbul olunmuş iş rejimi; yalnız MS-DOS əməliyyat sistemində işləyir. <i>Gerçək rejim</i> yalnız mikroprosessora və onun yaddaşla işləmə üsuluna aiddir, ancaq bu rejim istifadəçiyə təktapşırıqlı iş rejimi (verilmiş anda yalnız bir proqram işləyir) vermək baxımından da xarakterizə oluna bilər. <i>Gerçək rejim</i> Intel 80286, 80386 və i486 mikroprosessorları üçün hazırlanmış bir araya sığışmaz iki rejimdən biridir. Daha universal qorunmuş rejimdən <sc>(PROTECTED MODE)</sc> fərqli olaraq, <i>gerçək rejim</i> çoxtapşırıqlı rejimin iki vacib komponenti – yaddaşın idarəolunması və onun qorunması üçün imkanlar təklif etmir (OS/2 əməliyyat sistemində bu imkanlar var). <i>Tut</i>: <sc>PROTECTED MODE</sc>; <i>Bax</i>: <sc>PRIVILEGED MODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PROTECTED MODE",
+    "id": "protected-mode"
+   },
+   {
+    "type": "see",
+    "text": "PRIVILEGED MODE"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real mode ~ реальный режим ~ gerçek kip ~ gerçək rejim"
+ },
+ {
+  "id": "real-number",
+  "term": "real number",
+  "ru": "действительное, вещественное число",
+  "tr": "gerçek sayı",
+  "az": "həqiqi ədəd",
+  "body": "müəyyən əsaslı, məsələn, onluq say sisteminin rəqəmləri ilə göstərilən tam, yaxud onluq kəsr şəklində istənilən ədəd. <i>Həqiqi ədəd</i> sonlu, yaxud sonsuz rəqəmlər çoxluğu ilə göstərilə bilər. Hər bir <i>həqiqi ədədə</i> düz xətt üzərində bir nöqtə uyğun gəlir. 0, 2.5, 345, — –2134, 0.00003, 1/3, √2 <i>həqiqi ədəd-</i>— <i>lərdir</i>, ancaq √–1 <i>həqiqi ədəd</i> deyil (mənfi, yaxud müsbət ədədlər içərisində belə ədəd yoxdur). <i>Tut</i>: <sc>COMPLEX NUMBER</sc>. Kompüterlərdə <i>həqiqi ədədlər</i> sonlu sayda rəqəm vasitəsilə göstərilir və rəqəmlərin sayı dəqiqlikdən asılı olur. <i>Bax</i>: <sc>ROUNDING ERROR</sc>. Bir çox proqramlaşdırma dillərində “həqiqi ədəd” termininin əvəzinə “sürüşkən nöqtəli ədəd” termini işlədilir. <i>Bax</i>: <sc>DOUBLE, FLOATING-POINT NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMPLEX NUMBER",
+    "id": "complex-number"
+   },
+   {
+    "type": "see",
+    "text": "ROUNDING ERROR",
+    "id": "rounding-error"
+   },
+   {
+    "type": "see",
+    "text": "DOUBLE"
+   },
+   {
+    "type": "see",
+    "text": "FLOATING-POINT NUMBER",
+    "id": "floating-point-number"
+   }
+  ],
+  "figures": [
+   "p625-1"
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real number ~ действительное, вещественное число ~ gerçek sayı ~ həqiqi ədəd"
+ },
+ {
+  "id": "realplayer",
+  "term": "RealPlayer",
+  "body": "RealAudio fayllarını səsləndirmək üçün geniş istifadə edilən proqram. İlk versiyası 1995-ci ildə RealNetworks şirkəti tərəfindən təqdim olunub. <i>Bax</i>: <sc>REAL AUDIO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REAL AUDIO",
+    "match": "fuzzy",
+    "id": "realaudio"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "RealPlayer"
+ },
+ {
+  "id": "real-storage",
+  "term": "real storage",
+  "ru": "реальное запоминающее устройство",
+  "tr": "gerçek saklama aygıtı",
+  "az": "gerçək yaddasaxlama qurğusu",
+  "body": "fiziki yaddasaxlama qurğusu, yaxud fiziki yaddaş; məsələn, virtual yaddaşın əksinə olaraq sistemin operativ yaddaşının gerçək tutumu (baytların sayı). <i>Bax</i>: <sc>VIRTUAL MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIRTUAL MEMORY",
+    "id": "virtual-memory"
+   }
+  ],
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real storage ~ реальное запоминающее устройство ~ gerçek saklama aygıtı ~ gerçək yaddasaxlama qurğusu"
+ },
+ {
+  "id": "real-time",
+  "term": "real-time",
+  "ru": "реальное время, реальный масштаб времени",
+  "tr": "gerçek zaman",
+  "az": "gerçək zaman",
+  "body": "sistemin elə iş rejimidir ki, kompüterin yerinə yetirdiyi əməliyyatlar insanın, yaxud xarici proseslərin iş tempi ilə əlaqələndirilir. <i>Gerçək zamanda</i> iş kompüterin vəziyyətə uyğun reaksiya verməsinin gərəkli olduğu sahələrdə – tranzaksiyaların işlənməsi (emalı) sistemlərinin, yaxud mürəkkəb maşınların (məsələn, təyyarələrin uçuşunun modelini göstərmək və xarici parametrlərdəki dəyişiklikləri nəzərə alaraq onlara düzəlişlər etmək), elmi-tətbiqi proqramların və bunlara bənzər sistemlərin səciyyəvi əlamətidir.",
+  "page": 624,
+  "pdf_page": 625,
+  "head": "real-time ~ реальное время, реальный масштаб времени ~ gerçek zaman ~ gerçək zaman"
+ },
+ {
+  "id": "real-time-animation",
+  "term": "real-time animation",
+  "ru": "мультипликация в реальном масштабе времени",
+  "tr": "gerçek zaman canlandırması",
+  "az": "gerçək zaman canlandırması",
+  "body": "kompüter animasiyasında: görüntünün kadrlarının öncə hesablanıb yazıldığı, sonra isə rəvan hərəkət illüziyası almaq üçün daha yüksək sürətlə virtual zamanda yerinə yetirildiyi multiplikasiyadan fərqli olaraq, imitasiya edilən obyekt real şəraitdə hansı sürətlə hərəkət edə bilərsə, ekrandakı görüntülərin də həmin sürətlə yenilənməsi. <i>Bax</i>: <sc>ANIMATION, BIT BLOCK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANIMATION",
+    "id": "animation"
+   },
+   {
+    "type": "see",
+    "text": "BIT BLOCK",
+    "id": "bit-block"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "real-time animation ~ мультипликация в реальном масштабе времени ~ gerçek zaman canlandırması ~ gerçək zaman canlandırması"
+ },
+ {
+  "id": "real-time-clock",
+  "term": "real-time clock",
+  "ru": "часы реального времени",
+  "tr": "gerçek zamanlı saat",
+  "az": "gerçək zamanlı saat",
+  "body": "<i>Bax</i>: <sc>CLOCK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLOCK",
+    "id": "clock"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "real-time clock ~ часы реального времени ~ gerçek zamanlı saat ~ gerçək zamanlı saat"
+ },
+ {
+  "id": "real-time-operating-system",
+  "term": "real-time operating system",
+  "expansion": "RTOS",
+  "ru": "операционная система реального времени",
+  "tr": "gerçek zamanlı işletim sistemi",
+  "az": "gerçək zamanlı əməliyyat sistemi",
+  "body": "idarəedici avadanlıqlar, yaxud maşınlar üçün işlənib hazırlanmış, yaxud optimallaşdırılmış əməliyyat sistemi. <i>Bax</i>: <sc>REAL-TIME SYSTEM</sc>; <i>Tut</i>: <sc>GPOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REAL-TIME SYSTEM",
+    "id": "real-time-system"
+   },
+   {
+    "type": "compare",
+    "text": "GPOS",
+    "id": "gpos"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "real-time operating system (RTOS) ~ операционная система реального времени ~ gerçek zamanlı işletim sistemi ~ gerçək zamanlı əməliyyat sistemi"
+ },
+ {
+  "id": "real-time-programming",
+  "term": "real-time programming",
+  "ru": "программирование для [систем] реального времени",
+  "tr": "gerçek zamanlı programlama",
+  "az": "gerçək zamanlı proqramlaşdırma",
+  "body": "proqramın lazım olan kimi çalışmasının sərf edilən zamanla bağlı olduğu proqramlaşdırma; məsələn, avtomat qurğuları idarə edən kompüterlər tez-tez dəqiq müəyyən olunmuş uzunluqlara malik zaman ləngimələrini aşkarlamalı və təqdim etməlidir. <i>Bax</i>: <sc>REAL-TIME SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REAL-TIME SYSTEM",
+    "id": "real-time-system"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "real-time programming ~ программирование для [систем] реального времени ~ gerçek zamanlı programlama ~ gerçək zamanlı proqramlaşdırma"
+ },
+ {
+  "id": "real-time-system",
+  "term": "real-time system",
+  "ru": "система реального времени",
+  "tr": "gerçek zamanlı sistem",
+  "az": "gerçək zamanlı sistem",
+  "body": "hadisələrə köhnəlməmişədək reaksiya verən kompüter və / və ya proqram təminatı; məsələn, təyyarələrin toqquşmasını xəbərdarlıq edən sistem radiolokasiya stansiyasından gələn siqnalı emal etməli, toqquşma ehtimalını qiymətləndirməli və nə qədər ki tədbir görməyə vaxt var, aviadispetçeri və pilotları xəbərdar etməlidir. Biletlərin bron edilməsi sistemlərində bu müddət 3 saniyəyədək, raketin uçuşunun idarəolunmasında isə saniyənin çox cüzi hissəsində ola bilər. <i>Bax</i>: <sc>REAL-TIME PROGRAMMING, RTOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REAL-TIME PROGRAMMING",
+    "id": "real-time-programming"
+   },
+   {
+    "type": "see",
+    "text": "RTOS",
+    "id": "real-time-operating-system"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "real-time system ~ система реального времени ~ gerçek zamanlı sistem ~ gerçək zamanlı sistem"
+ },
+ {
+  "id": "ream",
+  "term": "ream",
+  "ru": "стопка бумаги",
+  "tr": "kağıt topu",
+  "az": "kağız topu",
+  "body": "480, bəzən isə 500 və daha artıq kağız vərəqi.",
+  "page": 625,
+  "pdf_page": 626,
+  "head": "ream ~ стопка бумаги ~ kağıt topu ~ kağız topu"
+ },
+ {
+  "id": "reboot",
+  "term": "reboot",
+  "ru": "повторная начальная загрузка, перезагрузка",
+  "tr": "yenidən açmak",
+  "az": "yenidən yükləmək",
+  "body": "kompüterin təkrar başladılması. Kompüteri işə salarkən onun yüklənməsi baş verir. Kompüteri iki yolla <i>yenidən yükləmək</i> olar: onu söndürüb sonradan yandırmaqla (soyuq yükləmə), yaxud Reset düyməsini basmaqla (qaynar yükləmə). Ancaq Reset düyməsini basdıqda operativ yaddaş boşaldılmadığından bəzən kompüteri söndürüb-yandırmaq lazım gəlir. <i>Bax</i>: <sc>BOOT, BOOTSTRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOT",
+    "id": "boot"
+   },
+   {
+    "type": "see",
+    "text": "BOOTSTRAP",
+    "id": "bootstrap"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "reboot ~ повторная начальная загрузка, перезагрузка ~ yenidən açmak ~ yenidən yükləmək"
+ },
+ {
+  "id": "receive-data",
+  "term": "Receive Data",
+  "ru": "прием данных",
+  "tr": "veri alma",
+  "az": "verilənlərin qəbulu",
+  "body": "<i>Bax</i>: <sc>RXD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RXD",
+    "id": "rxd"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "Receive Data ~ прием данных ~ veri alma ~ verilənlərin qəbulu"
+ },
+ {
+  "id": "recent-applications",
+  "term": "recent applications",
+  "ru": "последние приложения",
+  "tr": "son uygulamalar",
+  "az": "son müraciətlər",
+  "body": "bir neçə son iş seanslarında müraciət olunmuş, yaxud dəyişdirilmiş fayllar və ya proqramlar.",
+  "page": 625,
+  "pdf_page": 626,
+  "head": "recent applications ~ последние приложения ~ son uygulamalar ~ son müraciətlər"
+ },
+ {
+  "id": "recompile",
+  "term": "recompile",
+  "ru": "повторное компилирование, перекомпилирование",
+  "tr": "yeniden derlemek",
+  "az": "yenidən kompilyasiya",
+  "body": "adətən, proqramda aşkarlanan xəta səbəbindən onun ilkin mətnində edilmiş dəyişikliklərdən sonra proqramın təkrar kompilyasiya edilməsi. <i>Bax</i>: <sc>COMPILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILE",
+    "id": "compile"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "recompile ~ повторное компилирование, перекомпилирование ~ yeniden derlemek ~ yenidən kompilyasiya"
+ },
+ {
+  "id": "record",
+  "term": "record",
+  "ru": "запись",
+  "tr": "kayıt, tutanak",
+  "az": "yazı",
+  "body": "<b>1.</b> Proqram və xarici yaddasaxlama qurğusu arasında verilənlərin alış-verişi vahidi. <b>2.</b> İnformasiyanın struktur vahidi. Proqramlaşdırma dillərində: təşkil olunduğu elementlərin (sahələrin) adı və çeşidli atributları olan aqreqat. <b>3.</b> Yaddasaxlama mühitində verilənlərin qeydiyyatı (yazılması) prosesi. <b>4.</b> Vahid tam kimi baxılan bir-biriylə qarşılıqlı əlaqədar verilənlər qrupu. İnformasiyanın verilənlər bazalarında saxlanması vahidi. <i>Yazı</i> bir, yaxud bir-biriylə bağlı olan bir neçə sahədən ibarətdir. <i>Yazını</i> və sahələri üzərində sətirlər yazılmış kağız vərəqiylə müqayisə etmək olar: sahələr sətirlər, <i>yazı</i> isə kağız vərəqidir. İndekslərinə görə elementlərinə erişilən matrisdən fərqli olaraq, <i>yazının</i> elementlərinə həm elementlər bloku kimi, həm də ayrı-ayrı erişmək olur. <i>Sin</i>: <sc>TUPLE</sc>; <i>Bax</i>: <sc>ARRAY, DATA STRUCTURE, TYPE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "TUPLE",
+    "id": "tuple"
+   },
+   {
+    "type": "see",
+    "text": "ARRAY",
+    "id": "array"
+   },
+   {
+    "type": "see",
+    "text": "DATA STRUCTURE",
+    "id": "data-structure"
+   },
+   {
+    "type": "see",
+    "text": "TYPE",
+    "id": "type"
+   }
+  ],
+  "page": 625,
+  "pdf_page": 626,
+  "head": "record ~ запись ~ kayıt, tutanak ~ yazı"
+ },
+ {
+  "id": "record-format",
+  "term": "record format",
+  "ru": "формат записи",
+  "tr": "kayıt biçimi",
+  "az": "yazının formatı",
+  "body": "<i>Bax</i>: <sc>RECORD STRUCTURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RECORD STRUCTURE",
+    "id": "record-structure"
+   }
+  ],
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record format ~ формат записи ~ kayıt biçimi ~ yazının formatı"
+ },
+ {
+  "id": "record-head",
+  "term": "record head",
+  "ru": "записывающая головка",
+  "tr": "kaydetme başlığı",
+  "az": "yazma başcığı",
+  "body": "maqnit lent qurğusunda verilənlərin lentdə yerləşdirilməsini təmin edən element. Bəzi maşınlarda <i>yazma başcığı</i> oxuma başcığı ilə bir yerdə olur.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record head ~ записывающая головка ~ kaydetme başlığı ~ yazma başcığı"
+ },
+ {
+  "id": "record-layout",
+  "term": "record layout",
+  "ru": "структура записи",
+  "tr": "tutanak planı",
+  "az": "yazının düzəni",
+  "body": "yazıda verilənlərin sahələrinin təşkili.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record layout ~ структура записи ~ tutanak planı ~ yazının düzəni"
+ },
+ {
+  "id": "record-length",
+  "term": "record length",
+  "ru": "длина записи",
+  "tr": "tutanak uzunluğu",
+  "az": "yazının uzunluğu",
+  "body": "çox zaman: yazını saxlamaq üçün gərəkli olan tutumun baytla ifadəsi.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record length ~ длина записи ~ tutanak uzunluğu ~ yazının uzunluğu"
+ },
+ {
+  "id": "record-locking",
+  "term": "record locking",
+  "ru": "блокировка записи",
+  "tr": "kayıt kilitleme",
+  "az": "yazının kilidlənməsi",
+  "body": "çoxistifadəçili sistemlərdə: verilənlər bazasının yazılarının bir neçə istifadəçi tərəfindən eyni zamanda dəyişdirilməsinin qarşısının alınması metodu. Bu yolla verilənlərin tamlığı təmin olunur. <i>Bax</i>: <sc>DATA INTEGRITY, LOCKING, RECORD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA INTEGRITY",
+    "id": "data-integrity"
+   },
+   {
+    "type": "see",
+    "text": "LOCKING",
+    "id": "locking"
+   },
+   {
+    "type": "see",
+    "text": "RECORD",
+    "id": "record"
+   }
+  ],
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record locking ~ блокировка записи ~ kayıt kilitleme ~ yazının kilidlənməsi"
+ },
+ {
+  "id": "record-number",
+  "term": "record number",
+  "ru": "номер записи",
+  "tr": "kayıt numarası",
+  "az": "yazı(nın) nömrəsi",
+  "body": "verilənlər bazasında: yazılar qrupunda hər hansı yazını tanıtmaq üçün həmin yazıya mənimsədilmiş bənzərsiz (unikal) ədəd.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record number ~ номер записи ~ kayıt numarası ~ yazı(nın) nömrəsi"
+ },
+ {
+  "id": "record-structure",
+  "term": "record structure",
+  "ru": "структура записи",
+  "tr": "kayıt yapısı",
+  "az": "yazının strukturu",
+  "body": "hər bir sahənin parametrlərinin əvəzinə yazını təşkil edən nizamlanmış sahələr siyahısı.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "record structure ~ структура записи ~ kayıt yapısı ~ yazının strukturu"
+ },
+ {
+  "id": "recover",
+  "term": "recover",
+  "ru": "восстановление",
+  "tr": "kurtarmak",
+  "az": "özünə qaytarmaq",
+  "body": "xətadan sonra dayanıqlı duruma dönmək; məsələn, proqramın xətadan sonra <i>özünə qayıtması</i>, yəni insanın müdaxiləsi olmadan öz-özünə sabitləşməsi və yerinə yetirilməsi. <i>Özünə qaytarma</i> proqramları korlanmış informasiyaları axtarıb tapmağa və onları qurtarmağa kömək edir. Xətadan sonra verilənlər bazasının ö<i>zünə qaytarılması</i> zamanı onun əvvəlki stabil durumuna qayıdılır. <i>Bax</i>: <sc>DATA INTEGRITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA INTEGRITY",
+    "id": "data-integrity"
+   }
+  ],
+  "page": 626,
+  "pdf_page": 627,
+  "head": "recover ~ восстановление ~ kurtarmak ~ özünə qaytarmaq"
+ },
+ {
+  "id": "recoverable-error",
+  "term": "recoverable error",
+  "ru": "исправимая ошибка",
+  "tr": "kurtarılabilir hata",
+  "az": "düzəldiləbilən xəta",
+  "body": "proqramın özünün uğurla düzəldə bildiyi xəta (məsələn, ədədin yerinə hərf daxil edildikdə). <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 626,
+  "pdf_page": 627,
+  "head": "recoverable error ~ исправимая ошибка ~ kurtarılabilir hata ~ düzəldiləbilən xəta"
+ },
+ {
+  "id": "rectifier",
+  "term": "rectifier",
+  "ru": "выпрямитель",
+  "tr": "doğrultucu",
+  "az": "düzləndirici",
+  "body": "elektrik dövrəsində cərəyanı yalnız bir istiqamətə buraxan (əks istiqamətə buraxmayan) element. <i>Düzləndiricilərdən</i> dəyişən cərəyanın sabit cərəyana çevrilməsində istifadə olunur.",
+  "page": 626,
+  "pdf_page": 627,
+  "head": "rectifier ~ выпрямитель ~ doğrultucu ~ düzləndirici"
+ },
+ {
+  "id": "recto",
+  "term": "recto",
+  "ru": "правая, нечетная страница",
+  "tr": "sağ sayfa",
+  "az": "tək səhifə",
+  "body": "poliqrafiyada: mətnin tək (sağ) səhifəsi. <i>Tut</i>: <sc>VERSO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VERSO",
+    "id": "verso"
+   }
+  ],
+  "figures": [
+   "p627-1"
+  ],
+  "page": 626,
+  "pdf_page": 627,
+  "head": "recto ~ правая, нечетная страница ~ sağ sayfa ~ tək səhifə"
+ },
+ {
+  "id": "recursion",
+  "term": "recursion",
+  "ru": "рекурсия",
+  "tr": "özyineleme",
+  "az": "rekursiya",
+  "body": "proqramın özünü çağıra bilməsi. Çox da böyük olmayan sadə proqramların bəzi alqoritmləri <i>rekursiv</i> yerinə yetirilə bilər, ancaq bu halda yaxşı sürətə, yaxud işin səmərəliliyinə zəmanət olmur. <i>Rekursiyadan</i> həddindən artıq istifadə edilməsi faktik olaraq proqramın yerinə yetirilməsi zamanı onun stek fəzasından çıxmasına gətirib çıxara bilər ki, bunun da nəticəsində, adətən, proqram dayanır və hətta sistemdə qəza vəziyyəti yarana bilər. Eyni növ məsələlərdən ibarət olan məsələləri həll etməyin təbii yolu <i>rekursiyadan</i> istifadə etməkdir; məsələn, müəyyən növ fraktalların (<sc>FRACTAL</sc>) çəkilməsi; sintaktik təhlil (<sc>PARSING</sc>); çeşidləmə (<sc>SORT</sc>); matrisi oxşar matrislərə parçalamaqla onun determinantının hesablanması zamanı <i>rekursiyalar</i> çox səmərəli olur. Tam ədədin faktorialının (<sc>FACTORIAL</sc>) hesablanmasında da <i>rekursiyadan</i> istifadə edilə bilər. Faktorialın tapılmasını nəzərdə tutan <i>rekursiyaya</i> sadə misal aşağıdakı kimi təyin olunur:\n1. 0 və ya 1-in faktorialı 1-ə bərabərdir. 2. İstənilən böyük tam <i>x</i> ədədinin faktorialı <i>x</i> – 1 ədədinin faktorialı ilə <i>x</i> ədədinin hasilinə bərabərdir. Bu tərif ikinci addımda <i>rekursivdir</i>, çünki bir faktorialı tapmaq üçün başqa bir faktorialı bilmək lazımdır. Bu alqoritmi birbaşa <i>rekursiv</i> kompüter proqramına çevirmək olar (<i>bax:</i> R-11). Şübhəsiz, bu heç də ən sürətli hesablama deyil, ancaq o, klassik nümunədir. Proqramda <code>factorial</code> funksiyası özünü çağıranda <i>rekursiya</i> başlayır. <i>Bax</i>: <sc>CALL, ROUTINE</sc>; <i>Tut</i>: <sc>ITERATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CALL",
+    "id": "call"
+   },
+   {
+    "type": "see",
+    "text": "ROUTINE",
+    "id": "routine"
+   },
+   {
+    "type": "compare",
+    "text": "ITERATION",
+    "id": "iteration"
+   }
+  ],
+  "figures": [
+   "R-11"
+  ],
+  "page": 627,
+  "pdf_page": 628,
+  "head": "recursion ~ рекурсия ~ özyineleme ~ rekursiya"
+ },
+ {
+  "id": "recycle-bin",
+  "term": "Recycle Bin",
+  "ru": "Корзина",
+  "tr": "Çöp kutusu",
+  "az": "Çöp qabı",
+  "body": "Windows 95 əməliyyat sistemində və daha sonrakı versiyalarda uzaqlaşdırılmış faylların atıldığı yer. Gərək olduqda sonradan Restore (bərpa) komandasının köməyi ilə onları oradan çıxarıb götürmək olar. <i>Bax</i>: <sc>DELETE, RESTORE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DELETE",
+    "id": "delete"
+   },
+   {
+    "type": "see",
+    "text": "RESTORE",
+    "id": "restore"
+   }
+  ],
+  "figures": [
+   "R-12"
+  ],
+  "page": 627,
+  "pdf_page": 628,
+  "head": "Recycle Bin ~ Корзина ~ Çöp kutusu ~ Çöp qabı"
+ },
+ {
+  "id": "red-book",
+  "term": "Red Book",
+  "ru": "“Красная книга”",
+  "tr": "Kırmızı Kitap",
+  "az": "“Qırmızı Kitab”",
+  "body": "kompakt disklər üçün Philips və Sony şirkətlərinin standartlar kitabı. <i>Bax</i>: <sc>CD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CD",
+    "id": "cd"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "Red Book ~ “Красная книга” ~ Kırmızı Kitap ~ “Qırmızı Kitab”"
+ },
+ {
+  "id": "red-green-blue",
+  "term": "red-green-blue",
+  "expansion": "RGB",
+  "ru": "красныйзеленый-голубой",
+  "tr": "kırmızı-yeşil-mavi",
+  "az": "qırmızı-yaşıl-mavi",
+  "body": "<i>Bax</i>: <sc>RGB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RGB",
+    "id": "red-green-blue"
+   }
+  ],
+  "figures": [
+   "p629-1"
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "red-green-blue (RGB) ~ красныйзеленый-голубой ~ kırmızı-yeşil-mavi ~ qırmızı-yaşıl-mavi"
+ },
+ {
+  "id": "red-hat-linux",
+  "term": "Red Hat Linux",
+  "body": "Linux əməliyyat sisteminin Red Hat şirkətinə məxsus distributivi. İlk versiyası 1995-ci, son versiyası isə 2003-cü ildə buraxılıb. <i>Red Hat Linux</i> əsasında bir sıra başqa distributivlər, o cümlədən Mandriva və ASPLinux yaradılıb.",
+  "figures": [
+   "R-13"
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "Red Hat Linux"
+ },
+ {
+  "id": "redial",
+  "term": "redial",
+  "body": "modemə nömrənin yenidən yığılmasının vacibliyini bildirən komanda.",
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redial"
+ },
+ {
+  "id": "redirection",
+  "term": "redirection",
+  "ru": "переадресация, переназначение",
+  "tr": "yeniden yönlendirme",
+  "az": "yenidən yönləndirmə",
+  "body": "fayldan, yaxud qurğudan adi istifadə olunandan fərqli oxuma, yaxud yazma prosesi; məsələn, MS-DOS (yaxud OS/2) komandası ilə kataloqun tərkibinin ekrana deyil, printerə çıxarılması: “<code>dir &gt; prn</code>”. <i>Tut</i>: <sc>PIPE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PIPE",
+    "id": "pipe"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redirection ~ переадресация, переназначение ~ yeniden yönlendirme ~ yenidən yönləndirmə"
+ },
+ {
+  "id": "redline",
+  "term": "redline",
+  "body": "<b>qırmızı xətt</b>, <b>düzəliş</b>; çap sənədində düzəldilməsi (dəyişdirilməsi) lazım olan qeyd. <i>Düzəlişlər</i>, adətən, səhifənin qıraqları boyunca boş sahifələrdə qırmızı rənglə qeyd olunur. Onlardan dəyişikliklərin mütləq qeyd edilməsinin tələb olunduğu yerlərdə (məsələn: təlimatlarda, qanunlarda, qaydalarda) istifadə olunur.",
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redline"
+ },
+ {
+  "id": "redo",
+  "term": "redo",
+  "body": "<b>yenidən etmək</b>; sonuncu <sc>UNDO</sc> komandasının effektini geri qaytarmaq.",
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redo"
+ },
+ {
+  "id": "reduced-instruction-set-computing",
+  "term": "reduced instruction set computing",
+  "body": "<i>Bax</i>: <sc>RISC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RISC",
+    "id": "risc"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "reduced instruction set computing"
+ },
+ {
+  "id": "redundancy",
+  "term": "redundancy",
+  "ru": "избыточность",
+  "tr": "artıklık, fazlalık",
+  "az": "artıqlıq",
+  "body": "sistemin əsas qurğularının təkrarlanması, göndərilən məlumata izafi verilənlərin əlavə olunması və başqa yollarla qəzalardan qorunmaq üsulları. <i>Bax</i>: <sc>RAID, REDUNDANCY CHECK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RAID",
+    "id": "raid"
+   },
+   {
+    "type": "see",
+    "text": "REDUNDANCY CHECK",
+    "id": "redundancy-check"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redundancy ~ избыточность ~ artıklık, fazlalık ~ artıqlıq"
+ },
+ {
+  "id": "redundancy-check",
+  "term": "redundancy check",
+  "body": "<i>Bax</i>: <sc>CRC, LRC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRC",
+    "id": "crc"
+   },
+   {
+    "type": "see",
+    "text": "LRC",
+    "id": "lrc"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redundancy check"
+ },
+ {
+  "id": "redundant-code",
+  "term": "redundant code",
+  "ru": "избыточный код",
+  "tr": "artıklı kod",
+  "az": "izafi kod",
+  "body": "hardasa artıq yerinə yetirilmiş funksiyanı təkrarlayan kod; məsələn, artıq çeşidlənmiş siyahını çeşidləmək üçün kod.",
+  "page": 628,
+  "pdf_page": 629,
+  "head": "redundant code ~ избыточный код ~ artıklı kod ~ izafi kod"
+ },
+ {
+  "id": "reentrant-code",
+  "term": "reentrant code",
+  "ru": "реентерабельный код",
+  "tr": "yineli girilebilen kod",
+  "az": "yenidən giriləbilən kod",
+  "body": "bir neçə proqramın eyni zamanda istifadə edə bildiyi proqram kodu; məsələn, hansısa proqram <i>yenidən giriləbilən kodu</i> icra edən zaman başqa bir proqram onun icrasını durdura bilər və sonra onu birinci proqram üçün yenidən başlada, yaxud kəsildiyi yerdən davam etdirə bilər. Əməliyyat sisteminin xidməti proqramlarının çoxu <i>yenidən giriləbilən kod</i> kimi yaradılıb ki, bu da bütün çalışan proqramlara xidmət etmək üçün onun təkcə bir kopiyasını yaddaşa yükləməyə imkan verir.",
+  "page": 628,
+  "pdf_page": 629,
+  "head": "reentrant code ~ реентерабельный код ~ yineli girilebilen kod ~ yenidən giriləbilən kod"
+ },
+ {
+  "id": "reentrant-procedure",
+  "term": "reentrant procedure",
+  "ru": "реентерабельная процедура",
+  "tr": "yineli girilebilen yordam",
+  "az": "yenidən giriləbilən prosedur",
+  "body": "<i>Bax</i>: <sc>REENTRANT CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REENTRANT CODE",
+    "id": "reentrant-code"
+   }
+  ],
+  "page": 628,
+  "pdf_page": 629,
+  "head": "reentrant procedure ~ реентерабельная процедура ~ yineli girilebilen yordam ~ yenidən giriləbilən prosedur"
+ },
+ {
+  "id": "reference",
+  "term": "reference",
+  "ru": "ссылка",
+  "tr": "ilgi, başvuru",
+  "az": "istinad",
+  "body": "dəyişənə, adətən, massiv elementinə, yaxud yazıya müraciət əməli; C++ proqramlaşdırma dilində: dəyişənə müraciət üçün göstərici növü.",
+  "page": 629,
+  "pdf_page": 630,
+  "head": "reference ~ ссылка ~ ilgi, başvuru ~ istinad"
+ },
+ {
+  "id": "reflection",
+  "term": "reflection",
+  "ru": "отражение",
+  "tr": "yansıma",
+  "az": "inikas, refleksiya",
+  "body": "proqramlaşdırmada: proqramın icrası zamanı öz strukturunu və hərəkətlərini izləyə və dəyişdirə bildiyi proses. <i>İnikasın</i> əsaslandığı proqramlaşdırma paradiqması <i>refleksiv proqramlaşdırma</i> adlanır. Bu, meta-proqramlaşdırmanın növlərindən biridir. Müasir kompüter arxitekturalarının əksəriyyətində proqram kodu (<sc>CODE</sc>) verilənlər (<sc>DATA</sc>) kimi saxlanır. Kod və verilənlər arasında fərq ondan ibarətdir ki, kompüterlər kodu yerinə yetirməklə verilənləri emal edir. Başqa sözlə, kod (göstərişlər) yerinə yetirilir, verilənlər isə bu göstərişlərə uyğun olaraq emal olunur. Fəqət bəzi dillərdə yazılmış proqramlar öz göstərişlərini (<sc>INSTRUCTION</sc>) verilənlər kimi emal etmək və beləliklə də <i>refleksiv</i> modifikasiyaları yerinə yetirmək imkanına malikdir. Belə özünü modifikasiya edən proqramlar, əsasən, virtual maşından istifadə edən yüksək səviyyəli proqramlaşdırma dilləri (məsələn: <sc>SMALLTALK</sc>, skriptli dillər) vasitəsilə yaradılır. <i>Refleksiyadan</i> bir az aşağı səviyyədə Java, C, ML, Haskell kimi dillərdə istifadə olunur.",
+  "figures": [
+   "R-14"
+  ],
+  "page": 629,
+  "pdf_page": 630,
+  "head": "reflection ~ отражение ~ yansıma ~ inikas, refleksiya"
+ },
+ {
+  "id": "reflow",
+  "term": "reflow",
+  "body": "<b>“yenidən axıtmaq”</b>; yazılı mətnin yenidən düzləndirilərək sətirlərin sonlarının səviyyələrinin nisbətən yaxınlaşdırılması; məsələn, mətni <i>yenidən axıtmadan</i> sonra aşağıdakı şəklə düşür: <i>Yenidən axıtmadan</i> sonra sətirlərin sayı dəyişdiyindən səhifə sonu simvollarının da yeri dəyişilir. <i>Sin</i>: <sc>REWRAP</sc>; <i>Bax</i>: <sc>WORD WRAP</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "REWRAP",
+    "id": "rewrap"
+   },
+   {
+    "type": "see",
+    "text": "WORD WRAP",
+    "match": "fuzzy",
+    "id": "wordwrap"
+   }
+  ],
+  "page": 629,
+  "pdf_page": 630,
+  "head": "reflow"
+ },
+ {
+  "id": "reformat",
+  "term": "reformat",
+  "ru": "переформатирование",
+  "tr": "yeniden formatlama",
+  "az": "yenidən formatlama",
+  "body": "<b>1.</b> Tətbiqi proqramlarda: sənədin tərtibatında dəyişiklik, yəni şrift kimi stilistik detalların əvəzlənməsi, elementlərin quraşdırılması, abzasların düzləndirilməsi, başlıqların seçdirilməsi və s. <b>2.</b> Verilənlərin saxlanması sahəsində: diskin təkrar formatlanması (onun işə hazırlanması); bu zaman oradakı informasiyanın hamısı məhv olur.",
+  "page": 629,
+  "pdf_page": 630,
+  "head": "reformat ~ переформатирование ~ yeniden formatlama ~ yenidən formatlama"
+ },
+ {
+  "id": "refresh",
+  "term": "refresh",
+  "ru": "обновлять",
+  "tr": "yenilemek",
+  "az": "yeniləmək",
+  "body": "<b>1.</b> Dəyişdirilmiş informasiyanı göstərmək üçün pəncərənin içərisinin yenilənməsi; ekranın yenidən çəkilməsi (<sc>REPAINT</sc>). <b>2.</b> Veb-səhifənin kontentinin yerləşdiyi maşından yenidən yüklənməsi (<sc>RELOAD</sc>). <b>3.</b> Kompüter displeylərində sabit görüntünü təmin etmək üçün ekranda görüntünün tez-tez yenidən yaradılması. <i>Bax</i>: <sc>REFRESH RATE.</sc> <b>4.</b> Dinamik operativ yaddaşda (<sc>DRAM</sc>) olan verilənləri saxlamaq üçün onun mikrosxeminin yenidən yüklənməsi.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REFRESH RATE",
+    "id": "refresh-rate"
+   }
+  ],
+  "page": 629,
+  "pdf_page": 630,
+  "head": "refresh ~ обновлять ~ yenilemek ~ yeniləmək"
+ },
+ {
+  "id": "refresh-rate",
+  "term": "refresh rate",
+  "ru": "скорость регенерации",
+  "tr": "yenileme hızı",
+  "az": "yeniləmə sürəti",
+  "body": "videoaparaturada: sabit, titrəməyən “şəkil” halında bütün ekranın görüntüsünün yenidən çəkilməsi tezliyi. Televiziya ekranlarında və rastr displeylərində ekranın iç üzündəki fosfor örtüyünü işıqlandıran elektron şüası ekranın bütün sahələrini təxminən 60 Hs (saniyədə 60 dəfə) sürətlə yeniləyir. Sətirləri növbələnən (<sc>INTERLACING</sc>) displeylərdə qonşu sətirlər bir sətirdən bir yenidən çəkilir, yəni əslində hər bir ayrıca sətir saniyədə yalnız 30 dəfə yenilənir, ancaq effektli <i>yeniləmə sürəti</i> (saniyədə 60 dəfə) saxlanılır.",
+  "page": 630,
+  "pdf_page": 631,
+  "head": "refresh rate ~ скорость регенерации ~ yenileme hızı ~ yeniləmə sürəti"
+ },
+ {
+  "id": "regeneration-buffer",
+  "term": "regeneration buffer",
+  "body": "<i>Bax</i>: <sc>VIDEO BUFFER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIDEO BUFFER",
+    "id": "video-buffer"
+   }
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "regeneration buffer"
+ },
+ {
+  "id": "regenerator",
+  "term": "regenerator",
+  "body": "<i>Bax</i>: <sc>REPEATER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REPEATER",
+    "id": "repeater"
+   }
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "regenerator"
+ },
+ {
+  "id": "region",
+  "term": "region",
+  "ru": "область, зона, диапазон",
+  "tr": "bölge",
+  "az": "bölgə",
+  "body": "müəyyən məqsəd üçün nəzərdə tutulmuş, yaxud ayrılmış interval. Videoproqramlaşdırmada: vahid blok kimi baxılan kəsilməz piksellər qrupu.",
+  "page": 630,
+  "pdf_page": 631,
+  "head": "region ~ область, зона, диапазон ~ bölge ~ bölgə"
+ },
+ {
+  "id": "region-fill",
+  "term": "region fill",
+  "ru": "заполнение области",
+  "tr": "bölge doldurma",
+  "az": "bölgənin doldurulması",
+  "body": "kompüter qrafikasında: ekranın göstərilmiş bölgəsinin müəyyən rənglə, naxışla və başqa elementlərlə doldurulması üsulu. <i>Bax</i>: <sc>REGION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REGION",
+    "id": "region"
+   }
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "region fill ~ заполнение области ~ bölge doldurma ~ bölgənin doldurulması"
+ },
+ {
+  "id": "register",
+  "term": "register",
+  "aliases": [
+   "REG"
+  ],
+  "ru": "регистр",
+  "tr": "yazmaç",
+  "az": "registr",
+  "body": "mikroprosessorun, yaxud hər hansı elektron qurğunun yüksəksürətli yaddaşının verilənləri ikilik formada yaza bilən böyük olmayan, adlandırılmış sahəsi. <i>Registr</i>, adətən, yalnız bir neçə bayt informasiya saxlaya bilir və proqramda AX, SP kimi adlarla göstərilir; o, xüsusi, bəzən sistemin fəaliyyəti üçün həlledici verilənləri saxlamaq üçün istifadə olunur. <i>Bax</i>: <sc>ACCUMULATOR, ADDRESS REGISTER, INSTRUCTION REGISTER, SHIFT REGISTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ACCUMULATOR",
+    "id": "accumulator"
+   },
+   {
+    "type": "see",
+    "text": "ADDRESS REGISTER",
+    "id": "address-register"
+   },
+   {
+    "type": "see",
+    "text": "INSTRUCTION REGISTER",
+    "id": "instruction-register"
+   },
+   {
+    "type": "see",
+    "text": "SHIFT REGISTER"
+   }
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "register (= REG) ~ регистр ~ yazmaç ~ registr"
+ },
+ {
+  "id": "registrar",
+  "term": "registrar",
+  "ru": "регистратор",
+  "tr": "kayıtçı",
+  "az": "qeydçi",
+  "body": "yeni domen adlarını yaratmaq (qeydə almaq) və mütləq qeydiyyatdan keçməli olan mövcud domen adlarının fəaliyyət müddətini uzatmaq səlahiyyəti olan qurum. Belə domenlərə aşağıdakılar aiddir: • sıfırıncı səviyyəli demen (kök domeni); • bütün yuxarı səviyyəli (birinci səviyyəli) domenlər; • bəzi ikinci səviyyəli domenlər (məsələn, <code>com.ru</code> və ya <code>co.uk</code>). Qalan bütün domenlərdə isə altdomenlər yaratmaq üçün xüsusi səlahiyyət tələb olunmur. Kök domeninin <i>qeydçisi</i> kimi <sc>ICANN</sc> təşkilatı çıxış edir. Domenlərin əksəriyyəti üçün vahid <i>qeydçi</i> yoxdur. Bir neçə <i>qeydçi</i> olduqda toqquşmalardan qaçmaq və domen adının bənzərsizliyini təmin etmək üçün onlar vahid verilənlər bazasından istifadə etməlidirlər. <code>.com</code>\n<code>.net .org .biz .info .name</code>\n<code>.mobi .asia .aero .tel .tra-</code>\n<code>vel.jobs</code> zonalarında <i>qeydçi</i> olmaq üçün <sc>ICANN</sc>-ın akkreditasiyasını alma.",
+  "page": 630,
+  "pdf_page": 631,
+  "head": "registrar ~ регистратор ~ kayıtçı ~ qeydçi"
+ },
+ {
+  "id": "ation",
+  "term": "ation",
+  "ru": "совмещение",
+  "tr": "hizalama",
+  "az": "düzləndirmə",
+  "body": "yüksəkkeyfiyyətli çap məhsulu almaq üçün sənəddə, yaxud rəsmdə elementlərin dəqiq düzləndirilməsi, yaxud qatların üst-üstə qoyulması prosesi. <i>Bax</i>: <sc>REGISTRATION MARKS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REGISTRATION MARKS",
+    "id": "registration-marks"
+   }
+  ],
+  "figures": [
+   "p630-2",
+   "p630-3"
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "ation ~ совмещение ~ hizalama ~ düzləndirmə"
+ },
+ {
+  "id": "registration-marks",
+  "term": "registration marks",
+  "ru": "метка совмещения",
+  "tr": "hizalama işaretleri",
+  "az": "düzləndirmə nişanları",
+  "body": "təbəqələrin, yaxud sənədin elementlərinin bir-birinə nəzərən dəqiq üst-üstə qoyulması üçün qrafika, yaxud mətn emal edən proqramın səhifədə qoyduğu işarə. Adətən, mürəkkəb, kombinasiya edilmiş sənədə aid olan hər bir element üçün ayrıca nişan qoyulur. Onlar dəqiq üst-üstə düşürsə, onda elementlər bir-birinə nəzərən düzgün mövqedə yerləşir.",
+  "figures": [
+   "R-15"
+  ],
+  "page": 630,
+  "pdf_page": 631,
+  "head": "registration marks ~ метка совмещения ~ hizalama işaretleri ~ düzləndirmə nişanları"
+ },
+ {
+  "id": "regular-expression",
+  "term": "regular expression",
+  "ru": "регулярное выражение",
+  "tr": "düzenli ifade",
+  "az": "requlyar ifadə",
+  "body": "mətndə axtarışı və altsətirlərlə manipulyasiyanı yerinə yetirən formal dil; metasimvollardan (coker simvollarından – <sc>WILDCARD CHARACTERS</sc>) istifadəyə əsaslanır. Mahiyyət etibarilə <i>requlyar ifadə</i> simvollardan və metasimvollardan ibarət olan və axtarış qaydasını verən nümunə-sətirdir (şablondur). <i>Requlyar ifadələr</i> 20-ci əsrin sonunda mətnlərin elektron emalında diqqət mərkəzinə gəldi. UNIX distributivlərinə daxil edilən utilitlər (o cümlədən SED redaktoru və GREP süzgəci) mətnlərin emalı üçün <i>requlyar ifadələrin</i> populyarlaşmasında ilklərdən oldu. Müasir proqramlaşdırma dillərinin bir çoxu (ActionScript, Perl, Java, HTML5, PHP, JavaScript, Python, Tcl, Ruby, Lua, Gambas, C++ , Delphi, .NET Framework platformasının dilləri və s.) <i>requlyar ifadələri</i> dəstəkləyir. Bəzi mətn redaktorlarında və utilitlərdə də mətndə altsətri tapmaq üçün <i>requlyar ifadələrdən</i> istifadə olunur.",
+  "figures": [
+   "R-16"
+  ],
+  "page": 631,
+  "pdf_page": 632,
+  "head": "regular expression ~ регулярное выражение ~ düzenli ifade ~ requlyar ifadə"
+ },
+ {
+  "id": "reinstall",
+  "term": "reinstall",
+  "ru": "переустанавливать",
+  "tr": "yeniden yüklemek",
+  "az": "yenidən yükləmək",
+  "body": "yüklənmiş proqramın iş qabiliyyətini bərpa etmək üçün onun yenidən quraşdırılması. <i>Bax</i>: <sc>INSTALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INSTALL",
+    "id": "install"
+   }
+  ],
+  "page": 631,
+  "pdf_page": 632,
+  "head": "reinstall ~ переустанавливать ~ yeniden yüklemek ~ yenidən yükləmək"
+ },
+ {
+  "id": "relation",
+  "term": "relation",
+  "ru": "отношение",
+  "tr": "ilişki",
+  "az": "əlaqə",
+  "body": "relyasiyalı verilənlər bazası modelində: atribut və kortejlərdən ibarət struktur. Relyasiyalı verilənlər bazalarının idarəolunması sistemlərində <i>əlaqə</i> cədvəl şəklində yazılır.",
+  "page": 631,
+  "pdf_page": 632,
+  "head": "relation ~ отношение ~ ilişki ~ əlaqə"
+ },
+ {
+  "id": "relational-algebra",
+  "term": "relational algebra",
+  "ru": "реляционная алгебра, алгебра отношений",
+  "tr": "ilişkisel cebr",
+  "az": "əlaqələr cəbri, relyasiya cəbri",
+  "body": "verilənlər bazalarının idarəolunmasında: əlaqələri (cədvəlləri) emal etməyə imkan verən qaydalar və deyimlər toplusu. <i>Əlaqələr cəbrində</i>, adətən, aşağıdakı deyimlərdən istifadə olunur: <sc>SELECT, PROJECT, PRODUCT, UNION, INTERSEC, DIFFERENCE, JOIN</sc> (yaxud <sc>INNER JOIN</sc>) və <sc>DIVIDE</sc>; onların köməyi ilə verilənlər bazasında olan əlaqələrə əsaslanan yeni əlaqələr qurmaq üçün prosedurlar işlənib hazırlanır.",
+  "page": 631,
+  "pdf_page": 632,
+  "head": "relational algebra ~ реляционная алгебра, алгебра отношений ~ ilişkisel cebr ~ əlaqələr cəbri, relyasiya cəbri"
+ },
+ {
+  "id": "relational-calculus",
+  "term": "relational calculus",
+  "ru": "реляционное исчисление",
+  "tr": "ilişkisel hesap",
+  "az": "relyasiya hesabı",
+  "body": "verilənlər bazalarının idarəolunmasında: əlaqələrin (cədvəllərin) işlənməsinin qeyri-prosedur üsulu. <i>Relyasiya hesabının</i> iki ailəsi var: domenə görə hesablama və kortejə görə hesablama. Hər iki ailə riyazi baxımdan ekvivalentdir; bu ailələrdən hər hansı birindən istifadə etməklə istənilən əlaqənin təsvirini verilənlər bazasında mövcud əlaqələr əsasında ifadə etmək olar.",
+  "page": 631,
+  "pdf_page": 632,
+  "head": "relational calculus ~ реляционное исчисление ~ ilişkisel hesap ~ relyasiya hesabı"
+ },
+ {
+  "id": "relational-database",
+  "term": "relational database",
+  "ru": "реляционная база данных",
+  "tr": "ilişkisel veritabanı",
+  "az": "relyasiyalı verilənlər bazası",
+  "body": "verilənlər bazasının və verilənlər bazasının idarəolunması sisteminin elə növüdür ki, informasiya cədvəllərə yazılıb, cədvəldə verilənlərin axtarışı üçünsə başqa cədvəlin sütunlarındakı verilənlərdən istifadə olunur. <i>Relyasiyalı verilənlər bazasında</i> cədvəllərin sıraları yazılar (ayrıca element haqqında informasiya toplusu), sütunlar isə sahələrdir (yazının ayrı-ayrı atributları). Axtarış zamanı <i>relyasiyalı verilənlər bazası</i> bir cədvəlin sahəsinin informasiyasını başqa cədvəlin uyğun sahəsində olan informasiya ilə əlaqələndirir və nəticədə hər iki cədvəlin sorğulanan verilənlərinin kombinasiyasından ibarət üçüncü cədvəl yaranır; məsələn, bir cədvəldə <sc>VƏZİFƏ, SOYAD, AD, STAJ</sc> sahələri, başqasında isə <sc>ŞÖBƏ, VƏZİFƏ</sc> və <sc>ƏMƏKHAQQI</sc> sahələri varsa, relyasiyalı baza hər iki <sc>VƏZİFƏ</sc> sahəsini elə əlaqələndirə bilər ki, müəyyən stajı olan bütün işçiləri, yaxud müəyyən tarixdən sonra işə qəbul edilmiş işçilər olan şöbələri tapmaq mümkün olsun. Başqa sözlə, <i>relyasiyalı verilənlər bazası</i> bir cədvəldəki informasiyanı başqa cədvəldəki informasiya ilə əlaqələndirmək üçün iki cədvəldəki uzlaşan qiymətlərdən istifadə edir. <i>Bax</i>: <sc>RDBMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RDBMS",
+    "id": "rdbms"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relational database ~ реляционная база данных ~ ilişkisel veritabanı ~ relyasiyalı verilənlər bazası"
+ },
+ {
+  "id": "relational-database-management-system",
+  "term": "Relational Database Management System",
+  "body": "<i>Bax</i>: <sc>RDBMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RDBMS",
+    "id": "rdbms"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "Relational Database Management System"
+ },
+ {
+  "id": "relational-expression",
+  "term": "relational expression",
+  "ru": "выражение отношения",
+  "tr": "ilişkisel ifade",
+  "az": "əlaqəli ifadə",
+  "body": "iki, yaxud bir neçə əlaqəni tutuşdurmaq üçün əlaqə (münasibət) operatorlarının (məsələn, “kiçikdir”, yaxud “böyükdür”) istifadə olunduğu ifadə. <i>Əlaqəli ifadənin</i> nəticəsi Bul kəmiyyəti (doğru/yalan) olur. <i>Bax</i>: <sc>BOOLEAN, RELATIONAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN",
+    "id": "boolean"
+   },
+   {
+    "type": "see",
+    "text": "RELATIONAL OPERATOR",
+    "id": "relational-operator"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relational expression ~ выражение отношения ~ ilişkisel ifade ~ əlaqəli ifadə"
+ },
+ {
+  "id": "relational-model",
+  "term": "relational model",
+  "ru": "реляционная модель",
+  "tr": "ilişkisel model",
+  "az": "əlaqəli model",
+  "body": "verilənlərin əlaqələr əsasında təşkil olunduğu model; çağdaş verilənlər bazalarının idarəolunması sistemlərinin əksəriyyətində bu model gerçəkləşdirilib. <i>Bax</i>: <sc>DBMS, HIERARCHICAL MODEL, NETWORK DATABASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "HIERARCHICAL MODEL",
+    "id": "hierarchical-model"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK DATABASE",
+    "id": "network-database"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relational model ~ реляционная модель ~ ilişkisel model ~ əlaqəli model"
+ },
+ {
+  "id": "relational-operator",
+  "term": "relational operator",
+  "ru": "оператор отношения, реляционный оператор",
+  "tr": "ilişkisel işleç",
+  "az": "əlaqə operatoru, münasibət operatoru",
+  "body": "iki (yaxud daha çox) kəmiyyəti, yaxud ifadəni tutuşdurmağa imkan verən operator; məsələn: böyükdür (&gt;), bərabərdir (=), kiçikdir (&lt;), bərabər deyil (&lt;&gt;), böyük bərabərdir (&gt;=) və kiçik bərabərdir (&lt;=). <i>Bax</i>: <sc>RELATIONAL EXPRESSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL EXPRESSION",
+    "id": "relational-expression"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relational operator ~ оператор отношения, реляционный оператор ~ ilişkisel işleç ~ əlaqə operatoru, münasibət operatoru"
+ },
+ {
+  "id": "relational-structure",
+  "term": "relational structure",
+  "ru": "реляционная структура",
+  "tr": "ilişkisel yapı",
+  "az": "əlaqəli struktur",
+  "body": "əlaqəli modeldə istifadə olunan yazının (kortejin) təşkili. <i>Bax</i>: <sc>RELATIONAL MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL MODEL",
+    "id": "relational-model"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relational structure ~ реляционная структура ~ ilişkisel yapı ~ əlaqəli struktur"
+ },
+ {
+  "id": "relative-address",
+  "term": "relative address",
+  "ru": "относительный адрес",
+  "tr": "göreceli adres",
+  "az": "nisbi ünvan",
+  "body": "kompüterin yaddaşında: yeri başlanğıc nöqtədən (baza ünvanından) olan məsafə (sürüşmə) kimi müəyyənləşdirilən sahə (oyuq). <i>Nisbi ünvanı</i> müəyyənləşdirmək üçün, adətən, baza ünvanının üzərinə sürüşmə əlavə olunur. <i>Sin</i>: <sc>INDIRECT ADDRESS</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INDIRECT ADDRESS",
+    "id": "indirect-address"
+   }
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relative address ~ относительный адрес ~ göreceli adres ~ nisbi ünvan"
+ },
+ {
+  "id": "relative-coordinates",
+  "term": "relative coordinates",
+  "ru": "относительные координаты",
+  "tr": "nispi koordinatlar",
+  "az": "nisbi koordinatlar",
+  "body": "hesablama başlanğıcı mütləq koordinatlarda olduğu kimi sıfır nöqtəsindən (iki oxun kəsişməsindən) deyil, qəbul olunmuş müəyyən nöqtədən götürülən koordinatlar; məsələn, ekranda kvadrat çəkmək üçün növbəti nöqtənin koordinatlarını əvvəlkinə nəzərən sürüşdürməklə almaq olar; bu halda həmin kvadratı istənilən yerdə yenidən çəkmək üçün hər küncün koordinatlarını yenidən hesablamaq yox, sadəcə, başlanğıc nöqtənin koordiatlarını dəyişmək yetərlidir. <i>Bax</i>: <sc>ABSOLUTE COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ABSOLUTE COORDINATES",
+    "id": "absolute-coordinates"
+   }
+  ],
+  "figures": [
+   "R-17"
+  ],
+  "page": 632,
+  "pdf_page": 633,
+  "head": "relative coordinates ~ относительные координаты ~ nispi koordinatlar ~ nisbi koordinatlar"
+ },
+ {
+  "id": "relative-movement",
+  "term": "relative movement",
+  "ru": "относительное движение",
+  "tr": "nispi hareket",
+  "az": "nisbi hərəkət",
+  "body": "seçilmiş hesablama nöqtəsinə nəzərən ölçülən yerdəyişmə; məsələn, siçanın göstəricisi ekranda yerini dəyişdikdə onun yeni yerinin koordinatları göstəricinin əvvəlki yerinə nəzərən nisbidir. Kompüter qrafikasında və kinematoqrafiyada <i>nisbi hərəkət</i> bir obyektin başqasına nəzərən yerdəyişməsidir. <i>Bax</i>: <sc>RELATIVE COORDINATES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIVE COORDINATES",
+    "id": "relative-coordinates"
+   }
+  ],
+  "page": 633,
+  "pdf_page": 634,
+  "head": "relative movement ~ относительное движение ~ nispi hareket ~ nisbi hərəkət"
+ },
+ {
+  "id": "relative-pointing-device",
+  "term": "relative pointing device",
+  "ru": "относительное указательное устройство",
+  "tr": "göreceli işaretleme aygıtı",
+  "az": "nisbi göstərici qurğu",
+  "body": "kursoru idarəedən qurğu, məsələn, siçan və ya trekbol; kursorun ekranda yerdəyişməsi həmin qurğunun yeri ilə deyil, onun yerdəyişməsi ilə bağlıdır. Məsələn, siçan masanın üzərində başqa yerə qoyulsa, ekranda kursorun yeri dəyişməyəcək, çünki bu halda siçanın kürəciyi fırlanmayacaq. Başqa növ qurğularda – mütləq göstərici qurğularda (məsələn, qrafik planşetlərdə) müəyyən zona çərçivəsində qurğunun yeri həmişə ekranda kursorun qabaqcadan müəyyən olunmuş yeri ilə bağlıdır. <i>Tut</i>: <sc>ABSOLUTE POINTING DEVICE</sc>; <i>Bax</i>: <sc>RELATIVE COORDINATES, RELATIVE MOVEMENT.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ABSOLUTE POINTING DEVICE"
+   },
+   {
+    "type": "see",
+    "text": "RELATIVE COORDINATES",
+    "id": "relative-coordinates"
+   },
+   {
+    "type": "see",
+    "text": "RELATIVE MOVEMENT",
+    "id": "relative-movement"
+   }
+  ],
+  "page": 633,
+  "pdf_page": 634,
+  "head": "relative pointing device ~ относительное указательное устройство ~ göreceli işaretleme aygıtı ~ nisbi göstərici qurğu"
+ },
+ {
+  "id": "relative-url",
+  "term": "relative URL",
+  "ru": "относительный URL",
+  "tr": "göreceli URL",
+  "az": "nisbi URL",
+  "body": "cari sənədlə eyni bir kataloqda olan sənədin birformalı resurs göstəricisi (URL); məsələn, əgər veb-səhifədə <code>&lt;a href=</code>\n<code>“doc1.html”&gt;</code> istinadı varsa, onda <code>doc1.html</code> sənədi cari səhifənin yerləşdiyi kataloqda axtarılacaq. Əgər hər iki fayl başqa bir kataloqa, yaxud ayrı-ayrı kompüterlərə köçürülsə, istinad yenə də düzgün işləyəcək. <i>Tut</i>: <sc>ABSOLUTE URL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ABSOLUTE URL",
+    "id": "absolute-url"
+   }
+  ],
+  "page": 633,
+  "pdf_page": 634,
+  "head": "relative URL ~ относительный URL ~ göreceli URL ~ nisbi URL"
+ },
+ {
+  "id": "relay",
+  "term": "relay",
+  "ru": "реле",
+  "tr": "röle",
+  "az": "rele",
+  "body": "çevrilən siqnala təsir etməyən elektrik siqnalı ilə hərəkətə gətirilən açar. Bundan başqa, <i>rele</i> nisbətən böyük gücü olmayan siqnalın köməyi ilə böyük güclü siqnalı idarə etməyə imkan verir.",
+  "page": 633,
+  "pdf_page": 634,
+  "head": "relay ~ реле ~ röle ~ rele"
+ },
+ {
+  "id": "release",
+  "term": "release",
+  "ru": "Версия, редакция",
+  "tr": "yayım",
+  "az": "versiya, redaksiya",
+  "head_sense": 1,
+  "body": "proqram təminatının ayrıca, adətən, ən son realizasiyası (“son redaksiya”). Bəzi şirkətlər “<i>release</i>” terminindən məhsulun adının bir hissəsi kimi istifadə edir, məsələn, Lotus 1-2-3, release 2.2. <i>Bax</i>: <sc>VERSION NUMBER</sc>. <b>2. Освобождение</b> ~ <b>bırakma</b> ~ <b>azad- etmə</b> – tətbiqi proqramlarda: yaddaş sahəsindən, qurğudan, yaxud sistemin başqa resursundan nəzarətin götürülməsi, yəni onun əməliyyat sistemi tərəfindən dayandırılması. <b>3. Отпустить</b> ~ <b>bırakmak</b> ~ <b>buraxmaq</b> – siçanın basılmış düyməsinin buraxılması. <i>Tut</i>: <sc>CLICK, PRESS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERSION NUMBER",
+    "id": "version-number"
+   },
+   {
+    "type": "compare",
+    "text": "CLICK",
+    "id": "click"
+   },
+   {
+    "type": "compare",
+    "text": "PRESS",
+    "id": "press"
+   }
+  ],
+  "page": 633,
+  "pdf_page": 634,
+  "head": "release ~ 1. Версия, редакция ~ yayım ~ versiya, redaksiya"
+ },
+ {
+  "id": "release-number",
+  "term": "release number",
+  "ru": "номер выпуска",
+  "tr": "yayım numarası",
+  "az": "buraxılış nömrəsi",
+  "body": "<i>Bax</i>: <sc>VERSION NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VERSION NUMBER",
+    "id": "version-number"
+   }
+  ],
+  "page": 633,
+  "pdf_page": 634,
+  "head": "release number ~ номер выпуска ~ yayım numarası ~ buraxılış nömrəsi"
+ },
+ {
+  "id": "reliability",
+  "term": "reliability",
+  "ru": "надежность",
+  "tr": "güvenilirlik",
+  "az": "etibarlılıq",
+  "body": "sistemin, kompüterin, yaxud qurğunun verilmiş zaman aralığında müəyyən şəraitdə düzgün işləməsi ehtimalı. Texniki <i>etibarlılıq</i> müxtəlif keyfiyyət göstəriciləri ilə ölçülür; məsələn, sərt diskin <i>etibarlılığı</i> çox zaman dayanmalararası orta qiymət (<sc>MEAN TIME BETWEEN FAILURIES</sc>, <sc>MTBF</sc>) kimi verilir.",
+  "page": 633,
+  "pdf_page": 634,
+  "head": "reliability ~ надежность ~ güvenilirlik ~ etibarlılıq"
+ },
+ {
+  "id": "reload",
+  "term": "reload",
+  "ru": "Перезагрузить",
+  "tr": "yeniden yüklemek",
+  "az": "yenidən yükləmək",
+  "head_sense": 1,
+  "body": "əməliyyat sisteminin, yaxud tətbiqi proqramın diskdən operativ yaddaşa yenidən yüklənməsi. <i>Yenidən yükləmə</i> çox zaman başqa proqramların təsiri ilə proqramın “asılıb qalması” (<sc>HANG</sc>), yaxud düzgün işləməməsi səbəbindən yerinə yetirilir. <i>Bax</i>: <sc>BOOT, COLD START</sc>. <b>2. Обновить</b> ~ <b>yenilemek</b> ~ <b>yeniləmək</b> – cari veb-səhifədə baş vermiş dəyişiklikləri görmək məqsədilə onun yeni kopiyasının brauzerə yüklənməsi. <i>Bax</i>: <sc>REFRESH (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOT",
+    "id": "boot"
+   },
+   {
+    "type": "see",
+    "text": "COLD START",
+    "id": "cold-start"
+   },
+   {
+    "type": "see",
+    "text": "REFRESH (2)",
+    "id": "refresh"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "reload ~ 1. Перезагрузить ~ yeniden yüklemek ~ yenidən yükləmək"
+ },
+ {
+  "id": "relocatable-address",
+  "term": "relocatable address",
+  "ru": "перемещаемый адрес, настраиваемый адрес",
+  "tr": "yerdeğiştirebilir adres",
+  "az": "yeri dəyişdiriləbilən ünvan",
+  "body": "proqramlaşdırmada: yerinə yetirilən proqramın yükləndiyi yaddaşın həqiqi hissəsini əks etdirmək üçün quraşdırıla bilən ünvan (yaddaş oyuğuna müraciət).",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "relocatable address ~ перемещаемый адрес, настраиваемый адрес ~ yerdeğiştirebilir adres ~ yeri dəyişdiriləbilən ünvan"
+ },
+ {
+  "id": "relocatable-code",
+  "term": "relocatable code",
+  "ru": "перемещаемый код",
+  "tr": "yeniden yerleştirilebilir kod",
+  "az": "yeri dəyişdiriləbilən kod",
+  "body": "kompüterin ünvan fəzasının istənilən hissəsinə yüklənə bilən proqram. <i>Tut</i>: <sc>ABSOLUTE CODE</sc>; <i>Bax</i>: <sc>CODE (1)</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ABSOLUTE CODE"
+   },
+   {
+    "type": "see",
+    "text": "CODE (1)",
+    "id": "code"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "relocatable code ~ перемещаемый код ~ yeniden yerleştirilebilir kod ~ yeri dəyişdiriləbilən kod"
+ },
+ {
+  "id": "relacate",
+  "term": "relacate",
+  "ru": "перемещать, перемещение",
+  "tr": "yer değiştirmek",
+  "az": "yer dəyişdirmək, yerdəyişmə",
+  "body": "proqram və yaddaş blokları haqqında: yaddaşdan çevik və səmərəli istifadə etmək üçün mümkün sahə çərçivəsində elementlərin bir yerdən başqasına köçürülməsi; misal üçün, <i>yeri dəyişdiriləbilən</i> proqram əməliyyat sistemi tərəfindən yaddaşın müəyyən bir sahəsinə deyil, onun mümkün istənilən hissəsinə yüklənə bilər. <i>Yeri dəyişdiriləbilən</i> yaddaş bloku yaddaşın elə hissəsidir ki, əməliyyat sistemi istənilən mümkün sahəyə onun yerini dəyişə bilər.",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "relacate ~ перемещать, перемещение ~ yer değiştirmek ~ yer dəyişdirmək, yerdəyişmə"
+ },
+ {
+  "id": "remark",
+  "term": "remark",
+  "ru": "комментарий",
+  "tr": "açıklama",
+  "az": "qeyd",
+  "body": "<i>Bax</i>: <sc>COMMENT, REM STATEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMMENT",
+    "id": "comment"
+   },
+   {
+    "type": "see",
+    "text": "REM STATEMENT",
+    "id": "rem-statement"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remark ~ комментарий ~ açıklama ~ qeyd"
+ },
+ {
+  "id": "remote",
+  "term": "remote",
+  "ru": "удаленный",
+  "tr": "uzak",
+  "az": "uzaq",
+  "body": "müəyyən məsafədə olan; başqa yerdə (otaqda, binada, yaxud şəhərdə) yerləşmiş, ancaq kabellə, yaxud rabitə xətti ilə əlçatan olan kompüter, yaxud qurğunu göstərmək üçün işlədilən termin. <i>Tut</i>: <sc>LOCAL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOCAL",
+    "id": "local"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remote ~ удаленный ~ uzak ~ uzaq"
+ },
+ {
+  "id": "remote-access",
+  "term": "remote access",
+  "ru": "удаленный доступ",
+  "tr": "uzaktan erişim",
+  "az": "uzaqdan erişim",
+  "body": "uzaq kompüterə qoşulma və ondan istifadə.",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remote access ~ удаленный доступ ~ uzaktan erişim ~ uzaqdan erişim"
+ },
+ {
+  "id": "remote-communications",
+  "term": "remote communications",
+  "ru": "удаленные средства связи",
+  "tr": "uzaktan iletişim",
+  "az": "uzaq rabitə vasitələri",
+  "body": "uzaq kompüterlə qarşılıqlı əlaqə vasitələri (adətən, telefon xətləri və s.)",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remote communications ~ удаленные средства связи ~ uzaktan iletişim ~ uzaq rabitə vasitələri"
+ },
+ {
+  "id": "remote-terminal",
+  "term": "remote terminal",
+  "ru": "удаленный терминал",
+  "tr": "uzak uçbirim",
+  "az": "uzaq terminal",
+  "body": "kompüterlə modem və telefon xətti vasitəsilə bağlı olan, ancaq ondan nisbətən uzaqda yerləşdirilmiş terminal.",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remote terminal ~ удаленный терминал ~ uzak uçbirim ~ uzaq terminal"
+ },
+ {
+  "id": "remoting",
+  "term": "remoting",
+  "body": "hesablama məsələlərinin müxtəlif yerlərdə yerləşmiş kompüterlərə paylanması.",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "remoting"
+ },
+ {
+  "id": "removable-disk",
+  "term": "removable disk",
+  "ru": "сменный диск",
+  "tr": "çıkarılabilir disk",
+  "az": "çıxarılabilən disk",
+  "body": "disksürəndən çıxarılıb başqasıyla dəyişdiriləbilən disk, məsələn, əyilgən disk (disket).",
+  "page": 634,
+  "pdf_page": 635,
+  "head": "removable disk ~ сменный диск ~ çıkarılabilir disk ~ çıxarılabilən disk"
+ },
+ {
+  "id": "rem-statement",
+  "term": "REM statement",
+  "expansion": "REMark",
+  "ru": "оператор REM",
+  "tr": "REM değimi",
+  "az": "REM deyimi",
+  "body": "BASIC proqramlaşdırma dilində, eləcə də MS-DOS və OS/2 əməliyyat sistemlərinin paket fayllarında (<sc>BATCH FILES</sc>) açıqlama vermək üçün deyim. <i>REM</i> sözüylə başlanan istənilən deyim interpretator, kompilyator, yaxud komanda prosessoru tərəfindən nəzərə alınmır. <i>Bax</i>: <sc>COMMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMMENT",
+    "id": "comment"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "REM (REMark) statement ~ оператор REM ~ REM değimi ~ REM deyimi"
+ },
+ {
+  "id": "rename",
+  "term": "rename",
+  "ru": "переименовать",
+  "tr": "yeniden adlandırmak",
+  "az": "yenidən adlandırmaq",
+  "body": "faylın, yaxud kataloqun (qovluğun) adının dəyişdirilməsi. <i>Bax</i>: <sc>FILENAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILENAME",
+    "id": "filename"
+   }
+  ],
+  "page": 634,
+  "pdf_page": 635,
+  "head": "rename ~ переименовать ~ yeniden adlandırmak ~ yenidən adlandırmaq"
+ },
+ {
+  "id": "render",
+  "term": "render",
+  "ru": "визуализировать",
+  "tr": "imge oluşturmak",
+  "az": "şəkil vermək",
+  "body": "3-D proqramlarında: rəngin, teksturun və işıqlanmanın karkas modelinə (<sc>WIREFRAME MODEL</sc>) tətbiq olunması. <i>Bax</i>: <sc>RENDERING.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RENDERING",
+    "id": "rendering"
+   }
+  ],
+  "page": 635,
+  "pdf_page": 636,
+  "head": "render ~ визуализировать ~ imge oluşturmak ~ şəkil vermək"
+ },
+ {
+  "id": "rendering",
+  "term": "rendering",
+  "ru": "рендеринг",
+  "tr": "gerçekleme",
+  "az": "gerçəkləmə, renderinq",
+  "body": "həndəsi modellərdən ibarət görüntüyə gerçək şəkil vermək üçün işıqlandırma və kölgələndirmə yolu ilə onun yaradılması. Adətən, həndəsi modelləşdirmənin <i>gerçəkləmə</i> paketində, məsələn, CAD proqramında işıq mənbəyinin yerinin obyektə nəzərən təsvir edilməsi və görüntünün işıqlanmış və kölgələnmiş sahələrini hesablamaq üçün riyazi üsullardan istifadə olunur. <i>Bax</i>: <sc>RAY TRACING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RAY TRACING",
+    "id": "ray-tracing"
+   }
+  ],
+  "figures": [
+   "R-18"
+  ],
+  "page": 635,
+  "pdf_page": 636,
+  "head": "rendering ~ рендеринг ~ gerçekleme ~ gerçəkləmə, renderinq"
+ },
+ {
+  "id": "repaginate",
+  "term": "repaginate",
+  "ru": "изменять нумерацию страниц",
+  "tr": "yeniden sayfalamak",
+  "az": "yenidən səhifələmək",
+  "body": "mətn prosessorlarında, yaxud səhifələmə proqramlarında: səhifə ayırıcılarının yerinin dəyişdirilməsi. <i>Bax</i>: <sc>PAGE BREAK, PAGINATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAGE BREAK",
+    "id": "page-break"
+   },
+   {
+    "type": "see",
+    "text": "PAGINATION",
+    "id": "pagination"
+   }
+  ],
+  "page": 635,
+  "pdf_page": 636,
+  "head": "repaginate ~ изменять нумерацию страниц ~ yeniden sayfalamak ~ yenidən səhifələmək"
+ },
+ {
+  "id": "repaint",
+  "term": "repaint",
+  "ru": "перерисовывать",
+  "tr": "yeniden çizmek",
+  "az": "yenidən çəkmək",
+  "body": "kompüter ekranında görüntünün bütövlükdə, yaxud bir hissəsinin yenidən generasiya olunması.",
+  "page": 635,
+  "pdf_page": 636,
+  "head": "repaint ~ перерисовывать ~ yeniden çizmek ~ yenidən çəkmək"
+ },
+ {
+  "id": "repeat",
+  "term": "repeat",
+  "body": "Pascal proqramlaşdırma dilində: dövrün bir növünü təyin etmək üçün istifadə olunan açar söz. <sc>REPEAT</sc> sözü dövrün başlanğıcını bildirir, dövrün sonu isə <sc>UNTIL</sc> sözü ilə göstərilir. Belə dövr kompüterdə ən azı bir dəfə icra olunur, çünki burada dövrün başa çatdığını bildirən şərt (<code>c = 'S'</code>) dövrün sonunda verilir. <i>Bax</i>: <sc>DO</sc>; <i>Tut</i>: <sc>WHILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DO",
+    "id": "do"
+   },
+   {
+    "type": "compare",
+    "text": "WHILE"
+   }
+  ],
+  "figures": [
+   "p636-3"
+  ],
+  "page": 635,
+  "pdf_page": 636,
+  "head": "repeat"
+ },
+ {
+  "id": "repeat-counter",
+  "term": "repeat counter",
+  "ru": "счётчик повторений",
+  "tr": "tekrarlama sayaçı",
+  "az": "təkrarlar sayğacı",
+  "body": "dövrlər sayğacı; adətən, icra olunmuş və ya icra olunacaq iterasiya prosesinin yerinə yetirilmə zamanını özündə saxlayan registr.",
+  "page": 635,
+  "pdf_page": 636,
+  "head": "repeat counter ~ счётчик повторений ~ tekrarlama sayaçı ~ təkrarlar sayğacı"
+ },
+ {
+  "id": "repeater",
+  "term": "repeater",
+  "ru": "повторитель, репитер",
+  "tr": "yineleyici",
+  "az": "təkrarlayıcı",
+  "body": "siqnalın ötürülməsini ilkin intensivliklə və formada davam etdirmək üçün siqnalı gücləndirmək, yaxud yenidən generasiya etmək yolu ilə təhrifləri azaldan qurğu. Kompüter şəbəkələrində <i>təkrarlayıcı</i> iki şəbəkəni, yaxud şəbəkənin iki seqmentini ISO/OSI modelinin fiziki səviyyəsində əlaqələndirir və siqnalı regenerasiya edir. <i>Bax</i>: <sc>BRIDGE, ETHERNET, GATEWAY, LAN, ROUTER, SEGMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BRIDGE",
+    "id": "bridge"
+   },
+   {
+    "type": "see",
+    "text": "ETHERNET",
+    "id": "ethernet"
+   },
+   {
+    "type": "see",
+    "text": "GATEWAY",
+    "id": "gateway"
+   },
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "ROUTER",
+    "id": "router"
+   },
+   {
+    "type": "see",
+    "text": "SEGMENT",
+    "id": "segment"
+   }
+  ],
+  "figures": [
+   "R-19"
+  ],
+  "page": 635,
+  "pdf_page": 636,
+  "head": "repeater ~ повторитель, репитер ~ yineleyici ~ təkrarlayıcı"
+ },
+ {
+  "id": "repl",
+  "term": "REPL",
+  "expansion": "read-eval-print loop",
+  "body": "“oxuma-hesablama-çap dövrəsi”; sadə interaktiv proqramlaşdırma mühiti. Bu termin daha çox Lisp proqramlaşdırma dilinin interaktiv mühitinə aid işlədilir, ancaq Smalltalk, Python, Ruby, Haskell, Scala, JavaScript və başqa dillərin interaktiv mühitinə də aid edilə bilər. Belə mühitdə istifadəçi hər hansı ifadəni daxil edə bilər ki, mühit onu dərhal hesablayar, hesablamanın nəticəsini isə is- tifadəçi üçün əks etdirər. “<i>Read-eval-print loop</i>” adı Lisp dilinin bənzər funksiallığı gerçəkləşdirən primitivlərinin adından götürülüb: • <code>read</code> funksiyası bir ifadəni oxuyur və onu yaddaşda uyğun verilənlər strukturuna çevirir; • <code>eval</code> funksiyası belə bir verilənlər strukturunu qəbul edir və ona uyğun ifadəni hesablayır; • <code>print</code> funksiyası ifadənin hesablanmış nəticəsini qəbul edir və onu istifadəçi üçün çap edir. Hər hansı dil üçün <i>REPL</i>-mühitini gerçəkləşdirməkdən ötrü yuxarıda sadalanan üç funksiyanı gerçəkləşdirmək və onları sonsuz dövrdə birləşdirmək kifayətdir. Yeni dilin öyrənilməsi zamanı <i>REPL</i>-mühiti çox əlverişli olur, çünki istifadəçiyə sürətli əks-əlaqə təqdim edir.",
+  "page": 635,
+  "pdf_page": 636,
+  "head": "REPL (read-eval-print loop)"
+ },
+ {
+  "id": "replace",
+  "term": "replace",
+  "ru": "замена",
+  "tr": "değiştirmek",
+  "az": "əvəzləmə",
+  "body": "adətən, axtarışdan sonra tapılan verilənlərin yerinə başqa verilənlərin yazılması. Tətbiqi proqramlarda (məsələn, mətn redaktorlarında), adətən, arama və <i>əvəzləmə</i> komandaları olur; belə əməliyyatların yerinə yetirilməsi zamanı axtarılan və əvəzləyici verilənləri göstərmək lazımdır. <i>Bax</i>: <sc>SEARCH, SEARCH AND REPLACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SEARCH",
+    "id": "search"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH AND REPLACE",
+    "id": "search-and-replace"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "replace ~ замена ~ değiştirmek ~ əvəzləmə"
+ },
+ {
+  "id": "reply",
+  "term": "reply",
+  "ru": "ответ",
+  "tr": "cevap",
+  "az": "cavab",
+  "body": "İnternetdə: elektron poçt, yaxud xəbər qruplarının məlumatlarına cavab.",
+  "page": 636,
+  "pdf_page": 637,
+  "head": "reply ~ ответ ~ cevap ~ cavab"
+ },
+ {
+  "id": "report",
+  "term": "report",
+  "ru": "отчет",
+  "tr": "rapor",
+  "az": "hesabat",
+  "body": "verilmiş mövzu üzrə informasiyanın, adətən, müəyyən çap blankı, yaxud forması şəklində verilməsi. Uyğun proqramın köməyi ilə hazırlanmış <i>hesabatlarda</i> mətn, qrafika və diaqram ola bilər. Verilənlər bazalarının idarəolunması proqramlarında <i>hesabat</i> formaları yaratmaq və onları generasiya etmək üçün xüsusi proqramlar ola bilir.",
+  "page": 636,
+  "pdf_page": 637,
+  "head": "report ~ отчет ~ rapor ~ hesabat"
+ },
+ {
+  "id": "report-generator",
+  "term": "report generator",
+  "ru": "генератор отчетов",
+  "tr": "rapor üreteçi",
+  "az": "hesabat generatoru",
+  "body": "verilənlər bazasından alınan informasiyanı çap etmək üçün istifadəçinin yaratdığı “formalar” şəklində hesabatlardan istifadə edən tətbiqi proqram növü (adətən, verilənlər bazasının idarəolunması proqramının bir hissəsi). <i>Hesabat generatorundan</i> avtomatik olaraq başlığı, kolontitulu, səhifə nömrələri və başqa elementlər qoyulmuş rahat oxunan sənəd, yaxud blank yaratmaqan ötrü yazının müəyyən sahələrini, yaxud yazılar qrupunu seçmək üçün istifadə olunur.",
+  "page": 636,
+  "pdf_page": 637,
+  "head": "report generator ~ генератор отчетов ~ rapor üreteçi ~ hesabat generatoru"
+ },
+ {
+  "id": "repository",
+  "term": "repository",
+  "ru": "хранилище данных, архив данных",
+  "tr": "veri havuzu",
+  "az": "verilənlər anbarı",
+  "body": "hesablama sistemi haqqında verilənlər toplusu; verilənlər sözlüyünün geniş variantı. <i>Bax</i>: <sc>DATA DICTIONARY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA DICTIONARY",
+    "id": "data-dictionary"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "repository ~ хранилище данных, архив данных ~ veri havuzu ~ verilənlər anbarı"
+ },
+ {
+  "id": "reprogrammable-prom",
+  "term": "reprogrammable PROM",
+  "body": "<i>Bax</i>: <sc>EPROM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EPROM",
+    "id": "eprom"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "reprogrammable PROM"
+ },
+ {
+  "id": "request-to-send",
+  "term": "Request To Send",
+  "body": "<i>Bax</i>: <sc>RTS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RTS",
+    "id": "rts"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "Request To Send"
+ },
+ {
+  "id": "required-hyphen",
+  "term": "required hyphen",
+  "body": "<i>Bax</i>: <sc>HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "required hyphen"
+ },
+ {
+  "id": "required-space",
+  "term": "required space",
+  "ru": "обязательный пробел",
+  "tr": "gerekli boşluk",
+  "az": "gərəkli boşluq",
+  "body": "<i>Bax</i>: <sc>NON-BREAKING SPACE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NON-BREAKING SPACE",
+    "id": "non-breaking-space"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "required space ~ обязательный пробел ~ gerekli boşluk ~ gərəkli boşluq"
+ },
+ {
+  "id": "resample",
+  "term": "resample",
+  "ru": "делать повторную выборку",
+  "tr": "yeniden örnekleme",
+  "az": "yenidən örnəkləmə",
+  "body": "interpolyasiya örnəklərindən istifadə etməklə rastr görüntünün ölçüsünün, yaxud rəqəmsal audio faylın diskretləşmə tezliyinin dəyişdirilməsi. <i>Bax</i>: <sc>INTERPOLATION</sc> (2).",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERPOLATION (2)",
+    "id": "interpolation"
+   }
+  ],
+  "figures": [
+   "R-20"
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "resample ~ делать повторную выборку ~ yeniden örnekleme ~ yenidən örnəkləmə"
+ },
+ {
+  "id": "reseat",
+  "term": "reseat",
+  "ru": "переустановить",
+  "tr": "yeniden oturtmak",
+  "az": "yenidən oturtmaq",
+  "body": "mikrosxemin, yaxud çap lövhəsinin yuvadan dartılıb çıxarılması və yenidən öz yerinə taxılması. Çox zaman mikrosxemin ayaqlarının kontaktını yaxşılaşdırmaq məqsədilə edilir. <i>Bax</i>: <sc>INTEGRATED CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTEGRATED CIRCUIT",
+    "id": "integrated-circuit"
+   }
+  ],
+  "page": 636,
+  "pdf_page": 637,
+  "head": "reseat ~ переустановить ~ yeniden oturtmak ~ yenidən oturtmaq"
+ },
+ {
+  "id": "reserve-accumulator",
+  "term": "reserve accumulator",
+  "ru": "резервный накопитель",
+  "tr": "yedek birikeç",
+  "az": "ehtiyat toplayıcı",
+  "body": "yaddasaxlama qurğusunun, adətən, hesablamaların aralıq nəticələrini yazmaq üçün istifadə olunan yardımçı registri.",
+  "page": 636,
+  "pdf_page": 637,
+  "head": "reserve accumulator ~ резервный накопитель ~ yedek birikeç ~ ehtiyat toplayıcı"
+ },
+ {
+  "id": "reserved-character",
+  "term": "reserved character",
+  "ru": "зарезервированный символ",
+  "tr": "ayrılmış karakter",
+  "az": "ayrılmış simvol",
+  "body": "klaviaturadan daxil edilən və proqramda xüsusi anlamı olan simvol; məsələn: ulduz işarəsi (*), əyik cizgi (/), sola əyik cizgi (\\), sual işarəsi (?) və şaquli ayırma işarəsi (|). İstifadəçinin yaratdığı fayllara, sənədlərə, makroslara və başqa obyektlərə ad verərkən bu simvollardan istifadə olunmur.",
+  "page": 636,
+  "pdf_page": 637,
+  "head": "reserved character ~ зарезервированный символ ~ ayrılmış karakter ~ ayrılmış simvol"
+ },
+ {
+  "id": "reserved-word",
+  "term": "reserved word",
+  "ru": "зарезервированное слово",
+  "tr": "saklı sözcük",
+  "az": "ehtiyatda saxlanmış söz",
+  "body": "proqramlaşdırma dillərinin əksəriyyətində: özəl anlamı, konkret funksiyası olan söz; <i>açar söz</i> (<sc>KEYWORD</sc>) də deyilir. <i>Ehtiyatda saxlanmış sözlərdən</i> prosedurları, funksiyaları, dəyişənləri, yaxud istifadəçinin ad verdiyi başqa obyektləri adlandırmaq üçün identifikator kimi istifadə etmək olmaz. Ancaq elə dillər var ki (məsələn: <sc>FORTRAN</sc>), onlarda açar sözlər <i>ehtiyatda saxlanmış sözlər</i> deyil. Komanda sətri interfeysinə malik əməliyyat sistemlərində qurğuların məntiqi adları (məsələn: <sc>LPT1, COM1</sc>), eləcə də bəzi komandaların adları <i>ehtiyatda saxlanılır</i>. <i>Bax</i>: <sc>IDENTIFIER, KEYWORD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IDENTIFIER",
+    "id": "identifier"
+   },
+   {
+    "type": "see",
+    "text": "KEYWORD",
+    "id": "keyword"
+   }
+  ],
+  "page": 637,
+  "pdf_page": 638,
+  "head": "reserved word ~ зарезервированное слово ~ saklı sözcük ~ ehtiyatda saxlanmış söz"
+ },
+ {
+  "id": "reserve-price",
+  "term": "reserve price",
+  "ru": "резервированная цена",
+  "tr": "en düşük fiyat",
+  "az": "ehtiyat qiymət",
+  "body": "hərraclarda: gizli tutulan minimal qiymət təklifi (<sc>BID</sc>). Adətən, minimal qiymət (satıcının razı olacağı ən aşağı qiymət) potensial alıcılara elan olunur, ancaq onlayn hərraclar (məsələn: eBay) satıcılara <i>ehtiyat qiymət</i> adlandırılan və gizli saxlanılan minimal qiyməti göstərməyə icazə verir. <i>Ehtiyat qiymət</i> açıqlanmır və ondan aşağı qiymət təklifi son satış qiyməti kimi qəbul olunmur. <i>Bax</i>: <sc>AUCTION, EBAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AUCTION",
+    "id": "auction"
+   },
+   {
+    "type": "see",
+    "text": "EBAY",
+    "id": "ebay"
+   }
+  ],
+  "page": 637,
+  "pdf_page": 638,
+  "head": "reserve price ~ резервированная цена ~ en düşük fiyat ~ ehtiyat qiymət"
+ },
+ {
+  "id": "reset-button",
+  "term": "reset button",
+  "ru": "кнопка перезапуска",
+  "tr": "yeniden başlatmak düğmesi",
+  "az": "yenidən başlatma düyməsi",
+  "body": "elektrik enerjisiylə təchizatı kəsmədən kompüteri yenidən başlatmaq üçün nəzərdə tutulmuş düymə. IBM-uyumlu kompütelərin əksəriyyətində <i>yenidən başlatmaq düyməsi</i> sistem blokunun qabaq panelində yerləşir.",
+  "page": 637,
+  "pdf_page": 638,
+  "head": "reset button ~ кнопка перезапуска ~ yeniden başlatmak düğmesi ~ yenidən başlatma düyməsi"
+ },
+ {
+  "id": "resident-font",
+  "term": "resident font",
+  "body": "<i>Bax</i>: <sc>INTERNAL FONT.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNAL FONT",
+    "id": "internal-font"
+   }
+  ],
+  "page": 637,
+  "pdf_page": 638,
+  "head": "resident font"
+ },
+ {
+  "id": "resident-program",
+  "term": "resident program",
+  "body": "<i>Bax</i>: <sc>TERMINATE-AND-STAY-RESIDENT PROGRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TERMINATE-AND-STAY-RESIDENT PROGRAM",
+    "id": "terminate-and-stay-resident-program"
+   }
+  ],
+  "page": 637,
+  "pdf_page": 638,
+  "head": "resident program"
+ },
+ {
+  "id": "resistance",
+  "term": "resistance",
+  "ru": "сопротивление",
+  "tr": "direni",
+  "az": "müqavimət",
+  "body": "materialın ondan keçən elektrik cərəyanına mane olmaq (müqavimət göstərmək) bacarığı. İfrat keçiricilər istisna olunmaqla bütün maddələrin çox, yaxud az <i>müqaviməti</i> olur; çox cüzi <i>müqaviməti</i> olan maddələr (metallar kimi) elektriki yaxşı keçirir (buna görə də onlara keçiricilər deyilir), çox yüksək <i>müqavimətli</i> maddələr isə elektriki zəif keçirir (onlara izolyatorlar deyilir).",
+  "page": 637,
+  "pdf_page": 638,
+  "head": "resistance ~ сопротивление ~ direni ~ müqavimət"
+ },
+ {
+  "id": "resistor",
+  "term": "resistor",
+  "ru": "резистор",
+  "tr": "direnç",
+  "az": "rezistor",
+  "body": "dövrənin elektrik cərəyanına müəyyən müqaviməti olan komponenti. <i>Bax</i>: <sc>CAPACITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CAPACITOR",
+    "id": "capacitor"
+   }
+  ],
+  "page": 637,
+  "pdf_page": 638,
+  "head": "resistor ~ резистор ~ direnç ~ rezistor"
+ },
+ {
+  "id": "resize",
+  "term": "resize",
+  "ru": "изменять размеры",
+  "tr": "yeniden boyutlandırmak",
+  "az": "ölçüsünü dəyişdirmək",
+  "body": "miqyaslamaq (<sc>SCALE (2)</sc>); obyektin ölçülərini siçanın köməyi ilə interaktiv olaraq dəyişdirmək üçün öncə obyekti seçdirmək, sonra onun tutacaqlarından (<sc>HANDLE</sc>) birindən “yapışıb” arzu edilən istiqamətə dartmaq lazımdır. Künclərdəki tutacaqlardan dartdıqda obyektin şaquli və üfüqi ölçüləri mütənasib olaraq dəyişir. Sərhəd çərçivəsinin (<sc>BOUNDING BOX</sc>) ortasındakı tutacaqlardan dartdıqda isə obyektin yalnız bir ölçüsü dəyişir. Bu yolla obyekti dartıb uzatmaqla, yaxud sıxmaqla istənilən formaya salmaq olar.",
+  "page": 637,
+  "pdf_page": 638,
+  "head": "resize ~ изменять размеры ~ yeniden boyutlandırmak ~ ölçüsünü dəyişdirmək"
+ },
+ {
+  "id": "resolution",
+  "term": "resolution",
+  "ru": "разрешающая способность",
+  "tr": "çözünürlük",
+  "az": "çözümlülük",
+  "body": "<b>1.</b> Kəsilməz kəmiyyətin onun rəqəmli analoqu ilə verilməsinin dəqiqliyi. <b>2.</b> Görüntünün dəqiqliyini müəyyənləşdirən xarakteristika. Görüntü displeyə çıxarıldıqda onun <i>çözümlülüyü</i> bir düymdəki piksellərin sayına, printerə çıxarıldıqda isə bir düymdəki nöqtələrin sayına deyilir. Bu say da görüntünün dəqiqliyini və keyfiyyətini göstərir; məsələn, bəzi lazerli printerlərin <i>çözümlülüyü</i> bir düymdə 300 nöqtə, yüksək <i>çözümlülüklü</i> printerlərdə isə bir düymdə 600–2000 nöqtə olur. Bəzi hallarda üfüqi və şaquli istiqamətlərdə <i>çözümlülük</i> üst-üstə düşmür. <i>Çözümlülüyün</i> 320×200 olması görüntünü əmələ gətirən nöqtələrin iri, görüntünün keyfiyyətinin isə aşağı olduğunu göstərir. <i>Çözümlülüyün</i> 1240×800 olması görüntünün ibarət olduğu nöqtələrin yetərincə kiçik, görüntünün keyfiyyətinin isə yüksək olması deməkdir. Adi gözlə baxdıqda nöqtələri yalnız o halda sezmək olur ki, printerin <i>çözümlülüyü</i> bir düymdə 600 nöqtədən az olsun. Ancaq bir çox məsələlər üçün <i>çözümlülüyü</i> bir düyümə 300 nöqtə olan printerlər tam yetərli olur. Rəngli monitorlarda <i>çözümlülük</i> eyni zamanda əks olunan rənglərin sayından asılı olur. Sənədləşmələrdə bəzən “<b>resolution</b>” yerinə “<b>res</b>” qısaltmasından istifadə olunur. <i>Bax</i>: <sc>HIGH RESOLUTION, LOW RESOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH RESOLUTION",
+    "id": "high-resolution"
+   },
+   {
+    "type": "see",
+    "text": "LOW RESOLUTION",
+    "id": "low-resolution"
+   }
+  ],
+  "figures": [
+   "R-22"
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "resolution ~ разрешающая способность ~ çözünürlük ~ çözümlülük"
+ },
+ {
+  "id": "resource",
+  "term": "resource",
+  "ru": "ресурс",
+  "tr": "kaynak",
+  "az": "resurs",
+  "body": "proqramın, yaxud prosesin gedişində hesablama sisteminin, yaxud şəbəkəsinin onlar üçün ayrılmış hər hansı hissəsi, məsələn: disksürən, printer, yaxud yaddaş. <i>Resurs</i> bir proqramın bir neçə modulu tərəfindən istifadə oluna bilər; məsələn: dialoq boksları, şriftlər və s. <i>Resurslardan</i> istifadə olunması proqramın kodunu yenidən kompilyasiya etmədən onun bir çox parametrlərini dəyişməyə imkan verir. <i>Bax</i>: <sc>MULTITASKING, OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MULTITASKING",
+    "id": "multitasking"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "resource ~ ресурс ~ kaynak ~ resurs"
+ },
+ {
+  "id": "resource-data",
+  "term": "resource data",
+  "ru": "данные ресурса",
+  "tr": "kaynak verileri",
+  "az": "resurs verilənləri",
+  "body": "müəyyən resursla (məsələn: menyu, pəncərə, yaxud dialoq boksu ilə) bağlı olan verilənlər strukturu, şablonlar, idarəetmə proqramları və s. <i>Bax</i>: <sc>RESOURCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RESOURCE",
+    "id": "resource"
+   }
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "resource data ~ данные ресурса ~ kaynak verileri ~ resurs verilənləri"
+ },
+ {
+  "id": "resource-file",
+  "term": "resource file",
+  "ru": "файл ресурса",
+  "tr": "kaynak dosyası",
+  "az": "resurs faylı",
+  "body": "resurs verilənləri və resursun paylanma xəritəsindən (verilənləri indeksləyən) ibarət olan fayl. <i>Bax</i>: <sc>RESOURCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RESOURCE",
+    "id": "resource"
+   }
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "resource file ~ файл ресурса ~ kaynak dosyası ~ resurs faylı"
+ },
+ {
+  "id": "resource-leak",
+  "term": "resource leak",
+  "ru": "утечки ресурсов",
+  "tr": "kaynak sızıntısı",
+  "az": "resursların sızması",
+  "body": "<i>Bax</i>: <sc>LEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEAK",
+    "id": "leak"
+   }
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "resource leak ~ утечки ресурсов ~ kaynak sızıntısı ~ resursların sızması"
+ },
+ {
+  "id": "response-time",
+  "term": "response time",
+  "ru": "время ответа, время отклика",
+  "tr": "yanıt süresi",
+  "az": "hayvermə müddəti",
+  "body": "verilmiş sorğu ilə istənilmiş verilənlərin alınması (yaxud onların olmaması haqqında məlumat) arasındakı zaman (adətən, orta qiymət).",
+  "page": 638,
+  "pdf_page": 639,
+  "head": "response time ~ время ответа, время отклика ~ yanıt süresi ~ hayvermə müddəti"
+ },
+ {
+  "id": "restart",
+  "term": "restart",
+  "ru": "перезапуск",
+  "tr": "yeniden başlatmak",
+  "az": "yenidən başlatma",
+  "body": "<i>Bax</i>: <sc>REBOOT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REBOOT",
+    "id": "reboot"
+   }
+  ],
+  "figures": [
+   "R-21",
+   "p639-1"
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "restart ~ перезапуск ~ yeniden başlatmak ~ yenidən başlatma"
+ },
+ {
+  "id": "restore",
+  "term": "restore",
+  "ru": "восстанавливать",
+  "tr": "geri yüklemek",
+  "az": "bərpa etmək",
+  "body": "<b>1.</b> Qrafik istifadəçi interfeysində: kiçildilmiş və ya böyüdülmüş pəncərənin əvvəlki ölçülərinə qaytarılması. Windows əməliyyat sistemində <i>Restore</i> düyməsi pəncərənin başlıq zolağında kiçiltmək (<sc>MINIMIZE</sc>) düyməsinin sağında yerləşir və böyütmək (<sc>MAXIMIZE</sc>) düyməsi ilə bir-birini əvəz edir. <i>Bax</i>: <sc>MAXIMIZE, MINIMIZE, WINDOW</sc>. <b>2.</b> Registrlərin və ya dəyişənlərin əvvəlki vəziyyətinin bərpa edilməsi. <b>3.</b> Əvvəlki yerə, əvvəlki duruma qaytarmaq; məsələn, verilənlər bazasının əvvəl saxlanılmış ehtiyat kopiyasına qaytarılması prosesi.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MAXIMIZE",
+    "id": "maximize"
+   },
+   {
+    "type": "see",
+    "text": "MINIMIZE",
+    "id": "minimize"
+   },
+   {
+    "type": "see",
+    "text": "WINDOW",
+    "id": "window"
+   }
+  ],
+  "page": 638,
+  "pdf_page": 639,
+  "head": "restore ~ восстанавливать ~ geri yüklemek ~ bərpa etmək"
+ },
+ {
+  "id": "restricted-function",
+  "term": "restricted function",
+  "body": "<b>daraldılmış (məhdudlaşdırılmış) funksiya;</b> yalnız müəyyən şəraitdə, məsələn, mikroprosessor imtiyazlı rejimdə (<sc>PRIVILEGED MODE</sc>) işlədikdə yerinə yetirilən funksiya.",
+  "page": 639,
+  "pdf_page": 640,
+  "head": "restricted function"
+ },
+ {
+  "id": "retouching",
+  "term": "retouching",
+  "ru": "ретуширование",
+  "tr": "rötuşlama",
+  "az": "retuşlama",
+  "body": "fotoqrafiyada, yaxud illüstrasiyada olan qüsurları və lazımsız elementləri aradan qaldırmaq üçün onun dəyişdirilməsi. Rəqəmsal fotoşəkillərlə işləmək üçün rəsm proqramlarında bu məqsədlə xüsusi alətlər və süzgəclər nəzərdə tutulub.",
+  "figures": [
+   "R-23"
+  ],
+  "page": 639,
+  "pdf_page": 640,
+  "head": "retouching ~ ретуширование ~ rötuşlama ~ retuşlama"
+ },
+ {
+  "id": "retrace",
+  "term": "retrace",
+  "ru": "обратный ход",
+  "tr": "geri akma",
+  "az": "qayıdış",
+  "body": "rastr displeyində: elektron şüasının ekranda sağdan sol qırağa, yaxud aşağıdan yuxarı qırağa qayıdarkən getdiyi yol. <i>Qayıdış</i> eninə daramanın yeni dövrəsi üçün elektron şüasını başlanğıca, yaxud ekranın aşağısına yerləşdirir; bu müddətdə şüa ani olaraq sönür ki, onun ekranda izi görünməsin. <i>Qayıdış</i> hər saniyədə dəfələrlə yerinə yetirilir və həm də ciddi sinxronlaşdırılmış siqnallardan istifadə olunur ki, <i>qayıdış</i> zamanı elektron şüasının sönməsi təmin edilsin. <i>Bax</i>: <sc>HORIZONTAL RETRACE, VERTICAL RETRACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HORIZONTAL RETRACE",
+    "id": "horizontal-retrace"
+   },
+   {
+    "type": "see",
+    "text": "VERTICAL RETRACE",
+    "id": "vertical-retrace"
+   }
+  ],
+  "page": 639,
+  "pdf_page": 640,
+  "head": "retrace ~ обратный ход ~ geri akma ~ qayıdış"
+ },
+ {
+  "id": "retrieve",
+  "term": "retrieve",
+  "ru": "поиск, выборка",
+  "tr": "erişmek",
+  "az": "əldə etmək",
+  "body": "tələb olunan verilənlərin axtarılması və alınması. Kompüter informasiyanı istənilən qaynaqdan – diskdən, lentdən, yaxud yaddaşdan <i>əldə edə</i> bilər.",
+  "page": 639,
+  "pdf_page": 640,
+  "head": "retrieve ~ поиск, выборка ~ erişmek ~ əldə etmək"
+ },
+ {
+  "id": "retrocomputing",
+  "term": "retrocomputing",
+  "body": "<b>retrokompütinq</b>; köhnəlmiş, istifadədən çıxmış kompüter sistemləri və onlar üçün proqramlarla işi təsvir etmək üçün istifadə olunan termin. Maraqlı retro-kompüterləri və proqramları toplamaq və onlardan istifadə etmək bir çox entuziastların hobbisidir. Bundan başqa, ötən günlərin həsrəti ilə də <i>retrokompütinqlə</i> məşğul olurlar. Kompüterlər çox sürətlə köhnəldiyindən <i>retrokompütinq</i> hesablama texnikasının tarixini gələcək nəsillərə ötürməyin bir yoludur.",
+  "figures": [
+   "R-24"
+  ],
+  "page": 639,
+  "pdf_page": 640,
+  "head": "retrocomputing"
+ },
+ {
+  "id": "return",
+  "term": "return",
+  "ru": "возврат, возвращение",
+  "tr": "dönmek, dönüş",
+  "az": "dönmək, dönüş",
+  "body": "sistemin idarəolunmasının çağırılmış altproqramdan (proqramdan) çağıran altproqrama (proqrama) verilməsi. Bəzi proqramlaşdırma dillərində bunun üçün <code>return</code>, yaxud <code>exit</code> deyimləri var, başqalarında isə yalnız çağıran altproqramın, yaxud proqramın sonuna (axırıncı deyiminə) <i>dönmək</i> mümkündür. <i>Bax</i>: <sc>CALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CALL",
+    "id": "call"
+   }
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "return ~ возврат, возвращение ~ dönmek, dönüş ~ dönmək, dönüş"
+ },
+ {
+  "id": "return-code",
+  "term": "return code",
+  "ru": "код возврата",
+  "tr": "dönüş kodu",
+  "az": "dönüş kodu",
+  "body": "proqramlaşdırmada: altproqram və ya proses bitdikdə (qaytardıqda), yaxud sistemin idarəetməsini başqa altproqrama verdikdə prosedurun nəticələrini bildirmək, yaxud sonrakı hadisələrə təsir etmək üçün istifadə olunan kod; məsələn, <i>dönüş kodu</i> əməliyyatın uğurlu, yaxud uğursuz olduğunu göstərə bilər.",
+  "page": 640,
+  "pdf_page": 641,
+  "head": "return code ~ код возврата ~ dönüş kodu ~ dönüş kodu"
+ },
+ {
+  "id": "return-key",
+  "term": "Return key",
+  "ru": "клавиша возврата",
+  "tr": "dönüş tuşu",
+  "az": "dönüş klavişi",
+  "body": "Apple klaviaturalarında: IBM klaviaturalarında və IBM-uyumlu klaviaturaların əksəriyyətindəki &lt;Enter&gt; klavişinə tam uyğun olan klaviş. Klavişin adı yazı makinasından alınıb, belə ki, orada bu klaviş çap mexanizminin karetini sətrin başlanğıcına “döndərir”. <i>Bax</i>: <sc>ENTER KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENTER KEY",
+    "id": "enter-key"
+   }
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "Return key ~ клавиша возврата ~ dönüş tuşu ~ dönüş klavişi"
+ },
+ {
+  "id": "return-to-zero",
+  "term": "return to zero",
+  "expansion": "RZ",
+  "ru": "возврат к нулю",
+  "tr": "sıfıra dönüş",
+  "az": "sıfıra dönüş",
+  "body": "maqnit daşıyıcıda yazma üsulu; bu halda başlanğıc şərt, yəni “neytral” vəziyyət maqnitlənmənin olmamasıdır. <i>Tut</i>: <sc>NONRETURN TO ZERO</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "NONRETURN TO ZERO",
+    "id": "nonreturn-to-zero"
+   }
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "return to zero (RZ) ~ возврат к нулю ~ sıfıra dönüş ~ sıfıra dönüş"
+ },
+ {
+  "id": "reusable-components",
+  "term": "reusable components",
+  "ru": "повторно используемые компоненты",
+  "tr": "yeniden kullanılabilir bileşenler",
+  "az": "təkrar istifadə olunabilən komponentlər",
+  "body": "hər hansı proqram təminatının başqa proqramlarda istifadə oluna bilən parçası; məsələn, Java sinifləri <i>yenidən istifadə olunabiləndir</i>; onlar ilkin olaraq yazıldıqları proqramlardan fərqli proqramlar tərəfindən də istifadə edilə bilər.",
+  "page": 640,
+  "pdf_page": 641,
+  "head": "reusable components ~ повторно используемые компоненты ~ yeniden kullanılabilir bileşenler ~ təkrar istifadə olunabilən komponentlər"
+ },
+ {
+  "id": "reverse",
+  "term": "reverse",
+  "ru": "“выворотка”",
+  "tr": "ters",
+  "az": "“tərs üz”",
+  "body": "qrafikada: qara rəngi ağ, ağ rəngi qara fonda vermək. <i>Tərs üzə</i> çevrilmiş yazı bloku effektli dizayn elementi ola bilər, ancaq aydın oxunma əsas faktor kimi götürülə bilər. <i>Tərs üzə</i> çevrilmiş mətnin böyük bloku çətin oxunur. Tük cizgili (<sc>HAIRLINE</sc>) şriftlərin <i>tərs üzü</i> yaxşı görünmür. <i>Bax</i>: <sc>NEGATIVE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEGATIVE",
+    "id": "negative"
+   }
+  ],
+  "figures": [
+   "R-25"
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "reverse ~ “выворотка” ~ ters ~ “tərs üz”"
+ },
+ {
+  "id": "reverse-engineer",
+  "term": "reverse engineer",
+  "ru": "обратное проектирование",
+  "tr": "tersine mühendislik",
+  "az": "tərsinə mühəndislik",
+  "body": "sənədləri olmayan məhsulu yenidən istehsal etmək (məsələn, nümunəni daramaq yolu ilə, maşın kodunu dizassemblerləşdirməklə və s.).",
+  "page": 640,
+  "pdf_page": 641,
+  "head": "reverse engineer ~ обратное проектирование ~ tersine mühendislik ~ tərsinə mühəndislik"
+ },
+ {
+  "id": "reverse-polish-notation",
+  "term": "reverse Polish notation",
+  "body": "<i>Bax</i>: <sc>POSTFIX NOTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POSTFIX NOTATION",
+    "id": "postfix-notation"
+   }
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "reverse Polish notation"
+ },
+ {
+  "id": "reverse-video",
+  "term": "reverse video",
+  "ru": "негативное видео-изображение",
+  "tr": "ters görüntü",
+  "az": "tərs videogörüntü",
+  "body": "ekranda açıq rənglərin tünd rənglərə və tərsinə çevrilməsi; məsələn: mətn ekranda, adətən, qara fonda ağ simvollar kimi verilir, <i>tərs videogörüntüdə</i> isə mətn ağ fonda qara simvollar şəklində göstərilir. Proqramçılar ekranda mətni, yaxud xüsusi elementləri (məsələn, menyu bəndini, yaxud kursoru) seçdirmək üçün tez-tez <i>tərs videogörüntüdən</i> istifadə edirlər. <i>Bax</i>: <sc>INVERT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INVERT",
+    "id": "invert"
+   }
+  ],
+  "page": 640,
+  "pdf_page": 641,
+  "head": "reverse video ~ негативное видео-изображение ~ ters görüntü ~ tərs videogörüntü"
+ },
+ {
+  "id": "revert",
+  "term": "revert",
+  "ru": "возвращение",
+  "tr": "geri almak, tersine çevirmek",
+  "az": "qayıtma",
+  "body": "sənədin son saxlanılmış variantına qayıtmaq. Bu komanda seçildikdə tətbiqi proqram son yazılıb saxlanılmış andan sonra sənəddə edilmiş bütün dəyişiklikləri nəzərə almır.",
+  "page": 640,
+  "pdf_page": 641,
+  "head": "revert ~ возвращение ~ geri almak, tersine çevirmek ~ qayıtma"
+ },
+ {
+  "id": "revision-history",
+  "term": "revision history",
+  "ru": "история модификации",
+  "tr": "değişiklik",
+  "az": "dəyişikliklərin tarixçəsi",
+  "body": "proqramın versiyalarının siyahısı. Bu siyahıda həmin proqramın hər bir versiyasında aparılmış dəyişikliklər qeyd olunur.",
+  "page": 641,
+  "pdf_page": 642,
+  "head": "revision history ~ история модификации ~ değişiklik ~ dəyişikliklərin tarixçəsi"
+ },
+ {
+  "id": "rewind",
+  "term": "rewind",
+  "ru": "перемотка назад",
+  "tr": "geri sarmak",
+  "az": "geri sarıma",
+  "body": "maqnit lent kasetinin, yaxud çarxının başlanğıca qaytarılması.",
+  "page": 641,
+  "pdf_page": 642,
+  "head": "rewind ~ перемотка назад ~ geri sarmak ~ geri sarıma"
+ },
+ {
+  "id": "rewrap",
+  "term": "rewrap",
+  "body": "<i>Bax</i>: <sc>REFLOW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REFLOW",
+    "id": "reflow"
+   }
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "rewrap"
+ },
+ {
+  "id": "rewrite",
+  "term": "rewrite",
+  "ru": "перезаписать",
+  "tr": "yeniden yazmak",
+  "az": "yenidən yazmaq",
+  "body": "xüsusən informasiyanın kəsilməz yazılışının olmadığı hallarda təkrar yazma. <i>Bax</i>: <sc>REFRESH</sc>; <i>Sin</i>: <sc>OVERWRITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REFRESH",
+    "id": "refresh"
+   },
+   {
+    "type": "synonym",
+    "text": "OVERWRITE"
+   }
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "rewrite ~ перезаписать ~ yeniden yazmak ~ yenidən yazmaq"
+ },
+ {
+  "id": "rexx",
+  "term": "REXX",
+  "pron": "reks",
+  "expansion": "Restructured Extended Executor",
+  "body": "IBM firmasının 1979-cu ildə işləyib hazırladığı interpretasiya olunan proqramlaşdırma dili. Həm kommersiya, həm də sərbəst yayılan versiyası vardır. <i>REXX</i> dilinin ən geniş yayıldığı dövr 1990-cı illərin ortaları olub. İlk versiyaları obyekt-yönlü olmasa da, hazırda belə versiyaları da (məsələn: Open Object REXX) mövcuddur. Sintaksis baxımından <i>REXX</i> dili sadələşdirilmiş PL/1 dilini xatırladır. <i>REXX</i> dilində dəyişənlər tipləşdirilməyib və onları elan etməyə gərək yoxdur. Veb-ünvanı: <i>http://www.rexxla.org</i>.",
+  "figures": [
+   "R-26"
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "REXX (Restructured Extended Executor) <reks>"
+ },
+ {
+  "id": "rf",
+  "term": "RF",
+  "body": "<i>Bax</i>: <sc>RADIO FREQUENCY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RADIO FREQUENCY",
+    "id": "radio-frequency"
+   }
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "RF"
+ },
+ {
+  "id": "rfc",
+  "term": "RFC",
+  "expansion": "Request for Comments",
+  "body": "İnternetin “quruluşunu” (məsələn, TCP/IP standartlarını) müəyyən edən IETF sənədlər seriyası (standartlar, təlimatlar, işçi qrupların hesabatları və s.). ISOC üzvü olan istənilən şəxs <i>RFC</i>-də dərc olunmaq üçün sənədi müzakirəyə təqdim edə bilər. Dərc olunan sənədə nömrə verilir. Dərc olunmuş variant heç vaxt dəyişdirilmir, dəyişdirilmiş variant yeni nömrə alır, ona görə də verilmiş standartın son <i>RFC</i>-lərini tapmaqda problem olur. 1969-cu ildən buraxılışına başlanmış belə sənədlərin sayı bir neçə mindir. <i>RFC</i> ödənişsizdir və hamı üçün açıqdır. Standart kimi nəzərdən keçirilən sənəd standartın işlənib hazırlanması, testlənməsi və təsdiqinin bütün mərhələlərini keçir. <i>Bax</i>: <sc>RFP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RFP",
+    "id": "rfp"
+   }
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "RFC (Request for Comments)"
+ },
+ {
+  "id": "rfp",
+  "term": "RFP",
+  "expansion": "Request for Proposals",
+  "body": "kontrakt bağlamaq üçün tələb edilən avadanlıqların spesifikasiyasının olduğu təkliflərin istənilməsi. <i>Bax</i>: <sc>RFC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RFC",
+    "id": "rfc"
+   }
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "RFP (Request for Proposals)"
+ },
+ {
+  "id": "rgb",
+  "term": "RGB",
+  "pron": "er-ci-bi",
+  "expansion": "red-green-blue",
+  "ru": "красный-зеленый-голубой",
+  "tr": "kırmızı-yeşil-mavi",
+  "az": "qırmızı-yaşıl-göy",
+  "body": "monitorlarda və televizorlarda istifadə olunan üç əsas rəng. Bu rəngləri müəyyən nisbətdə qarışdırmaqla istənilən başqa rəngi almaq olar; heç bir rəngin olmaması qara rəngi, hər üç rəngin 100% olması isə ağ rəngi verir. <i>Tut</i>: <sc>CMY</sc>; <i>Bax</i>: <sc>CMYK, RGB MONITOR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CMY",
+    "id": "cmy"
+   },
+   {
+    "type": "see",
+    "text": "CMYK",
+    "id": "cmyk"
+   },
+   {
+    "type": "see",
+    "text": "RGB MONITOR",
+    "id": "rgb-monitor"
+   }
+  ],
+  "figures": [
+   "R-27"
+  ],
+  "page": 641,
+  "pdf_page": 642,
+  "head": "RGB <er-ci-bi> (red-green-blue ~ красный-зеленый-голубой ~ kırmızı-yeşil-mavi ~ qırmızı-yaşıl-göy)"
+ },
+ {
+  "id": "rgb-display",
+  "term": "RGB display",
+  "ru": "RGB-дисплей",
+  "tr": "RGB görüntü birimi",
+  "az": "RGB displeyi",
+  "body": "qırmızı, yaşıl və göy səviyyələr üçün siqnalları ayrı-ayrı xətlərlə qəbul edən rəngli displey. Rəngli displey, adətən, hər üç rəng üçün səviyyələri bir xətlə qəbul edən qarışıq displeylərə nisbətən daha dəqiq və təmiz görüntülər verir. <i>Tut</i>: <sc>COMPOSITE VIDEO DISPLAY</sc>; <i>Bax</i>: <sc>RGB</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMPOSITE VIDEO DISPLAY"
+   },
+   {
+    "type": "see",
+    "text": "RGB",
+    "id": "red-green-blue"
+   }
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "RGB display ~ RGB-дисплей ~ RGB görüntü birimi ~ RGB displeyi"
+ },
+ {
+  "id": "rgb-monitor",
+  "term": "RGB monitor",
+  "body": "<i>Bax</i>: <sc>RGB DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RGB DISPLAY",
+    "id": "rgb-display"
+   }
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "RGB monitor"
+ },
+ {
+  "id": "ribbon-cable",
+  "term": "ribbon cable",
+  "ru": "ленточный кабель, плоский кабель",
+  "tr": "şerit kablo, düz kablo",
+  "az": "lentşəkilli kabel, yastı kabel",
+  "body": "bir yastı paket-lentdə birləşdirilmiş 8-dən 100-dək naqildən ibarət dəst; adətən, həm verilənlərin, həm də idarəedici siqnalların paralel ötürülməsini təmin edir.",
+  "figures": [
+   "R-28"
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "ribbon cable ~ ленточный кабель, плоский кабель ~ şerit kablo, düz kablo ~ lentşəkilli kabel, yastı kabel"
+ },
+ {
+  "id": "ribbon-cartridge",
+  "term": "ribbon cartridge",
+  "ru": "картридж с красящей лентой",
+  "tr": "şerit kartuşu",
+  "az": "boyayıcı lent kartrici",
+  "body": "zərb printerlərində (məsələn, matrisli printerlərdə) kağıza toxunaraq orada simvolların izini qoymaq üçün istifadə olunan mürəkkəbli lent. <i>Bax</i>: <sc>CARTRIDGE, DOT-MATRIX PRINTER, IMPACT PRINTER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARTRIDGE",
+    "id": "cartridge"
+   },
+   {
+    "type": "see",
+    "text": "DOT-MATRIX PRINTER",
+    "id": "dot-matrix-printer"
+   },
+   {
+    "type": "see",
+    "text": "IMPACT PRINTER",
+    "id": "impact-printer"
+   }
+  ],
+  "figures": [
+   "R-29"
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "ribbon cartridge ~ картридж с красящей лентой ~ şerit kartuşu ~ boyayıcı lent kartrici"
+ },
+ {
+  "id": "rich-text",
+  "term": "rich text",
+  "ru": "обогащённый текст",
+  "tr": "zengin metin",
+  "az": "zəngin mətn",
+  "body": "kursiv, qalın və başqa xüsusi effektləri identifikasiya edən kodlardan ibarət mətn. Mətn prosessorları sadə mətn faylları ilə deyil, <i>zəngin mətnlərlə</i> işləyir. <i>Tut</i>: <sc>NONDOCUMENT MODE, TEXT FILE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "NONDOCUMENT MODE"
+   },
+   {
+    "type": "compare",
+    "text": "TEXT FILE",
+    "id": "text-file"
+   }
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "rich text ~ обогащённый текст ~ zengin metin ~ zəngin mətn"
+ },
+ {
+  "id": "rich-text-format",
+  "term": "Rich Text Format",
+  "expansion": "RTF",
+  "ru": "расширенный текстовый формат",
+  "tr": "zengin metin biçimi",
+  "az": "zəngin mətn formatı",
+  "body": "əksər mətn redaktorlarının dəstəklədiyi fayl formatı. Müxtəlif platformalarda (məsələn: Apple Macintosh və IBM-uyumlu kompüterlərdə) işlədiyindən formatlanmış mətn sənədlərini tətbiqi proqramlar arasında ötürmək üçün bu formatdan istifadə edilir. <i>Bax</i>: <sc>RICH TEXT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RICH TEXT",
+    "id": "rich-text"
+   }
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "Rich Text Format (RTF) ~ расширенный текстовый формат ~ zengin metin biçimi ~ zəngin mətn formatı"
+ },
+ {
+  "id": "right-click",
+  "term": "right-click",
+  "ru": "правый щелчок",
+  "tr": "sağ tıkırtı",
+  "az": "sağ çıqqıltı",
+  "body": "siçanın sağ (ikinci) düyməsinin çıqqıldadılması. Windows əməliyyat sistemində <i>sağ çıqqıltıdan</i>, adətən, kontekst menyusunun (<sc>CONTEXT MENU</sc>) açılması üçün istifadə olunur. <i>Bax</i>: <sc>CLICK</sc>; <i>Tut</i>: <sc>DOUBLE-CLICK, LEFT-CLICK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLICK",
+    "id": "click"
+   },
+   {
+    "type": "compare",
+    "text": "DOUBLE-CLICK",
+    "id": "double-click"
+   },
+   {
+    "type": "compare",
+    "text": "LEFT-CLICK",
+    "id": "left-click"
+   }
+  ],
+  "figures": [
+   "R-30"
+  ],
+  "page": 642,
+  "pdf_page": 643,
+  "head": "right-click ~ правый щелчок ~ sağ tıkırtı ~ sağ çıqqıltı"
+ },
+ {
+  "id": "right-justify",
+  "term": "right-justify",
+  "body": "<i>Bax</i>: <sc>JUSTIFY, RAG</sc>; <i>Tut</i>: <sc>ALIGN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JUSTIFY",
+    "id": "justify"
+   },
+   {
+    "type": "see",
+    "text": "RAG",
+    "id": "rag"
+   },
+   {
+    "type": "compare",
+    "text": "ALIGN",
+    "id": "align"
+   }
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "right-justify"
+ },
+ {
+  "id": "rigid-disk",
+  "term": "rigid disk",
+  "ru": "жесткий диск",
+  "tr": "sert disk",
+  "az": "sərt disk",
+  "body": "<i>Bax</i>: <sc>HARD DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   }
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "rigid disk ~ жесткий диск ~ sert disk ~ sərt disk"
+ },
+ {
+  "id": "rimm",
+  "term": "RIMM",
+  "expansion": "Rambus In-line Memory Module",
+  "body": "<sc>SIMM</sc> moduluna bənzəyən, ancaq yüksəksürətli Rambus yaddaşına (<sc>RDRAM</sc>) daxil olan yaddaş modulu.",
+  "page": 643,
+  "pdf_page": 644,
+  "head": "RIMM (Rambus In-line Memory Module)"
+ },
+ {
+  "id": "ring-0-ring-1-ring-2-ring-3",
+  "term": "Ring 0, Ring 1, Ring 2, Ring 3",
+  "body": "mühafizə halqaları; sistem və istifadəçi səviyyəsində üstünlüklərin (imtiyazların) texniki cəhətdən ayrılmasını gerçəkləşdirən informasiya təhlükəsizliyi və dayanıqlı fəaliyyət arxitekturası. Üstünlüklərin strukturunu bir neçə konsentrik dairə şəklində göstərmək olar. Bu halda resurslara maksimal erişməni təmin edən sistem rejimi (supervizor rejimi, yaxud “0 halqası”) daxili dairə, məhdud erişimli istifadəçi rejimi isə xarici halqadır. Ənənəvi olaraq x86 mikroprosessorları ailəsi dörd mühafizə halqasını təmin edir. <i>Bax</i>: <sc>PROTECTED MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PROTECTED MODE",
+    "id": "protected-mode"
+   }
+  ],
+  "figures": [
+   "R-31"
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "Ring 0, Ring 1, Ring 2, Ring 3"
+ },
+ {
+  "id": "ring-network",
+  "term": "ring network",
+  "ru": "кольцевая сеть",
+  "tr": "halka tipi ağ",
+  "az": "halqaşəkilli şəbəkə",
+  "body": "bəndləri qapalı kontur (halqa) boyunca birləşdirılmiş lokal kompüter şəbəkəsi (<sc>LAN</sc>). <i>Halqaşəkilli şəbəkədə</i> məlumatlar bir bənddən başqa bəndə bir istiqamətdə keçir, yəni məlumat halqa boyunca hərəkət edir və hər bir bənd məlumatda olan təyinat məntəqəsinin ünvanını yoxlayır. Ünvan verilmiş bəndin ünvanı ilə üst-üstə düşürsə, həmin bənd məlumatı qəbul edir, əks halda bənd siqnalı yenidən generasiya edir və məlumatı çevrə boyunca növbəti bəndə yönəldir. Belə ötürmə üsulu ulduzşəkilli (<sc>STAR NETWORK</sc>), yaxud şin şəbəkələrə (<sc>BUS NETWORK</sc>) nisbətən <i>halqaşəkilli şəbəkə</i> ilə daha böyük məsafəni əhatə etməyə və korlanmış bəndlərdən yan keçməyə imkan verir. Ancaq kontur qapalı olduğundan şəbəkəyə yeni bəndlərin qoşulması çətin ola bilər. <i>Tut</i>: <sc>BUS NETWORK, STAR NETWORK</sc>; <i>Bax</i>: <sc>TOPOLOGY, TOKEN PASSING, TOKEN RING NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BUS NETWORK",
+    "id": "bus-network"
+   },
+   {
+    "type": "compare",
+    "text": "STAR NETWORK",
+    "id": "star-network"
+   },
+   {
+    "type": "see",
+    "text": "TOPOLOGY",
+    "id": "topology"
+   },
+   {
+    "type": "see",
+    "text": "TOKEN PASSING"
+   },
+   {
+    "type": "see",
+    "text": "TOKEN RING NETWORK"
+   }
+  ],
+  "figures": [
+   "R-32"
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "ring network ~ кольцевая сеть ~ halka tipi ağ ~ halqaşəkilli şəbəkə"
+ },
+ {
+  "id": "rip",
+  "term": "RIP",
+  "body": "<i>Bax</i>: <sc>RASTER IMAGE PROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RASTER IMAGE PROCESSOR",
+    "id": "raster-image-processor"
+   }
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "RIP"
+ },
+ {
+  "id": "risc",
+  "term": "RISC",
+  "pron": "risk",
+  "expansion": "reduced instruction set computing",
+  "ru": "архитектура сокращенного набора команд",
+  "tr": "indirgenmiş komut takımıyla hesaplama",
+  "az": "azaldılmış göstərişlər toplusuyla hesablama",
+  "body": "nisbətən az sayda özəl göstərişlər toplusunun cəld və səmərəli yerinə yetrilməsinə yönəli mikroprosessor arxitekturası tipi. Prosessorun yalnız məhdud sayda sadə göstərişləri yerinə yetirə bilməsi hesabına belə mikroprosessorlu kompüter çox sürətli işləyir. Bu sadə göstərişlərdən daha mürəkkəb göstərişlər formalaşdırmaq mümkün olduğundan <i>RISK</i> prosessorları dar ixtisaslaşdırılmış olmur. Ancaq mürəkkəb göstərişlərin yerinə yetirilməsi zamanı <i>RISK</i> mikrosxemləri CISC mikrosxemləri ilə müqayisədə yavaş işləyir, çünki belə göstərişləri daha sadə göstərişlərə “bölmək” lazım gəlir. <i>Tut</i>: <sc>CISC</sc>; <i>Bax</i>: <sc>ARCHITECTURE, SCALAR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CISC",
+    "id": "cisc"
+   },
+   {
+    "type": "see",
+    "text": "ARCHITECTURE",
+    "id": "architecture"
+   },
+   {
+    "type": "see",
+    "text": "SCALAR",
+    "id": "scalar"
+   }
+  ],
+  "figures": [
+   "R-33"
+  ],
+  "page": 643,
+  "pdf_page": 644,
+  "head": "RISC <risk> (reduced instruction set computing ~ архитектура сокращенного набора команд ~ indirgenmiş komut takımıyla hesaplama ~ azaldılmış göstərişlər toplusuyla hesablama)"
+ },
+ {
+  "id": "river",
+  "term": "river",
+  "ru": "река",
+  "tr": "ırmak",
+  "az": "irmaq",
+  "body": "çap olunmuş sənəddə sözlər arasında olan və bir sətirdən o biri sətrə axını xatırladan boşluqlar. <i>İrmaq</i> ya ensiz sütunda düzləndirilmiş yazı zamanı yaranır, ya da proqram təminatının və ya printerin yetərincə çoxtərəfli olmaması ilə bağlı olur. <i>Bax</i>: <sc>JUSTIFICATION.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JUSTIFICATION"
+   }
+  ],
+  "figures": [
+   "R-34"
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "river ~ река ~ ırmak ~ irmaq"
+ },
+ {
+  "id": "rj-11-connector",
+  "term": "RJ-11 connector",
+  "ru": "разъем RJ-11",
+  "tr": "RJ-11 bağlayıcısı",
+  "az": "RJ-11 bağlayıcısı",
+  "body": "ABŞ-da və bəzi Qərb ölkələrində geniş yayılmış standart 6-kontaktlı telefon bağlayıcısı. Modemləri telefon şəbəkəsinə qoşmaq üçün istifadə olunur. <i>Bax</i>: <sc>CONNECTOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONNECTOR",
+    "id": "connector"
+   }
+  ],
+  "figures": [
+   "R-35",
+   "R-36"
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "RJ-11 connector ~ разъем RJ-11 ~ RJ-11 bağlayıcısı ~ RJ-11 bağlayıcısı"
+ },
+ {
+  "id": "rj-45-connector",
+  "term": "RJ-45 connector",
+  "ru": "разъем RJ-45",
+  "tr": "RJ-45 bağlayıcısı",
+  "az": "RJ-45 bağlayıcısı",
+  "body": "başlıca olaraq Ethernet kabelləri üçün isifadə olunan bağlayıcı. Telefon bağlayıcısına (RJ-11 bağlayıcısına) çox bənzəyir, ancaq ondan azca kiçikdir.",
+  "page": 644,
+  "pdf_page": 645,
+  "head": "RJ-45 connector ~ разъем RJ-45 ~ RJ-45 bağlayıcısı ~ RJ-45 bağlayıcısı"
+ },
+ {
+  "id": "rl",
+  "term": "RL",
+  "body": "“<b>r</b>eal <b>l</b>ife” (gerçək həyat) kiberfəzanın dışındakı həyat. <i>Bax</i>: <sc>CYBERSPACE, VIRTUAL REALITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CYBERSPACE",
+    "id": "cyberspace"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL REALITY",
+    "id": "virtual-reality"
+   }
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "RL"
+ },
+ {
+  "id": "rll-encoding",
+  "term": "RLL encoding",
+  "body": "<i>Bax</i>: <sc>RUN-LENGTH LIMITED E NCODING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RUN-LENGTH LIMITED E NCODING",
+    "match": "fuzzy",
+    "id": "run-length-limited-encoding"
+   }
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "RLL encoding"
+ },
+ {
+  "id": "rlogin",
+  "term": "rlogin",
+  "expansion": "remote login",
+  "ru": "удаленный вход в систему",
+  "tr": "uzaktan oturum açma",
+  "az": "uzaqdan sistemə giriş",
+  "body": "UNIX sisteminin standart utilitlərindən biri; uzaqdan sistemə daxil olmaq üçün nəzərdə tutulub. <code>telnet</code> utilitindən fərqli olaraq, <code>rlogin</code> utiliti, sadəcə, rabitə kanalı yaratmır: o həm də başqa kompüterə istifadə etdiyiniz terminalın tipini bildirir və ona sizin istifadəçi adınızı göndərir.",
+  "page": 644,
+  "pdf_page": 645,
+  "head": "rlogin (remote login ~ удаленный вход в систему ~ uzaktan oturum açma ~ uzaqdan sistemə giriş)"
+ },
+ {
+  "id": "rmi",
+  "term": "RMI",
+  "expansion": "Remote Method Invocation",
+  "body": "öz metodlarını başqa Java virtual maşınından (JVM) çağırmağa imkan verən obyektlərin yaradılması üçün vasitə. Paylanmış obyektli Java-tətbiqi proqramlarında istifadə olunan RPC protokolunun analoqu. <i>Bax</i>: <sc>MIDDLEWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MIDDLEWARE",
+    "id": "middleware"
+   }
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "RMI (Remote Method Invocation)"
+ },
+ {
+  "id": "roaming-user-profile",
+  "term": "roaming user profile",
+  "ru": "перемещаемый профиль пользователя",
+  "tr": "gezici kullanıcı profili",
+  "az": "gəzici istifadəçi profili",
+  "body": "Microsoft Windows əməliyyat sistemləri ailəsində Windows Server domeninə qoşulmuş istifadəçilərə lokal şəbəkənin müxtəlif kompüterlərindən əməliyyat sisteminə daxil olarkən öz profilinə erişmə hüququ əldə etməyə imkan verən texnologiya. <i>Gəzici istifadəçi profilinə</i> proqramların, sənədlərin köklənmiş parametrləri, iş mühiti, o cümlədən simgələrin iş masasında yerləşməsi və başqa parametrlər daxildir. Sistemdən çıxarkən profilin bütün dəyişdirilmiş parametrləri və sənədlər server ilə sinxronlaşır. <i>Bax</i>: <sc>USER PROFILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER PROFILE",
+    "id": "user-profile"
+   }
+  ],
+  "figures": [
+   "R-37"
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "roaming user profile ~ перемещаемый профиль пользователя ~ gezici kullanıcı profili ~ gəzici istifadəçi profili"
+ },
+ {
+  "id": "robot",
+  "term": "robot",
+  "ru": "робот",
+  "tr": "robot",
+  "az": "robot",
+  "body": "<b>1.</b> Adətən, xarici təsirləri “qavraya” və onlara cavab verə bilən, eləcə də müəyyən “ağıl” nümayiş etdirməklə, ideal halda insanın idarəsi olmadan hərəkət etməklə xarici mühiti dəyişdirə bilən maşın. “Robot” sözü ilk dəfə 1920-ci ildə Çexiya yazıçısı, Nobel mükafatçısı Karel Çapekin “R.U.R.” pyesində işlədilib; çex dilində “robota” sözü “ağır iş” anlamını verir. (Çapekin robotları mexaniki deyil, bioloji varlıqlar idi. Onlarda, sadəcə, insana xas bəzi funksiyalar, məsələn, “eşqə düşmək” hissi yox idi. Adıçəkilən əsərdə onlar bu çatışmazlığı aradan qaldırır və insanlardan fərqlənmirlər.) Çox zaman <i>robotlar</i> insanın hərəkətlərini yamsılamaq üçün yaradılır. Bu məqsədlə robotları ayaqlar, təkərlər, kabellər, tutacaqlar kimi icraçı mexanizmlərlə təchiz edirlər. Bundan başqa, robotlarda ətraf mühitdən verilənləri qəbul etmək üçün sensorlar da quraşdırılır. Müasir robotlarda mühitin xarakteristikalarını və robotun özünün hərəkətinin xarakteristikalarını ölçmək üçün nəzərdə tutulmuş sensorlar da daxil olmaqla müxtəlif növ sensorlar tətbiq edilir. Bugünkü robotları üç kateqoriyaya ayırmaq olar: <i>manipulyator-robotlar</i>, <i>mobil robotlar</i> və <i>humanoid-robotlar</i>. <i>Manipulyator-robotlar</i>, yaxud əl-robotlar fiziki olaraq öz iş yerinə, məsələn, zavodda quraşdırma konveyerinə və ya kosmik stansiyanın bortuna bağlı olur. Bu gün manipulyator-robotlar olmadan əksər avtomobil zavodları öz istehsal fəaliyyətini davam etdirə bilməz. <i>Mobil robotlar</i> təkərlər, ayaqlar, yaxud analoji mexanizmlərdən istifadə etməklə öz mühitləri çərçivəsində hərəkət edir. Onlardan xəstəxanalarda nahar daşımaq, yük doklarında konteynerlərin yerini dəyişdirmək, həmçinin analoji işlərin yerinə yetirilməsi üçün istifadə olunur. <i>Humanoid-robotlar</i> fiziki quruluş baxımından insanı xatırladır. <i>Bax</i>: <sc>ARTIFICIAL INTELLIGENCE, ROBOTICS</sc>. <b>2.</b> (<i>slenq</i>) Elektron poçtu (<sc>E-MAIL</sc>) cavablandırmaq, yaxud xəbərlər qrupunda (<sc>NEWSGROUP</sc>) mesajlara cavab vermək kimi insana xas kommunikasiya funksiyasını yerinə yetirən kompüter proqramı; belə proqramlar, sadəcə, “<i>bot</i>” da adlandırılır. <i>Bax</i>: <sc>DAEMON</sc>. <b>3.</b> Dünya hörümçək torunu (<sc>WORLDWIDE WEB</sc>) arayan və axtarış sistemində indeksləmə üçün informasiya toplayan proqram. <i>Bax</i>: <sc>CRAWLER, META TAG, SEARCH ENGINE, SPIDER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICIAL INTELLIGENCE",
+    "id": "artificial-intelligence"
+   },
+   {
+    "type": "see",
+    "text": "ROBOTICS",
+    "id": "robotics"
+   },
+   {
+    "type": "see",
+    "text": "DAEMON",
+    "id": "daemon"
+   },
+   {
+    "type": "see",
+    "text": "CRAWLER",
+    "id": "crawler"
+   },
+   {
+    "type": "see",
+    "text": "META TAG",
+    "id": "meta-tag"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH ENGINE",
+    "id": "search-engine"
+   },
+   {
+    "type": "see",
+    "text": "SPIDER",
+    "id": "spider"
+   }
+  ],
+  "figures": [
+   "p646-2",
+   "p646-3",
+   "R-38"
+  ],
+  "page": 644,
+  "pdf_page": 645,
+  "head": "robot ~ робот ~ robot ~ robot"
+ },
+ {
+  "id": "robotics",
+  "term": "robotics",
+  "ru": "робототехника",
+  "tr": "robotik",
+  "az": "robototexnika",
+  "body": "texnikanın robotların yaradılması və öyrədilməsi ilə bağlı olan sahəsi. Həssaslıq, avtonomluq və çeviklik tələb edilən mexanika və elektron texnikası, kibernetika, bionika və süni intellekt kimi çeşidli sahələrdə robotlar geniş tətbiq olunur. <i>Bax</i>: <sc>ARTIFICIAL INTELLIGENCE, BIONICS, CYBERNETICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICIAL INTELLIGENCE",
+    "id": "artificial-intelligence"
+   },
+   {
+    "type": "see",
+    "text": "BIONICS",
+    "id": "bionics"
+   },
+   {
+    "type": "see",
+    "text": "CYBERNETICS",
+    "id": "cybernetics"
+   }
+  ],
+  "page": 645,
+  "pdf_page": 646,
+  "head": "robotics ~ робототехника ~ robotik ~ robototexnika"
+ },
+ {
+  "id": "robust",
+  "term": "robust",
+  "ru": "надёжный, устойчивый к ошибкам",
+  "tr": "sağlam",
+  "az": "möhkəm, etibarlı",
+  "body": "dəyişkən və ya qabaqcadan nəzərdə tutula bilməyən şəraitlərdə də öz dayanıqlığını saxlayan. <i>Bax</i>: <sc>CRASH</sc>; <i>Tut</i>: <sc>BRITTLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRASH",
+    "id": "crash"
+   },
+   {
+    "type": "compare",
+    "text": "BRITTLE",
+    "id": "brittle"
+   }
+  ],
+  "page": 645,
+  "pdf_page": 646,
+  "head": "robust ~ надёжный, устойчивый к ошибкам ~ sağlam ~ möhkəm, etibarlı"
+ },
+ {
+  "id": "robustness",
+  "term": "robustness",
+  "ru": "помехоустойчивость, живучесть",
+  "tr": "sağlamlık",
+  "az": "dözümlülük",
+  "body": "gözlənilməz vəziyyətlərdə proqramın normal işləmək qabiliyyəti.",
+  "page": 646,
+  "pdf_page": 647,
+  "head": "robustness ~ помехоустойчивость, живучесть ~ sağlamlık ~ dözümlülük"
+ },
+ {
+  "id": "rock-ridge",
+  "term": "Rock Ridge",
+  "body": "POSIX əməliyyat sistemlərində, adətən, CD-ROM və DVD disklərində istifadə olunan ISO 9660 fayl sisteminin genişlənməsi; fayl atributlarının saxlanması üçün işlənib hazırlanıb. <i>Rock Ridge</i> formatında faylların adları 255 simvoladək ola bilər. <i>Rock Ridge</i> formatının dəstəklənmədiyi kompüterlərdə disklər oxuna bilər, faylların adları unikal ola bilər, ancaq adlar qısaldılmış olur. <i>Bax</i>: <sc>JOLIET FILE SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JOLIET FILE SYSTEM"
+   }
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "Rock Ridge"
+ },
+ {
+  "id": "rofl",
+  "term": "ROFL",
+  "body": "<i>Bax</i>: <sc>ROTFL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROTFL",
+    "id": "rotfl"
+   }
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "ROFL"
+ },
+ {
+  "id": "rohs",
+  "term": "RoHS",
+  "expansion": "Restriction of Hazardous Substances",
+  "ru": "ограничение использования вредных веществ",
+  "tr": "belirli zararlı maddelerin kullanımını kısıtlama",
+  "az": "zərərli maddələrin istifadəsini məhdudlaşdırma",
+  "body": "potensial zərərli (təhlükəli) maddələrin Avropada satılan elektrotexniki və elektron avadanlıqlarda istifadəsini məhdudlaşdıran direktiv. Avropa Birliyi tərəfindən 2003-cü ildə qəbul edilib və 1 iyul 2006-cı il tarixindən qüvvəyə minib. <i>RoHS</i> direktivi aşağıdakı kateqoriyadan olan məhsulları əhatə edir: 1) məişət texnikası; 2) telekommunikasiya və informasiya texnikası avadanlıqları; 3) istehlak elektronikası; 4) işıqlandırma aparatları; 5) elektrik alətləri; 6) oyuncaqlar; 7) əyləncə və idman malları; 8) alış-veriş avtomatları; 9) közərmə lampaları. <i>RoHS</i> direktivi bu kateqoriyadan olan məhsullarda qurğuşun, civə, kadmium, altıvalentli xrom, polibromdifenil və polibromlaşdırılmış difenil kimi maddələrin, demək olar ki, tamamilə ləğvini tələb edir. <i>RoHS</i> direktivinin əsas nəticəsi nikelkadmium batareyalarının istisna olunması və qurğuşunsuz qalaylardan isifadəni dəstəkləməkdə özünü göstərir. <i>Bax</i>: <sc>NICD, SOLDER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NICD"
+   },
+   {
+    "type": "see",
+    "text": "SOLDER",
+    "id": "solder"
+   }
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "RoHS (Restriction of Hazardous Substances ~ ограничение использования вредных веществ ~ belirli zararlı maddelerin kullanımını kısıtlama ~ zərərli maddələrin istifadəsini məhdudlaşdırma)"
+ },
+ {
+  "id": "role-playing-game",
+  "term": "role-playing game",
+  "ru": "ролевая игра",
+  "tr": "rol yapma oyunu",
+  "az": "rollu oyun",
+  "body": "kompüter oyunlarında süjetinin inkişafının oyunçuların hərəkətlərindən (fəaliyyətindən) asılı olduğu janr. Bu sinifdən olan oyunlarda daha çox diqqət əsas personajların inkişafına, onların bacarıq və imkanlarının yüksəlməsinə yönəlir. MUD, MOO və MMORPG rollu oyunlardır. <i>Bax</i>: <sc>ARCADE GAMES, COMPUTER GAMES</sc>; <i>Sin</i>: <sc>CRPG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARCADE GAMES"
+   },
+   {
+    "type": "see",
+    "text": "COMPUTER GAMES",
+    "match": "fuzzy",
+    "id": "computer-game"
+   },
+   {
+    "type": "synonym",
+    "text": "CRPG"
+   }
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "role-playing game ~ ролевая игра ~ rol yapma oyunu ~ rollu oyun"
+ },
+ {
+  "id": "rollback",
+  "term": "rollback",
+  "ru": "“откат”",
+  "tr": "“geri alma”",
+  "az": "“geri fırlatma”",
+  "body": "əvvəlki stabil duruma qayıtma, məsələn, sərt diskdə korlanmış verilənlərin ehtiyat saxlama qurğusundan bərpası.",
+  "page": 646,
+  "pdf_page": 647,
+  "head": "rollback ~ “откат” ~ “geri alma” ~ “geri fırlatma”"
+ },
+ {
+  "id": "rollerball",
+  "term": "rollerball",
+  "body": "<i>Bax</i>: <sc>TRACKBALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRACKBALL",
+    "id": "trackball"
+   }
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "rollerball"
+ },
+ {
+  "id": "roll-up-menu",
+  "term": "roll-up menu",
+  "ru": "сворачиваемое меню",
+  "tr": "katlanır menü",
+  "az": "bükülən menyu",
+  "body": "ekranın istənilən yerində yerləşdirilə bilən dialoq boksu şəklində menyu. Belə dialoq boksu elə “bükülür” ki, onun yalnız başlığı görünür. <i>Bükülən menyu</i> anlayışı alətlər qutusu (<sc>TOOLBOX</sc>) anlayışına çox bənzəyir. <i>Bax</i>: <sc>POP-UP MENU, PULLDOWN MENU</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POP-UP MENU",
+    "id": "pop-up-menu"
+   },
+   {
+    "type": "see",
+    "text": "PULLDOWN MENU",
+    "match": "fuzzy",
+    "id": "pull-down-menu"
+   }
+  ],
+  "figures": [
+   "R-39"
+  ],
+  "page": 646,
+  "pdf_page": 647,
+  "head": "roll-up menu ~ сворачиваемое меню ~ katlanır menü ~ bükülən menyu"
+ },
+ {
+  "id": "rom",
+  "term": "ROM",
+  "expansion": "read only memory",
+  "ru": "постоянное запоминающее устройство, ПЗУ",
+  "tr": "salt oxunur bellek, SOB",
+  "az": "yalnızca oxunan yaddaş, daimi yaddaş",
+  "body": "<b>1.</b> İnformasiyanı oxumağın mümkün olduğu, ancaq heç nə yazmağın mümkün olmadığı istənilən yaddaş növü; məsələn, CD-ROM disklərinə <i>yalnızca oxunan yaddaş</i> kimi baxmaq olar. <b>2.</b> Müəyyən dəyişilməyən (sabit) informasiyanın saxlandığı mikrosxem. Belə yaddaşa müraciət operativ yaddaşa müraciət kimi olunur, ancaq o dəyişdirilə bilməz. Belə yaddaş çox zaman birbaşa mərkəzi prosessorla bağlı olur; orada hesabi-məntiqi əməllərin yerinə yetirilməsində operativ iştirak edən verilənlər saxlanılır. <i>Bax</i>: <sc>BIOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIOS",
+    "id": "bios"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "ROM (read only memory ~ постоянное запоминающее устройство, ПЗУ ~ salt oxunur bellek, SOB ~ yalnızca oxunan yaddaş, daimi yaddaş)"
+ },
+ {
+  "id": "roman",
+  "term": "roman",
+  "body": "düz şrift şəkli, kursiv (<sc>ITALIC</sc>) və qalın (<sc>BOLD</sc>) şrift şəklinin əksi. Oxuduğunuz bu kitabda əsas mətn <i>roman</i> şrifti ilə verilib. <i>Bax</i>: <sc>FONT FAMILY, TYPEFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FONT FAMILY",
+    "id": "font-family"
+   },
+   {
+    "type": "see",
+    "text": "TYPEFACE",
+    "id": "typeface"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "roman"
+ },
+ {
+  "id": "rom-basic",
+  "term": "ROM BASIC",
+  "body": "interpretasiya olunan BASIC proqramlaşdırma dilinin daimi yaddaşda (<sc>ROM</sc>) saxlanılan versiyası. İlk məişət kompüterlərinin çoxunda (Apple, Atari, Commodore, Texas Instruments) <i>ROM BASIC</i> olurdu ki, istifadəçi kompüteri qoşan kimi proqramlaşdırmaya başlaya bilsin (öncə onu diskdən, yaxud maqnit lentindən yükləməsin).",
+  "page": 647,
+  "pdf_page": 648,
+  "head": "ROM BASIC"
+ },
+ {
+  "id": "rom-bios",
+  "term": "ROM BIOS",
+  "expansion": "read-only memory basic input/output system",
+  "ru": "базовая система ввода-вывода в постоянном запоминающем устройстве",
+  "tr": "salt oxunur bellekde temel giriş/çıkış sistemi",
+  "az": "yalnızca oxunan yaddaşda təməl giriş-çıxış sistemi",
+  "body": "IBM-uyumlu kompüterlərdə sadə giriş-çıxış əməllərinin yerinə yetirilməsini təmin edən aşağı səviyyəli proqramlar toplusu; 0F0000H ünvanlı xanadan başlayaraq 64 Kbayt ünvan sahəsi tələb edir. PS/2 seriyalı kompüterlərdə BIOS 0E0000H ünvanından başlayaraq 128 Kbayt yer tutur. <i>Bax</i>: <sc>BIOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIOS",
+    "id": "bios"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "ROM BIOS (read-only memory basic input/output system ~ базовая система ввода-вывода в постоянном запоминающем устройстве ~ salt oxunur bellekde temel giriş/çıkış sistemi ~ yalnızca oxunan yaddaşda təməl giriş-çıxış sistemi)"
+ },
+ {
+  "id": "rom-card",
+  "term": "ROM card",
+  "ru": "плата ПЗУ",
+  "tr": "SOB kartı",
+  "az": "ROM kartı",
+  "body": "bir, yaxud daha çox şrifti, proqramı, oyunu, yaxud başqa informasiyanı özünün yalnızca oxunan yaddaşında (<sc>READ-ONLY MEMORY, ROM</sc>) saxlayan çıxarılıb dəyişdiriləbilən modul. Tipik <i>ROM kartı</i> təxminən kredit kartı ölçüsündə, ancaq ondan bir neçə dəfə nazik olur. Onu asanca printerə, kompüterə, oyun sisteminə, yaxud başqa qurğuya qoşmaq olur. <i>Bax</i>: <sc>ROM, ROM CARTRIDGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROM",
+    "id": "rom"
+   },
+   {
+    "type": "see",
+    "text": "ROM CARTRIDGE",
+    "id": "rom-cartridge"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "ROM card ~ плата ПЗУ ~ SOB kartı ~ ROM kartı"
+ },
+ {
+  "id": "rom-cartridge",
+  "term": "ROM cartridge",
+  "body": "<i>Bax</i>: <sc>ROM CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROM CARD",
+    "id": "rom-card"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "ROM cartridge"
+ },
+ {
+  "id": "root",
+  "term": "root",
+  "ru": "Корень",
+  "tr": "kök",
+  "az": "kök",
+  "head_sense": 1,
+  "body": "iyerarxik qurulmuş informasiyalar yığınında baş, yaxud ən yuxarı səviyyə; altçoxluqların məntiqi ardıcıllığa budaqlandığı nöqtə. <i>Bax:</i> <sc>LEAF, TREE</sc>. <b>2.</b> UNIX əməliyyat sisteminin baş istifadəçisi (superistifadəçisi). Onun kompüterin bütün resurslarına və istənilən, o cümlədən gizli informasiyalara çıxışı var. Təbii, o, UNIX-lə istədiyini edə bilər, ancaq superistifadəçi olmaq üçün həm kompüteri, həm də əməliyyat sistemini çox yaxşı bilmək gərəkdir.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEAF",
+    "id": "leaf"
+   },
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "root ~ 1. Корень ~ kök ~ kök"
+ },
+ {
+  "id": "root-directory",
+  "term": "root directory",
+  "ru": "корневой каталог",
+  "tr": "kök dizin",
+  "az": "kök kataloqu",
+  "body": "disk kataloqlarının iyerarxik strukturunda: kataloqlar “ağacına” giriş nöqtəsi. Bu kökdən budaqlanmalar çeşidli kataloqlar və altkataloqlardır ki, onların da hər birində fayllar və öz altkataloqları ola bilər. Diskin baş, <i>kök kataloqu</i> sola əyik cizgi (\\) ilə göstərilir (məsələn: <code>C:\\</code>). <i>Bax</i>: <sc>DIRECTORY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIRECTORY",
+    "id": "directory"
+   }
+  ],
+  "figures": [
+   "R-40"
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "root directory ~ корневой каталог ~ kök dizin ~ kök kataloqu"
+ },
+ {
+  "id": "root-domain",
+  "term": "root domain",
+  "ru": "корневой домен",
+  "tr": "kök etki alanı",
+  "az": "kök domeni",
+  "body": "hər hansı domen adları sistemində (<sc>DNS</sc>) ən üstdə yerləşən domen. İnternetin <i>kök domeninə</i> (bəzən ona sıfırıncı səviyyə domen də deyilir) domen adları sisteminin dünyanın müxtəlif ölkələrində yerləşən kök serverləri tərəfindən xidmət göstərilir. İnternetin DNS sistemində <i>kök domeni</i> boş (yəni heç bir simvolu olmayan) adla işarə olunur. Domen adının yazılışında hər bir domen nöqtə (.) ilə ayrılır; adın sonunda <i>kök domenə</i> uyğun olan boş adı ayıran nöqtə ola bilər. Əgər bu nöqtə varsa (məsələn, “<i>www.example.com.</i>”), onda domen adı tam (mütləq) hesab olunur. Əgər adın sonunda nöqtə yoxdursa (məsələn, “<i>www.example.com</i>”), onda ad nisbi hesab olunur. Domen adlarının nömrələnmə ardıcıllığını çox zaman qarışdırırlar və üst səviyyə domenləri (<sc>TOP-LEVEL DOMAIN, TLD</sc>) sıfırıncı adlandırırlar. Əslində isə üst səviyyə domenlər birinci səviyyə domenlərdir. Domen səviyyələrinin düzgün nömrələnmə ardıcıllığı isə belə olacaq: • <i>az.</i> – birinci səviyyə domen, üst səviyyə domen (<sc>TLD)</sc> kimi adlandırılır; • <i>edu.az.</i> – ikinci səviyyə domen; • <i>tims.edu.az.</i> – üçüncü səviyyə domen. <i>Bax</i>: <sc>DOMAIN NAME.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOMAIN NAME",
+    "id": "domain-name"
+   }
+  ],
+  "figures": [
+   "p649-2"
+  ],
+  "page": 647,
+  "pdf_page": 648,
+  "head": "root domain ~ корневой домен ~ kök etki alanı ~ kök domeni"
+ },
+ {
+  "id": "root-hub",
+  "term": "root hub",
+  "body": "kompüterin içərisində yerləşdirilmiş USB portlarının yığını. <i>Bax</i>: <sc>USB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USB",
+    "id": "usb"
+   }
+  ],
+  "page": 648,
+  "pdf_page": 649,
+  "head": "root hub"
+ },
+ {
+  "id": "rootkit",
+  "term": "rootkit",
+  "ru": "руткит",
+  "tr": "kök kullanıcı takımı",
+  "az": "rutkit",
+  "body": "sındırılma nəticələrini ört-basdır edən, pisniyyətlilərin istifadə etdikləri alətləri antivirus proqramlarından gizlədən proqram vasitələri.",
+  "page": 648,
+  "pdf_page": 649,
+  "head": "rootkit ~ руткит ~ kök kullanıcı takımı ~ rutkit"
+ },
+ {
+  "id": "rot13",
+  "term": "rot13",
+  "body": "əlifbanın hər hərfinin ondan 13 mövqe sonra gələn hərflə əvəzlənməsini nəzərdə tutan sadə şifrləmə metodu; məsələn, bu şifrləmədə “e” hərfi “r” ilə əvəz olunur. <i>Bax</i>: <sc>CIPHER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CIPHER",
+    "id": "cipher"
+   }
+  ],
+  "page": 648,
+  "pdf_page": 649,
+  "head": "rot13"
+ },
+ {
+  "id": "rotate",
+  "term": "rotate",
+  "ru": "Поворачивать",
+  "tr": "döndürmek",
+  "az": "döndərmək",
+  "head_sense": 1,
+  "body": "kompüter qrafikasında: müxtəlif bucaqlardan baxmaq üçün modelin, yaxud başqa qrafik görüntünün döndərilməsi. <b>2. Циклический сдвиг</b> ~ <b>döndürme</b> ~ <b>dövri sürüşdürmə</b> – proqramlaşdırmada: bitlərin registrdə sola, yaxud sağa yerinin dəyişdirilməsi; son (uc) mövqedən yeri dəyişdirilən bit registrin qarşı ucundakı boşalan mövqeyə sürüşür. <i>Tut</i>: <sc>SHIFT, SKEW</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SHIFT",
+    "id": "shift"
+   },
+   {
+    "type": "compare",
+    "text": "SKEW",
+    "id": "skew"
+   }
+  ],
+  "figures": [
+   "R-41"
+  ],
+  "page": 648,
+  "pdf_page": 649,
+  "head": "rotate ~ 1. Поворачивать ~ döndürmek ~ döndərmək"
+ },
+ {
+  "id": "rotational-delay-latency",
+  "term": "rotational delay, latency",
+  "ru": "циклическая задержка, циклическое время ожидания",
+  "tr": "dönme gecikmesi, dönme gecikme süresi",
+  "az": "dönmə gecikməsi, dönmə gecikməsi müddəti",
+  "body": "diskin seçilmiş sektorunun oxuma-yazma başcığına dönməsi üçün gərəkli olan zaman.",
+  "page": 648,
+  "pdf_page": 649,
+  "head": "rotational delay, latency ~ циклическая задержка, циклическое время ожидания ~ dönme gecikmesi, dönme gecikme süresi ~ dönmə gecikməsi, dönmə gecikməsi müddəti"
+ },
+ {
+  "id": "ro-terminal",
+  "term": "RO terminal",
+  "expansion": "read-only terminal",
+  "ru": "неизменяемый терминал",
+  "tr": "salt okunur uçbirimi",
+  "az": "yalnız oxunan terminal",
+  "body": "yalnız verilənləri alan, onları yarada (hasil edə) bilməyən terminal, məsələn, demək olar ki, bütün printerlər.",
+  "page": 648,
+  "pdf_page": 649,
+  "head": "RO terminal (read-only terminal) ~ неизменяемый терминал ~ salt okunur uçbirimi ~ yalnız oxunan terminal"
+ },
+ {
+  "id": "rotfl",
+  "term": "ROTFL",
+  "body": "(“Rolling On The Floor Laughing” – “gülməkdən ölmək”) telekonfranslarda, elektron poçtda: bəzi gülməli fikirlərə münasibət bildirmək üçün işlədilən abreviatura. <i>Bax</i>: <sc>DIGISPEAK, FYA, TNTL, TTKSF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "FYA"
+   },
+   {
+    "type": "see",
+    "text": "TNTL"
+   },
+   {
+    "type": "see",
+    "text": "TTKSF"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "ROTFL"
+ },
+ {
+  "id": "round",
+  "term": "round",
+  "ru": "округлять, округлённый",
+  "tr": "yuvarlamak, yuvarlak",
+  "az": "yuvarlaqlaşdırmaq, yuvarlaq",
+  "body": "<i>Bax</i>: <sc>ROUNDING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROUNDING",
+    "id": "rounding"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "round ~ округлять, округлённый ~ yuvarlamak, yuvarlak ~ yuvarlaqlaşdırmaq, yuvarlaq"
+ },
+ {
+  "id": "round-brackets",
+  "term": "round brackets",
+  "ru": "круглые скобки",
+  "tr": "yuvarlak ayraçlar",
+  "az": "girdə mötərizələr",
+  "body": "( ) simvolları. <i>Tut</i>: <sc>ANGLE BRACKETS, CURLY BRACKETS, SQUARE BRACKETS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ANGLE BRACKETS",
+    "id": "angle-brackets"
+   },
+   {
+    "type": "compare",
+    "text": "CURLY BRACKETS",
+    "id": "curly-brackets"
+   },
+   {
+    "type": "compare",
+    "text": "SQUARE BRACKETS",
+    "id": "square-brackets"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "round brackets ~ круглые скобки ~ yuvarlak ayraçlar ~ girdə mötərizələr"
+ },
+ {
+  "id": "rounding",
+  "term": "rounding",
+  "ru": "округление",
+  "tr": "yuvarlama",
+  "az": "yuvarlaqlaşdırma",
+  "body": "riyaziyyatda: ədədin son rəqəminin 5-dən böyük, yaxud kiçik olmasından asılı olaraq, ondan öndəki rəqəmin artırılması, yaxud azaldılması yolu ilə kəsr hissəsinin yuvarlaqlaşdırılması; məsələn, 0.3333 ədədi 2 onluq işarəyədək yuvarlaqlaşdırıldıqda 0.33, 0.6666 isə 0.67 olur. Hesablama texnikasında <i>yuvarlaqlaşdırma</i> çox zaman xətaya səbəb olur, məsələn, elektron cədvəldə faizlərin hesablanması <i>yuvarlaqlaşdırma</i> səbəbindən 99%, yaxud 101% ola bilər.",
+  "page": 649,
+  "pdf_page": 650,
+  "head": "rounding ~ округление ~ yuvarlama ~ yuvarlaqlaşdırma"
+ },
+ {
+  "id": "rounding-error",
+  "term": "rounding error",
+  "ru": "ошибка округления",
+  "tr": "yuvarlama hatası",
+  "az": "yuvarlaqlaşdırma xətası",
+  "body": "hesablamalarda yuvarlaqlaşdırma nəticəsində yaranan xəta. <i>Bax</i>: <sc>ROUNDING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROUNDING",
+    "id": "rounding"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "rounding error ~ ошибка округления ~ yuvarlama hatası ~ yuvarlaqlaşdırma xətası"
+ },
+ {
+  "id": "round-robin",
+  "term": "round robin",
+  "ru": "карусель",
+  "tr": "dairesel denetim",
+  "az": "karusel",
+  "body": "resursların bir neçə proses, yaxud qurğuya ardıcıl dönəmli paylanması.",
+  "page": 649,
+  "pdf_page": 650,
+  "head": "round robin ~ карусель ~ dairesel denetim ~ karusel"
+ },
+ {
+  "id": "router",
+  "term": "router",
+  "ru": "маршрутизатор",
+  "tr": "yönlendirici",
+  "az": "yönləndirici",
+  "body": "rabitə şəbəkəsində məlumatların daşınmasını tezləşdirən aralıq qurğu. Kompüterləri ən müxtəlif sxemlərlə bir-birinə bağlayan ayrıca şəbəkədə <i>yönləndirici</i> göndərilmiş məlumatları qəbul edir və onları mövcud marşrutların ən səmərəlisi üzrə göndərir. Eyni rabitə protokollarından istifadə edən bir-biriylə bağlı lokal hesablama şəbəkələrində <i>yönləndiricilər</i> ayrıca şəbəkələr arasında əlaqələndirici rolunu oynayaraq çeşidli funksiyaları yerinə yetirir. <i>Yönləndirici</i> yol polisinə bənzəyir: bu ağıllı qurğu şəbəkə trafikinə yol göstərir (istiqamətləndirir). Şəbəkədə göndərilən verilənlər kiçik paketlərə bölünür. Paketlərin hamısı eyni yolla (marşrutla) hərəkət etmir; paketlərin biri bir yolla gedə bilər, başqası başqa yolla. Paketlər təyinat yerinə çatdıqda ilkin formada birləşdirilir. Mürəkkəb, yəni çoxlu hissəsi olan şəbəkələrdə <i>yönləndiricilər</i> göndərilmiş paketləri qəbul edir və onları mövcud marşrutların ən səmərəlisi (ən qısası) üzrə göndərir. Şəbəkənin hər hansı bir hissəsində nasazlıq olarsa, yol polisi kimi, <i>yönləndirici</i> də paketləri alternativ yollara istiqamətləndirə bilər. <i>Bax</i>: <sc>GATEWAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GATEWAY",
+    "id": "gateway"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "router ~ маршрутизатор ~ yönlendirici ~ yönləndirici"
+ },
+ {
+  "id": "routine",
+  "term": "routine",
+  "ru": "подпрoграмма",
+  "tr": "yordam, rutin",
+  "az": "altproqram",
+  "body": "proqramın öz daxilində çağırıla (çalışdırıla) bilən hər hansı bölümü. <i>Altproqramın</i>, adətən, adı (identifikatoru) olur və o, həmin ada müraciət edildikdə yerinə yetirilir. Kontekstdən asılı olaraq “funksiya” və “prosedur” terminləri <i>altproqramın</i> sinonimi kimi işlədilə bilər. <i>Bax</i>: <sc>FUNCTION, PROCEDURE, SUBROUTINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION",
+    "id": "function"
+   },
+   {
+    "type": "see",
+    "text": "PROCEDURE",
+    "id": "procedure"
+   },
+   {
+    "type": "see",
+    "text": "SUBROUTINE",
+    "id": "subroutine"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "routine ~ подпрoграмма ~ yordam, rutin ~ altproqram"
+ },
+ {
+  "id": "row",
+  "term": "row",
+  "ru": "строка",
+  "tr": "yataç, sıra",
+  "az": "sətir",
+  "body": "üfüqi yerləşmiş elementlər sırası, məsələn, elektron cədvəlin ardıcıl xanalarının sırası, displeydə piksellərin üfüqi sətri, cədvəl şəklində üfüqi düzləndirilmiş verilənlər (mətn, yaxud ədədlər) yığını, sütunlardan ibarət matris, yaxud massiv. <i>Tut</i>: <sc>COLUMN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COLUMN",
+    "id": "column"
+   }
+  ],
+  "page": 649,
+  "pdf_page": 650,
+  "head": "row ~ строка ~ yataç, sıra ~ sətir"
+ },
+ {
+  "id": "rpg",
+  "term": "RPG",
+  "expansion": "Report Program Generator",
+  "ru": "генератор программ отчётов",
+  "tr": "rapor program üretecisi",
+  "az": "hesabat proqramları generatoru",
+  "body": "<b>1.</b> Hesabat (<sc>REPORT</sc>) formalarının proqramlaşdırılması üçün IBM şirkətinin 1965-ci ildə işləyib hazırladığı dil. 1970-ci ildə RPG II, sonra RPG III və RPG/400 versiyaları çıxıb. MS-DOS, UNIX və Windows üçün versiyaları vardır. <b>2.</b> <i>Bax</i>: <sc>ROLE-PLAYING GAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROLE-PLAYING GAME",
+    "id": "role-playing-game"
+   }
+  ],
+  "figures": [
+   "R-42"
+  ],
+  "page": 650,
+  "pdf_page": 651,
+  "head": "RPG (Report Program Generator ~ генератор программ отчётов ~ rapor program üretecisi ~ hesabat proqramları generatoru)"
+ },
+ {
+  "id": "rpm",
+  "term": "RPM",
+  "expansion": "revolutions per minute",
+  "ru": "(число) оборотов в минуту",
+  "tr": "dakikadaki devir sayısı",
+  "az": "bir dəqiqədə dövrlərin sayı",
+  "body": "fırlanma sürətinin ölçü vahidi; məsələn, bir çox sərt disklər 7200 <i>RPM</i> sürətlə fırlanır.",
+  "page": 650,
+  "pdf_page": 651,
+  "head": "RPM (revolutions per minute ~ (число) оборотов в минуту ~ dakikadaki devir sayısı ~ bir dəqiqədə dövrlərin sayı)"
+ },
+ {
+  "id": "rpn",
+  "term": "RPN",
+  "expansion": "reverse Polish notation",
+  "ru": "обратная польская запись",
+  "tr": "ters Polonya gösterimi",
+  "az": "tərs polyak yazılışı",
+  "body": "<i>Bax</i>: <sc>NOTATION, POLISH NOTATION;</sc> <i>Sin</i>: <sc>POSTFIX NOTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NOTATION",
+    "id": "notation"
+   },
+   {
+    "type": "see",
+    "text": "POLISH NOTATION",
+    "id": "polish-notation"
+   },
+   {
+    "type": "synonym",
+    "text": "POSTFIX NOTATION",
+    "id": "postfix-notation"
+   }
+  ],
+  "page": 650,
+  "pdf_page": 651,
+  "head": "RPN (reverse Polish notation ~ обратная польская запись ~ ters Polonya gösterimi ~ tərs polyak yazılışı)"
+ },
+ {
+  "id": "rs-232-c-standard",
+  "term": "RS-232-C standard",
+  "ru": "стандарт RS-232-C",
+  "tr": "RS-232-C",
+  "az": "RS-232-C standartı",
+  "body": "rabitə sistemlərinin ardıcıl birləşmələrinin sənaye standartı. Electrical Industries Association (Radioelektron Sənayesi Assosiasiyası) tərəfindən qəbul edilmiş və tövsiyə olunmuş bu standart (Recommended Standard, RS) ardıcıl rabitə vasitələri kontrollerlərinin istifadə etdiyi xüsusi kanalları və siqnal xarakteristikalarını müəyyənləşdirir. “C” hərfi standartın bu versiyasının seriyada üçüncü olmasını göstərir.",
+  "page": 650,
+  "pdf_page": 651,
+  "head": "RS-232-C standard ~ стандарт RS-232-C ~ RS-232-C ~ RS-232-C standartı"
+ },
+ {
+  "id": "rsa-encryption",
+  "term": "RSA encryption",
+  "ru": "RSA-кодирование",
+  "tr": "RSA-şifreleme",
+  "az": "RSA-şifrləməsi",
+  "body": "“Rivest, Shamir &amp; Adleman encryption” (Rivest, Şamir və Adleman şifrləməsi); açıq açarla (<sc>PUBLIC KEY</sc>) asimmetrik şifrləmə sxemi (alqoritmi). 1978-ci ildə yaradılıb. <i>RSA-şifrləmə</i> sxemi müəyyən dəyişikliklərlə <sc>PGP</sc> şifrləmə sistemində istifadə olunur. <i>Bax</i>: <sc>ENCRYPTION, PKI, PRIVATE KEY, PUBLIC KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENCRYPTION",
+    "id": "encryption"
+   },
+   {
+    "type": "see",
+    "text": "PKI",
+    "id": "pki"
+   },
+   {
+    "type": "see",
+    "text": "PRIVATE KEY",
+    "id": "private-key"
+   },
+   {
+    "type": "see",
+    "text": "PUBLIC KEY",
+    "id": "public-key"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RSA encryption ~ RSA-кодирование ~ RSA-şifreleme ~ RSA-şifrləməsi"
+ },
+ {
+  "id": "rsn",
+  "term": "RSN",
+  "expansion": "Real Soon Now",
+  "body": "“çox təcili”. Elektron poçtda qəbul olunmuş qısaltma. Mənaca “as soon as possible” (<sc>ASAP (1)</sc>) ifadəsinə yaxındır. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RSN (Real Soon Now)"
+ },
+ {
+  "id": "rss",
+  "term": "RSS",
+  "body": "xəbər lentlərinin, məqalələrin anonslarının, bloqlarda dəyişikliklərin və s.-nin təsviri üçün nəzərdə tutulmuş XML-formatları ailəsi. <i>RSS</i> formatında təqdim olunmuş informasiya müxtəlif mənbələrdən toplana, emal oluna və xüsusi proqramlar-aqreqatlar (<sc>AGGREGATOR</sc>) və ya onlayın-servislər vasitəsilə istifadəçiyə onun üçün rahat olan şəkildə təqdim edilə bilər. <i>RSS</i> abreviaturasının açılışı müxtəlif versiyalarda müxtəlif cür verilib: • <b>Rich Site Summary</b> (RSS 0.9x); • <b>RDF Site Summary</b> (RSS 0.9 и 1.0); • <b>Really Simple Syndication</b> (RSS 2.x). <i>Bax</i>: <sc>BLOG, CORPORATE WEB-LOG, RSSAGGREGATOR, WEB-LOG, WIKI.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLOG",
+    "id": "blog"
+   },
+   {
+    "type": "see",
+    "text": "CORPORATE WEB-LOG"
+   },
+   {
+    "type": "see",
+    "text": "RSSAGGREGATOR"
+   },
+   {
+    "type": "see",
+    "text": "WEB-LOG",
+    "id": "web-log"
+   },
+   {
+    "type": "see",
+    "text": "WIKI",
+    "id": "wiki"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RSS"
+ },
+ {
+  "id": "rtf",
+  "term": "RTF",
+  "body": "<i>Bax</i>: <sc>RICH TEXT FORMAT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RICH TEXT FORMAT",
+    "id": "rich-text-format"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RTF"
+ },
+ {
+  "id": "rtfm",
+  "term": "RTFM",
+  "expansion": "Read the [Frickin'] Manual",
+  "body": "“bu zəhrimar təlimatı oxu!” sözlərinin qısaltması. Kompüter “quru”larının yeni başlayanların aramsız bəsit suallarına cavab olaraq işlətdikləri ifadə. Belə məsləhətlər heç də həmişə əsaslı olmur. Əksinə, çox zaman suallar elə həmin “lənətə gəlmiş quruların” yazdıqları həmin “lənətə gəlmiş təlimatları” oxuduqda yaranır. Bundan başqa, dediyi təlimatı həmin qurunun özünə oxutdurduqda (çox nadir hallarda olsa da) o elə başlanğıcda “bu heç nəyə yaramır!” deyə bilər.",
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RTFM (Read the [Frickin'] Manual)"
+ },
+ {
+  "id": "rtos",
+  "term": "RTOS",
+  "body": "<i>Bax</i>: <sc>REAL-TIME OPERATING SYSTEM.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REAL-TIME OPERATING SYSTEM",
+    "id": "real-time-operating-system"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RTOS"
+ },
+ {
+  "id": "rts",
+  "term": "RTS",
+  "expansion": "Request To Send",
+  "ru": "запрос на передачу",
+  "tr": "gönderme önerisi",
+  "az": "göndərmə sorğusu",
+  "body": "ardıcıl rabitə vasitələrində istifadə olunan siqnal; verilənlərin göndərilməsinə izin almaq üçün kompüter tərəfindən modemə verilir. <i>RTS</i> aparat siqnalıdır və RS-232-C standartı ilə birləşmələrdə 4 kanalı ilə göndərilir. <i>Tut</i>: <sc>CTS</sc>; <i>Bax</i>: <sc>RS-232-C STANDARD</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CTS",
+    "id": "cts"
+   },
+   {
+    "type": "see",
+    "text": "RS-232-C STANDARD",
+    "id": "rs-232-c-standard"
+   }
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "RTS (Request To Send) ~ запрос на передачу ~ gönderme önerisi ~ göndərmə sorğusu"
+ },
+ {
+  "id": "ruby",
+  "term": "Ruby",
+  "pron": "rubi",
+  "body": "sürətli və rahat obyekt-yönlü proqramlaşdırma üçün dinamik, reflektiv, interpretasiya olunan yüksək səviyyəli proqramlaşdırma dili. İşlənib hazırlanmasına 1993-cü ildə yaponiyalı Yukihiro Masumato (Matz) tərəfindən başlanıb və 1995-ci ildə təqdim olunub. Sintaksisinin və semantikasının bir çox xüsusiyyətlərini, eləcə də adını Perl dilindən alıb: ingiliscə “<i>pearl</i>” “mirvari”, “<i>ruby</i>” isə “rubin” deməkdir. <i>Ruby</i> dili əməliyyat sistemindən asılı olmayan çoxaxınlılıq (<sc>FREE THREADING</sc>), ciddi dinamik tipləşdirmə (<sc>TYPING</sc>), tullantı yığma (<sc>SCAVENGER</sc>) və bir çox başqa imkanlara malikdir. Sintaksis baxımından Perl və Eiffel dillərinə, obyekt-yönlü yanaşmaya görə Smalltalk dilinə yaxındır. Bəzi xüsusiyyətləri isə Python, Lisp, Dylan və Clu dillərindən götürülüb. <i>Ruby</i> dilinin interpretatorunun çarpaz-platformalı reallaşdırması tamamilə sərbəstdir. Veb-ünvanı: <i>www.ruby-lang.org</i>.",
+  "figures": [
+   "p652-1",
+   "R-43"
+  ],
+  "page": 651,
+  "pdf_page": 652,
+  "head": "Ruby <rubi>"
+ },
+ {
+  "id": "rule",
+  "term": "rule",
+  "ru": "Линейка",
+  "tr": "cetvel",
+  "az": "sərhəd xətti",
+  "head_sense": 1,
+  "body": "sənəddə bəzi elementləri səhifənin müəyyən hissəsindən aralamaq, yaxud səhifənin görünüşünü yaxşılaşdırmaq üçün elementlərin yuxarısına, aşağısına, yaxud yanlarına qoyulan cızıq (xətt); məsələn, sənəddəki haşiyələr səhifədəki əsas mətndən kiçik xətlə ayrılır. <i>Sərhəd xəttinin</i> qalınlığı, adətən, punktla (1/72 düym) ölçülür. <b>2. Правило</b> ~ <b>kural</b> ~ <b>qayda</b> – ekspert sistemlərində: ilkin müddəaları yoxlamaq və nəticə çıxarmağa imkan verən deyim.",
+  "page": 651,
+  "pdf_page": 652,
+  "head": "rule ~ 1. Линейка ~ cetvel ~ sərhəd xətti"
+ },
+ {
+  "id": "rule-based-system",
+  "term": "rule-based system",
+  "body": "<i>Bax</i>: <sc>EXPERT SYSTEM, PRODUCTION SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPERT SYSTEM",
+    "id": "expert-system"
+   },
+   {
+    "type": "see",
+    "text": "PRODUCTION SYSTEM"
+   }
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "rule-based system"
+ },
+ {
+  "id": "ruler",
+  "term": "ruler",
+  "ru": "масштабная линейка",
+  "tr": "cetvel",
+  "az": "xətkeş",
+  "body": "bəzi tətbiqi proqramlarda (məsələn, mətn redaktorlarında): ekranda sətirlərin eni, tabulyatorların köklənməsi, paraqrafın abzas boşluqları kimi parametrləri siçan və klaviaturanın köməyi ilə izləmək üçün istifadə olunan və ölçü vahidləriylə işarələnmiş xətkeş. <i>Bax</i>: <sc>WINDOW.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOW",
+    "id": "window"
+   }
+  ],
+  "figures": [
+   "R-44"
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "ruler ~ масштабная линейка ~ cetvel ~ xətkeş"
+ },
+ {
+  "id": "rumof",
+  "term": "RUMOF",
+  "expansion": "Are you male or female?",
+  "body": "“Siz qadınsınız, yoxsa kişi?”. Gaplarda və forumlarda qəbul olunmuş qısaltma. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "RUMOF (Are you male or female?)"
+ },
+ {
+  "id": "run",
+  "term": "run",
+  "ru": "запуск, выполнение, прогон",
+  "tr": "çalıştırmak",
+  "az": "çalışdırmaq",
+  "body": "proqramın yerinə yetirilmə prosesi.",
+  "page": 652,
+  "pdf_page": 653,
+  "head": "run ~ запуск, выполнение, прогон ~ çalıştırmak ~ çalışdırmaq"
+ },
+ {
+  "id": "runaround",
+  "term": "runaround",
+  "ru": "оборка",
+  "tr": "runaround",
+  "az": "dövrələmək",
+  "body": "sənədin tərtibatında: mətnin şəklin, yaxud başqa obyektin ətrafında yerləşdirilməsi. <i>Bax</i>: <sc>TEXT WRAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TEXT WRAP",
+    "id": "text-wrap"
+   }
+  ],
+  "figures": [
+   "R-45"
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "runaround ~ оборка ~ runaround ~ dövrələmək"
+ },
+ {
+  "id": "run-length-limited-encoding",
+  "term": "run-length limited encoding",
+  "expansion": "RLL encoding",
+  "ru": "кодирование с ограничением длины поля записи",
+  "tr": "RLL kodlama",
+  "az": "yazı sahəsi məhdudlaşdırılmış kodlaşdırma",
+  "body": "maqnit daşıyıcısında yazının elə kodlaşdırma üsuludur ki, maqnitlənmənin bir keçidi birdən artıq verilən bitinə uyğundur. Bu kodlaşdırma üsulu diskə yazılan informasiyanın həcmini artırmaq məqsədilə əski sərt disk kontrollerlərində tətbiq olunurdu, belə ki, informasiyanı təmsil edən bütün bitlər bir-birinin ardınca yazılmırdı, kodlaşdırılıb (sıxılıb) yazılırdı. <i>RLL</i> diskə yerləşəbilən verilənlərin həcmini daha əski texnologiyalara, məsələn, tezlik modulyasiyalı kodlaşdırmaya və təkmilləşdirilmiş tezlik modulyasiyalı kodlaşdırmaya nisbətən 50% artırmağa imkan verirdi. <i>Tut</i>: <sc>FREQUENCY MODULATION ENCODING, MODIFIED FREQUENCY MODULATION ENCODING</sc>; <i>Bax</i>: <sc>IDE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FREQUENCY MODULATION ENCODING"
+   },
+   {
+    "type": "compare",
+    "text": "MODIFIED FREQUENCY MODULATION ENCODING"
+   },
+   {
+    "type": "see",
+    "text": "IDE",
+    "id": "ide"
+   }
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "run-length limited encoding (RLL encoding) ~ кодирование с ограничением длины поля записи ~ RLL kodlama ~ yazı sahəsi məhdudlaşdırılmış kodlaşdırma"
+ },
+ {
+  "id": "running-head",
+  "term": "running head",
+  "body": "<i>Bax</i>: <sc>HEADER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEADER",
+    "id": "header"
+   }
+  ],
+  "page": 652,
+  "pdf_page": 653,
+  "head": "running head"
+ },
+ {
+  "id": "running-foot",
+  "term": "running foot",
+  "body": "<i>Bax</i>: <sc>FOOTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FOOTER",
+    "id": "footer"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "running foot"
+ },
+ {
+  "id": "run-time",
+  "term": "run time",
+  "ru": "время выполнения",
+  "tr": "çalışma süresi",
+  "az": "çalışma müddəti",
+  "body": "proqramın yerinə yetirilmə müddəti. <i>Bax</i>: <sc>COMPILE TIME, DYNAMIC ALLOCATION, DYNAMIC BINDING, LINK TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILE TIME",
+    "id": "compile-time"
+   },
+   {
+    "type": "see",
+    "text": "DYNAMIC ALLOCATION",
+    "id": "dynamic-allocation"
+   },
+   {
+    "type": "see",
+    "text": "DYNAMIC BINDING",
+    "id": "dynamic-binding"
+   },
+   {
+    "type": "see",
+    "text": "LINK TIME",
+    "id": "link-time"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "run time ~ время выполнения ~ çalışma süresi ~ çalışma müddəti"
+ },
+ {
+  "id": "run-time-error",
+  "term": "run-time error",
+  "ru": "ошибка периода исполнения",
+  "tr": "çalışma zamanı hatası",
+  "az": "çalışma zamanı xətası",
+  "body": "yalnız proqramın icrası zamanı aşkarlanan proqram xətası; məsələn, <i>çalışma zamanı xətası</i> 0-a bölməyə cəhd zamanı, yaxud massivin indeksi onun təyin olunduğu hüduddan kənara çıxdıqda yarana bilər. <i>Çalışma zamanı xətası</i> proqramın dayanmasına səbəb ola bilər, yaxud xəta yaxalayan (<sc>ERROR-TRAP-PING</sc>) altproqram vasitəsilə idarə oluna bilər. <i>Bax</i>: <sc>EXCEPTION, TRAPPING</sc>; <i>Tut</i>: <sc>COMPILE-TIME ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXCEPTION",
+    "id": "exception"
+   },
+   {
+    "type": "see",
+    "text": "TRAPPING",
+    "id": "trapping"
+   },
+   {
+    "type": "compare",
+    "text": "COMPILE-TIME ERROR",
+    "id": "compile-time-error"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "run-time error ~ ошибка периода исполнения ~ çalışma zamanı hatası ~ çalışma zamanı xətası"
+ },
+ {
+  "id": "run-time-library",
+  "term": "run-time library",
+  "aliases": [
+   "RTL"
+  ],
+  "ru": "библиотека времени исполнения",
+  "tr": "çalışma zamanı kitaplığı",
+  "az": "çalışma zamanı kitabxanası",
+  "body": "müəyyən, tez-tez tətbiq olunan funksiyaları yerinə yetirmək üçün qabaqcadan yazılmış bir, yaxud bir neçə altproqramdan ibarət fayl. Əsasən, yüksək səviyyəli dillərdə, məsələn, C dilində istifadə olunan <i>çalışma zamanı kitabxanaları</i> standart prosedur və altproqramların yazılmasına vaxt itirməməyə imkan verir.",
+  "page": 653,
+  "pdf_page": 654,
+  "head": "run-time library (= RTL) ~ библиотека времени исполнения ~ çalışma zamanı kitaplığı ~ çalışma zamanı kitabxanası"
+ },
+ {
+  "id": "run-time-version",
+  "term": "run-time version",
+  "ru": "исполняемая версия",
+  "tr": "çalıştırma sürümü",
+  "az": "çalışdırma versiyası",
+  "body": "çalışmaya hazır olan proqram. Adətən, bu, istifadəçinin çoxlu sayda komandalarıyla və demək olar ki, bütün mümkün verilənlərlə səhvsiz işləyən kompilyasiya edilmiş proqram olur. Proqram təminatına aid işlədildikdə: son (bitmiş) proqram məhsulunda, demək olar ki, qabaqcadan nəzərdə tutulmuş bütün imkanları, əməliyyatları və parametrləri təmin edən xüsusi versiya.",
+  "page": 653,
+  "pdf_page": 654,
+  "head": "run-time version ~ исполняемая версия ~ çalıştırma sürümü ~ çalışdırma versiyası"
+ },
+ {
+  "id": "rw",
+  "term": "R/W",
+  "expansion": "read/write",
+  "body": "<i>Bax</i>: <sc>READ/WRITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "READ/WRITE",
+    "id": "readwrite"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "R/W (read/write)"
+ },
+ {
+  "id": "rxd",
+  "term": "RXD",
+  "expansion": "Receive Data",
+  "body": "qəbul olunan verilənlərin bir qurğudan başqasına (məsələn, modemdən onun qoşulduğu kompüterə) verilməsi üçün istifadə edilən xəttin şərti işarəsi; məsələn, RS-232-C standartına uyğun olaraq 3-cü iynə (mil). <i>Tut</i>: <sc>TXD</sc>; <i>Bax</i>: <sc>RS-232-C STANDARD</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TXD",
+    "id": "txd"
+   },
+   {
+    "type": "see",
+    "text": "RS-232-C STANDARD",
+    "id": "rs-232-c-standard"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "RXD (Receive Data)"
+ },
+ {
+  "id": "ryfm",
+  "term": "RYFM",
+  "expansion": "Read Your Friendly Manual",
+  "body": "<i>Bax</i>: <sc>RTM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RTM"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "RYFM (Read Your Friendly Manual)"
+ },
+ {
+  "id": "rz",
+  "term": "RZ",
+  "expansion": "return to zero",
+  "body": "<i>Bax</i>: <sc>RETURN TO ZERO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RETURN TO ZERO",
+    "id": "return-to-zero"
+   }
+  ],
+  "page": 653,
+  "pdf_page": 654,
+  "head": "RZ (return to zero)"
+ }
+]

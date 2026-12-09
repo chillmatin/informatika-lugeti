@@ -1,0 +1,729 @@
+[
+ {
+  "id": "j#",
+  "term": "J#",
+  "pron": "cey-şarp",
+  "body": "<i>Bax</i>: <sc>VISUAL J#.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISUAL J#",
+    "id": "visual-j#"
+   }
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "J# <cey-şarp>"
+ },
+ {
+  "id": "jack",
+  "term": "jack",
+  "ru": "гнездо, разъём",
+  "tr": "fiş",
+  "az": "yuva, “cək”",
+  "body": "“çəngəli” taxmaq üçün nəzərdə tutulmuş bağlayıcı (konnektor). <i>“Cək”</i>, adətən, uyğun elektron sxemlə bağlanır və bir qayda olaraq, audio və video avadanlıqlarını qoşmaq üçün istifadə olunur. <i>Bax</i>: <sc>CONNECTOR, SOCKET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONNECTOR",
+    "id": "connector"
+   },
+   {
+    "type": "see",
+    "text": "SOCKET",
+    "id": "socket"
+   }
+  ],
+  "figures": [
+   "J-01"
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "jack ~ гнездо, разъём ~ fiş ~ yuva, “cək”"
+ },
+ {
+  "id": "jacket",
+  "term": "jacket",
+  "body": "<i>Bax</i>: <sc>DISK JACKET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DISK JACKET",
+    "id": "disk-jacket"
+   }
+  ],
+  "figures": [
+   "p427-3"
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "jacket"
+ },
+ {
+  "id": "jacquard-loom",
+  "term": "Jacquard loom",
+  "ru": "ткацкий станок Жаккарда",
+  "tr": "Jacquard dokuma tezgahı",
+  "az": "Jakkardın toxuma dəzgahı",
+  "body": "1801-ci ildə fransız ixtiraçı Josef-Mari Jakkard (Joseph-Marie Jacquard) tərəfindən yaradılmış və parça üzərində şəkil formalaşdırmaq üçün perforasiya olunmuş (deşilmiş) kartlardan istifadə olunan toxuma dəzgahı. Bir dəzgahda 24000-ə qədər olan perfokart fırlanan barabanın üzərində yerləşdirilirdi, perfokartdakı deşiklərdən keçən millər isə ipi itələməklə lazım olan şəkli yaradırdı. Bu ixtirasına görə o, imperator Napoleon tərəfindən medalla mükafatlandırılıb. Sonralar, 1800-cü illərdə perfokartlar Çarlz Bebbic'in (Charles Babbage) mexaniki kompüterində (Analitik maşında) və Herman Hollerit'in (Herman Hollerith) statistik tabulyatorunda istifadə olundu. <i>Bax</i>: <sc>ANALYTICAL ENGINE, HOLLERITH TABULATING / RECORDING MACHINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANALYTICAL ENGINE",
+    "id": "analytical-engine"
+   },
+   {
+    "type": "see",
+    "text": "HOLLERITH TABULATING / RECORDING MACHINE"
+   }
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "Jacquard loom ~ ткацкий станок Жаккарда ~ Jacquard dokuma tezgahı ~ Jakkardın toxuma dəzgahı"
+ },
+ {
+  "id": "jaggies",
+  "term": "jaggies",
+  "ru": "зазубрины",
+  "tr": "çentikler",
+  "az": "kələ-kötürlük",
+  "body": "kompüter qrafikasında: aşağı çözümlülükdə göstərilən diaqonal xətlərdə və əyrilərdə əmələ gələn girinti-çıxıntılar. Bu qüsurun aradan qaldırılması hamarlama (<sc>ANTI-ALIASING</sc>) adlanır. <i>Sin</i>: <sc>STAIRCASE</sc>; <i>Bax</i>: <sc>ALIASING, ANTI-ALIASING, BITMAP, DEJAGGING, RECOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "STAIRCASE"
+   },
+   {
+    "type": "see",
+    "text": "ALIASING",
+    "id": "aliasing"
+   },
+   {
+    "type": "see",
+    "text": "ANTI-ALIASING",
+    "id": "anti-aliasing"
+   },
+   {
+    "type": "see",
+    "text": "BITMAP",
+    "id": "bit-map"
+   },
+   {
+    "type": "see",
+    "text": "DEJAGGING",
+    "id": "dejagging"
+   },
+   {
+    "type": "see",
+    "text": "RECOLUTION",
+    "match": "fuzzy",
+    "id": "resolution"
+   }
+  ],
+  "figures": [
+   "J-02"
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "jaggies ~ зазубрины ~ çentikler ~ kələ-kötürlük"
+ },
+ {
+  "id": "japanese-writing",
+  "term": "Japanese writing",
+  "body": "<i>Bax</i>: <sc>KANA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KANA"
+   }
+  ],
+  "page": 426,
+  "pdf_page": 427,
+  "head": "Japanese writing"
+ },
+ {
+  "id": "jar-file",
+  "term": "JAR file",
+  "expansion": "Java Archive",
+  "body": "Java sinifli fayllar toplusundan ibarət fayl. Adi ZIP-arxiv formatında olur, ancaq faylın uzantısı <code>.jar</code> olur. <code>java -jar faylın_adı</code> komandası ilə başladılır.",
+  "page": 427,
+  "pdf_page": 428,
+  "head": "JAR file (Java Archive)"
+ },
+ {
+  "id": "jargon-file",
+  "term": "Jargon File",
+  "body": "proqramçı slenqindən ibarət sözlük. Haker slenqinə və haker mədəniyyətinə aid 2300 söz və icmal məqalələrdən ibarətdir. İlk tərtibçisi Rafael Finkel (Raphael Finkel) olmuşdur.",
+  "page": 427,
+  "pdf_page": 428,
+  "head": "Jargon File"
+ },
+ {
+  "id": "java",
+  "term": "Java",
+  "pron": "cava",
+  "body": "interpretasiya olunan obyekt-yönlü proqramlaşdırma dili. Sun Microsystems firmasında Ceyms Qoslinq'in (James Gosling) rəhbərliyi altında kiçik qrup tərəfindən işlənib hazırlanıb. <i>Java dili</i> çox da böyük olmayan, etibarlı, platformadan asılı olmayan İnternet-proqramların yaradılması üçün nəzərdə tutulub. <i>Java</i>-proqramları veb-səhifələrə yerləşdirmək olar. <i>Java</i>-proqramlar bayt-koda translyasiya olunur və virtual <i>Java</i>-maşını tərəfindən icra olunur. Ona görə də <i>Java</i>, ümumiyyətlə, bir texnologiyadır. Veb-ünvanı: <i>http://www.javasoft.com</i>. <i>Bax</i>: <sc>APPLET, BYTECODE, JAVASCRIPT, JDK, JVM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLET",
+    "id": "applet"
+   },
+   {
+    "type": "see",
+    "text": "BYTECODE",
+    "id": "bytecode"
+   },
+   {
+    "type": "see",
+    "text": "JAVASCRIPT",
+    "id": "javascript"
+   },
+   {
+    "type": "see",
+    "text": "JDK",
+    "id": "jdk"
+   },
+   {
+    "type": "see",
+    "text": "JVM",
+    "id": "jvm"
+   }
+  ],
+  "figures": [
+   "J-03"
+  ],
+  "page": 427,
+  "pdf_page": 428,
+  "head": "Java <cava>"
+ },
+ {
+  "id": "java-applet",
+  "term": "Java-applet",
+  "body": "Java proqramlaşdırma dilində bayt-kod formasında yazılmış tətbiqi proqram. <i>Java-apletlər</i> veb-brauzerdə Java virtual maşınından (JVM) istifadə edilməklə, yaxud apletləri testləmək üçün avtonom AppletViewer alətində yerinə yetirilir. <i>Java-apletlər</i> 1995-ci ildə Java dilinin ilk versiyasında tətbiq olunub. Adətən, Java dilində yazılsa da, <i>Java-apletlər</i> Java bayt-koduna kompilyasiya olunan başqa proqramlaşdırma dillərində də (məsələn, Jython) yazıla bilər. Veb-proqramlara HTML dilinin verə bilmədiyi interaktiv imkanlar əlavə etmək üçün <i>apletlərdən</i> istifadə olunur. Java bayt-kodu platformadan asılı olmadığından Java-apletlər bir çox platformaların (Microsoft Windows, UNIX, Apple Mac OS və GNU/Linux daxil olmaqla) brauzerləri tərəfindən plaginlərin köməyi ilə yerinə yetirilə bilər.",
+  "page": 427,
+  "pdf_page": 428,
+  "head": "Java-applet"
+ },
+ {
+  "id": "javabean",
+  "term": "JavaBean",
+  "body": "Java dilində yazılmış proqram təminatı komponenti.",
+  "page": 427,
+  "pdf_page": 428,
+  "head": "JavaBean"
+ },
+ {
+  "id": "javascript",
+  "term": "JavaScript",
+  "body": "obyekt-yönlü skriptli proqramlaşdırma dili. 1995-ci ildə Netscape Communication şirkətində işlənib hazırlanıb və Netscape Navigator l.2 brauzerinin hissəsi kimi təqdim olunub. Əvvəl Mocha, sonra isə LiveScript adlanırdı. Netscape brauzeri Java'nı dəstəklədikdən sonra marketinq mülahizələrinə əsasən <i>JavaScript</i> adlandırılıb. Sintaksisləri oxşar olsa da, Java və <i>JavaScript</i> tamamilə ayrı-ayrı dillərdir. ЕСМА-262 spesifikasiyasına uyğundur. Veb üçün çox da mürəkkəb olmayan proqramların işlənib hazırlanmasına imkan verir ki, həmin proqramları SCRIPT və /SCRIPT deskriptorlarının köməyi ilə HTML-sənədlərə qoşmaq olar. Onların icra olunması üçün <i>JavaScript</i> brauzer tərəfindən dəstəklənməlidir. Ssenarilərin yaradılması dilləri veb-səhifələrin xarici görünüşünü yaxşılaşdırmağa və istifadəçi ilə əlaqə yaratmağa imkan verir. <i>Bax</i>: <sc>ASP (3), DYNAMIC HTML, JVM, SCRIPTING LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASP (3)"
+   },
+   {
+    "type": "see",
+    "text": "DYNAMIC HTML",
+    "id": "dynamic-html"
+   },
+   {
+    "type": "see",
+    "text": "JVM",
+    "id": "jvm"
+   },
+   {
+    "type": "see",
+    "text": "SCRIPTING LANGUAGE",
+    "id": "scripting-language"
+   }
+  ],
+  "page": 427,
+  "pdf_page": 428,
+  "head": "JavaScript"
+ },
+ {
+  "id": "jcl",
+  "term": "JCL",
+  "expansion": "Job Control Language",
+  "ru": "язык управления заданиями",
+  "tr": "iş denetim dili",
+  "az": "tapşırıqların idarəolunması dili",
+  "body": "IBM meynfreymlərində paket rejimində iş zamanı tapşırıqları təsvir etmək üçün istifadə olunan dil; məsələn, System/360 meynfreymlərinin OS/360 əməliyyat sistemində bir faylı başqa yerə köçürmək üçün tapşırıq (<sc>JOB</sc>) aşağıdakı kimi yazılır: Müqayisə üçün: MS-DOS əməliyyat sistemində bu iş üçün <code>copy oldFile</code>\n<code>newFile</code> komandasından istifadə olunur. <i>Bax</i>: <sc>BATCH MODE, JOB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BATCH MODE"
+   },
+   {
+    "type": "see",
+    "text": "JOB",
+    "id": "job"
+   }
+  ],
+  "page": 427,
+  "pdf_page": 428,
+  "head": "JCL (Job Control Language ~ язык управления заданиями ~ iş denetim dili ~ tapşırıqların idarəolunması dili)"
+ },
+ {
+  "id": "jdk",
+  "term": "JDK",
+  "expansion": "Java Development Kit",
+  "ru": "комплект разработчика для Java",
+  "tr": "Java geliştirme araçları",
+  "az": "Java gəlişdiricisinin alətlər dəsti",
+  "body": "vizual proqramlaşdırma mühitində müxtəlif platformalarda Java-apletlər yaratmaq, testləmək və sazlamaq üçün lazım olan vasitələrin təməl dəsti. Bu vasitələri <i>ftp:ftp.javasoft. com/pub</i> ünvanından əldə etmək olar. <i>Bax</i>: <sc>APPLET, JAVA, JDBC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLET",
+    "id": "applet"
+   },
+   {
+    "type": "see",
+    "text": "JAVA",
+    "id": "java"
+   },
+   {
+    "type": "see",
+    "text": "JDBC"
+   }
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "JDK (Java Development Kit ~ комплект разработчика для Java ~ Java geliştirme araçları ~ Java gəlişdiricisinin alətlər dəsti)"
+ },
+ {
+  "id": "jewel-case",
+  "term": "jewel case",
+  "body": "<b>“daş-qaş mücrüsü”</b>; kompakt disk üçün plastik korpus.",
+  "figures": [
+   "J-04"
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "jewel case"
+ },
+ {
+  "id": "jit",
+  "term": "JIT",
+  "expansion": "just in time",
+  "body": "<b>1.</b> (“vaxtında”, “məqamında”) komponentləri anbarda saxlamadan istehsalın təşkili texnologiyası. Başqa sözlə, lazım olan komponentləri dəqiq vaxtda kiçik partiyalarla istehsal yerinə çatdırmaq hesabına aralıq ehtiyatların minimuma endirilməsi. <b>2.</b> <i>Bax</i>: <sc>JIT COMPILER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JIT COMPILER",
+    "id": "jit-compiler"
+   }
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "JIT (just in time)"
+ },
+ {
+  "id": "jit-compiler",
+  "term": "JIT compiler",
+  "expansion": "JITter",
+  "body": "(just-in-time compiler) proqramın ilkin mətnini bilavasitə icradan öncə maşın koduna çevirən kompilyator. Xüsusi halda <i>JIT-kompilyator</i> aralıq dildə (<sc>INTERMEDIATE LANGUAGE</sc>) olan Java-proqramı maşın koduna çevirir ki, nəticədə məhsuldarlıq 10-15 dəfə yüksəlir. <i>Bax</i>: <sc>COMPILER, MACHINE CODE, NATIVE CODE, SOURCE CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "MACHINE CODE",
+    "id": "machine-code"
+   },
+   {
+    "type": "see",
+    "text": "NATIVE CODE"
+   },
+   {
+    "type": "see",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   }
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "JIT compiler (JITter)"
+ },
+ {
+  "id": "jitter",
+  "term": "jitter",
+  "ru": "дрожание",
+  "tr": "titreme",
+  "az": "titrəmə",
+  "body": "televiziya və kompüter displeylərində: siqnalın dayanıqsızlığı (dəyişkənliyi) səbəbindən görüntünün azacıq titrəməsi və ya flüktuasiyası. <i>Titrəyiş</i> çox zaman displeyin açılma sətri ilə eyni qalınlığa malik olan üfüqi sətirlərdə yaranır.",
+  "page": 428,
+  "pdf_page": 429,
+  "head": "jitter ~ дрожание ~ titreme ~ titrəmə"
+ },
+ {
+  "id": "job",
+  "term": "job",
+  "ru": "задание",
+  "tr": "iş",
+  "az": "iş, tapşırıq",
+  "body": "kompüterin yerinə yetirdiyi müəyyən həcmli iş. Termin meynfreymlər meydana çıxanda yaranıb: o zaman müxtəlif proqramlar tərəfindən emal edilən verilənlər paket-paket, çox zaman perfokartlarda verilirdi və informasiyanın işlənməsi ayrıca əməliyyat və ya <i>iş</i> kimi planlaşdırılıb yerinə yetirilirdi. <i>Bax</i>: <sc>JCL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JCL",
+    "id": "jcl"
+   }
+  ],
+  "figures": [
+   "p429-1"
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "job ~ задание ~ iş ~ iş, tapşırıq"
+ },
+ {
+  "id": "job-control-language",
+  "term": "Job Control Language",
+  "body": "<i>Bax</i>: <sc>JCL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JCL",
+    "id": "jcl"
+   }
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "Job Control Language"
+ },
+ {
+  "id": "join",
+  "term": "join",
+  "ru": "соединение",
+  "tr": "katılmak",
+  "az": "birləşmə, qoşma",
+  "body": "<b>1.</b> Verilənlər bazasının cədvəlləri üzərində aparılan əməliyyat; bu əməliyyatın nəticəsi olaraq ayrıca cədvəldə ilkin cədvəlin hər bir yazısı üçün yekun yazı yaranır və onun açar sahəsi ikinci ilkin cədvələ uyğun olur. <i>Bax</i>: <sc>INNER JOIN</sc>. <b>2.</b> Proqramlaşdırmada: törəmə prosesə idarəetməni törədici prosesə qaytarmağa məcbur edən komanda.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INNER JOIN",
+    "id": "inner-join"
+   }
+  ],
+  "page": 428,
+  "pdf_page": 429,
+  "head": "join ~ соединение ~ katılmak ~ birləşmə, qoşma"
+ },
+ {
+  "id": "joliet",
+  "term": "Joliet",
+  "expansion": "file system",
+  "body": "ISO 9660 fayl sisteminin genişlənməsi. Spesifikasiya Microsoft şirkəti tərəfindən işlənib hazırlanıb, Windows 95 və Windows NT 4.0 zamanından başlayaraq Microsoft Windows əməliyyat sisteminin bütün versiyaları tərəfindən dəstəklənir. Yaradılmasında başlıca məqsəd ISO 9660 standartında faylın adına qoyulan məhdudiyyətləri yüngülləşdirmək olub. Microsoft Windows, Linux, Mac OS X və FreeBSD daxil olmaqla mövcud proqram platformalarının əksəriyyəti <i>Joliet fayl sisteminin</i> uzantısı ilə olan informasiya daşıyıcılarını oxuya bilir. Bu da imkan verir ki, bu əməliyyat sistemləri hətta faylın adında başqa əlifbalardan (məsələn, ərəb, yapon, kiril və s.) istifadə etdikdə onları öz aralarında mübadilə edə bilsin.",
+  "page": 428,
+  "pdf_page": 429,
+  "head": "Joliet (file system)"
+ },
+ {
+  "id": "joo",
+  "term": "joo",
+  "body": "“you” (“sən”) sözünün “elit danışıq” forması. <i>Bax</i>: <sc>LEETSPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEETSPEAK",
+    "id": "leetspeak"
+   }
+  ],
+  "page": 429,
+  "pdf_page": 430,
+  "head": "joo"
+ },
+ {
+  "id": "joule",
+  "term": "joule",
+  "ru": "джоуль",
+  "tr": "joule",
+  "az": "coul",
+  "body": "işin, enerjinin, istilik miqdarının ölçü vahidi.",
+  "page": 429,
+  "pdf_page": 430,
+  "head": "joule ~ джоуль ~ joule ~ coul"
+ },
+ {
+  "id": "journal",
+  "term": "journal",
+  "ru": "(системный) журнал",
+  "tr": "günlük",
+  "az": "jurnal",
+  "body": "kompüterdə, yaxud şəbəkədə baş verən tranzaksiyaların qeydiyyat faylı və ya siyahısı; məsələn, kommunikasiya şəbəkəsində verilənlərin ötürülməsinin qeydiyyatı, verilənlər bazasının tərkibindəki dəyişikliklərin qeydiyyatı, yaxud faylların arxivləşdirilməsi və uzaqlaşdırılmasının qeydiyyatı üçün <i>jurnaldan</i> istifadə edilə bilər. Verilənlərin itkisi və ya korlanması zamanı, onların (verilənlərin) və hadisələrin bərpası üçün <i>jurnal</i> gərəkli yardımçı vasitədir.",
+  "page": 429,
+  "pdf_page": 430,
+  "head": "journal ~ (системный) журнал ~ günlük ~ jurnal"
+ },
+ {
+  "id": "joystick",
+  "term": "joystick",
+  "ru": "джойстик",
+  "tr": "oyun çubuğu",
+  "az": "coystik",
+  "body": "kompüter oyunlarında istifadə olunan populyar qurğu. <i>Coystikin</i>, adətən, kvadrat və ya düzbucaqlı plastmas korpusu olur və ora şaquli tutacaq bərkidilir. Tutacağın neytral vəziyyətdən müxtəlif istiqamətlərə hərəkət etdirilməsi ekranda kursorun və ya obyektin nisbi hərəkətini idarə edir, tutacağı buraxdıqda isə obyekt dayanır. Düymələr proqramın müxtəlif funksiyalarını aktivləşdirir və ya başladır. İstehsalatın avtomatlaşdırılmış idarəolunması sahəsində obyektin mütləq yerdəyişməsini idarə etmək üçün, adətən, <i>coystikdən</i> istifadə olunur. Oyun manipulyatorlarının “ulu babası” olan bu qurğudan simulyatorlarda, arkad tipli kompüter oyunlarında, oyun konsollarında geniş istifadə edilir. Bəzi <i>coystiklərdə</i> tutacaq hərəkət etməklə yanaşı, öz oxu ətrafında fırlana da bilir. <i>Coystiklərin</i> analoq və rəqəmsal növü vardır. <i>Bax</i>: <sc>ARCADE GAMES, MOUSE, POINTING DEVICE, TRACKBALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARCADE GAMES"
+   },
+   {
+    "type": "see",
+    "text": "MOUSE",
+    "id": "mouse"
+   },
+   {
+    "type": "see",
+    "text": "POINTING DEVICE",
+    "id": "pointing-device"
+   },
+   {
+    "type": "see",
+    "text": "TRACKBALL",
+    "id": "trackball"
+   }
+  ],
+  "figures": [
+   "J-05"
+  ],
+  "page": 429,
+  "pdf_page": 430,
+  "head": "joystick ~ джойстик ~ oyun çubuğu ~ coystik"
+ },
+ {
+  "id": "jpeg",
+  "term": "JPEG",
+  "pron": "cey-peq",
+  "expansion": "Joint Photographic Experts Group",
+  "body": "fotogörüntüləri və ona bənzər görüntüləri saxlamaq üçün tətbiq olunan populyar qrafik formatlardan biri. JPEG verilənlərindən ibarət faylın uzantısı <b>.jpeg</b>, <b>.jfif</b>, <b>.jpg</b>, <b>.JPG</b>, yaxud <b>.JPE</b> olur, ancaq bunların içərisində ən\n<b>Görüntü Faylın ölçüsü (baytla)</b>\n83 261 2.6 : 1\n15 138 15 : 1\n9 553 23 : 1\n4 787 46 : 1\n1 523 144 : 1 populyarı <b>.jpg</b> uzantısıdır. JPEG formatında verilənlər müəyyən alqoritm üzrə sıxılaraq saxlanılır. Sıxılma prosesində itkilər də ola bilər, itkilərsiz də (lossless JPEG sıxma rejimi). Sıxılma nə qədər böyük olarsa, faylın ölçüsü bir o qədər kiçik, görüntünün keyfiyyəti isə aşağı olur. Veb-ünvanı: <i>http://www.jpeg.org</i>. <i>Bax</i>: <sc>GIF, MPEG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GIF",
+    "id": "gif"
+   },
+   {
+    "type": "see",
+    "text": "MPEG",
+    "id": "mpeg"
+   }
+  ],
+  "figures": [
+   "J-06"
+  ],
+  "page": 429,
+  "pdf_page": 430,
+  "head": "JPEG <cey-peq> (Joint Photographic Experts Group)"
+ },
+ {
+  "id": "jpg",
+  "term": "JPG",
+  "body": "<i>Bax</i>: <sc>JPEG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JPEG",
+    "id": "jpeg"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "JPG"
+ },
+ {
+  "id": "jscript",
+  "term": "Jscript",
+  "body": "Microsoft şirkətinin skriptli proqramlaşdırma dili. <i>JScript</i> dilinin sintaksisi Netscape şirkətinin JavaScript dilinin sintaksisinə çox bənzəyir. Veb-səhifəyə müştəri skriptləri əlavə etməkdən savayı (Mozilla layihəsinədək JavaScript'in yeganə funksiyası bundan ibarət idi), <i>JScript</i> başqa məqsədlər üçün də istifadə oluna bilər (məsələn, Microsoft Windows sistemlərinin inzibatşılığını avtomatlaşdırmaq; ASP səhifələri yaratmaq). <i>JScript</i> dilində yazılmış aşağıdakı proqram nümunəsində ekrana dialoq boksu çıxarılır (<code>//</code> simvollarından sonrakı yazılar şərhdir):",
+  "figures": [
+   "p431-2"
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "Jscript"
+ },
+ {
+  "id": "julian-calendar",
+  "term": "Julian calendar",
+  "ru": "Юлианский календарь",
+  "tr": "Jülyen takvimi",
+  "az": "Yulian təqvimi",
+  "body": "Miladdan öncə 46-cı ildə Roma imperatoru Yuli Sezar (Julius Caesar) tərəfindən ay təqviminin əvəzinə daxil edilmiş təqvim. <i>Yulian təqvimində</i> hər dörd ildən bir “uzun il” olur, lakin gerçək il 365,25 gündən bir az qısa olduğundan <i>Yulian təqvimində</i> yavaş-yavaş fəsillərin vaxtı sürüşür. Buna görə də <i>Yulian təqvimi</i> 1582-ci ildə Avropada papa XIII Qriqori'nin daxil etdiyi Qriqorian təqvimi ilə əvəz olunub. <i>Tut</i>: <sc>GREGORIAN CALENDAR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "GREGORIAN CALENDAR",
+    "id": "gregorian-calendar"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "Julian calendar ~ Юлианский календарь ~ Jülyen takvimi ~ Yulian təqvimi"
+ },
+ {
+  "id": "julian-date",
+  "term": "Julian date",
+  "ru": "Юлианская дата",
+  "tr": "Jülyen tarih",
+  "az": "Yulian tarixi",
+  "body": "proqramlaşdırmada və hesablama texnikasında: tarixin ilin başlanğıcından ötən günlərin sayı (1-dən 366-dək) şəklində göstərilməsi üsulu; məsələn, 93,26 – 1993-cü ildə 26-cı günü (26 yanvar) bildirir. <i>Bax</i>: <sc>JULIAN CALENDAR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JULIAN CALENDAR",
+    "id": "julian-calendar"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "Julian date ~ Юлианская дата ~ Jülyen tarih ~ Yulian tarixi"
+ },
+ {
+  "id": "jumper",
+  "term": "jumper",
+  "ru": "перемычка",
+  "tr": "atlatıcı",
+  "az": "atqı",
+  "body": "elektron sxemin müxtəlif kontaktlarını birləşdirmək yolu ilə aparat vasitələrinin köklənməsi (konfiqurasiyasının dəyişdirilməsi) üçün kiçik çəngəl, yaxud tellər. <i>Bax</i>: <sc>DIP SWITCH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIP SWITCH",
+    "id": "dip-switch"
+   }
+  ],
+  "figures": [
+   "J-07"
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "jumper ~ перемычка ~ atlatıcı ~ atqı"
+ },
+ {
+  "id": "jump-instruction",
+  "term": "jump instruction",
+  "ru": "команда перехода",
+  "tr": "atlamak komutu",
+  "az": "keçid komandası",
+  "body": "idarəetməni bir deyimdən, yaxud göstərişdən digərinə verən göstəriş. <i>Bax</i>: <sc>GOTO STATEMENT, TRANSFER STATEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GOTO STATEMENT",
+    "id": "goto-statement"
+   },
+   {
+    "type": "see",
+    "text": "TRANSFER STATEMENT",
+    "id": "transfer-statement"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "jump instruction ~ команда перехода ~ atlamak komutu ~ keçid komandası"
+ },
+ {
+  "id": "junction",
+  "term": "junction",
+  "ru": "переход",
+  "tr": "kavşak",
+  "az": "keçid",
+  "body": "iki və ya daha artıq elektron qurğunun birləşdiyi hər hansı nöqtə. Yarımkeçiricilərdə: istənilən iki tipli yarımkeçirici (məsələn, N- və P-tipli yarımkeçiricilər) arasında kontakt.",
+  "page": 430,
+  "pdf_page": 431,
+  "head": "junction ~ переход ~ kavşak ~ keçid"
+ },
+ {
+  "id": "junk-e-mail",
+  "term": "junk e-mail",
+  "ru": "\"макулатурная\" почта",
+  "tr": "önemsiz e-posta",
+  "az": "önəmsiz e-poçt",
+  "body": "<i>Bax</i>: <sc>SPAM.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPAM",
+    "id": "spam"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "junk e-mail ~ \"макулатурная\" почта ~ önemsiz e-posta ~ önəmsiz e-poçt"
+ },
+ {
+  "id": "justify",
+  "term": "justify",
+  "ru": "выравнивать",
+  "tr": "yaslamak",
+  "az": "düzləndirmək",
+  "body": "şaquli düzləndirmə. Mətn hazırlama proqramlarında və nəşriyyat sistemlərində: sətirdəki sözlər arasındakı boşluğun enini artırmaq yolu ilə mətnin sətirlərini sütunun və ya səhifənin sol (<sc>LEFT-JUSTIFY</sc>) və sağ (<sc>RIGHT-JUSTIFY</sc>) tərəfinə görə düzləndirmə. Əgər interval həddindən artıq olarsa, o ya sözlərin yenidən yazılması, ya da sətrin sonundakı sözləri yeni sətrə keçirmək yolu ilə qısaldıla bilər. <i>Tut</i>: <sc>RAG</sc>; <i>Bax</i>: <sc>ALIGN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RAG",
+    "id": "rag"
+   },
+   {
+    "type": "see",
+    "text": "ALIGN",
+    "id": "align"
+   }
+  ],
+  "page": 430,
+  "pdf_page": 431,
+  "head": "justify ~ выравнивать ~ yaslamak ~ düzləndirmək"
+ },
+ {
+  "id": "jvm",
+  "term": "JVM",
+  "expansion": "Java Virtual Machine",
+  "ru": "виртуальная Java-машина",
+  "tr": "Java sanal makinesi",
+  "az": "virtual Java-maşını",
+  "body": "hər hansı abstrakt kompüteri gerçəkləşdirən Java-proqramları bayt-kodunun interpretatoru. Java dilində olan və bayt-koda kompilyasiya olunmuş proqramları yerinə yetirir, 226 sadə komandanı dəstəkləyir. Veb-brauzerlərin əksəriyyəti <i>JVM</i> interpretatoruna malikdir ki, bu da onlara apletləri asanca başlatmağa imkan verir. <i>Bax</i>: <sc>BYTECODE, SANDBOX, VIRTUAL MACHINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BYTECODE",
+    "id": "bytecode"
+   },
+   {
+    "type": "see",
+    "text": "SANDBOX",
+    "id": "sandbox"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL MACHINE",
+    "id": "virtual-machine"
+   }
+  ],
+  "page": 431,
+  "pdf_page": 432,
+  "head": "JVM (Java Virtual Machine ~ виртуальная Java-машина ~ Java sanal makinesi ~ virtual Java-maşını)"
+ },
+ {
+  "id": "jython",
+  "term": "Jython",
+  "body": "Python dilinin Java dilində reallaşdırılması. Layihənin ilkin adı <i>Jpython</i> idi, ancaq başqa layihənin adı olduğundan onu dəyişmək lazım gəldi. <i>Jython</i> mühitində yerinə yetirilən proqramlar eyni zamanda həm Java, həm də Python dilinin siniflərindən istifadə edə bilər. Veb-ünvanı: <i>www.jython.org</i>. <i>Bax</i>: <sc>PYTHON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PYTHON",
+    "id": "python"
+   }
+  ],
+  "figures": [
+   "p432-1"
+  ],
+  "page": 431,
+  "pdf_page": 432,
+  "head": "Jython"
+ }
+]

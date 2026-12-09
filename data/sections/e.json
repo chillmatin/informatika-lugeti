@@ -1,0 +1,4975 @@
+[
+ {
+  "id": "e",
+  "term": "e",
+  "body": "natural loqarifmin əsasını ifadə edən simvol; ədədi qiyməti: 2.718281828459045....\n<i>n</i> ⎛ 1⎞ <i>e</i>= lim⎜1+ ⎟ <i>n</i>→ ∞ ⎝ <i>n</i>⎠\nXVIII əsrin ortalarında riyaziyyatçı Leonard Eyler (Leonhard Euler) tərəfindən daxil edilib; fundamental riyazi konstant (sabit) kimi <i>e</i> ədədinin əhəmiyyətini π ədədinin oynadığı rolla müqayisə etmək olar (<i>e</i> və π ədədləri arasında qəribə əlaqə var: e<sup><i>i</i>π</sup> = –1, burada <i>i</i> = √–1 ). O, diferensial hesabında, çeşidli elmi və texniki fənlərdə, eləcə də proqramlaşdırma dillərində (məsələn, C və BASIC dillərində ədədin natural loqarifmini qaytaran loqarifmik funksiyada və <i>e</i> ədədinin qüvvətinin qiymətini qaytaran qüvvət funksiyasında) tətbiq olunur.",
+  "page": 250,
+  "pdf_page": 251,
+  "head": "e"
+ },
+ {
+  "id": "e-2",
+  "term": "e-",
+  "body": "<i>elektron</i> sözünü əvəz edən önşəkilçi; başlıca olaraq İnternet və ya Veb ilə bağlı terminlərdə istifadə olunur. Qeyd etmək lazımdır ki, <i>e-</i>sözlərin yazılma qaydası ilə bağlı standart yoxdur və yeni sözlər bəzən defissiz yazılır (məsələn, <i>ebook, ezine</i>). <i>Bax</i>: <sc>E-COMMERCE, E-MAIL, E-ZINE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-COMMERCE",
+    "id": "e-commerce"
+   },
+   {
+    "type": "see",
+    "text": "E-MAIL",
+    "id": "email"
+   },
+   {
+    "type": "see",
+    "text": "E-ZINE",
+    "id": "e-zine"
+   }
+  ],
+  "page": 250,
+  "pdf_page": 251,
+  "head": "e-"
+ },
+ {
+  "id": "e-3",
+  "term": "E",
+  "body": "<i>Bax</i>: <sc>EXPONENTIAL NOTATION.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPONENTIAL NOTATION",
+    "id": "exponential-notation"
+   }
+  ],
+  "page": 250,
+  "pdf_page": 251,
+  "head": "E"
+ },
+ {
+  "id": "ear",
+  "term": "ear",
+  "body": "<b>“qulaq”</b>; <b>1.</b> g hərfinin yuxarı tərəfində kiçik cizgi. <b>2.</b> İlk səhifənin yuxarı küncündə kiçik informasiya boksu. Qəzetlərdə “<i>qulaq</i>”- dan, adətən, qəzetin devizi, kiçik reklam və ya hava proqnozu üçün istifadə olunur.",
+  "figures": [
+   "E-01"
+  ],
+  "page": 250,
+  "pdf_page": 251,
+  "head": "ear"
+ },
+ {
+  "id": "early-binding",
+  "term": "early binding",
+  "ru": "раннее связывание",
+  "tr": "erken bağlama",
+  "az": "erkən bağlama",
+  "body": "<i>Bax</i>: <sc>STATIC BINDING.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "STATIC BINDING",
+    "id": "static-binding"
+   }
+  ],
+  "page": 250,
+  "pdf_page": 251,
+  "head": "early binding ~ раннее связывание ~ erken bağlama ~ erkən bağlama"
+ },
+ {
+  "id": "easter-egg",
+  "term": "Easter egg",
+  "ru": "Пасхальное яйцо",
+  "tr": "paskalya yumurtası",
+  "az": "“pasxa yumurtası”",
+  "head_sense": 1,
+  "body": "(<i>slenq</i>) kompüter proqramının sənədlərdə göstərilməmiş (təsvir olunmayan) gizli hissəsi. “<i>Pasxa yumurtası</i>”, adətən, qəribə hərəkətlər ardıcıllığı ilə aktivləşir; məsələn, WinRAR proqramında menyudan “About WinRAR” bəndini seçib açılan pəncərədə kitab qalağını çıqqıldatdıqda o, aşağı düşür və bir neçə dəfə qalxıb enir. WinRAR yazısını çıqqıldatdıqda dəniz dalğalanmağa başlayır, bir neçə dəfə çıqqıldatdıqda isə yelkən görünür. Bəzən “<i>yumurtanı</i>” görmək üçün çox mürəkkəb hərəkətlər etmək lazım gəlir və proqramın adi istifadəçisi onu heç zaman yerinə yetirməyəcək<i>.</i> “<i>Pasxa yumurtaları</i>” haqqında informasiya çox zaman İnternetdə yayımlanır. Bəzən “<i>pasxa yumurtaları</i>”na avadanlıqlarda da rast gəlmək olur; məsələn, Hewlett-Packard LaserJet 1100 printerinin alt qapağını açdıqda interfeys lövhəsində işarələnmiş elementlərlə yanaşı, belə bir yazı da oxumaq olar: “<i>This product is dedicated in memory of our good friend Ming-Zen Kuo</i>” (“<i>Bu məhsul bizim yaxşı dostumuz Min Zen Ko'nun xatirəsinə həsr olunub</i>”). <b>2. Подкладывать пасхальные яйца</b> ~ <b>paskalya yumurtası koymak</b> ~ <b>“pasxa yumurtası” qoymaq</b> – proqram moduluna “gizli”, sənədləşdirilməyən məlumatların “yapışdırılması”.",
+  "page": 250,
+  "pdf_page": 251,
+  "head": "Easter egg ~ 1. Пасхальное яйцо ~ paskalya yumurtası ~ “pasxa yumurtası”"
+ },
+ {
+  "id": "ebay",
+  "term": "eBay",
+  "body": "1995-ci ildə qurulmuş onlayn hərrac evi. Baş ofisi San-Xosedə (Kaliforniya, ABŞ) yerləşir. <i>eBay</i> bir auksionçu kimi fəaliyyət göstərərək insanlara, demək olar ki, hər şeyi “Dünya hörümçək toru”nda alıb-satmağa imkan verir. Adi hərraclarla müqayisədə onlayn hərracların bir sıra üstünlükləri vardır. Xüsusi qiymət təklifləri (<sc>BID</sc>) yerindəcə verilmək əvəzinə, adətən, həftə boyu toplanır. Ən önəmlisi isə, bəlkə də, gerçək təklifin kompüter vasitəsilə verilə bilməsidir. Potensial alıcılar özlərinin maksimal qiymət təklifini müəyyən edir, ancaq kompüter hərracın başqa iştirakçılarının təkliflərindən yüksək olan gerçək qiymət təkliflərini yerləşdirir. Nəhayət, kompüter minlərlə növ bənd (əşya) üzrə sürətli axtarış apara bilir. Veb ünvanı: <i>www.ebay.com</i>. <i>Bax</i>: <sc>BID, DUTCH AUCTION, RESERVE PRICE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BID",
+    "id": "bid"
+   },
+   {
+    "type": "see",
+    "text": "DUTCH AUCTION"
+   },
+   {
+    "type": "see",
+    "text": "RESERVE PRICE",
+    "id": "reserve-price"
+   }
+  ],
+  "figures": [
+   "p252-2"
+  ],
+  "page": 251,
+  "pdf_page": 252,
+  "head": "eBay"
+ },
+ {
+  "id": "e-banking",
+  "term": "e-banking",
+  "body": "<i>Bax</i>: <sc>ONLINE BANKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ONLINE BANKING",
+    "id": "online-banking"
+   }
+  ],
+  "page": 251,
+  "pdf_page": 252,
+  "head": "e-banking"
+ },
+ {
+  "id": "ebook",
+  "term": "ebook",
+  "aliases": [
+   "e-book"
+  ],
+  "ru": "электронная книга, э-книга",
+  "tr": "elektronik kitap, e-kitap",
+  "az": "elektron kitab, e-kitab",
+  "body": "<b>1.</b> Kağızda deyil, elektron formada (onlayn, yaxud CD-ROM və ya ona bənzər elektron daşıyıcıda) yayılan kitab. <i>E-kitab</i> müxtəlif növ kompüterlərdə – masaüstü, noutbuk, cib və s. kompüterlərdə xüsusi proqram təminatı (məsələn, Microsoft Reader) vasitəsilə oxunur. <i>Elektron kitab</i> uyğun düymələri basmaqla vərəqlənir. <i>Bax</i>: <sc>EPUB, PDF</sc>. <b>2.</b> Kitab mətnlərini oxumaq üçün xüsusi təyinatlı əl kompüteri.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EPUB",
+    "id": "epub"
+   },
+   {
+    "type": "see",
+    "text": "PDF",
+    "id": "pdf"
+   }
+  ],
+  "figures": [
+   "E-02"
+  ],
+  "page": 251,
+  "pdf_page": 252,
+  "head": "ebook (= e-book) ~ электронная книга, э-книга ~ elektronik kitap, e-kitap ~ elektron kitab, e-kitab"
+ },
+ {
+  "id": "e-business",
+  "term": "e-business",
+  "ru": "э-бизнес",
+  "tr": "e-iş",
+  "az": "e-biznes",
+  "body": "geniş anlamda: elektron formada həyata keçirilən biznes fəaliyyətinin bütün formaları; məsələn: elektron ticarət (<sc>E-COMMERCE</sc>, yaxud <sc>E-TRADE</sc>), o cümlədən mobil rabitə vasitələrindən istifadə edilməklə aparılan ticarət (<sc>M-COMMERCE</sc>), elektron konsaltinq (<sc>E-CONSULTING</sc>), elektron nəşriyyat (<sc>E-PUBLISHING HOUSE</sc>) və s.",
+  "page": 251,
+  "pdf_page": 252,
+  "head": "e-business ~ э-бизнес ~ e-iş ~ e-biznes"
+ },
+ {
+  "id": "ec",
+  "term": "EC",
+  "body": "<b>1.</b> “<b>E</b>lectronic <b>c</b>ommerce” (elektron ticarət) sözlərinin abreviaturası. <i>Bax</i>: <sc>E-COMMERCE</sc>. <b>2</b>. “<b>E</b>uropean <b>C</b>ommunity” (Avropa cəmiyyəti) sözlərinin abreviaturası. <b>3</b>. “<b>E</b>uropean <b>C</b>ommission” (Avropa Komissiyası) sözlərinin abreviaturası. Veb-ünvanı: <i>http://www.europa.eu.int</i>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-COMMERCE",
+    "id": "e-commerce"
+   }
+  ],
+  "page": 251,
+  "pdf_page": 252,
+  "head": "EC"
+ },
+ {
+  "id": "e-cash",
+  "term": "e-cash",
+  "ru": "э-наличность",
+  "tr": "e-para",
+  "az": "e-pul",
+  "body": "nağd pulu elektron təmsil edən smart-kart. Belə smart-kart nağd pulla aparılan əməliyyatları səlahiyyətli etmək üçün bütün zəruri informasiyanı özündə saxlayır və kiçik məişət hesablaşmalarında (məsələn, şəhər nəqliyyatında yolpulunun ödənilməsində, qəzet alınmasında və s.) istifadə olunur. <i>Sin</i>: <sc>E-MONEY;</sc> <i>Bax</i>: <sc>E-SHOP, E-BUSINESS, E-COMMERCE.</sc>",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "E-MONEY",
+    "id": "e-money"
+   },
+   {
+    "type": "see",
+    "text": "E-SHOP"
+   },
+   {
+    "type": "see",
+    "text": "E-BUSINESS",
+    "id": "e-business"
+   },
+   {
+    "type": "see",
+    "text": "E-COMMERCE",
+    "id": "e-commerce"
+   }
+  ],
+  "page": 252,
+  "pdf_page": 253,
+  "head": "e-cash ~ э-наличность ~ e-para ~ e-pul"
+ },
+ {
+  "id": "echo",
+  "term": "echo",
+  "ru": "эхо, отражение",
+  "tr": "yankı",
+  "az": "exo, əks-səda",
+  "body": "<b>1.</b> Rabitə sistemlərində: göndərilmiş siqnalın hiss olunacaq intensivliklə mənbəyə qayıtması. Yayılma mühitində maneələrdən əks olunan dalğa. Çox zaman verilmiş siqnala nisbətən desibellə (db) ölçülür. <i>Bax</i>: <sc>ECHO CANCELLATION, ECHOPLEX.</sc> <b>2.</b> Klaviaturanın basılan klavişinə uyğun simvolun displeyin ekranında əks olunması.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ECHO CANCELLATION",
+    "id": "echo-cancellation"
+   },
+   {
+    "type": "see",
+    "text": "ECHOPLEX",
+    "id": "echoplex"
+   }
+  ],
+  "page": 252,
+  "pdf_page": 253,
+  "head": "echo ~ эхо, отражение ~ yankı ~ exo, əks-səda"
+ },
+ {
+  "id": "echo-cancellation",
+  "term": "echo cancellation",
+  "ru": "эхоподавление",
+  "tr": "yankı giderimi",
+  "az": "exonun yoxedilməsi",
+  "body": "göndərən modemin kanalın girişində yalançı siqnalların meydana çıxmasını izləmək yolu ilə rabitə xətlərində (məsələn, peykdən veriliş zamanı) exolara nəzarət üsulu. Əsas verilişi təkrarlayan exoların nəzarətdə saxlanması müəyyən gecikmələrə görə mümkün olur. <i>Exonun yoxedilməsi</i> zamanı modem qəbul edilən siqnalı ötürülən siqnalın çevrilmiş (yəni “əks işarə ilə”) versiyası ilə cəmləyir və nəticədə exo yox olur, daxil olan verilənlər isə toxunulmaz qalır. <i>Exonun yoxedilməsi</i> verilənlərin 9600 bit/san sürətlə ötürülməsi üçün CCITT komitəsinin məsləhət bildiyi V.32 standartının bir hissəsidir.",
+  "page": 252,
+  "pdf_page": 253,
+  "head": "echo cancellation ~ эхоподавление ~ yankı giderimi ~ exonun yoxedilməsi"
+ },
+ {
+  "id": "echo-check",
+  "term": "echo check",
+  "ru": "эхоконтроль",
+  "tr": "yankılayarak sağlama",
+  "az": "exoya nəzarət",
+  "body": "rabitə sistemlərində: göndərilən informasiyanın alan tərəfindən göndərənə qaytarılması yolu ilə informasiyanın verilməsinin doğruluğunun yoxlanması üsulu. Göndərən hər iki versiyanı tutuşdurur və fərqlər (yanlışlıqlar) aşkarlandıqda verilişi təkrar həyata keçirir. Nəzarət cəmindən (<sc>CHECKSUM</sc>) istifadə olunması bu üsulu sıxışdırıb çıxartdı. <i>Bax</i>: <sc>CHECKSUM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHECKSUM",
+    "id": "checksum"
+   }
+  ],
+  "page": 252,
+  "pdf_page": 253,
+  "head": "echo check ~ эхоконтроль ~ yankılayarak sağlama ~ exoya nəzarət"
+ },
+ {
+  "id": "echoplex",
+  "term": "echoplex",
+  "ru": "эхоплекс",
+  "tr": "yankılama",
+  "az": "exopleks",
+  "body": "rabitə sistemlərində xətaların aşkarlanması üsulu; bu üsulla ötürmə zamanı göndərən stansiyada yığılan simvollar alan stansiyaya ötürülür, sonra isə göndərənin displeyinə geri qaytarılır ki, verilişin doğruluğunu əyani yoxlamaq mümkün olsun. <i>Bax</i>: <sc>DUPLEX, ECHO (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DUPLEX"
+   },
+   {
+    "type": "see",
+    "text": "ECHO (1)",
+    "id": "echo"
+   }
+  ],
+  "page": 252,
+  "pdf_page": 253,
+  "head": "echoplex ~ эхоплекс ~ yankılama ~ exopleks"
+ },
+ {
+  "id": "echo-suppressor",
+  "term": "echo suppressor",
+  "ru": "эхоподавитель",
+  "tr": "yankı bastırıcı",
+  "az": "exo susdurucusu",
+  "body": "telefon xətlərində siqnalı eşidəndən danışan istiqamətində zəiflətmək yolu ilə exonu susdurmaq üçün nəzərdə tutulmuş qurğu. Xətt açıq olduqda <i>exo susdurucusu</i> bir istiqamətdən digərinə keçməklə eşidən abonentin kanalını bloklayır və danışan abonentdən çıxan siqnalın güclü olmasını təmin edir. Dupleks rabitədə <i>exo susdurucusunu</i> bloklamaq lazım gəlir ki, modemlər verilişi hər iki istiqamətdə eyni zamanda apara bilsin. <i>Exo susdurucusunun</i> belə müvəqqəti söndürülməsini modemlər arasında bağlantı qurularkən çıxan yüksək tonlu səs siqnalına görə müəyyənləşdirmək olar.",
+  "page": 252,
+  "pdf_page": 253,
+  "head": "echo suppressor ~ эхоподавитель ~ yankı bastırıcı ~ exo susdurucusu"
+ },
+ {
+  "id": "eclipse",
+  "term": "Eclipse",
+  "pron": "iklips",
+  "body": "Java və başqa proqramlaşdırma dilləri üçün sərbəst yayılan, açıq-mətnli interaktiv gəlişdirmə mühiti (redaktor, kompliyator və sazlayıcı). Veb ünvanı: <i>www.eclipse.org</i>.",
+  "figures": [
+   "p253-1",
+   "E-03"
+  ],
+  "page": 252,
+  "pdf_page": 253,
+  "head": "Eclipse <iklips>"
+ },
+ {
+  "id": "e-commerce",
+  "term": "e-commerce",
+  "aliases": [
+   "eCommerce"
+  ],
+  "ru": "э-торговля",
+  "tr": "e-ticaret",
+  "az": "e-ticarət",
+  "body": "elektron vasitələr, o cümlədən İnternet vasitəsilə malların və xidmətlərin ticarətinin bütün növləri. <i>Elektron ticarət</i> elektron biznesin (<sc>E-BUSINESS</sc>) xüsusi halıdır. <i>Sin:</i> <sc>ELECTRONIC COMMERCE</sc>; <i>Bax</i>: <sc>BLIND CERTIFICATE, E-BUSINESS, E-CONSULTING, ELECTRONIC DATA INTERCHANGE, E-TAIL.</sc>",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ELECTRONIC COMMERCE",
+    "id": "electronic-commerce"
+   },
+   {
+    "type": "see",
+    "text": "BLIND CERTIFICATE",
+    "id": "blind-certificate"
+   },
+   {
+    "type": "see",
+    "text": "E-BUSINESS",
+    "id": "e-business"
+   },
+   {
+    "type": "see",
+    "text": "E-CONSULTING",
+    "id": "e-consulting"
+   },
+   {
+    "type": "see",
+    "text": "ELECTRONIC DATA INTERCHANGE",
+    "id": "electronic-data-interchange"
+   },
+   {
+    "type": "see",
+    "text": "E-TAIL",
+    "id": "e-tail"
+   }
+  ],
+  "page": 253,
+  "pdf_page": 254,
+  "head": "e-commerce (= eCommerce) ~ э-торговля ~ e-ticaret ~ e-ticarət"
+ },
+ {
+  "id": "e-consulting",
+  "term": "e-consulting",
+  "ru": "э-консалтинг",
+  "tr": "e-danışmanlık",
+  "az": "e-konsaltinq",
+  "body": "e-biznesin bir növü; buraya müştərilərə elektron poçtla peşəkar məsləhətlərin verilməsi, informasiya xidmətlərindən arayışların təqdim olunması, İnternet üzərindən müxtəlif sorğuların keçirilməsi və s. aiddir. <i>Bax</i>: <sc>E-BUSINESS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-BUSINESS",
+    "id": "e-business"
+   }
+  ],
+  "page": 253,
+  "pdf_page": 254,
+  "head": "e-consulting ~ э-консалтинг ~ e-danışmanlık ~ e-konsaltinq"
+ },
+ {
+  "id": "ecma",
+  "term": "ECMA",
+  "pron": "ek-ma",
+  "expansion": "European Computer Manufacturers Association",
+  "ru": "Европейская Ассоциация производителей компьютеров",
+  "tr": "Avrupa Bilgisayar Üreticileri Birliği",
+  "az": "Avropa Kompüter İstehsalçıları Assosiasiyası",
+  "body": "kompüter avadanlıqları istehsal edən Avropa firmalarının təşkilatı; mənzil-qərargahı Cenevrədə (İsveçrə) yerləşir və ABŞ-ın CBEMA (Computer and Business Equipment Manufacturers Association) assosiasiyasının analoqudur. 1961-ci ildə yaradılmış bu qurum 1994-cü ildən <i>European Association for Standardizing Information &amp; Computer Systems</i> adlanır. İnformasiya texnologiyaları üzrə standartların işlənib hazırlanması və irəlilədilməsi ilə məşğul olur. Mövcud olduğu müddətdə 270-dən artıq standart, o cümlədən proqramlaşdırma dilləri üçün ECMA-262 spesifikasiyasını işləyib hazırlayıb. Veb ünvanı: <i>www.ecma-international.org</i>.",
+  "figures": [
+   "p254-2",
+   "p255-1"
+  ],
+  "page": 253,
+  "pdf_page": 254,
+  "head": "ECMA <ek-ma> (European Computer Manufacturers Association ~ Европейская Ассоциация производителей компьютеров ~ Avrupa Bilgisayar Üreticileri Birliği ~ Avropa Kompüter İstehsalçıları Assosiasiyası)"
+ },
+ {
+  "id": "ecpa",
+  "term": "ECPA",
+  "expansion": "Electronic Communications Privacy Act",
+  "body": "ABŞ-da müvafiq order olmadan istintaq agentliklərinə elektron poçtu hər hansı formada ələ keçirib oxumağı qadağan edən federal qanun. 1986-cı ildə qəbul olunub. Qanun başqa agentliklərə və həmişəlik arxivlərdə saxlanılan elektron məktublara aid edilmir.",
+  "page": 254,
+  "pdf_page": 255,
+  "head": "ECPA (Electronic Communications Privacy Act)"
+ },
+ {
+  "id": "ede",
+  "term": "EDE",
+  "expansion": "Equinox Desktop Environment",
+  "body": "UNIX-ə bənzər əməliyyat sistemləri üçün kiçik iş masası mühiti. Yığcamlığı, sürətliliyi, asanlığı və sadəliyi ilə fərqlənir. Bu iş mühiti Microsoft Windows interfeysinin standart görünüşünü çox xatırladır.",
+  "figures": [
+   "E-04"
+  ],
+  "page": 254,
+  "pdf_page": 255,
+  "head": "EDE (Equinox Desktop Environment)"
+ },
+ {
+  "id": "edge",
+  "term": "edge",
+  "ru": "ребро",
+  "tr": "kenar",
+  "az": "til",
+  "body": "<b>1.</b> Kompüter qrafikasında və həndəsədə: iki çoxbucaqlının ortaq sərhədi. <i>Bax</i>: <sc>FACE</sc>. <b>2.</b> Verilənlər strukturunda: ağacın və ya qrafın iki qovşağı (bəndi) arasında əlaqə. <i>Bax</i>: <sc>GRAPH, NODE, TREE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FACE",
+    "id": "face"
+   },
+   {
+    "type": "see",
+    "text": "GRAPH",
+    "id": "graph"
+   },
+   {
+    "type": "see",
+    "text": "NODE",
+    "id": "node"
+   },
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "page": 254,
+  "pdf_page": 255,
+  "head": "edge ~ ребро ~ kenar ~ til"
+ },
+ {
+  "id": "edge-connector",
+  "term": "edge connector",
+  "ru": "краевой соединитель",
+  "tr": "kenar bağlayıcı",
+  "az": "qıraq bağlayıcı",
+  "body": "fərdi kompüterin genişləndirmə yuvasına və ya lentşəkilli kabelin ucunda yerləşən bağlayıcıya taxılan çap lövhəsinin qırağı boyunca düzülmüş enli, yastı kontaktlar dəsti. Bu kontaktlar lövhəni verilənlərin ötürülməsinin ümumi sistem magistralı (şin) ilə birləşdirir. <i>Qıraq bağlayıcılar</i> çirklənməyə və yağlanmaya çox həssasdır, buna görə də onlara toxunmaq olmaz. <i>Bax</i>: <sc>RIBBON CABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RIBBON CABLE",
+    "id": "ribbon-cable"
+   }
+  ],
+  "figures": [
+   "E-05",
+   "E-06"
+  ],
+  "page": 255,
+  "pdf_page": 256,
+  "head": "edge connector ~ краевой соединитель ~ kenar bağlayıcı ~ qıraq bağlayıcı"
+ },
+ {
+  "id": "edge-detect",
+  "term": "edge detect",
+  "ru": "обнаружение краев",
+  "tr": "kenar algılama",
+  "az": "qıraqların aşkarlanması",
+  "body": "kompüter qrafikasında və animasiyada: qrafik obyektin kənarlarının seçdirilməsi proseduru. <i>Bax</i>: <sc>COMPUTER GRAPHICS, EDGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER GRAPHICS",
+    "id": "computer-graphics"
+   },
+   {
+    "type": "see",
+    "text": "EDGE",
+    "id": "edge"
+   }
+  ],
+  "figures": [
+   "E-07"
+  ],
+  "page": 255,
+  "pdf_page": 256,
+  "head": "edge detect ~ обнаружение краев ~ kenar algılama ~ qıraqların aşkarlanması"
+ },
+ {
+  "id": "edi",
+  "term": "EDI",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC DATA INTERCHANGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC DATA INTERCHANGE",
+    "id": "electronic-data-interchange"
+   }
+  ],
+  "page": 255,
+  "pdf_page": 256,
+  "head": "EDI"
+ },
+ {
+  "id": "edit",
+  "term": "edit",
+  "ru": "редактировать",
+  "tr": "düzenlemek",
+  "az": "redaktə etmək",
+  "body": "verilənlər faylının içərisində (tərkibində) hər hansı dəyişiklik aparmaq. Elektron sənədin <i>redaktə olunmasının</i> kağız üzərində karandaş və pozanla redaktədən üstünlüyü aydındır. Kompüterdə istənilən <i>redaktə</i>, istər bir vergülün artırılması olsun, istərsə də sənədin tamamilə dəyişdirilməsi, tamamilə “təmiz” işdir (yəni heç bir izi qalmır). <i>Redaktənin</i> nəticələri, adətən, yaddaşda və ya diskdə müvəqqəti faylda saxlanılır, ancaq redaktor-proqram dəyişiklikləri diskdə saxlamaq üçün aşkar göstəriş almayanadək onlar mövcud sənədə daxil edilməyəcək. Bir çox <i>redaktə</i> proqramları qabaqcadan redaktə olunmamış dəyişikliklərdən qorunmaq üçün əlavə vasitələrə malikdir; məsələn, onlar sənədin mövcud olan adla saxlanması zamanı təsdiq tələb edə bilər, yaxud istifadəçiyə dəyişdirilən faylları parolla qorumaq imkanı təklif edə bilər. Çağdaş <i>redaktə</i> proqramları, adətən, son bir və ya bir neçə <i>redaktə</i> əməlinin nəticələrini ləğv etmək imkanına malikdir. Ən geniş yayılmış <i>redaktə</i> proqramları mətn redaktorları (<sc>TEXT EDITOR</sc>) və mətn prosessorudur (<sc>WORD PROCESSOR</sc>). <i>Bax</i>: <sc>EDIT BOX, EDIT MODE, EDITOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EDIT BOX",
+    "id": "edit-box"
+   },
+   {
+    "type": "see",
+    "text": "EDIT MODE",
+    "id": "edit-mode"
+   },
+   {
+    "type": "see",
+    "text": "EDITOR",
+    "id": "editor"
+   }
+  ],
+  "page": 255,
+  "pdf_page": 256,
+  "head": "edit ~ редактировать ~ düzenlemek ~ redaktə etmək"
+ },
+ {
+  "id": "edit-box",
+  "term": "edit box",
+  "ru": "окно редактирования",
+  "tr": "düzenleme kutusu",
+  "az": "redaktə boksu",
+  "body": "<i>Sin</i>: <sc>TEXT BOX</sc>; <i>Bax</i>: <sc>EDIT</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "TEXT BOX",
+    "id": "text-box"
+   },
+   {
+    "type": "see",
+    "text": "EDIT",
+    "id": "edit"
+   }
+  ],
+  "page": 255,
+  "pdf_page": 256,
+  "head": "edit box ~ окно редактирования ~ düzenleme kutusu ~ redaktə boksu"
+ },
+ {
+  "id": "editing-keys",
+  "term": "editing keys",
+  "ru": "клавиши редактирования",
+  "tr": "düzenleme tuşları",
+  "az": "redaktə klavişləri",
+  "body": "bəzi klaviaturalarda düzənləmə əməliyyatını yerinə yetirmək üçün nəzərdə tutulmiş klavişlər qrupu. Təkmilləşdirilmiş IBM klaviaturalarında və Apple Extended Keyboard klaviaturalarında <i>redaktə klavişləri</i> rəqəm klaviaturası və klavişlərin əsas bloku arasında yerləşdirilib. Hər iki halda üç cüt klavişdən ibarət eyni dəstdən istifadə olunur: Insert və Delete, Home və End, Page Up və Page Down.",
+  "page": 256,
+  "pdf_page": 257,
+  "head": "editing keys ~ клавиши редактирования ~ düzenleme tuşları ~ redaktə klavişləri"
+ },
+ {
+  "id": "edit-mode",
+  "term": "edit mode",
+  "ru": "режим редактирования",
+  "tr": "düzenleme kipi",
+  "az": "redaktə rejimi",
+  "body": "proqramda mətnin, verilənlərin, görüntünün və s.-nin redaktəsini nəzərdə tutan xüsusi iş rejimi. <i>Redaktə rejimindən</i> fərqli olaraq, komanda rejimində proqram komandaların verilməsini gözləyir. <i>Tut</i>: <sc>COMMAND MODE.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMMAND MODE",
+    "id": "command-mode"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": "edit mode ~ режим редактирования ~ düzenleme kipi ~ redaktə rejimi"
+ },
+ {
+  "id": "editor",
+  "term": "editor",
+  "ru": "редактор",
+  "tr": "düzenleyici",
+  "az": "redaktor",
+  "body": "adətən, mətn fayllarının yaradılması və ya mövcud mətn fayllarında dəyişiklik edilməsi üçün istifadə olunan proqram. <i>Redaktor</i> mətn prosessorunun bəzi imkanlarına malik olur, ancaq ondan gücsüz olur; məsələn, mətni silmək, əlavə etmək və axtarmaq üçün <i>redaktordan</i> istifadə etmək olar, ancaq onun özü sözlərin yerini dəyişmək və mətni formatlamaq (mətnin kənarlarını düzləndirmək, seçilmiş simvolları kursivlə seçdirmək və s.) imkanlarına malik olmaya bilər. <i>Bax</i>: <sc>LINE EDITOR, TEXT EDITOR, WORD PROCESSOR.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE EDITOR",
+    "id": "line-editor"
+   },
+   {
+    "type": "see",
+    "text": "TEXT EDITOR",
+    "id": "text-editor"
+   },
+   {
+    "type": "see",
+    "text": "WORD PROCESSOR",
+    "id": "word-processor"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": "editor ~ редактор ~ düzenleyici ~ redaktor"
+ },
+ {
+  "id": "edp",
+  "term": "EDP",
+  "expansion": "electronic data processing",
+  "body": "<i>Bax</i>: <sc>DATE PROCESSING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATE PROCESSING"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": "EDP (electronic data processing)"
+ },
+ {
+  "id": "edu",
+  "term": ".edu",
+  "body": "universitet-səviyyəli təhsil müəssisələrinə məxsus veb, yaxud e-poçt ünvanlarını göstərən suffiks. <i>.com, .gov, .int, .net, .org</i> və <i>.mil</i> ilə yanaşı, İnternetdə ilkin yuxarı səviyyəli domen adlarından biridir. <i>Bax</i>: <sc>TOP-LEVEL DOMAIN, ICANN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   },
+   {
+    "type": "see",
+    "text": "ICANN",
+    "id": "icann"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": ".edu"
+ },
+ {
+  "id": "efficiency",
+  "term": "efficiency",
+  "ru": "эффективность",
+  "tr": "etkinlik",
+  "az": "effektlilik",
+  "body": "məhdud resursların qorunub saxlanması. <i>Effektliliyi</i> ölçmək üçün öncə hansı resursun qorunub saxlanmasını müəyyənləşdirmək lazımdır; məsələn, az yaddaş istifadə etməsinə görə bir proqram başqasından “effektli” ola bilər, başqa bir proqram isə sürət baxımından daha “effektli” ola bilər. Kompüterin ən önəmli resurslarından bəziləri bunlardır: 1) çalışdırma zamanı (<sc>EXECUTION TIME</sc>); 2) yaddaş tutumu (<sc>MEMORY CAPACITY</sc>); 3) yardımçı tutum, yəni disklər; 4) proqramçının vaxtı.\nÜmumi qayda belədir: daha az (kasad) olan resursun qorunub saxlanması üzərində işləmək daha vacibdir. İlk kompüterlər indikilərlə müqayisədə çox yavaş və məhdud yaddaşa malik olduğundan onlar üçün yazılan proqramların az yaddaş tələb etməsi və mümkün qədər az addımdan ibarət olması çox önəmli idi. Hazırda kompüterlər sürətli olduqlarından və böyük yaddaş tutumuna malik olduqlarından indi ən defisit resurs proqramçı əməyidir. Bu o deməkdir ki, indi proqramın <i>effektliliyi</i> onun yaddaşda tutduğu yer və kompüterdə icra müddəti ilə deyil, proqramçının onun hazırlanmasına sərf etdiyi vaxtla ölçülür. Başqa sözlə, proqramçı əməyinin az sərf olunduğu proqram daha effektli hesab olunur. Bu yanaşmanın bir üstünlüyü də ondadır ki, proqramçı əməyi nə qədər yüngülləşirsə, proqramlarda xətaların (<sc>BUG</sc>) olması ehtimalı da bir o qədər azalır.",
+  "page": 256,
+  "pdf_page": 257,
+  "head": "efficiency ~ эффективность ~ etkinlik ~ effektlilik"
+ },
+ {
+  "id": "e-format",
+  "term": "E format",
+  "body": "<i>Bax</i>: <sc>EXPONENTIAL NOTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPONENTIAL NOTATION",
+    "id": "exponential-notation"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": "E format"
+ },
+ {
+  "id": "ega",
+  "term": "EGA",
+  "expansion": "Enhanced Graphics Adapter",
+  "ru": "усовершенствованный графический адаптер",
+  "tr": "gelişkin grafik bağdaştırıcı",
+  "az": "təkmilləşdirilmiş qrafik adapter",
+  "body": "1984-cü ildə IBM firması tərəfindən buraxılmış videoadapter. <i>EGA</i> adapteri CGA (Color/Graphics Adapter) və MDA (Monochrome Display Adapter) adapterlərinin işini emulyasiya edə (yamsılaya) bilər, eləcə də 43-sətirli simvol rejimi və üfüqi 640 piksel, şaquli 350 piksel çözümlülüyə (<sc>RESOLUTION</sc>) və 64-rəngli palitrada 16 rəng seçimi imkanına malik qrafik rejim də daxil olmaqla bir sıra əlavə videogörüntü rejimlərini təmin edə bilər. <i>EGA</i> adapteri qısa zamanda VGA tərəfindən sıxışdırılıb çıxarıldı. <i>Bax</i>: <sc>ADAPTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ADAPTER",
+    "id": "adapter"
+   }
+  ],
+  "page": 256,
+  "pdf_page": 257,
+  "head": "EGA (Enhanced Graphics Adapter ~ усовершенствованный графический адаптер ~ gelişkin grafik bağdaştırıcı ~ təkmilləşdirilmiş qrafik adapter)"
+ },
+ {
+  "id": "egosurfing",
+  "term": "egosurfing",
+  "ru": "эгосерфинг",
+  "tr": "ego sörfü",
+  "az": "eqosörfinq",
+  "body": "xüsusi adın WWW-da, verilənlər bazalarında, araşdırmaların nəticələrində, çap məhsullarında və s. xatırlanması hallarının axtarışı. <i>Bax</i>: <sc>NET SURFING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NET SURFING",
+    "id": "net-surfing"
+   }
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "egosurfing ~ эгосерфинг ~ ego sörfü ~ eqosörfinq"
+ },
+ {
+  "id": "e-government",
+  "term": "e-government",
+  "ru": "э-правительство",
+  "tr": "e-devlet",
+  "az": "e-dövlət",
+  "body": "informasiyanın elektron emal, ötürmə və yayılma vasitələri əsasında dövlət idarəetməsinin təşkili, hakimiyyətin bütün qollarındakı dövlət orqanlarının xidmətlərinin elektron vasitələrlə vətəndaşların bütün kateqoriyalarına (pensiyaçılara, fəhlələrə, biznesmenlərə, dövlət qulluqçularına və s.) təqdim olunması, həmin vasitələrlə vətəndaşların dövlət orqanlarının işi haqqında məlumatlandırılması. Bəzi ölkələrdə (o cümlədən Azərbaycanda) bu anlayış faktik olaraq hakimiyyətin vətəndaş cəmiyyəti ilə elektron mühitdə qarşılıqlı əlaqəsi kimi başa düşülür. Qərb ölkələrində (ilk növbədə, ABŞ və Böyük Britaniyada) isə ona, ümumiyyətlə, dövlətin fəaliyyətinin effektivliyini yüksəltməyə yönəlmiş konsepsiya kimi baxılır. <i>E-dövlət</i>, dövlət informasiyasına vətəndaşların sərbəst çıxışının olmasını, dövlət orqanlarının kağızsız kargüzarlığa keçirilməsini, bütün dövlət orqanlarında illik effektli iş göstəricilərinin qurulmasını və onların həm parlament, həm də vətəndaşlar tərəfindən müntəzəm yoxlanmasını, dövlət qulluqçularını identifikasiya etmək üçün dövlət orqanlarında plastik kartların tətbiqini və bu kimi işlərin gerçəkləşdirilməsini nəzərdə tutur. Vətəndaşların və biznes strukturlarının dövlət orqanları ilə qarşılıqlı əlaqəsini asanlaşdırmaq və ictimai sektorun effektivliyini yaxşılaşdırmaq üçün <i>e-dövlətdə</i> İnternet texnologiyasından istifadə olunur. <i>Bax</i>: <sc>E-TAXES, G2B, G2C, G2G</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-TAXES",
+    "id": "e-taxes"
+   },
+   {
+    "type": "see",
+    "text": "G2B",
+    "id": "g2b"
+   },
+   {
+    "type": "see",
+    "text": "G2C",
+    "id": "g2c"
+   },
+   {
+    "type": "see",
+    "text": "G2G",
+    "id": "g2g"
+   }
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "e-government ~ э-правительство ~ e-devlet ~ e-dövlət"
+ },
+ {
+  "id": "eia",
+  "term": "EIA",
+  "expansion": "Electronics Industries Association",
+  "ru": "Ассоциация электронной промышленности",
+  "tr": "Elektronik sanayi birliği",
+  "az": "Elektronika Sənayesi Assosiasiyası",
+  "body": "elektron avadanlıqların hazırlanması ilə məşğul olan çeşidli qurumları birləşdirən və mənzil-qərargahı Vaşinqtonda (Kolumbiya dairəsi, ABŞ) yerləşən assosiasiya; ardıcıl qurğuların interfeysinə qoyulan RS-232-C standartı ilə məşhurdur. <i>Bax</i>: <sc>RS-232-C STANDARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RS-232-C STANDARD",
+    "id": "rs-232-c-standard"
+   }
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "EIA (Electronics Industries Association ~ Ассоциация электронной промышленности ~ Elektronik sanayi birliği ~ Elektronika Sənayesi Assosiasiyası)"
+ },
+ {
+  "id": "eia-232d",
+  "term": "EIA-232D",
+  "body": "<i>Bax</i>: <sc>RS-232</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RS-232"
+   }
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "EIA-232D"
+ },
+ {
+  "id": "eiffel",
+  "term": "Eiffel",
+  "pron": "eyfel",
+  "body": "obyekt-yönlü proqramlaşdırma dili; 1985-ci ildə Bertran Meyer (Bertrand Meyer) tərəfindən işlənib hazırlanıb. Onun əsas özəllikləri təkrar istifadəlilik, yəni konkret modulun birdən artıq proqramda istifadə olunmaq və genişlənmək imkanıdır. Veb-ünvanı: <i>http://www.eiffel.com/</i>.",
+  "figures": [
+   "p258-1",
+   "E-08"
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "Eiffel <eyfel>"
+ },
+ {
+  "id": "eis",
+  "term": "EIS",
+  "body": "<i>Bax</i>: <sc>EXECUTIVE INFORMATION SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXECUTIVE INFORMATION SYSTEM"
+   }
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "EIS"
+ },
+ {
+  "id": "eisa",
+  "term": "EISA",
+  "expansion": "Extended Industry Standard Architecture",
+  "ru": "расширенная архитектура шины промышленного стандарта",
+  "tr": "genişletilmiş endüstriyel mimari standardı",
+  "az": "genişləndirilmiş sənaye standartı arxitekturası",
+  "body": "IBM-uyumlu kompüterlər üçün şin; 1988-ci ildə hesablama texnikası istehsalı sahəsində 9 aparıcı şirkət (“Doqquzlar qrupu”): AST Research, Compaq, Epson, Hewlett-Packard, NEC, Olivetti, Tandy, Wyse və Zenith şirkətləri tərəfindən IBM şirkətinin MCA (Micro Channel Architecture) şininə cavab olaraq işlənib hazırlanıb. <i>EISA</i> şini ISA (Industry Standard Architecture) şininin imkanlarını 32 mərtəbəyədək genişləndirir və şinə birdən artıq CPU qoşmağa imkan verir. ISA ilə müqayisədə ünvan fəzası 4 Gb-dək artırılıb. <i>EISA</i> şini ISA şininin üst-çoxluğu olduğundan MCA-dan fərqli olaraq, ona ISA-nın 8- və 16-mərtəbəli versiyaları ilə işləmək üçün nəzərdə tutulmuş əski lövhələr qoşmaq olar. MCA şini <i>EISA</i> şinindən daha mükəmməl olsa da, bir çox istehsalçılar <i>EISA</i>-nı qəbul etdilər, çünki MCA şini qapalıdır və onun bütün hüquqları IBM şirkətinə məxsus idi. Sonda IBM özü də <i>EISA</i> şinindən istifadə edən bir neçə maşın istehsal etdi. <i>EISA</i> baha olduğundan fərdi kompüterlərdə geniş yayıla bilmədi, ancaq serverlərdə geniş tətbiq olundu. <i>Bax</i>: <sc>ISA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISA",
+    "id": "isa"
+   }
+  ],
+  "figures": [
+   "E-09"
+  ],
+  "page": 257,
+  "pdf_page": 258,
+  "head": "EISA (Extended Industry Standard Architecture ~ расширенная архитектура шины промышленного стандарта ~ genişletilmiş endüstriyel mimari standardı ~ genişləndirilmiş sənaye standartı arxitekturası)"
+ },
+ {
+  "id": "eject",
+  "term": "eject",
+  "ru": "выдавать",
+  "tr": "çıkartmak",
+  "az": "çıxartmaq",
+  "body": "<b>1.</b> Disketin və ya bənzər yaddasaxlama qurğusunun kompüterdən uzaqlaşdırılması. <b>2.</b> Disketin, CompactFlash kartının, yaxud başqa yaddasaxlama qurğusunun uzaqlaşdırılması haqqında kompüterə göstəriş vermək. <i>Eject</i> əməli kompüterə verilənlərin qurğuya yazılmasını dərhal dayandırmağı bildirir. Bu zaman qurğu daşıyıcını fiziki olaraq çıxarda da bilər, çıxartmaya da.",
+  "page": 258,
+  "pdf_page": 259,
+  "head": "eject ~ выдавать ~ çıkartmak ~ çıxartmaq"
+ },
+ {
+  "id": "electroluminescence",
+  "term": "electroluminescence",
+  "ru": "электролюминесценция",
+  "tr": "elektro-ışılışıma",
+  "az": "elektrolüminessensiya",
+  "body": "elektrik cərəyanının təsiri altında maddənin işıq şüalandırması. <i>Elektrolüminessent</i> tablolar portativ kompüterlərdə maye kristal displeylərin (<sc>LCD</sc>) işıqlandırılmasında geniş tətbiq olunur. Belə tablolarda, adətən, iki elektrodun (biri, demək olar ki, şəffaf olan) arasında yerləşdirilmiş lüminofor qatından istifadə olunur.",
+  "page": 258,
+  "pdf_page": 259,
+  "head": "electroluminescence ~ электролюминесценция ~ elektro-ışılışıma ~ elektrolüminessensiya"
+ },
+ {
+  "id": "electroluminescent-display",
+  "term": "electroluminescent display",
+  "ru": "электролюминесцентный дисплей",
+  "tr": "elektro-ışılışıma ekran",
+  "az": "elektrolüminessent displey",
+  "body": "yastı ekran displeylərin lüminofor qatının üfüqi və şaquli elektrodların arasına salındığı növü. Üfüqi və şaquli elektrodların kəsişdiyi hər bir nöqtə bir pikseldir (<sc>PIXEL</sc>) ki, o da cərəyan uyğun elektrodlardan keçdikdə işıqlanır. <i>Bax</i>: <sc>FLAT-PANEL DISPLAY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLAT-PANEL DISPLAY",
+    "id": "flat-panel-display"
+   }
+  ],
+  "page": 258,
+  "pdf_page": 259,
+  "head": "electroluminescent display ~ электролюминесцентный дисплей ~ elektro-ışılışıma ekran ~ elektrolüminessent displey"
+ },
+ {
+  "id": "electrolysis",
+  "term": "electrolysis",
+  "ru": "электролиз",
+  "tr": "elektroliz",
+  "az": "elektroliz",
+  "body": "kimyəvi birləşmədən keçən elektrik cərəyanının təsiri ilə onun iki və ya daha artıq tərkib hissəsinə parçalanması prosesi. <i>Elektroliz</i> həm bərk cisimdə, həm mayedə, həm də qazda baş verə bilər. Suyun <i>elektrolizində</i> oksigen və hidrogen ayrılır.",
+  "page": 258,
+  "pdf_page": 259,
+  "head": "electrolysis ~ электролиз ~ elektroliz ~ elektroliz"
+ },
+ {
+  "id": "electromagnet",
+  "term": "electromagnet",
+  "ru": "электромагнит",
+  "tr": "elektromagnet",
+  "az": "elektromaqnit",
+  "body": "maqnit sahəsi yaradan qurğu. Tipik <i>elektromaqnit</i> dəmir və ya polad mil üzərinə sarınmış naqildən ibarətdir. Naqildən cərəyan keçəndə maqnit sahəsi yaranır. <i>Elektromaqnitlərdən</i>, məsələn, disksürənlərdə diskin səthində yazılış aparmaq üçün istifadə olunur.",
+  "page": 259,
+  "pdf_page": 260,
+  "head": "electromagnet ~ электромагнит ~ elektromagnet ~ elektromaqnit"
+ },
+ {
+  "id": "electromagnetic-compatibility",
+  "term": "electromagnetic compatibility",
+  "expansion": "EMC",
+  "ru": "электромагнитная совместимость, ЭМС",
+  "tr": "elektromanyetik uyumluluk",
+  "az": "elektromaqnit uyumluluğu",
+  "body": "<b>1.</b> Başqa qurğudan gələn xarici elektromaqnit maneəsinin və sahəsinin (qəsdən törədilməmiş) təsirinə baxmayaraq elektron avadanlığın normal işləyə bilməsi; məsələn, kompüterin yanında olan televizor maneəsiz işləməlidir. <b>2.</b> Qurğunun öz elektromaqnit şüalanmasını başqa qurğuların işinə təsir etməmək səviyyəsinədək məhdudlaşdırması.",
+  "page": 259,
+  "pdf_page": 260,
+  "head": "electromagnetic compatibility (EMC) ~ электромагнитная совместимость, ЭМС ~ elektromanyetik uyumluluk ~ elektromaqnit uyumluluğu"
+ },
+ {
+  "id": "electromagnetic-radiation",
+  "term": "electromagnetic radiation",
+  "ru": "электромагнитное излучение",
+  "tr": "elektromanyetik radyasyon",
+  "az": "elektromaqnit şüalanması",
+  "body": "elektromaqnit sahəsinin fəzada yayılması. Radiodalğalar, işıq, rentgen şüaları <i>elektromaqnit şüalanmasının</i> müxtəlif növləridir. İstənilən <i>elektromaqnit şüalanması</i> bir-biri ilə aşağıdakı düsturla əlaqəli olan dalğa uzunluğu və tezliklə xarakterizə olunur: с dalğa uzunluğu = , tezlik\nburada c – işıq sürətidir (vakuumda təqribən 300000 km/san olur). Verilmiş münasibətin aşağıdakı forması daha əlverişlidir: 300 dalğa uzunluğu (metrlə) = tezlik (meqaherslə)",
+  "figures": [
+   "p260-2"
+  ],
+  "page": 259,
+  "pdf_page": 260,
+  "head": "electromagnetic radiation ~ электромагнитное излучение ~ elektromanyetik radyasyon ~ elektromaqnit şüalanması"
+ },
+ {
+  "id": "electromagnetic-spectrum",
+  "term": "electromagnetic spectrum",
+  "ru": "электромагнитный спектр",
+  "tr": "elektromanyetik spektrum",
+  "az": "elektromaqnit spektri",
+  "body": "elektromaqnit şüalanması tezliklərinin tam diapazonu. Nəzəri olaraq <i>elektromaqnit spektrinin</i> yuxarı və aşağı sərhədləri olmur. O, adətən, loqarifmik şkala vasitəsilə verilir. ITU <i>elektromaqnit spektrində</i> 30 Hs-dən 3000 GHs aralığında 12 diapazon seçdirib. <i>Bax</i>: <sc>RADIO FREQUENCY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RADIO FREQUENCY",
+    "id": "radio-frequency"
+   }
+  ],
+  "figures": [
+   "E-10"
+  ],
+  "page": 259,
+  "pdf_page": 260,
+  "head": "electromagnetic spectrum ~ электромагнитный спектр ~ elektromanyetik spektrum ~ elektromaqnit spektri"
+ },
+ {
+  "id": "electromotive-force",
+  "term": "electromotive force",
+  "expansion": "EMF",
+  "ru": "электродвижущая сила",
+  "tr": "elektromotiv kuvvet",
+  "az": "elektrik hərəkət qüvvəsi",
+  "body": "naqildə yük daşıyıcılarının yerdəyişməsinə səbəb olan qüvvə. <i>Sin</i>: <sc>VOLTAGE, POTENTIAL</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "VOLTAGE",
+    "id": "voltage"
+   },
+   {
+    "type": "synonym",
+    "text": "POTENTIAL",
+    "id": "potential"
+   }
+  ],
+  "figures": [
+   "p260-1",
+   "p260-3",
+   "p260-4"
+  ],
+  "page": 259,
+  "pdf_page": 260,
+  "head": "electromotive force (EMF) ~ электродвижущая сила ~ elektromotiv kuvvet ~ elektrik hərəkət qüvvəsi"
+ },
+ {
+  "id": "electron-beam",
+  "term": "electron beam",
+  "ru": "электронный луч",
+  "tr": "elektron demeti",
+  "az": "elektron şüası",
+  "body": "adətən, vakuumda bir istiqamətdə hərəkət edən elektron seli. Elektron-şüa borusunda <i>elektron şüası</i> borunun üzərindəki lüminofor örtükdən keçdikdə görüntü yaradır. <i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electron beam ~ электронный луч ~ elektron demeti ~ elektron şüası"
+ },
+ {
+  "id": "electron-gun",
+  "term": "electron gun",
+  "ru": "электронная пушка",
+  "tr": "elektron tabancası",
+  "az": "elektron topu",
+  "body": "elektron-şüa borusunda: elektronlar selini (<sc>ELECTRON BEAM</sc>) generasiya edən və monitorun ekranına yönəldən hissə. Sapdırıcı sistem bu selin ekranın lazım olan yerinə düşməsini təmin edir. Rəngli displeylərdə qırmızı, yaşıl və göy rənglərə uyğun olaraq üç <i>elektron topu</i> olur. <i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electron gun ~ электронная пушка ~ elektron tabancası ~ elektron topu"
+ },
+ {
+  "id": "electronic-book",
+  "term": "electronic book",
+  "ru": "электронная книга",
+  "tr": "elektronik kitap",
+  "az": "elektron kitab",
+  "body": "<i>Bax</i>: <sc>E-BOOK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-BOOK",
+    "id": "ebook"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic book ~ электронная книга ~ elektronik kitap ~ elektron kitab"
+ },
+ {
+  "id": "electronic-circuit",
+  "term": "electronic circuit",
+  "body": "<i>Bax</i>: <sc>CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CIRCUIT",
+    "id": "circuit"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic circuit"
+ },
+ {
+  "id": "electronic-commerce",
+  "term": "electronic commerce",
+  "ru": "электронная торговля",
+  "tr": "elektronik ticaret",
+  "az": "elektron ticarət",
+  "body": "<i>Bax</i>: <sc>E-COMMERCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-COMMERCE",
+    "id": "e-commerce"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic commerce ~ электронная торговля ~ elektronik ticaret ~ elektron ticarət"
+ },
+ {
+  "id": "electronic-communications-privacy-act",
+  "term": "Electronic Communications Privacy Act",
+  "body": "<i>Bax</i>: <sc>ECPA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ECPA",
+    "id": "ecpa"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "Electronic Communications Privacy Act"
+ },
+ {
+  "id": "electronic-data-interchange",
+  "term": "electronic data interchange",
+  "expansion": "EDI",
+  "ru": "электронный обмен данными",
+  "tr": "elektronik veri değişimi",
+  "az": "verilənlərin elektron mübadiləsi",
+  "body": "rabitə (məsələn, telefon) şəbəkəsində informasiyanın (məsələn, sifarişlərin və qaimələrin) bir kompüterdən başqasına ötürülməsi. <i>EDI</i> vasitələri insanları kağızlarla bağlı gərəksiz işlərdən azad edir və rabitədə poçta və daşıma xidmətlərinə xas olan gecikmələri azaldır. <i>EDI</i>-nin səmərəliliyini artırmaq məqsədilə informasiyanın formatlanması və ötürülməsi standartları işlənib hazırlanıb. Belə standartlardan biri X.400 protokoludur.",
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic data interchange (EDI) ~ электронный обмен данными ~ elektronik veri değişimi ~ verilənlərin elektron mübadiləsi"
+ },
+ {
+  "id": "electronic-data-processing",
+  "term": "electronic data processing",
+  "ru": "электронная обработка данных",
+  "tr": "elektronik bilgi işleme",
+  "az": "verilənlərin elektron emalı",
+  "body": "<i>Bax</i>: <sc>DATA PROCESSING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA PROCESSING",
+    "id": "data-processing"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic data processing ~ электронная обработка данных ~ elektronik bilgi işleme ~ verilənlərin elektron emalı"
+ },
+ {
+  "id": "electronic-document",
+  "term": "electronic document",
+  "ru": "электронный документ",
+  "tr": "elektronik belge",
+  "az": "elektron sənəd",
+  "body": "maddi daşıyıcıdan fərqli olaraq, elektron şəkildə mövcud olan sənəd. <i>Bax</i>: <sc>DOCUMENT, RECORD, SOFT COPY, HARD COPY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOCUMENT",
+    "id": "document"
+   },
+   {
+    "type": "see",
+    "text": "RECORD",
+    "id": "record"
+   },
+   {
+    "type": "see",
+    "text": "SOFT COPY",
+    "id": "soft-copy"
+   },
+   {
+    "type": "see",
+    "text": "HARD COPY",
+    "id": "hard-copy"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic document ~ электронный документ ~ elektronik belge ~ elektron sənəd"
+ },
+ {
+  "id": "electronic-industries-association",
+  "term": "Electronic Industries Association",
+  "body": "<i>Bax</i>: <sc>EIA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EIA",
+    "id": "eia"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "Electronic Industries Association"
+ },
+ {
+  "id": "electronic-ink",
+  "term": "electronic ink",
+  "expansion": "e-ink",
+  "ru": "электронная чернила",
+  "tr": "elektronik mürekkep",
+  "az": "elektron mürəkkəb",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC PAPER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC PAPER",
+    "id": "electronic-paper"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic ink (e-ink) ~ электронная чернила ~ elektronik mürekkep ~ elektron mürəkkəb"
+ },
+ {
+  "id": "electronic-journal",
+  "term": "electronic journal",
+  "ru": "электронный журнал",
+  "tr": "elektronik günlük",
+  "az": "elektron jurnal",
+  "body": "<i>Bax</i>: <sc>JOURNAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JOURNAL",
+    "id": "journal"
+   }
+  ],
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic journal ~ электронный журнал ~ elektronik günlük ~ elektron jurnal"
+ },
+ {
+  "id": "electronic-mail",
+  "term": "electronic mail",
+  "expansion": "e-mail",
+  "ru": "электронная почта",
+  "tr": "elektronik posta",
+  "az": "elektron poçt",
+  "body": "məlumatların rabitə şəbəkəsində ötürülməsi. <i>Elektron poçt</i>, poçt xidmətinin kompüterlərin (və ya terminalların) qarşılıqlı əlaqəsi üçün nəzərdə tutulmuş variantıdır. <i>Elektron poçtdan</i> verilənlərin ötürülməsinin həm lokal, həm də regional və qlobal şəbəkələrində istifadə olunur; o, istifadəçilərə məlumatları və (bəzi hallarda) görüntüləri və ya danışıq göndərişlərini istər fərdi adresatlara, istərsə də istifadəçi qruplarına (konfranslara) göndərmək və onlardan qəbul etmək imkanı verir. Ünvanına çatmış məlumatlar şəbəkə istifadəçilərinin adına olan elektron poçt qutularında saxlanılır; alan istifadəçi bu məlumatlara baxa, yadda saxlaya və ya silə bilər. <i>Elektron poçt</i> proqramının imkanlarından asılı olaraq, istifadəçilər aldıqları poçtu başqa ünvanlara yönəldə, məlumatların ehtiyat surətlərini göndərə bilər, alınmanın təsdiqini istəyə, faylları birləşdirə və məlumatları mətn redaktorunda redaktə edə bilərlər. Bəzi sistemlərdə istifadəçi başqa proqramlarla işlədiyi zaman poçt proqramları fon rejimində aktiv qala bilər; belə hallarda istifadəçi dərhal yeni poçtun gəlməsi haqqında məlumatlandırılır.",
+  "page": 260,
+  "pdf_page": 261,
+  "head": "electronic mail (e-mail) ~ электронная почта ~ elektronik posta ~ elektron poçt"
+ },
+ {
+  "id": "electronic-money",
+  "term": "electronic money",
+  "ru": "электронные деньги",
+  "tr": "elektronik para",
+  "az": "elektron pul",
+  "body": "<i>Bax</i>: <sc>E-MONEY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-MONEY",
+    "id": "e-money"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic money ~ электронные деньги ~ elektronik para ~ elektron pul"
+ },
+ {
+  "id": "electronic-music",
+  "term": "electronic music",
+  "ru": "электронная музыка",
+  "tr": "elektronik müzik",
+  "az": "elektron musiqi",
+  "body": "kompüter və elektron qurğular vasitəsilə yaradılmış musiqi. <i>Bax</i>: <sc>MIDI, SYNTHESIZER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MIDI",
+    "id": "midi"
+   },
+   {
+    "type": "see",
+    "text": "SYNTHESIZER",
+    "id": "synthesizer"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic music ~ электронная музыка ~ elektronik müzik ~ elektron musiqi"
+ },
+ {
+  "id": "electronic-paper",
+  "term": "electronic paper",
+  "expansion": "e-paper",
+  "ru": "электронная бумага (э-бумага)",
+  "tr": "elektronik kağıt (e-kağıt)",
+  "az": "elektron kağız (e-kağız)",
+  "body": "adi kağızda çapı imitasiya etmək üçün işlənib hazırlanmış və elektroforez hadisəsinə əsaslanan informasiyanın əksolunması texnologiyası. Görüntünü formalaşdırmaq üçün matrisin işıqlandırılmasına əsaslanan ənənəvi yastı maye-kristal displeylərdən fərqli olaraq, <i>elektron kağız</i>, adi kağız kimi, görüntünü qaytarılmış işıqda formalaşdırır. O, elektrik enerjisi sərf etmədən mətn və qrafik görüntünü yetərincə uzun müddətə saxlaya bilir, enerjidən yalnız görüntünün dəyişməsi zamanı istifadə olunur. <i>Elektron kağızı</i> rəqəmsal kağızdan (<sc>DIGITAL PAPER</sc>) fərqləndirmək lazımdır. <i>Sin</i>: <sc>ELECTRONIC INK</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ELECTRONIC INK",
+    "id": "electronic-ink"
+   }
+  ],
+  "figures": [
+   "E-11a",
+   "E-11b"
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic paper (e-paper) ~ электронная бумага (э-бумага) ~ elektronik kağıt (e-kağıt) ~ elektron kağız (e-kağız)"
+ },
+ {
+  "id": "electronic-photography",
+  "term": "electronic photography",
+  "ru": "электронное фотографирование",
+  "tr": "elektronik fotoğrafçılık",
+  "az": "elektron fotoqrafiya",
+  "body": "<i>Bax</i>: <sc>DIGITAL PHOTOGRAPHY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITAL PHOTOGRAPHY",
+    "id": "digital-photography"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic photography ~ электронное фотографирование ~ elektronik fotoğrafçılık ~ elektron fotoqrafiya"
+ },
+ {
+  "id": "electronic-publication",
+  "term": "Electronic Publication",
+  "body": "<i>Bax</i>: <sc>EPUB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EPUB",
+    "id": "epub"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "Electronic Publication"
+ },
+ {
+  "id": "electronic-publishing",
+  "term": "electronic publishing",
+  "ru": "электронная публикация",
+  "tr": "elektronik yayıncılık",
+  "az": "elektron nəşr",
+  "body": "informasiyanın disk, CD-ROM kimi elektron daşıyıcılar və ya telekommunikasiya xidməti vasitəsilə yayılmısı. Daha dəqiq anlamda gözlənildiyi kimi, bu terminin masaüstü nəşriyyata və ya ənənəvi çap məhsullarına (qəzetlərə, jurnallara, kitablara) elektron texnologiyanın tətbiq edilməsinə heç bir aidiyyəti yoxdur, çünki bu proseslərin son çıxışı kağızda gerçəkləşir.",
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic publishing ~ электронная публикация ~ elektronik yayıncılık ~ elektron nəşr"
+ },
+ {
+  "id": "electronics",
+  "term": "electronics",
+  "ru": "электроника",
+  "tr": "elektronik bilimi",
+  "az": "elektronika",
+  "body": "fizikanın elektronları və elektron lampalar, yarımkeçiricilər və onlardan istifadə edən sxemlər kimi elektron qurğuları öyrənən bölməsi.",
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronics ~ электроника ~ elektronik bilimi ~ elektronika"
+ },
+ {
+  "id": "electronic-signature",
+  "term": "electronic signature",
+  "ru": "электронная подпись",
+  "tr": "elektronik imza",
+  "az": "elektron imza",
+  "body": "<i>Bax</i>: <sc>DIGITAL SIGNATURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGITAL SIGNATURE",
+    "id": "digital-signature"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic signature ~ электронная подпись ~ elektronik imza ~ elektron imza"
+ },
+ {
+  "id": "electronic-spreadsheet",
+  "term": "electronic spreadsheet",
+  "ru": "электронная таблица",
+  "tr": "elektronik çizelge",
+  "az": "elektron cədvəl",
+  "body": "<i>Bax</i>: <sc>SPREADSHEET PROGRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPREADSHEET PROGRAM"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic spreadsheet ~ электронная таблица ~ elektronik çizelge ~ elektron cədvəl"
+ },
+ {
+  "id": "electronic-trading",
+  "term": "electronic trading",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC COMMERCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC COMMERCE",
+    "id": "electronic-commerce"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic trading"
+ },
+ {
+  "id": "electronic-wallet",
+  "term": "electronic wallet",
+  "aliases": [
+   "e-wallet"
+  ],
+  "ru": "электронный кошелёк",
+  "tr": "elektronik cüzdan",
+  "az": "elektron pulqabı",
+  "body": "elektron pulları özündə saxlamağa və elektron ödənişləri yerinə yetirməyə imkan verən ödəniş çipi (<sc>CHIP</sc>) olan smart-kart, yaxud başqa elektron daşıyıcı. “<i>Elektron pulqabı</i>” termini elektron pulların toplanması, saxlanması və köçürülməsi əməliyyatlarını yerinə yetirməyə imkan verən qurğulara və proqram təminatına da aid ola bilər. <i>Sin</i>: <sc>DIGITAL WALLET, E-WALLET;</sc> <i>Bax</i>: <sc>ELECTRONIC COMMERCE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DIGITAL WALLET",
+    "id": "digital-wallet"
+   },
+   {
+    "type": "synonym",
+    "text": "E-WALLET",
+    "id": "electronic-wallet"
+   },
+   {
+    "type": "see",
+    "text": "ELECTRONIC COMMERCE",
+    "id": "electronic-commerce"
+   }
+  ],
+  "page": 261,
+  "pdf_page": 262,
+  "head": "electronic wallet (= e-wallet) ~ электронный кошелёк ~ elektronik cüzdan ~ elektron pulqabı"
+ },
+ {
+  "id": "electrophotographic-printers",
+  "term": "electrophotographic printers",
+  "ru": "электрофотографические принтеры",
+  "tr": "elektrofotografik yazıcılar",
+  "az": "elektrofotoqrafik printerlər",
+  "body": "lazerli, işıqşüalandıran diod, maye-kristal və ionçöküntülü elektrostatik printerlərin aid olduğu çap qurğularının kateqoriyası. Onların əsas komponenti kağızda çap ediləcək görüntünü özünə köçürən elektrostatik yüklü barabandır. Bu yük boyaq hissəciklərini barabana çəkir ki, onlar da sonradan kağıza köçürülür. <i>Elektrofotoqrafik printerlərin</i> müxtəlif tipləri bir-birindən, əsasən, yükün barabanın üzərinə köçürülməsi üsulu ilə fərqlənir. <i>Bax</i>: <sc>ION-DEPOSITION PRINTER, LAZER PRINTER, LCD PRINTER, LED PRINTER.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ION-DEPOSITION PRINTER",
+    "id": "ion-deposition-printer"
+   },
+   {
+    "type": "see",
+    "text": "LAZER PRINTER"
+   },
+   {
+    "type": "see",
+    "text": "LCD PRINTER",
+    "id": "lcd-printer"
+   },
+   {
+    "type": "see",
+    "text": "LED PRINTER",
+    "id": "led-printer"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrophotographic printers ~ электрофотографические принтеры ~ elektrofotografik yazıcılar ~ elektrofotoqrafik printerlər"
+ },
+ {
+  "id": "electrophotography",
+  "term": "electrophotography",
+  "ru": "электрофотографирование",
+  "tr": "elektrofotografik baskı",
+  "az": "elektrofotoqrafiya",
+  "body": "elektrostatik yüklər vasitəsilə fotoqrafik görüntülərin alınması. <i>Elektrofotoqrafiyadan</i> üzçıxaran qurğularda və lazerli printerlərdə istifadə olunur. <i>Sin</i>: <sc>XEROGRAPHY;</sc> <i>Bax</i>: <sc>HEATER, TONER</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "XEROGRAPHY",
+    "id": "xerography"
+   },
+   {
+    "type": "see",
+    "text": "HEATER"
+   },
+   {
+    "type": "see",
+    "text": "TONER",
+    "id": "toner"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrophotography ~ электрофотографирование ~ elektrofotografik baskı ~ elektrofotoqrafiya"
+ },
+ {
+  "id": "electroplating",
+  "term": "electroplating",
+  "ru": "гальванопокрытие",
+  "tr": "elektrokaplama",
+  "az": "elektroörtmə, qalvanoörtmə",
+  "body": "elektrolizin köməyi ilə bir materialı başqası ilə örtmə texnologiyası; adətən, elektron komponentlərin üzərinə nazik qat çəkmək üçün istifadə edilir; məsələn, iki mis mili xlorlu gümüş məhluluna saldıqda və onların arasından sabit cərəyan buraxdıqda mənfi yüklənmiş milin üzərinə gümüş qatı çökəcək.",
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electroplating ~ гальванопокрытие ~ elektrokaplama ~ elektroörtmə, qalvanoörtmə"
+ },
+ {
+  "id": "electrostatic",
+  "term": "electrostatic",
+  "ru": "электростатический",
+  "tr": "elektrostatik",
+  "az": "elektrostatik",
+  "body": "obyektin malik olduğu elektrik yükü haqqında işlədilən termin. Belə yüklər tozu üzçıxaran qurğunun, lazerli printerin fotokeçirici barabanının səthinə və ya boyaq hissəciklərinə çəkir, eləcə də bəzi planşet plotterlərdə informasiya daşıyıcısını tərpənməz vəziyyətdə saxlayır. <i>Bax</i>: <sc>ELECTROSTATIC PLOTTER, STATIC.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROSTATIC PLOTTER",
+    "id": "electrostatic-plotter"
+   },
+   {
+    "type": "see",
+    "text": "STATIC",
+    "id": "static"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrostatic ~ электростатический ~ elektrostatik ~ elektrostatik"
+ },
+ {
+  "id": "electrostatic-discharge",
+  "term": "electrostatic discharge",
+  "ru": "электростатический разряд",
+  "tr": "elektrostatik boşalma",
+  "az": "elektrostatik boşalma",
+  "body": "statik elektrik yüklərinin boşalması. Çox zaman elektrostatik yüklənmiş obyektə əllə toxunduqda <i>elektrostatik boşalma</i> baş verir.",
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrostatic discharge ~ электростатический разряд ~ elektrostatik boşalma ~ elektrostatik boşalma"
+ },
+ {
+  "id": "electrostatic-plotter",
+  "term": "electrostatic plotter",
+  "ru": "электростатический графопостроитель",
+  "tr": "elektrostatik çizici",
+  "az": "elektrostatik plotter",
+  "body": "görüntünü kağız üzərində qələmlə cizgilər çəkmək yolu ilə deyil, nöqtəli rastr əsasında formalaşdıran plotter növü. Standart plotterlər məlum koordinatlar üzrə cizgilər çəkən vektor qurğular olsa da, <i>elektrostatik plotterlər</i> görüntünü elektrostatik örtüklü kağıza köçürür (vurur). Bundan sonra boyaq hissəcikləri vurulmuş nöqtələr özlərinə cəzb olunmaqla kağız boyaq maddəsində emal olunur və görüntünün yaranması başa çatır. Bu anlamda <i>elektrostatik plotterlər</i> funksional olaraq ənənəvi plotterlərdən daha çox lazerli printerlərə oxşayır. <i>Elektrostatik plotterlər</i> iri, mürəkkəb şəkilləri qələmli plotterlərdən təxminən 50 dəfə tez yarada bilir, buna görə də onlar baha olur. <i>Tut</i>: <sc>PEN PLOTTER</sc>; <i>Bax</i>: <sc>PLOTTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PEN PLOTTER",
+    "id": "pen-plotter"
+   },
+   {
+    "type": "see",
+    "text": "PLOTTER",
+    "id": "plotter"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrostatic plotter ~ электростатический графопостроитель ~ elektrostatik çizici ~ elektrostatik plotter"
+ },
+ {
+  "id": "electrostatic-printer",
+  "term": "electrostatic printer",
+  "ru": "электростатический принтер",
+  "tr": "elektrostatik yazıcı",
+  "az": "elektrostatik printer",
+  "body": "<i>Bax</i>: <sc>ELECTROSTATIC PLOTTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROSTATIC PLOTTER",
+    "id": "electrostatic-plotter"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "electrostatic printer ~ электростатический принтер ~ elektrostatik yazıcı ~ elektrostatik printer"
+ },
+ {
+  "id": "elegant",
+  "term": "elegant",
+  "ru": "красивый, изящный",
+  "tr": "zarif",
+  "az": "gözəl, zərif",
+  "body": "heyran etməyə və örnək olmağa layiq olan proqram və ya alqoritm haqqında işlədilən ifadə. <i>Gözəl</i> dedikdə, adətən, sadəliyin, yığcamlığın, effektivliyin və incəliyin bir-biri ilə uzlaşması nəzərdə tutulur. <i>Bax</i>: <sc>EFFICIENCY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EFFICIENCY",
+    "id": "efficiency"
+   }
+  ],
+  "page": 262,
+  "pdf_page": 263,
+  "head": "elegant ~ красивый, изящный ~ zarif ~ gözəl, zərif"
+ },
+ {
+  "id": "element",
+  "term": "element",
+  "ru": "элемент",
+  "tr": "eleman",
+  "az": "element",
+  "body": "kompüter terminologiyasında: müəyyən verilənlər yığınının avtonom komponenti kimi təsvir edilə bilən hər hansı obyekt; məsələn, verilənlər <i>elementi</i> daha geniş verilənlər yığınının (simvolların, ədədlərin, massivlərin, verilənlər bazasının yazılarının) xarakteristikası və ya xassələrinə malik olan informasiya hissəsidir; görüntü <i>elementi</i> (piksel) kompüterin ekranında ayrıca nöqtədir; çap <i>elementi</i> printerin relyefli literlərdən ibarət komponentidir. <i>Bax</i>: <sc>DAISY WHEEL, DATA ELEMENT, GRAPHICS PRIMITIVE, PIXEL, THIMBLE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DAISY WHEEL",
+    "id": "daisy-wheel"
+   },
+   {
+    "type": "see",
+    "text": "DATA ELEMENT",
+    "id": "data-element"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICS PRIMITIVE",
+    "id": "graphics-primitive"
+   },
+   {
+    "type": "see",
+    "text": "PIXEL",
+    "id": "pixel"
+   },
+   {
+    "type": "see",
+    "text": "THIMBLE",
+    "id": "thimble"
+   }
+  ],
+  "page": 263,
+  "pdf_page": 264,
+  "head": "element ~ элемент ~ eleman ~ element"
+ },
+ {
+  "id": "elephants-ear",
+  "term": "elephant's ear",
+  "body": "(<i>slenq</i>) <b>fil qulağı</b>; @ simvolu. <i>Bax</i>: <sc>AT SIGN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AT SIGN",
+    "id": "at-sign"
+   }
+  ],
+  "page": 263,
+  "pdf_page": 264,
+  "head": "elephant's ear"
+ },
+ {
+  "id": "elite",
+  "term": "elite",
+  "ru": "элита",
+  "tr": "elit",
+  "az": "elit",
+  "body": "bir düymə 12 simvol sıxlığı ilə çap edilən şrift ölçüsü; çünki belə şriftin simvollarının eni dəyişməz olur. Adətən, <i>elit</i> şriftinin simvollarının hündürlüyü 10 punkt olur. Bununla belə, bəzi hallarda <i>elite</i> terminindən konkret şrifti (məsələn, Courier kimi) göstərmək üçün də istifadə edilir ki, onların da ölçüləri başqa ola bilər. <i>Bax</i>: <sc>PICA, POINT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PICA",
+    "id": "pica"
+   },
+   {
+    "type": "see",
+    "text": "POINT",
+    "id": "point"
+   }
+  ],
+  "page": 263,
+  "pdf_page": 264,
+  "head": "elite ~ элита ~ elit ~ elit"
+ },
+ {
+  "id": "eliza",
+  "term": "ELIZA",
+  "body": "1964–66-cı illərdə Massaçusets Texnologiya İnstitutunda (<sc>MIT</sc>) Cozef Veyzenbaum (Joseph Weizenbaum) tərəfindən yazılmış məşhur kompüter proqramı. Aktiv dinləmə texnikası əsasında işləyən proqram psixoterapevtlə dialoqu təqlid (parodiya) edirdi. Proqram Bernard Şou'nun “Piqmalion” pyesinin qəhrəmanı Eliza Dulitl'ın şərəfinə adlandırılıb (pyesin qəhrəmanına “ali sinif insanların” dilində danışmaq öyrədilirdi). Proqram çox zaman, sadəcə, istifadəçinin fikirlərini başqa şəkildə ifadə edirdi; məsələn: “Mənim <i>başım ağrıyır</i>” – “Niyə deyirsiniz ki, <i>başınız ağrıyır</i>?”, yaxud “Atamın məndən xoşu gəlmir” cümləsinə Eliza “ata” sözünü əsas götürərək “Ailənizdə daha kimin sizdən xoşu gəlmir?” kimi reaksiya verirdi.",
+  "figures": [
+   "E-12",
+   "p264-2"
+  ],
+  "page": 263,
+  "pdf_page": 264,
+  "head": "ELIZA"
+ },
+ {
+  "id": "ellipsis",
+  "term": "ellipsis",
+  "ru": "многоточие",
+  "tr": "üç nokta",
+  "az": "üçnöqtə",
+  "body": "adətən, yarımçıqlığı (tamamlanmamanı) bildirmək üçün istifadə olunan üç nöqtədən ibarət qrup (...). Çap mətnində bir və ya bir neçə sözün buraxıldığını göstərir. Qrafik interfeysli proqram məhsullarında menyu komandasının sonundakı <i>üçnöqtə</i> onu göstərir ki, o, seçildikdə dialoq pəncərəsi açılacaq. Proqramlaşdırma dilləri üzrə soraqçalarda və tətbiqi proqramların istifadəçi üçün təlimatlarında <i>üçnöqtədən</i> deyimin, funksiyanın və ya komandanın sintaksisinin təsvirində sintaksisin müəyyən elementlərinin təkrarlana bilməsini göstərmək üçün istifadə edilə bilər. <i>Bax</i>: <sc>DIALOG BOX, SYNTAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIALOG BOX",
+    "id": "dialog-box"
+   },
+   {
+    "type": "see",
+    "text": "SYNTAX",
+    "id": "syntax"
+   }
+  ],
+  "page": 263,
+  "pdf_page": 264,
+  "head": "ellipsis ~ многоточие ~ üç nokta ~ üçnöqtə"
+ },
+ {
+  "id": "em64t",
+  "term": "EM64T",
+  "expansion": "Extended Memory 64 Technology",
+  "body": "Intel şirkətinin Xeon prosessorunda yaddaşın ünvanlanması üçün tətbiq olunan texnologiya.",
+  "page": 263,
+  "pdf_page": 264,
+  "head": "EM64T (Extended Memory 64 Technology)"
+ },
+ {
+  "id": "emacs",
+  "term": "Emacs",
+  "body": "(“<b>e</b>ditor <b>mac</b>ro<b>s</b>”) əsasən, klaviatura komandaları ilə işləyən və mətnlərin yaradılması və redaktəsi üçün nəzərdə tutulmuş güclü mətn redaktoru. Bugün <i>GNU Emacs</i> və <i>XEmacs</i> variantları daha geniş yayılıb. Hər iki proqram sərbəst (havayı) yayılır. Veb-ünvanı: <i>www.gnu.org/software/emacs.</i>",
+  "figures": [
+   "p265-1",
+   "E-13"
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "Emacs"
+ },
+ {
+  "id": "email",
+  "term": "Email",
+  "aliases": [
+   "e-mail"
+  ],
+  "pron": "i-meyl",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC MAIL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC MAIL",
+    "id": "electronic-mail"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "Email (= e-mail) <i-meyl>"
+ },
+ {
+  "id": "embarcadero-delphi",
+  "term": "Embarcadero Delphi",
+  "body": "<i>Bax</i>: <sc>DELPHI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DELPHI",
+    "id": "delphi"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "Embarcadero Delphi"
+ },
+ {
+  "id": "embedded",
+  "term": "embedded",
+  "ru": "встроенный",
+  "tr": "gömülü",
+  "az": "gömülü",
+  "body": "proqram təminatında: başqa bir proqram kodunun içərisinə yerləşdirilmiş xüsusi kod və ya komandalar; məsələn, <i>gömülü</i> çap komandaları çapa verilən sənədin formatının (biçiminin) idarəedilməsi üçün sənəddə yerləşdirilmiş kodlardır. <i>Gömülü</i> assembler kodu C kimi yüksək səviyyəli dildə yazılmış proqramda yerləşdirilmiş assembler dilindəki komanda, funksiya və ya altproqramdır. <i>Gömülü</i> koddan proqramın çalışma sürətini və ya səmərəliliyini artırmaq və ya yüksək səviyyəli dillərdə olmayan imkanları gerçəkləşdirmək üçün istifadə edilir. Aparat təminatında: başqa bir qurğunun tərkibində fəaliyyət göstərən (yəni ona inteqrasiya olunmuş) xüsusi təyinatlı qurğu (məsələn, <i>gömülü</i> kompüter).",
+  "page": 264,
+  "pdf_page": 265,
+  "head": "embedded ~ встроенный ~ gömülü ~ gömülü"
+ },
+ {
+  "id": "emc",
+  "term": "EMC",
+  "body": "<i>Bax</i>: <sc>ELECTROMAGNETIC COMPATIBILITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROMAGNETIC COMPATIBILITY",
+    "id": "electromagnetic-compatibility"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "EMC"
+ },
+ {
+  "id": "em-dash",
+  "term": "em dash",
+  "ru": "длинное тире",
+  "tr": "uzun tire",
+  "az": "uzun tire",
+  "body": "adətən, cümlədə fikrin istiqamətini (gedişini) dəyişdirmək və ya kəsmək, eləcə də aydınlaşdırıcı şərhi seçdirmək üçün istifadə olunan durğu işarəsi (––). Bu ingilis terminində bəzi şriftlərdə baş M hərfinin eninə bərabər olan mətbəə ölçüsü vahidinin adından (em) istifadə olunub; eynienli (<sc>MONOSPACE</sc>) şriftlərdə <i>uzun tireni</i> göstərmək üçün çox zaman iki ardıcıl defisdən istifadə olunur. <i>Bax</i>: <sc>DASH</sc>; <i>Tut</i>: <sc>EN DASH, HYPHEN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DASH",
+    "id": "dash"
+   },
+   {
+    "type": "compare",
+    "text": "EN DASH",
+    "id": "en-dash"
+   },
+   {
+    "type": "compare",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "em dash ~ длинное тире ~ uzun tire ~ uzun tire"
+ },
+ {
+  "id": "emf",
+  "term": "EMF",
+  "body": "<i>Bax</i>: <sc>ELECTROMOTIVE FORCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROMOTIVE FORCE",
+    "id": "electromotive-force"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "EMF"
+ },
+ {
+  "id": "emitter",
+  "term": "emitter",
+  "ru": "эмиттер",
+  "tr": "emetör",
+  "az": "emitter",
+  "body": "tranzistorda (<sc>TRANSISTOR</sc>) yük daşıyıcılarının mənbəyi olan hissə. <i>Bax</i>: <sc>BASE, COLLECTOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASE",
+    "id": "base"
+   },
+   {
+    "type": "see",
+    "text": "COLLECTOR",
+    "id": "collector"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "emitter ~ эмиттер ~ emetör ~ emitter"
+ },
+ {
+  "id": "emm",
+  "term": "EMM",
+  "body": "<i>Bax</i>: <sc>EXPANDED MEMORY MANAGER</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANDED MEMORY MANAGER",
+    "id": "expanded-memory-manager"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "EMM"
+ },
+ {
+  "id": "e-money",
+  "term": "e-money",
+  "ru": "э-деньги",
+  "tr": "e-para",
+  "az": "e-pul",
+  "body": "İnternet üzərindən həyata keçirilən pul əməliyyatları üçün işlədilən ümumi termin. <i>Sin</i>: <sc>ELECTRONIC MONEY</sc>; <i>Bax</i>: <sc>ELECTRONIC WALLET</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ELECTRONIC MONEY",
+    "id": "electronic-money"
+   },
+   {
+    "type": "see",
+    "text": "ELECTRONIC WALLET",
+    "id": "electronic-wallet"
+   }
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "e-money ~ э-деньги ~ e-para ~ e-pul"
+ },
+ {
+  "id": "emoticon",
+  "term": "emoticon",
+  "ru": "эмотикон",
+  "tr": "emotikon",
+  "az": "emotikon",
+  "body": "(<i>slenq</i>) <b>emot</b>ion + <b>icon</b>; elektron yazışmalarda emosiyaları bildirmək üçün çox zaman sözlərin yerinə istifadə olunan simvollar ardıcıllığı. <i>Emotikonlarda</i> istifadə olunan hər simvolun öz anlamı var: iki nöqtə gözü, defis burnu, mötərizə ağzı bildirir. Aşağıda geniş istifadə olunan <i>emotikonlardan</i> bəziləri göstərilib. <i>Bax</i>: <sc>SMILEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SMILEY",
+    "id": "smiley"
+   }
+  ],
+  "figures": [
+   "p266-1"
+  ],
+  "page": 264,
+  "pdf_page": 265,
+  "head": "emoticon ~ эмотикон ~ emotikon ~ emotikon"
+ },
+ {
+  "id": "ems",
+  "term": "EMS",
+  "pron": "ye-em-es",
+  "body": "<b>1.</b> (<b>Expanded Memory Specification</b> ~ <b>спецификация расширенной памяти</b> ~ <b>genişletilmiş bellek</b> <b>belirtimi</b> ~ <b>genişləndirilmiş yaddaş spesifikasiyası</b>) IBM PC sistemlərində yaddaşın genişləndirilməsi üsulunun təsviri; bəzən <i>LIM EMS</i> kimi göstərilir, çünki bu üsul Lotus/ Intel/Microsoft triumviratı tərəfindən işlənib hazırlanıb. Intel şirkətinin 80x86 prosessorlarının “real rejim” arxitekturası kompüterin erişiləbilən yaddaşının maksimal həcmini 1 Mbaytla məhdudlaşdırır. IBM PC'nin arxitekturası isə bu fəzanı (sahəni) daha da daraldaraq 640 Kbayt edir. <i>EMS</i> spesifikasiyası bu məhdudiyyətlərdən yayınmağa imkan verir: o, bir neçə 16-kilobaytlıq operativ yaddaş banklarından ibarət olan yaddaş lövhələri (kartları) ilə işləyə bilir ki, onları da proqram yolu ilə qoşmaq və ya açmaq mümkündür. Mərkəzi prosessor belə kartlarda yaddaşı adi yolla ünvanlaya bilmir, ancaq hər bir bankı (və ya səhifəni) prosessorun ünvan fəzasında göstərmək olur. <i>Tut</i>: <sc>CONVENTIONAL MEMORY, EXTENDED MEMORY</sc>. <b>2.</b> (<b>Enhanced Messaging Service</b> ~ <b>служба передачи расширенных сообщений</b> ~ <b>gelişmiş mesaj servisi</b> ~ <b>genişləndirilmiş mesaj xidməti</b>) məlumatların ötürülməsi üçün Samsung, Ericsson, Motorola, Siemens, Alcatel və bir neçə başqa şirkət tərəfindən qəbul edilmiş standart. GSM, TDMA və CDMA standartında işləyən mobil telefonlar üçün SMS standartının genişlənməsidir. <i>EMS</i> texnologiyası SMS və MMS arasında aralıq texnologiyadır, hazırda tamamilə MMS ilə əvəz olunub. <i>EMS</i>-i dəstəkləyən telefonlarda formatlanmış, eləcə də şəkilli mətnlər göndərmək və almaq olur. <i>Tut</i>: <sc>MMS, SMS</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CONVENTIONAL MEMORY",
+    "id": "conventional-memory"
+   },
+   {
+    "type": "compare",
+    "text": "EXTENDED MEMORY",
+    "id": "extended-memory"
+   },
+   {
+    "type": "compare",
+    "text": "MMS",
+    "id": "mms"
+   },
+   {
+    "type": "compare",
+    "text": "SMS",
+    "id": "sms"
+   }
+  ],
+  "page": 265,
+  "pdf_page": 266,
+  "head": "EMS <ye-em-es>"
+ },
+ {
+  "id": "em-space",
+  "term": "em space",
+  "ru": "длинный пробел, длинная шпация",
+  "tr": "em boşluğu",
+  "az": "uzun boşluq, uzun şpasiya",
+  "body": "ölçüsü şriftin punktla ölçüsünə bərabər olan sözlərarası boşluq; məsələn: 12-punktlu şriftdə bu, eni 12 punkt olan boşluq olacaq. İngilis dilindəki adı (<i>em space</i>) onunla izah olunur ki, bəzi şriftlərdə belə boşluğun ölçüsü baş M hərfinin eninə bərabər olur. <i>Tut</i>: <sc>EN SPACE, FIXED SPACE, THIN SPACE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "EN SPACE",
+    "id": "en-space"
+   },
+   {
+    "type": "compare",
+    "text": "FIXED SPACE",
+    "id": "fixed-space"
+   },
+   {
+    "type": "compare",
+    "text": "THIN SPACE",
+    "id": "thin-space"
+   }
+  ],
+  "page": 265,
+  "pdf_page": 266,
+  "head": "em space ~ длинный пробел, длинная шпация ~ em boşluğu ~ uzun boşluq, uzun şpasiya"
+ },
+ {
+  "id": "emulator",
+  "term": "emulator",
+  "ru": "эмулятор",
+  "tr": "öykünücü",
+  "az": "təqlidçi, emulyator",
+  "body": "hər hansı qurğuya, məsələn, kompüterə, başqa bir qurğunun işini yamsılamağa (imitasiya etməyə) imkan verən aparat və ya proqram vasitəsi. <i>Emulyatorlardan</i> yeni kompüterlərin yaradılmasında istifadə olunur: onların köməyi ilə mövcud aparat və proqram vasitələri hazırlanmaqda olan kompüterlərin modelini qurur. Bundan başqa, <i>emulyatorlardan</i> rabitə sistemlərində hər hansı qəbuledici və ya verici qurğuları imitasiya etmək məqsədilə də istifadə olunur. <i>Bax</i>: <sc>HARDWARE, SOFTWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARDWARE",
+    "id": "hardware"
+   },
+   {
+    "type": "see",
+    "text": "SOFTWARE",
+    "id": "software"
+   }
+  ],
+  "page": 265,
+  "pdf_page": 266,
+  "head": "emulator ~ эмулятор ~ öykünücü ~ təqlidçi, emulyator"
+ },
+ {
+  "id": "enable",
+  "term": "enable",
+  "ru": "разрешать, включать",
+  "tr": "etkinlemek",
+  "az": "oldurmaq",
+  "body": "öncədən qoyulmuş qadağanı götürmək. Bu termin, adətən, sistemdə və ya proqramda hər hansı imkanın “oyadılmasını” və ya bərpasını nəzərdə tutur; məsələn, şəbəkə administratoru şəbəkədə olan və texniki xidmətin göstərilməsi səbəbindən bağladılmış printerdə çapa izin verə bilər. <i>Tut</i>: <sc>DISABLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DISABLE",
+    "id": "disable"
+   }
+  ],
+  "page": 265,
+  "pdf_page": 266,
+  "head": "enable ~ разрешать, включать ~ etkinlemek ~ oldurmaq"
+ },
+ {
+  "id": "encapsulated-postscript",
+  "term": "Encapsulated PostScript",
+  "expansion": "EPS",
+  "body": "PostScript dilinin asılı olmayan obyekt kimi istifadə edilə bilən komandalar yığını (toplusu). Bu o deməkdir ki, <i>EPS</i> formatlı görüntünü masaüstü nəşriyyat sisteminin PostScript qurğusuna göndərmək və çap etmək olar. Yüksəkkeyfiyyətli qrafik obyektlərin bir çox paketlərinin tərkibində şəkilləri formalaşdırmaq üçün <i>EPS</i> formatlı görüntülər olur. <i>Bax</i>: <sc>POSTSCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POSTSCRIPT",
+    "id": "postscript"
+   }
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "Encapsulated PostScript (EPS)"
+ },
+ {
+  "id": "encapsulation",
+  "term": "encapsulation",
+  "ru": "инкапсуляция",
+  "tr": "kapsülleme",
+  "az": "kapsullama",
+  "body": "obyekt-yönlü proqramlaşdırmada: obyekti təşkil edən komponentlərin (metodların və xassələrin) proqramın qalan hissəsindən gizlədilməsi mexanizmi. Belə ki, həmin komponentlərə yalnız obyektin daxilindən müraciət etmək olur. Polimorfizm (<sc>POLYMORPHISM</sc>), irsilik (<sc>INHERITANCE</sc>) və verilənlərin abstraksiyası (<sc>DATA ABSTRACTION</sc>) ilə yanaşı, <i>kapsullama</i> da obyekt-yönlü proqramlaşdırmanın mühüm alətidir. <i>Bax</i>: <sc>INHERITANCE, OBJECT INTERFACE, OOP, POLYMORPHISM.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INHERITANCE",
+    "id": "inheritance"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT INTERFACE"
+   },
+   {
+    "type": "see",
+    "text": "OOP",
+    "id": "object-oriented-programming"
+   },
+   {
+    "type": "see",
+    "text": "POLYMORPHISM",
+    "id": "polymorphism"
+   }
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "encapsulation ~ инкапсуляция ~ kapsülleme ~ kapsullama"
+ },
+ {
+  "id": "encipher",
+  "term": "encipher",
+  "ru": "шифровать",
+  "tr": "şifrelemek",
+  "az": "şifrləmək",
+  "body": "<i>Bax</i>: <sc>ENCRYPTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENCRYPTION",
+    "id": "encryption"
+   }
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "encipher ~ шифровать ~ şifrelemek ~ şifrləmək"
+ },
+ {
+  "id": "encode",
+  "term": "encode",
+  "ru": "кодировать",
+  "tr": "kodlamak",
+  "az": "kodlaşdırmaq",
+  "body": "<b>1.</b> Verilənlərin qorunması terminologiyasında: şifrləmək. <i>Bax</i>: <sc>ENCRYPTION</sc>; <i>Tut</i>: <sc>DECODE</sc>. <b>2.</b> Proqramlaşdırmada: çox zaman C++ dilində verilmiş bu nümunədə <code>A</code> sinfi metodunu <i>kapsullayır</i>, xarici interfeys isə həyata keçirilir. formanı dəyişməklə koda çevirmək; məsələn: onluq ədədi ikilik koda çevirmək. <i>Bax</i>: <sc>BINARY-CODED DECIMAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENCRYPTION",
+    "id": "encryption"
+   },
+   {
+    "type": "compare",
+    "text": "DECODE"
+   },
+   {
+    "type": "see",
+    "text": "BINARY-CODED DECIMAL",
+    "id": "binary-coded-decimal"
+   }
+  ],
+  "figures": [
+   "p267-1"
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "encode ~ кодировать ~ kodlamak ~ kodlaşdırmaq"
+ },
+ {
+  "id": "encryption",
+  "term": "encryption",
+  "ru": "шифрование",
+  "tr": "şifreleme",
+  "az": "şifrləmə",
+  "body": "informasiyanın başqalarından gizlədilməsi üçün şəklinin dəyişdirilməsi; xüsusən informasiyanın ötürülməsi və ya onun daşınabilən maqnit daşıyıcısında saxlanması zamanı verilənləri icazəsiz baxışdan və ya istifadədən qorumaq məqsədilə tətbiq olunur. <i>Şifrləmə</i> prosesi, adətən, müəyyən açar üzərində qurulur: bu açarı bilmədən informasiyanın kodunu çözmək (şifrini açmaq) olmaz. ABŞ'in Milli Standartlar Bürosu (U.S. National Bureau of Standards) çox mürəkkəb <i>şifrləmə</i> standartı DES (Data Encryption Standard) işləyib hazırlayıb ki, o da sənədin praktik olaraq qeyri-məhdud üsullarla qorunmasını təmin edir. <i>Bax</i>: <sc>CRYPTOGRAPHY, DATA ENCRYPTION STANDARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRYPTOGRAPHY",
+    "id": "cryptography"
+   },
+   {
+    "type": "see",
+    "text": "DATA ENCRYPTION STANDARD",
+    "id": "data-encryption-standard"
+   }
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "encryption ~ шифрование ~ şifreleme ~ şifrləmə"
+ },
+ {
+  "id": "end",
+  "term": "end",
+  "body": "<b>1.</b> Bəzi proqramlaşdırma dillərində: ayrıca proqram strukturunun sonunu göstərən açar söz; məsələn, BASIC dilində <i>END</i> açar sözü kompüterə proqramın işini durdurmağı bildirir. Pascal dilində <i>END</i> açar sözü BEGIN ilə başlayan deyimlər blokunun sonunu göstərir. <b>2.</b> Klaviaturada kursoru cari sətrin sonuna keçirən klaviş (<sc>END KEY</sc>). Bəzi mətn prosessorlarında &lt;Ctrl+End&gt; kom- <code>Aa</code>, <code>Ab</code> xassələrini və <code>Do_Something a</code>, <code>b</code> və <code>ReturnSomething</code> vasitəsilə binasiyası kursoru sənədin sonuna aparır. <i>Tut</i>: <sc>HOME</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HOME",
+    "id": "home-2"
+   }
+  ],
+  "page": 266,
+  "pdf_page": 267,
+  "head": "end"
+ },
+ {
+  "id": "en-dash",
+  "term": "en dash",
+  "ru": "короткое тире, дефис",
+  "tr": "kısa tire",
+  "az": "qısa tire, defis",
+  "body": "sətirdən-sətrə keçirmək işarəsi kimi və ya mürəkkəb sözün elementlərini ayırmaq üçün (məsələn, “ağ-qara”) istifadə olunan durğu işarəsi (-). <i>“En dash”</i> termini mətbəə ölçü vahidinin adından (en) götürülüb ki, o da oxşar mətbəə vahidinin (em) yarısına bərabərdir. <i>Bax</i>: <sc>DASH</sc>; <i>Tut</i>: <sc>EM DASH, HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DASH",
+    "id": "dash"
+   },
+   {
+    "type": "compare",
+    "text": "EM DASH",
+    "id": "em-dash"
+   },
+   {
+    "type": "compare",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 267,
+  "pdf_page": 268,
+  "head": "en dash ~ короткое тире, дефис ~ kısa tire ~ qısa tire, defis"
+ },
+ {
+  "id": "end-key",
+  "term": "End key",
+  "ru": "клавиша End",
+  "tr": "End tuşu",
+  "az": "End klavişi",
+  "body": "çalışan proqramdan asılı olaraq, kursoru müəyyən mövqeyə (məsələn, mətn sətrinin sonuna, ekranın sonuna və ya faylın sonuna) hərəkət etdirən kursorun idarəedilməsi klavişi.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "End key ~ клавиша End ~ End tuşu ~ End klavişi"
+ },
+ {
+  "id": "endless-loop",
+  "term": "endless loop",
+  "body": "<i>Bax</i>: <sc>INFINITE LOOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INFINITE LOOP",
+    "id": "infinite-loop"
+   }
+  ],
+  "page": 267,
+  "pdf_page": 268,
+  "head": "endless loop"
+ },
+ {
+  "id": "end-mark",
+  "term": "end mark",
+  "ru": "маркер конца",
+  "tr": "son imi",
+  "az": "sonluq işarəsi",
+  "body": "müəyyən obyektin, məsələn, faylın və ya mətn prosessoru sənədinin sonunu bildirən simvol.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "end mark ~ маркер конца ~ son imi ~ sonluq işarəsi"
+ },
+ {
+  "id": "endnote",
+  "term": "endnote",
+  "ru": "сноска (в конце документа)",
+  "tr": "sonnot",
+  "az": "son qeyd",
+  "body": "sənədin, yaxud kitabın sonunda izah (qeyd). Adətən, mətn prosessorları haşiyələr və qeydlər arasında seçim etmək imkanı verir. <i>Tut</i>: <sc>FOOTNOTE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FOOTNOTE",
+    "id": "footnote"
+   }
+  ],
+  "page": 267,
+  "pdf_page": 268,
+  "head": "endnote ~ сноска (в конце документа) ~ sonnot ~ son qeyd"
+ },
+ {
+  "id": "end-of-file",
+  "term": "end-of-file",
+  "expansion": "EOF",
+  "ru": "конец файла",
+  "tr": "dosya sonu",
+  "az": "faylın sonu",
+  "body": "bəzən proqram tərəfindən faylın axırıncı baytında yerləşdirilən kod. <i>EOF</i> simvolu əməliyyat sisteminə verilənlərin sonunu bildirən nişandır. Bu gərəksiz görünə bilər, ancaq <i>EOF</i> simvolu faylın gerçək sonluğunu göstərdiyindən çox zaman faydalı olur: çünki fayl üçün tam sayda klaster ayrıldığından faylın həqiqi sonluğu klasterin ortasına düşdükdə həmin sonluq faylın fiziki sonluğu (faylın axırıncı klasterinin axırıncı baytı) ilə üst-üstə düşməyəcək. ASCII kodunda <i>EOF</i> simvolu onluq 26 (onaltılıq 1Ah) qiyməti ilə və ya Control+Z idarəedici simvolu ilə göstərilib.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "end-of-file (EOF) ~ конец файла ~ dosya sonu ~ faylın sonu"
+ },
+ {
+  "id": "end-of-text",
+  "term": "end-of-text",
+  "expansion": "ETX",
+  "ru": "конец текста",
+  "tr": "metin sonu",
+  "az": "mətnin sonu",
+  "body": "verilənlərin ötürülməsində mətn faylının sonunu göstərmək üçün istifadə olunan simvol. <i>Mətnin sonunun</i> göndərmə sonluğu simvolu (<sc>END-OF-TRANSMISSION, EOT</sc>) ilə üst-üstə düşməsi vacib deyil, çünki göndərilən mətnə (mətnin önünə və ya sonuna) çoxlu sayda xətalara nəzarət kodları və verilişin idarəedilməsi simvolları artırıla bilər. ASCII kodunda <i>ETX</i> simvolu onluq 3 (onaltılıq 03h) qiyməti ilə göstərilib.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "end-of-text (ETX) ~ конец текста ~ metin sonu ~ mətnin sonu"
+ },
+ {
+  "id": "end-of-transmission",
+  "term": "end-of-transmission",
+  "expansion": "EOT",
+  "ru": "конец передачи",
+  "tr": "iletim sonu",
+  "az": "göndərmənin sonu",
+  "body": "verilənlərin göndərilməsinin dayandırılmasını göstərən simvol. ASCII kodunda bu məqsədlə onluq qiyməti 4 (onaltılıq 04h) olan idarəetmə simvolundan istifadə edilir.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "end-of-transmission (EOT) ~ конец передачи ~ iletim sonu ~ göndərmənin sonu"
+ },
+ {
+  "id": "endpoint",
+  "term": "endpoint",
+  "ru": "конечная точка",
+  "tr": "uç nokta",
+  "az": "uc nöqtə",
+  "body": "vektor qrafikasında: düz xətt parçasının başlanğıcı və ya sonu. <i>Bax</i>: <sc>VECTOR GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VECTOR GRAPHICS",
+    "id": "vector-graphics"
+   }
+  ],
+  "page": 267,
+  "pdf_page": 268,
+  "head": "endpoint ~ конечная точка ~ uç nokta ~ uc nöqtə"
+ },
+ {
+  "id": "end-user",
+  "term": "end user",
+  "ru": "конечный пользователь",
+  "tr": "son kullanıcı",
+  "az": "son istifadəçi",
+  "body": "ənənəvi anlamda: kompüterdən çıxan informasiyanın nəzərdə tutulduğu kimsə; kompüterlərin son istifadəçiləri, yəni proqramların işlənib hazırlanması və ya proqramlaşdırma ilə məşğul olan şəxslərdən fərqli olaraq, kompüterlərdən və onların proqramlarından istifadə edən insanlar.",
+  "page": 267,
+  "pdf_page": 268,
+  "head": "end user ~ конечный пользователь ~ son kullanıcı ~ son istifadəçi"
+ },
+ {
+  "id": "energy-star",
+  "term": "Energy Star",
+  "body": "ABŞ hökumətinin Ətraf Mühitin Mühafizəsi Agentliyinin (Environmental Protection Agency, EPA) 1992-ci ildə “Energy Star” adı ilə dərc etdirdiyi tövsiyələrə uyğun olaraq, monitorların və fərdi kompüterlərin enerji sərfi. Bu tövsiyələrə görə, fərdi kompüter “yatma” rejimində 30 vatt'dan artıq enerji sərf etməməlidir. Bu proqramda iştirak könüllüdür. Bu tövsiyələrə əməl edən şirkət öz məhsullarını xüsusi işarə ilə damğalamaq (markalamaq) hüququ qazanır. <i>Bax</i>: <sc>GREEN PC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GREEN PC",
+    "id": "green-pc"
+   }
+  ],
+  "figures": [
+   "E-14"
+  ],
+  "page": 267,
+  "pdf_page": 268,
+  "head": "Energy Star"
+ },
+ {
+  "id": "engine",
+  "term": "engine",
+  "ru": "механизм",
+  "tr": "motor",
+  "az": "mexanizm",
+  "body": "<b>1.</b> Kompüter proqramının xüsusi texnikanı yerinə yetirən hissəsi. <i>Bax</i>: <sc>INFERENCE ENGINE, MONTE CARLO ENGINE, SEARCH ENGINE</sc>. <b>2.</b> Hər hansı qurğuda, məsələn, printerdə mexanizm.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INFERENCE ENGINE",
+    "id": "inference-engine"
+   },
+   {
+    "type": "see",
+    "text": "MONTE CARLO ENGINE"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH ENGINE",
+    "id": "search-engine"
+   }
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "engine ~ механизм ~ motor ~ mexanizm"
+ },
+ {
+  "id": "engineering-psychology",
+  "term": "engineering psychology",
+  "ru": "инженерная психология",
+  "tr": "mühendislik psikolojisi",
+  "az": "mühəndislik psixologiyası",
+  "body": "<i>Bax</i>: <sc>HUMAN ENGINEERING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HUMAN ENGINEERING",
+    "id": "human-engineering"
+   }
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "engineering psychology ~ инженерная психология ~ mühendislik psikolojisi ~ mühəndislik psixologiyası"
+ },
+ {
+  "id": "enhanced-graphics-adapter",
+  "term": "Enhanced Graphics Adapter",
+  "body": "<i>Bax</i>: <sc>EGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EGA",
+    "id": "ega"
+   }
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "Enhanced Graphics Adapter"
+ },
+ {
+  "id": "enhanced-keyboard",
+  "term": "enhanced keyboard",
+  "ru": "расширенная клавиатура",
+  "tr": "geliştirilmiş klavye",
+  "az": "təkmilləşdirilmiş klaviatura",
+  "body": "101 və ya 102 klavişdən ibarət olan klaviatura; IBM firması tərəfindən IBM PC AT kompüterlərinin sonrakı modelləri üçün işlənib hazırlanıb. Klaviaturanın bu tərtibatı PS/2 seriyası üçün standart olaraq qaldı və IBM-uyumlu klaviaturaların əksəriyyəti üçün “de-fakto” standarta çevrildi. Bu klaviaturanın (ilkin adı – Advanced Keyboard) özündən əvvəlki IBM klaviaturalarından əsas fərqləri bunlardır: əvvəlkilərdə olduğu kimi, sol tərəfdə 10 funksional klaviş yox, yuxarı qıraq boyunca 12 funksional klaviş var; &lt;Control&gt; və &lt;Alt&gt; klavişləri iki dənədir; klaviaturanın əsas bloku ilə rəqəm paneli arasında kursorun yerdəyişməsi və düzənləmə klavişləri qrupu nəzərdə tutulub. Başqa fərqlər bəzi klavişlərin (məsələn: &lt;Escape&gt; və &lt;Control&gt;) yerləşmə yerlərinin dəyişdirilməsi və bəzi klavişlərin (məsələn: &lt;Print Screen&gt;) başqa klavişlərlə kombinasiyalarının fəaliyyətlərinin dəyişdirilməsi ilə bağlıdır. Klavişlərinin düzümü və dizayn baxımından <i>təkmilləşdirilmiş klaviatura</i> Apple Extended Keyboard klaviaturasına oxşardır. <i>Bax</i>: <sc>KEYBOARD</sc>; <i>Tut</i>: <sc>AT KEYBOARD, PC/XT KEYBOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   },
+   {
+    "type": "compare",
+    "text": "AT KEYBOARD",
+    "id": "at-keyboard"
+   },
+   {
+    "type": "compare",
+    "text": "PC/XT KEYBOARD",
+    "id": "pcxt-keyboard"
+   }
+  ],
+  "figures": [
+   "E-15"
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "enhanced keyboard ~ расширенная клавиатура ~ geliştirilmiş klavye ~ təkmilləşdirilmiş klaviatura"
+ },
+ {
+  "id": "enhanced-messaging-service",
+  "term": "Enhanced Messaging Service",
+  "body": "<i>Bax</i>: <sc>EMS (2).</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EMS (2)",
+    "id": "ems"
+   }
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "Enhanced Messaging Service"
+ },
+ {
+  "id": "enhanced-small-device-interface",
+  "term": "Enhanced Small Device Interface",
+  "body": "<i>Bax</i>: <sc>ESDI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ESDI",
+    "id": "esdi"
+   }
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "Enhanced Small Device Interface"
+ },
+ {
+  "id": "eniac",
+  "term": "ENIAC",
+  "expansion": "Electronic Numerical Integrator And Calculator",
+  "body": "1946-cı ildə ABŞ ordusunun sifarişi ilə Ballistik tədqiqatlar laboratoriyasında atəş cədvəllərini hesablamaq üçün yaradılmış elektron hesablayıcı maşın. <i>ENIAC</i> ən müxtəlif məsələləri həll edə bilmək üçün yenidən proqramlaşdırıla bilən ilk genişmiqyaslı, elektron, rəqəmsal kompüter idi. Kompüterin arxitekturası 1943-cü ildə Pensilvaniya Universitetinin alimləri Con Presper Ekert (J. Presper Eckert ) və Con Uilyam Moçli (John Mauchly) tərəfindən işlənib hazırlanmışdı. <i>ENIAC</i>'da komponent bazasının əsası kimi vakuum lampalarından istifadə olunub. Kompleksə ümumilikdə 17468 lampa, 7200 silisium diod, 1500 rele, 70000 rezistor və 10000 kondensator daxil idi. Onun işləməsi üçün 150 kVt güc tələb olunurdu. Hesablamalar onluq sistemdə aparılırdı və 1 saniyədə 300 vurma əməli, yaxud 5000 toplama əməli yerinə yetirilirdi. Çəkisi 30 ton olan bu maşın təxminən 167 m² sahə tuturdu. İlk əsl EHM hesab olunan <i>ENIAC</i> 1955-ci ilə kimi istifadədə olub.",
+  "figures": [
+   "p270-1",
+   "p270-2",
+   "E-16"
+  ],
+  "page": 268,
+  "pdf_page": 269,
+  "head": "ENIAC (Electronic Numerical Integrator And Calculator)"
+ },
+ {
+  "id": "e-notation",
+  "term": "E notation",
+  "ru": "экспоненциальное представление",
+  "tr": "E gösterimi",
+  "az": "E notasiyası, E yazılışı",
+  "body": "<i>Bax</i>: <sc>FLOATING-POINT NOTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOATING-POINT NOTATION",
+    "id": "floating-point-notation"
+   }
+  ],
+  "page": 269,
+  "pdf_page": 270,
+  "head": "E notation ~ экспоненциальное представление ~ E gösterimi ~ E notasiyası, E yazılışı"
+ },
+ {
+  "id": "enq",
+  "term": "ENQ",
+  "body": "<i>Bax</i>: <sc>ENQUIRY CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENQUIRY CHARACTER",
+    "id": "enquiry-character"
+   }
+  ],
+  "page": 269,
+  "pdf_page": 270,
+  "head": "ENQ"
+ },
+ {
+  "id": "enqueue",
+  "term": "enqueue",
+  "ru": "ставить в очередь",
+  "tr": "kuyruğa sokmak",
+  "az": "növbəyə qoymaq",
+  "body": "növbə tipli verilənlər strukturunda: elementin növbəyə əlavə olunması. <i>Bax</i>: <sc>DEQUEUE, QUEUE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEQUEUE",
+    "id": "dequeue"
+   },
+   {
+    "type": "see",
+    "text": "QUEUE",
+    "id": "queue"
+   }
+  ],
+  "page": 269,
+  "pdf_page": 270,
+  "head": "enqueue ~ ставить в очередь ~ kuyruğa sokmak ~ növbəyə qoymaq"
+ },
+ {
+  "id": "enquiry-character",
+  "term": "enquiry character",
+  "expansion": "ENQ",
+  "ru": "символ запроса",
+  "tr": "bilgi verici karakter",
+  "az": "sorğu simvolu",
+  "body": "rabitə sistemlərində: verici qurğu tərəfindən göndərilən və qəbuledici qurğu onu aldıqda geriyə hər hansı cavab göndərməli və ya özünü tanıtmalı olduğu kod. ASCII kodunda <i>ENQ</i> simvolunun onluq qiyməti 5-dir (onaltılıq – 05h).",
+  "page": 269,
+  "pdf_page": 270,
+  "head": "enquiry character (ENQ) ~ символ запроса ~ bilgi verici karakter ~ sorğu simvolu"
+ },
+ {
+  "id": "en-space",
+  "term": "en space",
+  "ru": "короткий пробел, короткая шпачия",
+  "tr": "en boşluğu",
+  "az": "qısa boşluq, qısa şpasiya",
+  "body": "ölçüsü şriftin punktla ölçüsünün yarısına bərabər olan sözlərarası boşluq; məsələn, 12 punktlu şriftdə bu, eni 6 punkt olan boşluq olacaq. <i>Tut</i>: <sc>AM SPACE, FIXED SPACE, THIN SPACE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "AM SPACE"
+   },
+   {
+    "type": "compare",
+    "text": "FIXED SPACE",
+    "id": "fixed-space"
+   },
+   {
+    "type": "compare",
+    "text": "THIN SPACE",
+    "id": "thin-space"
+   }
+  ],
+  "figures": [
+   "p271-1"
+  ],
+  "page": 270,
+  "pdf_page": 271,
+  "head": "en space ~ короткий пробел, короткая шпачия ~ en boşluğu ~ qısa boşluq, qısa şpasiya"
+ },
+ {
+  "id": "enter-key",
+  "term": "Enter key",
+  "ru": "клавиша Enter, клавиша ввода",
+  "tr": "Enter tuşu",
+  "az": "Enter klavişi, daxiletmə klavişi",
+  "body": "kompüterə daxil edilən sətrin bitdiyini və ya komandanın başladılmasını bildirən klaviş. Belə klaviş, adətən, klaviaturanın əsas blokunda yerləşdirilir. IBM firmasının və onlarla uyumlu kompüterlərdə həmin klaviş <i>Enter</i> kimi, Apple Macintosh klaviaturalarında isə Return kimi qeyd olunur. <i>Enter klavişi</i> əməliyyat sisteminə komandanın çalışdırılmasının gərəkliyini, mətn emalı proqramına isə abzasın sonunu göstərir. Macintosh klaviaturalarında və təkmilləşdirilmiş IBM klaviaturalarında rəqəm klaviaturası hissəsində daha bir <i>Enter klavişi</i> nəzərdə tutulub.",
+  "page": 270,
+  "pdf_page": 271,
+  "head": "Enter key ~ клавиша Enter, клавиша ввода ~ Enter tuşu ~ Enter klavişi, daxiletmə klavişi"
+ },
+ {
+  "id": "entity",
+  "term": "entity",
+  "ru": "объект, элемент",
+  "tr": "varlık",
+  "az": "obyekt, element",
+  "body": "avtomatlaşdırılmış layihələndirmədə və obyekt-yönlü proqramlaşdırmada: vahid tam kimi və çox vaxt müəyyən kateqoriyanın və ya tipin üzvü kimi baxıla bilən elementi bildirmək üçün tətbiq olunan termin. Avtomatlaşdırılmış layihələndirmə sistemlərində <i>obyekt</i> bir tam kimi saxlanılabilən və emal ediləbilən və yaradılma üsullarına görə təsnif ediləbilən qrafik element (məsələn, xətt və ya qövs), yaxud formadır; məsələn, kubu ayrı-ayrı xətlərdən, dərinlik ölçüsü artırılmış düzbucaqlı şəklində və ya kubun özü şəklində qurmaq olar. Obyekt-yönlü proqramlaşdırmada “<i>entity</i>” obyektlər (qrupu) sinfinin təsvirinin bir hissəsidir. Bu halda element ya sinfin atributu ola bilər (lələklər quşların atributu olduğu kimi), ya da həmin siniflə bağlı olan proqramda dəyişən və ya arqument ola bilər. <i>Tut</i>: <sc>OBJECT-ORIENTED PROGRAMMING</sc>. Verilənlər bazasının strukturunda <i>obyekt</i> maraq predmetidir, yəni haqqında informasiyanın toplana bildiyi nəsnədir; məsələn, pərakəndə (xırda) ticarətin verilənlər bazasında <i>obyektlər</i> müştərilər, məhsullar və mal göndərənlər ola bilər. <i>Obyekt</i> özündə bir sıra atributu (məsələn, rəng, ölçü və qiyməti), yaxud ad, ünvan və kredit məbləğini birləşdirə bilər. <i>Bax</i>: <sc>ATTRIBUTE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   },
+   {
+    "type": "see",
+    "text": "ATTRIBUTE",
+    "id": "attribute"
+   }
+  ],
+  "page": 270,
+  "pdf_page": 271,
+  "head": "entity ~ объект, элемент ~ varlık ~ obyekt, element"
+ },
+ {
+  "id": "entry",
+  "term": "entry",
+  "ru": "Запись",
+  "tr": "kayıt",
+  "az": "yazı",
+  "head_sense": 1,
+  "body": "kompüter proqramı tərəfindən bir tam kimi baxılan informasiya vahidi (məsələn, elektron cədvəlin oyuğundakı qiymət və ya verilənlər bazası yazısının müəyyən sahəsindəki qiymət) . <b>2. Ввод</b> ~ <b>giriş</b> ~ <b>giriş</b> – proqram vasitəsilə informasiyanın daxıledilməsi prosesi. Adətən, informasiya elə həmin proqramın istifadəsi üçün nəzərdə tutulur və qiymətlərin formatı qabaqcadan müəyyən olunur.",
+  "page": 270,
+  "pdf_page": 271,
+  "head": "entry ~ 1. Запись ~ kayıt ~ yazı"
+ },
+ {
+  "id": "entry-point",
+  "term": "entry point",
+  "ru": "точка входа",
+  "tr": "giriş noktası",
+  "az": "giriş nöqtəsi",
+  "body": "proqramın yerinə yetirilməyə başlaya biləcəyi nöqtəsi. Yüksək səviyyəli proqramlaşdırma dilində yazılmış proqramın, adətən, təkcə bir <i>geniş nöqtəsi</i> olur. (FORTRAN dilində isə bir neçə <i>giriş nöqtəsi</i> ola bilər.)",
+  "page": 270,
+  "pdf_page": 271,
+  "head": "entry point ~ точка входа ~ giriş noktası ~ giriş nöqtəsi"
+ },
+ {
+  "id": "enumerated-data-type",
+  "term": "enumerated data type",
+  "ru": "перечисляемый тип данных",
+  "tr": "numaralandırılmış veri türü",
+  "az": "nömrələnmiş verilənlər tipi",
+  "body": "müəyyən ardıcıllıqla sadalanmış qiymətlər yığını şəklində verilmiş verilənlər tipi; məsələn, <i>nömrələnmiş verilənlər tipinə</i> örnək olaraq rənglər yığınını göstərmək olar: qırmızı, yaşıl, göy, sarı. Qırmızı rəng bu tipin birinci qiyməti, sarı rəng isə axırıncı qiyməti kimi təyin olunub. <i>Bax</i>: <sc>DATA TYPE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   }
+  ],
+  "page": 270,
+  "pdf_page": 271,
+  "head": "enumerated data type ~ перечисляемый тип данных ~ numaralandırılmış veri türü ~ nömrələnmiş verilənlər tipi"
+ },
+ {
+  "id": "envelope",
+  "term": "envelope",
+  "ru": "Конверт",
+  "tr": "zarf",
+  "az": "zərf",
+  "head_sense": 1,
+  "body": "rabitə sistemlərində: 1 bayt göndərilən veriləndən və ona qoşulmuş əlavə bitlərdən (xətaların idarəedilməsi və onlara nəzarət üçün nəzərdə tutulmuş) ibarət olan informasiya elementi. <b>2. Огибающая</b> ~ <b>kuşatan</b> ~ <b>qurşayan</b> – səs dalğalarında: dalğanın amplituda dəyişmələri nəticəsində (məsələn, simə zərbədən sonra səsin qüvvəsinin azalması zamanı) yaranan forma.",
+  "figures": [
+   "E-17"
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "envelope ~ 1. Конверт ~ zarf ~ zərf"
+ },
+ {
+  "id": "envelope-delay",
+  "term": "envelope delay",
+  "ru": "групповая задержка",
+  "tr": "zarf gecikmesi",
+  "az": "zərf gecikməsi",
+  "body": "verilənlərin ötürülməsində (məsələn, bir modemdən başqasına): verilən siqnalın müxtəlif tezliklərdə keçilmə müddətləri arasındakı fərq. Müxtəlif tezliklər təyinat yerlərinə ayrı-ayrı vaxtlarda çatarsa, gecikmə siqnalın təhrif olunmasına və ötürülmədə yanlışlıqlara səbəb ola bilər. <i>Sin</i>: <sc>DELAY DISTORTION.</sc>",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DELAY DISTORTION",
+    "id": "delay-distortion"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "envelope delay ~ групповая задержка ~ zarf gecikmesi ~ zərf gecikməsi"
+ },
+ {
+  "id": "environment",
+  "term": "environment",
+  "ru": "среда",
+  "tr": "çevre",
+  "az": "mühit",
+  "body": "<b>1.</b> Sistemin istifadəçisinin sərəncamına verilən resurslar toplusu; məsələn, Microsoft Windows və Mac OS əməliyyat sistemləri pəncərələrli <i>mühit</i> təmin edir, çünki onlarda ekran sahələrinin – pəncərələrin tətbiqinə əsaslanan interfeysdən istifadə olunur . <b>2.</b> Kompüterlərin yaddaşında: əməliyyat sistemi tərəfindən çalışan faylların axtarılması yolu haqqındakı informasiyanın, sistem çağırışının və bəzi hallarda resurs faylları və ya işçi faylların yerləşmə yerlərinin saxladığı sahə.",
+  "page": 271,
+  "pdf_page": 272,
+  "head": "environment ~ среда ~ çevre ~ mühit"
+ },
+ {
+  "id": "eof",
+  "term": "EOF",
+  "body": "<i>Bax</i>: <sc>END-OF-FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "END-OF-FILE",
+    "id": "end-of-file"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EOF"
+ },
+ {
+  "id": "eot",
+  "term": "EOT",
+  "body": "<i>Bax</i>: <sc>END-OF-TRANSMISSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "END-OF-TRANSMISSION",
+    "id": "end-of-transmission"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EOT"
+ },
+ {
+  "id": "e-paper",
+  "term": "e-paper",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC PAPER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC PAPER",
+    "id": "electronic-paper"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "e-paper"
+ },
+ {
+  "id": "eprom",
+  "term": "EPROM",
+  "expansion": "erasable programmable read-only memory",
+  "ru": "стираемая программируемая постоянная память",
+  "tr": "silinebilir programlanabilir salt okunur bellek",
+  "az": "silinəbilən proqramlaşdırılabilən daimi yaddaş",
+  "body": "enerji mənbəyindən asılı olmayan, hazırlandıqdan sonra proqramlaşdırılan yaddaş mikrosxemi. Enerji mənbəyindən asılı olmayan yaddaşda saxlanılan verilənlərdə və ya mikroproqramlarda dəyişiklik etmək lazım gəldikdə yeni PROM modulları hazırlamaqdansa, <i>EPROM</i> mikrosxemini yenidən proqramlaşdırmaq daha faydalı ola bilər. PROM-dan fərqli olaraq, <i>EPROM</i> mikrosxeminin tərkibini silmək olar; adətən, bunun üçün mikrosxemdən qoruyucu qapaq çıxarılır və mikrosxem ultrabənövşəyi işıqla şüalandırılır, bundan sonra onu yenidən proqramlaşdırmaq olar. <i>EPROM</i> yaddaşının PROM-dan baha olmasına baxmayaraq, son nəticədə o daha qazanclı ola bilər (xüsusən tez-tez dəyişikliklər gərəkli olduqda). <i>Sin</i>: <sc>REPROGRAMMABLE READ-ONLY MEMORY</sc>; <i>Bax</i>: <sc>PROM, ROM</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "REPROGRAMMABLE READ-ONLY MEMORY"
+   },
+   {
+    "type": "see",
+    "text": "PROM",
+    "id": "prom"
+   },
+   {
+    "type": "see",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EPROM (erasable programmable read-only memory ~ стираемая программируемая постоянная память ~ silinebilir programlanabilir salt okunur bellek ~ silinəbilən proqramlaşdırılabilən daimi yaddaş)"
+ },
+ {
+  "id": "eps",
+  "term": "EPS",
+  "body": "<i>Bax</i>: <sc>ENCAPSULATED POSTSCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENCAPSULATED POSTSCRIPT",
+    "id": "encapsulated-postscript"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EPS"
+ },
+ {
+  "id": "epsf",
+  "term": "EPSF",
+  "expansion": "Encapsulated PostScrit file",
+  "body": "<i>Bax</i>: <sc>ENCAPCULATED POSTSCRIPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ENCAPCULATED POSTSCRIPT",
+    "match": "fuzzy",
+    "id": "encapsulated-postscript"
+   }
+  ],
+  "figures": [
+   "p272-3"
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EPSF (Encapsulated PostScrit file)"
+ },
+ {
+  "id": "epub",
+  "term": "EPUB",
+  "expansion": "Electronic Publication",
+  "body": "kitabların elektron versiyası üçün açıq format; International Digital Publishing Forum (<sc>IDPF</sc>) tərəfindən işlənib hazırlanıb. Bu formatda olan faylların uzantısı <code><b>.epub</b></code> olur. Zip-arxiv formatında olan <code><b>.epub</b></code> fayllarında nəşrin XML-təsviri, HTML və ya PDF formatında mətnin özü olur. Arxivin içərisində ayrıca qovluqlarda qrafik materiallar, fotoqrafiyalar, görüntülər, eləcə də yerləşik şriftlər (<sc>BUILT-IN FONT</sc>), kaskad üslub cədvəlləri (<sc>CSS</sc>) və s. saxlana bilər. <i>Bax</i>: <sc>СALIBRE,</sc> <sc>EBOOK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "СALIBRE",
+    "id": "сalibre"
+   },
+   {
+    "type": "see",
+    "text": "EBOOK",
+    "id": "ebook"
+   }
+  ],
+  "page": 271,
+  "pdf_page": 272,
+  "head": "EPUB (Electronic Publication)"
+ },
+ {
+  "id": "epson",
+  "term": "Epson",
+  "body": "şırnaqlı, matrisli və lazerli printerlərin, skanerlərin, masaüstü kompüterlərin, proyektorların, eləcə də başqa elektron komponentlərin nəhəng istehsalçısı. Yaponiyanın çoxsahəli Seiko Group konserninin struktur bölməsidir. Dünyanın müxtəlif yerlərində çoxlu sayda törəmə şirkətləri vardır.",
+  "figures": [
+   "p273-1"
+  ],
+  "page": 272,
+  "pdf_page": 273,
+  "head": "Epson"
+ },
+ {
+  "id": "equality",
+  "term": "equality",
+  "ru": "равенство",
+  "tr": "eşitlik",
+  "az": "bərabərlik",
+  "body": "eynilik halı; çox zaman bu termin qiymətlər və verilənlər strukturları haqqında işlədilir. İlk baxışda <i>bərabərlik</i> anlayışı sadə görünür (məsələn, 2 həmişə 2-yə bərabərdir), ancaq söhbət sürüşkən nöqtəli ədədlərdən və yazılar kimi verilənlər strukturlarından getdikdə, o, kəskin surətdə mürəkkəbləşir; məsələn, “gün” və “il”dən ibarət olan verilənlər strukturunun həmin elementlərin başqa ardıcıllıqda olduğu verilənlər strukturuna <i>bərabər</i> olacağını demək çətindir. <i>Bax</i>: <sc>EQUATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EQUATION",
+    "id": "equation"
+   }
+  ],
+  "page": 272,
+  "pdf_page": 273,
+  "head": "equality ~ равенство ~ eşitlik ~ bərabərlik"
+ },
+ {
+  "id": "equalization",
+  "term": "equalization",
+  "ru": "компенсация",
+  "tr": "eşitleme",
+  "az": "tənləşdirmə",
+  "body": "ayrılmış xətlərdə siqnalın təhrif olunmasını aradan qaldırmaq və gecikmələri düzəltmək üçün istifadə olunan rabitə kanalının kondisiyalaşdırılması (normaya uyğunlaşdırılması) növü. <i>Tənləşdirmədə</i> məqsəd amplitudanın və fazanın elə xarakteristikalarını təmin etməkdir ki, siqnal qəbuledici qurğuya çatanadək orijinalla düzgünlüyünü qoruyub saxlaya bilsin.",
+  "page": 272,
+  "pdf_page": 273,
+  "head": "equalization ~ компенсация ~ eşitleme ~ tənləşdirmə"
+ },
+ {
+  "id": "equation",
+  "term": "equation",
+  "ru": "равенство, уравнение",
+  "tr": "eşitlik",
+  "az": "bərabərlik, tənlik",
+  "body": "aralarında bərabərlik işarəsi (=) yazılmış iki ifadənin bərabərliyini bildirən riyazi müddəa. Çox zaman bu termin qiymətlər və verilənlər strukturları haqqında işlədilir; məsələn, “<code>A=B+1</code>” <i>bərabərlikdir</i> və burada iddia olunur ki, “<code>A</code>” ifadəsi “<code>B+1</code>” ifadəsinə bərabərdir. Bəzi yüksək səviyyəli proqramlaşdırma dillərində (məsələn, C dilində) <i>bərabərlikdən</i> dəyişən və simvollara qiymət mənimsədilməsi üçün istifadə edilir: məsələn, “<code>i = 1</code>”. Belə mənimsətmə deyimlərinin <i>bərabərlik</i> formasında yazılmasına baxmayaraq onlar həqiqi riyazi əməllər olmaya da bilər. <i>Bax</i>: <sc>ASSIGNMENT STATEMENT.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSIGNMENT STATEMENT",
+    "id": "assignment-statement"
+   }
+  ],
+  "page": 272,
+  "pdf_page": 273,
+  "head": "equation ~ равенство, уравнение ~ eşitlik ~ bərabərlik, tənlik"
+ },
+ {
+  "id": "erasable-programmable-read-only-memory",
+  "term": "erasable programmable read-only memory",
+  "body": "<i>Bax</i>: <sc>EPROM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EPROM",
+    "id": "eprom"
+   }
+  ],
+  "page": 272,
+  "pdf_page": 273,
+  "head": "erasable programmable read-only memory"
+ },
+ {
+  "id": "erasable-storage",
+  "term": "erasable storage",
+  "ru": "стираемое запоминающее устройство",
+  "tr": "silinebilir depolama aygıtı",
+  "az": "silinəbilən yaddasaxlama qurğusu",
+  "body": "verilənləri yenidən yazmaq yolu ilə çoxdəfəlik istifadəyə imkan verən yaddaş daşıyıcısı. Lent və disk kimi maqnit daşıyıcılarının çoxusu <i>silinəbiləndir</i>.",
+  "page": 272,
+  "pdf_page": 273,
+  "head": "erasable storage ~ стираемое запоминающее устройство ~ silinebilir depolama aygıtı ~ silinəbilən yaddasaxlama qurğusu"
+ },
+ {
+  "id": "erase",
+  "term": "erase",
+  "ru": "стирать",
+  "tr": "silmek",
+  "az": "silmək",
+  "body": "verilənlərin, adətən, disk və ya lent kimi yaddasaxlama qurğusundan geri qaytarılması mümkün olmayan uzaqlaşdırılması. Müəyyən sahənin <i>silinməsi</i>, bir qayda olaraq, orada olan informasiyanın sıfırlarla və ya başqa boş simvollarla əvəzlənməsi yolu ilə həyata keçirilir. Hesablama texnikasında <i>silmənin</i> (<i>erase</i>) heç də uzaqlaşdırma (<sc>DELETE</sc>) ilə ekvivalent olması vacib deyil. Adətən, uzaqlaşdırma, sadəcə, əməliyyat sisteminə göstərilən verilənlərin və ya faylın əhəmiyyət daşımadığını xəbər verir, ancaq uzaqlaşdırılmış faylın diskdə tutduğu yer (sahə) əməliyyat sisteminə başqa məqsədlər üçün gərəkli olanadək həmin verilənlərə müraciət etmək mümkündür. Buna görə də uzaqlaşdırılmış verilənlərin yerinə (tutduğu sahəyə) yeni informasiya yazılmamışsa, həmin faylı “geri qaytarmaq” (<sc>UNDELETE</sc>) mümkün olur.",
+  "figures": [
+   "E-18"
+  ],
+  "page": 272,
+  "pdf_page": 273,
+  "head": "erase ~ стирать ~ silmek ~ silmək"
+ },
+ {
+  "id": "erase-head",
+  "term": "erase head",
+  "ru": "стирающая головка",
+  "tr": "silme kafası",
+  "az": "silmə başcığı",
+  "body": "maqnit lentinə yazan qurğunun yazılmış informasiyanı silən mexanizmi.",
+  "page": 273,
+  "pdf_page": 274,
+  "head": "erase head ~ стирающая головка ~ silme kafası ~ silmə başcığı"
+ },
+ {
+  "id": "eratosthenes-sieve",
+  "term": "Eratosthenes sieve",
+  "body": "<i>Bax</i>: <sc>SIEVE OF ERATOSTHENES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SIEVE OF ERATOSTHENES",
+    "id": "sieve-of-eratosthenes"
+   }
+  ],
+  "page": 273,
+  "pdf_page": 274,
+  "head": "Eratosthenes sieve"
+ },
+ {
+  "id": "ergonomic-keyboard",
+  "term": "ergonomic keyboard",
+  "ru": "эргономичная клавиатура",
+  "tr": "ergonomik klavye",
+  "az": "erqonomik klaviatura",
+  "body": "klavişlərlə sürəkli iş zamanı əllər üçün zərərli nəticələrin heçə endirilməsini əsas götürərək layihələndirilmiş klaviatura. Klaviaturaların əksəriyyətində klavişlər yazı makinalarında olduğu kimi bir xətt boyunca yerləşir. Bu cür dizayn insan üçün rahatlıq düşüncəsinə deyil, yazı makinasının mexanikasının qoyduğu məhdudiyyətlərə əsaslanır; nəticədə əlləri çox zaman qeyri-təbii vəziyyətdə saxlamaq lazım gələr. Yazı makinalarının mexanikası ilə əlaqəli olan məhdudiyyətlərə əməl etmək zərurətindən azad olan çağdaş <i>erqonomik klaviaturaların</i> konstruktorları çox zaman hansısa əlavə imkanlar (məsələn, klavişlərin alternativ tərtibatı, ovuclar üçün dayaqlar və s.) nəzərdə tuturlar. <i>Erqonomik klaviaturanın</i> imkanlarının dəqiq diapazonu istehsalçıdan və konkret modeldən asılı olur. Belə modellərdən biri Microsoft Natural Keyboard klaviaturasıdır. <i>Bax</i>: <sc>KEYBOARD, KINESIS ERGONOMIC KEYBOARD.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD",
+    "id": "keyboard"
+   },
+   {
+    "type": "see",
+    "text": "KINESIS ERGONOMIC KEYBOARD",
+    "id": "kinesis-ergonomic-keyboard"
+   }
+  ],
+  "figures": [
+   "E-19"
+  ],
+  "page": 273,
+  "pdf_page": 274,
+  "head": "ergonomic keyboard ~ эргономичная клавиатура ~ ergonomik klavye ~ erqonomik klaviatura"
+ },
+ {
+  "id": "ergonomics",
+  "term": "ergonomics",
+  "ru": "эргономика",
+  "tr": "ergonomi",
+  "az": "erqonomika",
+  "body": "insanları (onların fiziki xarakteristikalarını və hansısa funksiyaları yerinə yetirmək üsullarını) onların iş şəraitləri və istifadə etdikləri avadanlıqlarla əlaqədar öyrənən fənn. <i>Erqonomikanın</i> məqsədi iş şəraitinin predmetlərinin – klaviaturaların, kompüter masalarının, stulların və s.-nin rahatlığını, səmərəliliyini və təhlükəsizliyini təmin etməkdir.",
+  "page": 273,
+  "pdf_page": 274,
+  "head": "ergonomics ~ эргономика ~ ergonomi ~ erqonomika"
+ },
+ {
+  "id": "error",
+  "term": "error",
+  "ru": "ошибка, погрешность",
+  "tr": "hata",
+  "az": "xəta",
+  "body": "müşahidə edilən və ya ölçülən nəticələrlə həqiqətdə olacaqlar arasında uyuşmazlıq. Riyaziyyatda və hesablama texnikasında “<sc>ERROR</sc>” ilə “<sc>MISTAKE</sc>” heç də eyni şey deyildir. Riyaziyyatda <i>xəta</i> (<i>error</i>) alınmış qiyməti ilə verilmiş standart kəmiyyət arasındakı fərqdir; məsələn, statistikada <i>xətalar</i> qaçılmazdır və statistik verilənlər, adətən, “Seçmə yolu ilə aparılmış araşdırmanın <i>xətası</i>: ±5%” kimi qeydlərlə müşayiət olunur. Kompüterlərin aparat və proqram təminatında <i>xəta –</i> ya hadisələrin gözlənilməz gedişinin nəticəsi, ya da mümkün olmayan və ya yolverilməz hərəkətləri həyata keçirmək cəhdinin nəticəsidir. Belə ki, veriliş <i>xətası</i> bir və ya bir neçə bitin təhrif olunmasını, “sıfıra bölmə” <i>xətası</i> isə proqramın sıfıra bölməni həyata keçirməyə cəhd etməsini göstərə bilər. <i>Xətalar</i> çox kiçik ola bilər, məsələn, əyilgən disk üçün disksürənin kilidi bağlı olmadıqda proqram diskdən istifadə edə bilmir; çox ciddi problemlər də ola bilər, məsələn, aparat təminatındakı nasazlıq və ya ciddi proqram <i>xətası</i> sistemin sıradan çıxmasına səbəb ola bilir. <i>Tut</i>: <sc>FAULT</sc>; <i>Bax</i>: <sc>CRITICAL ERROR, ERROR MESSAGE, ERROR RATE, ERROR RATIO, FATAL ERROR, HARD ERROR, INHERENT ERROR, INTERMITTENT ERROR, LOGIC ERROR, MACHINE ERROR, OVERFLOW ERROR, PARITY ERROR, READ ERROR, RECOVERABLE ERROR, SYNTAX ERROR, SYSTEM ERROR, WRITE ERROR.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FAULT",
+    "id": "fault"
+   },
+   {
+    "type": "see",
+    "text": "CRITICAL ERROR",
+    "id": "critical-error"
+   },
+   {
+    "type": "see",
+    "text": "ERROR MESSAGE",
+    "id": "error-message"
+   },
+   {
+    "type": "see",
+    "text": "ERROR RATE",
+    "id": "error-rate"
+   },
+   {
+    "type": "see",
+    "text": "ERROR RATIO",
+    "id": "error-ratio"
+   },
+   {
+    "type": "see",
+    "text": "FATAL ERROR",
+    "id": "fatal-error"
+   },
+   {
+    "type": "see",
+    "text": "HARD ERROR",
+    "id": "hard-error"
+   },
+   {
+    "type": "see",
+    "text": "INHERENT ERROR",
+    "id": "inherent-error"
+   },
+   {
+    "type": "see",
+    "text": "INTERMITTENT ERROR",
+    "id": "intermittent-error"
+   },
+   {
+    "type": "see",
+    "text": "LOGIC ERROR",
+    "id": "logic-error"
+   },
+   {
+    "type": "see",
+    "text": "MACHINE ERROR",
+    "id": "machine-error"
+   },
+   {
+    "type": "see",
+    "text": "OVERFLOW ERROR",
+    "id": "overflow-error"
+   },
+   {
+    "type": "see",
+    "text": "PARITY ERROR",
+    "id": "parity-error"
+   },
+   {
+    "type": "see",
+    "text": "READ ERROR",
+    "id": "read-error"
+   },
+   {
+    "type": "see",
+    "text": "RECOVERABLE ERROR",
+    "id": "recoverable-error"
+   },
+   {
+    "type": "see",
+    "text": "SYNTAX ERROR",
+    "id": "syntax-error"
+   },
+   {
+    "type": "see",
+    "text": "SYSTEM ERROR",
+    "id": "system-error"
+   },
+   {
+    "type": "see",
+    "text": "WRITE ERROR",
+    "id": "write-error"
+   }
+  ],
+  "page": 273,
+  "pdf_page": 274,
+  "head": "error ~ ошибка, погрешность ~ hata ~ xəta"
+ },
+ {
+  "id": "error-analysis",
+  "term": "error analysis",
+  "ru": "анализ ошибок",
+  "tr": "hata çözümleme",
+  "az": "xətaların analizi",
+  "body": "hesablamalardakı səhvlərin səviyyəsinin və ya kəmiyyətinin müəyyənləşdirilməsi. Hesablamalarda (çevirmələrdə, yuvarlaqlaşdırmalarda, normallaşdırmalarda) çeşidli yanlışlıqlar ola bildiyindən uzun seriyalı hesablamaların nəticələri düzgün olmaya bilər.",
+  "page": 273,
+  "pdf_page": 274,
+  "head": "error analysis ~ анализ ошибок ~ hata çözümleme ~ xətaların analizi"
+ },
+ {
+  "id": "error-checking",
+  "term": "error checking",
+  "ru": "контроль ошибок",
+  "tr": "hata denetimi",
+  "az": "xətalara nəzarət",
+  "body": "faylın rabitə kanalı ilə ötürülməsinin gedişində göndərilən və alınan verilənlər arasındakı fərqlərin aşkarlanması prosesi. <i>Sin</i>: <sc>ERROR CONTROL</sc>; <i>Bax</i>: <sc>DATA INTEGRITY</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ERROR CONTROL",
+    "id": "error-control"
+   },
+   {
+    "type": "see",
+    "text": "DATA INTEGRITY",
+    "id": "data-integrity"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error checking ~ контроль ошибок ~ hata denetimi ~ xətalara nəzarət"
+ },
+ {
+  "id": "error-control",
+  "term": "error control",
+  "body": "<i>Bax</i>: <sc>ERROR CHECKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR CHECKING",
+    "id": "error-checking"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error control"
+ },
+ {
+  "id": "error-correction-coding",
+  "term": "error-correction coding",
+  "ru": "кодирование с исправлением ошибок",
+  "tr": "hata düzeltme kodlaması",
+  "az": "xəta düzəltmə kodlaşdırması",
+  "body": "verilənlərin ötürülməsində və ya saxlanmasında yaranan xətaları aşkarlamağa və düzəltməyə imkan verən kodlaşdırma üsulu. <i>Xəta düzəltmə kodlarının</i> əksəriyyəti iki göstərici – aşkarlanabilən yanlış bitlərin maksimal sayı və düzəldiləbilən yanlış bitlərin maksimal sayı ilə xarakterizə olunur. Yanlış bitlərin sayı bu hədləri aşarsa, xətalar aşkarlanmamış və ya düzəldilməmiş qala bilər. <i>Tut</i>: <sc>ERROR-DETECTION CODING;</sc> <i>Bax</i>: <sc>ERROR DETECTION AND CORRECTION</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ERROR-DETECTION CODING",
+    "id": "error-detection-coding"
+   },
+   {
+    "type": "see",
+    "text": "ERROR DETECTION AND CORRECTION",
+    "id": "error-detection-and-correction"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error-correction coding ~ кодирование с исправлением ошибок ~ hata düzeltme kodlaması ~ xəta düzəltmə kodlaşdırması"
+ },
+ {
+  "id": "error-detection-and-correction",
+  "term": "error detection and correction",
+  "ru": "обнаружение и исправление ошибок",
+  "tr": "hata bulma ve düzeltme",
+  "az": "xətaların aşkarlanması və düzəldilməsi",
+  "body": "göndərilən və alınan verilənlər arasında fərqlərin aşkarlanması və mümkün qədər həmin xətaların aradan qaldırılması prosesi. Bəzi proqramlar xətaları aşkarlaya bilir, ancaq onları düzəltməyə cəhd etmir. Başqa proqramlarda istifadə olunan prosedurlar (protokollar) veriliş xətalarını aşkarlayır və onları düzəltməyə cəhd edir. <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error detection and correction ~ обнаружение и исправление ошибок ~ hata bulma ve düzeltme ~ xətaların aşkarlanması və düzəldilməsi"
+ },
+ {
+  "id": "error-detection-coding",
+  "term": "error-detection coding",
+  "ru": "кодирование с обнаружением ошибок",
+  "tr": "hata bulma kodlaması",
+  "az": "xəta aşkarlama kodlaşdırması",
+  "body": "verilənlərin saxlanması və ya ötürülməsində yaranan xətaları aşkarlamağa imkan verən kodlaşdırma üsulu. Belə kodlaşdırma üsullarının əksəriyyəti onların aşkarlaya biləcəyi yanlış bitlərin sayı ilə xarakterizə olunur. Fayldakı yanlış bitlərin sayı həmin həddi aşarsa, xətalar aşkarlanmamış qala bilər. <i>Bax</i>: <sc>CHECKSUM, ERROR-CORRECTION CODING.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHECKSUM",
+    "id": "checksum"
+   },
+   {
+    "type": "see",
+    "text": "ERROR-CORRECTION CODING",
+    "id": "error-correction-coding"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error-detection coding ~ кодирование с обнаружением ошибок ~ hata bulma kodlaması ~ xəta aşkarlama kodlaşdırması"
+ },
+ {
+  "id": "error-file",
+  "term": "error file",
+  "ru": "файл ошибок",
+  "tr": "hata dosyası",
+  "az": "xətalar faylı",
+  "body": "verilənlərin emalı və ötürülməsi zamanı xətaların yaranma vaxtının və tipinin qeyd olunduğu fayl. <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error file ~ файл ошибок ~ hata dosyası ~ xətalar faylı"
+ },
+ {
+  "id": "error-handling",
+  "term": "error handling",
+  "ru": "обработка ошибок",
+  "tr": "hata işleme",
+  "az": "xətaların emalı",
+  "body": "proqramın çalışdığı zaman yaranan xətaların emalı prosesi (bəzən xüsusi vəziyyət adlandırılır). <i>Xətaların emalının</i> mümkün fəaliyyət diapazonu çox genişdir: heç bir reaksiya verməməkdən (sıfır reaksiyadan) tutmuş istifadəçiyə problem barədə heç bir məlumat vermədən xətaları düzəltməyə və proqramın müntəzəm işləməsini təmin etməyə cəhd göstərən mürəkkəb emal alqoritmlərinədək. Ada, Eiffel və C++ kimi bəzi proqramlaşdırma dillərində <i>xətaların emalını</i> asanlaşdıran və nizamlayan vasitələr nəzərdə tutulub. <i>Bax</i>: <sc>BUG, ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUG",
+    "id": "bug"
+   },
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error handling ~ обработка ошибок ~ hata işleme ~ xətaların emalı"
+ },
+ {
+  "id": "error-message",
+  "term": "error message",
+  "ru": "сообщение об ошибке",
+  "tr": "hata mesajı",
+  "az": "xəta mesajı",
+  "body": "sistemdə olan və insanın müdaxiləsini tələb edən xəta haqqında istifadəçini məlumatlandıran sistem və ya proqram mesajı; məsələn, proqram verilənləri printerə göndərə bilmədikdə belə bir mesaj verə bilər: “Printer Not Ready” (“printer hazır deyil”). Belə mesajlarla təsvir olunan xətaların diapazonu çox genişdir: asanca (məsələn, diski boş disksürənə qoymaqla) aradan qaldırılan xətalardan tutmuş yalnız sistemi yenidən başlatmaqla (<sc>RESTART</sc>) aradan qaldırılması mümkün olan ciddi problemlərə kimi.",
+  "page": 274,
+  "pdf_page": 275,
+  "head": "error message ~ сообщение об ошибке ~ hata mesajı ~ xəta mesajı"
+ },
+ {
+  "id": "error-rate",
+  "term": "error rate",
+  "ru": "частота ошибок",
+  "tr": "hata oranı",
+  "az": "xəta tezliyi",
+  "body": "rabitə sistemlərində: göndərilmiş düzgün olmayan bitlərin sayı (adətən, 100000 bitə bir bit). Standart telefon xətləri ilə iş zamanı modem üçün tipik <i>xəta tezliyi</i> təxminən 200000 bitə bir bit olur. Verilənlərin ötürülməsi proqramları belə xətaları qəbuletmə anında müxtəlif prosedurlar (xətaların aşkarlanması və düzəldilməsi prosedurları) vasitəsilə düzəltməyə çalışır. <i>Bax</i>: <sc>ERROR DETECTION AND CORRECTION, PARITY, PARITY BIT, XMODEM, YMODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR DETECTION AND CORRECTION",
+    "id": "error-detection-and-correction"
+   },
+   {
+    "type": "see",
+    "text": "PARITY",
+    "id": "parity"
+   },
+   {
+    "type": "see",
+    "text": "PARITY BIT",
+    "id": "parity-bit"
+   },
+   {
+    "type": "see",
+    "text": "XMODEM",
+    "id": "xmodem"
+   },
+   {
+    "type": "see",
+    "text": "YMODEM",
+    "id": "ymodem"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "error rate ~ частота ошибок ~ hata oranı ~ xəta tezliyi"
+ },
+ {
+  "id": "error-ratio",
+  "term": "error ratio",
+  "ru": "коэффицент ошибок",
+  "tr": "hata oranı",
+  "az": "xəta əmsalı",
+  "body": "xətaların sayının emal olunmuş informasiya vahidlərinin ümumi sayına nisbəti. <i>Bax</i>: <sc>ERROR RATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR RATE",
+    "id": "error-rate"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "error ratio ~ коэффицент ошибок ~ hata oranı ~ xəta əmsalı"
+ },
+ {
+  "id": "error-trapping",
+  "term": "error trapping",
+  "ru": "перехват ошибок",
+  "tr": "hata yakalama",
+  "az": "xəta yaxalama",
+  "body": "proqramın xətanı tanıması və onun meydana çıxması zamanı qabaqcadan nəzərdə tutulmuş hərəkətləri yerinə yetirməsi. <i>Bax</i>: <sc>ERROR DETECTION, ERROR HANDLING, EXCEPTION, HARDWARE ERROR, SYSTEM ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR DETECTION"
+   },
+   {
+    "type": "see",
+    "text": "ERROR HANDLING",
+    "id": "error-handling"
+   },
+   {
+    "type": "see",
+    "text": "EXCEPTION",
+    "id": "exception"
+   },
+   {
+    "type": "see",
+    "text": "HARDWARE ERROR"
+   },
+   {
+    "type": "see",
+    "text": "SYSTEM ERROR",
+    "id": "system-error"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "error trapping ~ перехват ошибок ~ hata yakalama ~ xəta yaxalama"
+ },
+ {
+  "id": "escape-character",
+  "term": "Escape character",
+  "body": "<i>Bax</i>: <sc>ESC CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ESC CHARACTER",
+    "id": "esc-character"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "Escape character"
+ },
+ {
+  "id": "escape-code",
+  "term": "escape code",
+  "body": "<i>Bax</i>: <sc>ESCAPE SEQUENCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ESCAPE SEQUENCE",
+    "id": "escape-sequence"
+   }
+  ],
+  "figures": [
+   "p276-1"
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "escape code"
+ },
+ {
+  "id": "escape-key",
+  "term": "Escape key",
+  "ru": "клавиша Escape",
+  "tr": "Escape tuşu",
+  "az": "Escape klavişi",
+  "body": "IBM PC/XT klaviaturasının sol yuxarı küncündə və ya orijinal IBM AT klaviaturasının sol yuxarı küncündə yerləşən klaviş; tətbiqi proqramlar və əməliyyat sistemləri tərəfindən müxtəlif məqsədlər üçün istifadə olunur. Bir çox tətbiqi proqramlarda <i>Escape klavişi</i> istifadəçini menyu strukturunun öndəki daha yüksək səviyyəsinə qaytarır və ya proqramdan çıxışı həyata keçirir. Digər proqramlarda <i>Escape klavişi</i> menyunu çağıra, iş rejimini dəyişə və ya əməliyyatı ləğv edə bilər. Apple firmasının kompüterlərinin ADB və Extended klaviaturalarında IBM firmasının kompüterləri ilə uyğunlaşmaq üçün sol yuxarı küncündə Esc klavişi var; bu klaviş Apple Macintosh kompüteri meynfreymlərlə birləşmək üçün istifadə edildikdə və ya onda MS-DOS proqramları çalışdıqda gərəkli olur. <i>Bax</i>: <sc>CLEAR KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLEAR KEY"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "Escape key ~ клавиша Escape ~ Escape tuşu ~ Escape klavişi"
+ },
+ {
+  "id": "escape-sequence",
+  "term": "escape sequence",
+  "ru": "escape-последовательность",
+  "tr": "kaçış dizisi",
+  "az": "escape-ardıcıllıq",
+  "body": "ESC idarəedici simvolu ilə (ASCII yığınında onluq kodu 27, onaltılıq isə 1Bh) başlayan və arxasında bir və ya bir neçə simvol olan simvollar ardıcıllığı; bu simvolların birləşməsi qurğuya və ya proqrama verilən göstəriş və ya komanda əmələ gətirir. <i>Escape-ardıcıllıqlardan</i> çox zaman printerə komanda vermək (məsələn, növbəti simvolları yarımqalın şriftlə çap etmək) üçün istifadə edilir. <i>Bax</i>: <sc>PCL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PCL",
+    "id": "pcl"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "escape sequence ~ escape-последовательность ~ kaçış dizisi ~ escape-ardıcıllıq"
+ },
+ {
+  "id": "esc-character",
+  "term": "ESC character",
+  "ru": "символ ESC",
+  "tr": "ESC karakteri",
+  "az": "ESC simvolu",
+  "body": "ASCII yığınında təyin olunmuş 32 idarəedici koddan biri; adətən, escape-ardıcıllığın (<sc>ESCAPE SEQUENCE</sc>) başlanğıcını göstərir. Onluq kodu – 27, onaltılıq kodu – 1Bh. Escape-ardıcıllıqlardan Hewlett-Packard şirkətinin LaserJet seriyalı lazerli printerlərinin işini idarə etmək üçün PCL dilində geniş istifadə olunur. <i>Bax</i>: <sc>ESCAPE SEQUENCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ESCAPE SEQUENCE",
+    "id": "escape-sequence"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "ESC character ~ символ ESC ~ ESC karakteri ~ ESC simvolu"
+ },
+ {
+  "id": "esc-key",
+  "term": "Esc key",
+  "body": "<i>Bax</i>: <sc>ESCAPE KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ESCAPE KEY",
+    "id": "escape-key"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "Esc key"
+ },
+ {
+  "id": "esd",
+  "term": "ESD",
+  "body": "<i>Bax</i>: <sc>ELECTROSTATIC DISCHARGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTROSTATIC DISCHARGE",
+    "id": "electrostatic-discharge"
+   }
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "ESD"
+ },
+ {
+  "id": "esdi",
+  "term": "ESDI",
+  "expansion": "Enhanced Small Device Interface",
+  "body": "yüksəktutumlu sərt disklərin, əyilgən disklərin disksürənlərinin və lent qurğularının verilənləri kompüterlə yüksək sürətlə mübadilə etmələri üçün XX əsrin 80-ci illərində məşhur olan standart. <i>ESDI</i> sinifli qurğular, adətən, verilənləri təxminən 10 Mbit/san sürətlə ötürürdü, ancaq onlar iki dəfə tez də işləyə bilərdi. İndi <i>ESDI</i> praktik olaraq istifadədən çıxarılıb.",
+  "figures": [
+   "p277-1"
+  ],
+  "page": 275,
+  "pdf_page": 276,
+  "head": "ESDI (Enhanced Small Device Interface)"
+ },
+ {
+  "id": "esrb",
+  "term": "ESRB",
+  "expansion": "Entertainment Software Rating Board",
+  "body": "ABŞ və Kanadada kompüter video-oyunları və başqa əyləncəli proqram təminatı üçün reytinqlərin qəbul və təyin olunması ilə məşğul olan qeyri-hökumət təşkilatı. 1994-cü ildə Interactive Digital Software Association (indiki adı: Entertainment Software Association) tərəfindən yaradılıb. Oyunun reytinqi məhsulun bağlamasının üzərində çap olunur, onun reklamında yerləşdirilir və saytında göstərilir. İstehsalçı şirkət rəsmi olaraq satışa buraxılmayanadək ona reytinq almağa borclu deyil, çünki işlənib hazırlanma gedişində oyunun məzmunu əhəmiyyətli dərəcədə dəyişə bilər. Reytinq iki hissədən ibarətdir: reytinq nişanından və məzmunun qısa təsvirindən. Reytinq nişanı, adətən, bağlamanın üz tərəfində sol, yaxud sağ aşağı küncdə yerləşir və oyun üçün ən münasib yaş kateqoriyasını müəyyənləşdirir. Məzmunun təsviri qutunun arxa tərəfində, adətən, sol, yaxud sağ aşağı küncdə yerləşdirilir və oyunun məzmununun bəzi elementlərini sadalayır. <i>ESRB</i> reytinqlərinin loqotipində oyunun tövsiyə olunduğu yaş kateqoriyasının adının başlanğıc hərfləri göstərilir. Hazırda aşağıdakı loqotiplərdən istifadə olunur: • “EC” (“Early childhood”) – “Kiçik- yaşlı uşaqlar”; • “E” (“Everyone”) – “Hər kəs”; • “E10+” (“Everyone 10 and older”) – “10 yaşdan yuxarı hər kəs”; • “T” (“Teen”) – “Yeniyetmələr”; • “M” (“Mature”) – “Yetkin yaşlılar”; • “AO” (“Adults Only 18+”) – “Yalnız böyüklər”; • “RP” (“Rating Pending”) – “Reytinq gözlənilir”. Əvvəllər mövcud olmuş “K-A” (“Kids to Adults”) – “Uşaqdan böyüyədək” reytinqi 1998-ci ildə “E” (“Everyone”) ilə əvəz olunub.",
+  "figures": [
+   "E-20"
+  ],
+  "page": 276,
+  "pdf_page": 277,
+  "head": "ESRB (Entertainment Software Rating Board)"
+ },
+ {
+  "id": "ersbi",
+  "term": "ERSBi",
+  "expansion": "Entertainment Software Rating Board Interactive",
+  "body": "ESRB-nin 1998-ci ildən 2003-cü ilin ortalarınadək mövcud olmuş bölməsi. Veb-saytların və onlayn oyunların reytinqlərinin təyin edilməsi ilə məşğul olurdu. <i>Bax</i>: <sc>ICRA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ICRA"
+   }
+  ],
+  "page": 276,
+  "pdf_page": 277,
+  "head": "ERSBi (Entertainment Software Rating Board Interactive)"
+ },
+ {
+  "id": "e-tail",
+  "term": "e-tail",
+  "body": "İnternetdə aparılan pərakəndə satış. <i>Bax</i>: <sc>AMAZON.COM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AMAZON.COM",
+    "id": "amazon.com"
+   }
+  ],
+  "page": 276,
+  "pdf_page": 277,
+  "head": "e-tail"
+ },
+ {
+  "id": "e-taxes",
+  "term": "e-taxes",
+  "ru": "электронные налоги, э-налоги",
+  "tr": "e-vergi",
+  "az": "e-vergi",
+  "body": "onlayn rejimində vergi bəyannamələrinin emalı və ötürülməsi imkanlarını əks etdirən termin. Elektron hökumətin fəaliyyəti çərçivəsində bu texnologiyanın önəmi böyükdür. <i>Bax</i>: <sc>E-GOVERNMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E-GOVERNMENT",
+    "id": "e-government"
+   }
+  ],
+  "page": 276,
+  "pdf_page": 277,
+  "head": "e-taxes ~ электронные налоги, э-налоги ~ e-vergi ~ e-vergi"
+ },
+ {
+  "id": "etc",
+  "term": "/etc",
+  "pron": "et-see",
+  "body": "UNIX əməliyyat sistemində sistemin konfiqurasiyası ilə bağlı informasiyanın toplandığı kataloq.",
+  "page": 276,
+  "pdf_page": 277,
+  "head": "/etc <et-see>"
+ },
+ {
+  "id": "ethernet",
+  "term": "Ethernet",
+  "pron": "ezernet",
+  "body": "lokal şəbəkənin (<sc>LAN</sc>) 1976-cı ildə Xerox şirkəti tərəfindən işlənib hazırlanmış texnologiyası; ilkin olaraq o, Palo-Alto Elmi-Tədqiqat Mərkəzində (Palo Alto Research Center) mini-kompüterləri bir-birinə bağlamaq üçün nəzərdə tutulmuşdu. Hazırda <i>Ethernet</i> texnologiyası çox geniş tətbiq olunur, onun əsasında lokal şəbəkələr üçün IEEE 802.3 standartı hazırlanıb. <i>Ethernet</i> şəbəkəsi şin topologiyasından (konfiqurasiyasından) istifadə edir və əsas rabitə xəttində informasiya mübadiləsini tənzimləyən CSMA/CD adlı erişim üsuluna əsaslanır. Şəbəkənin bəndləri öz aralarında koaksial kabellə (yoğun, yaxud nazik) və ya sarınmış cütlük kabeli (<sc>TWISTED-PAIR CABLE</sc>) ilə birləşdirilir. Nazik <i>Ethernet</i> (<sc>THIN ETHERNET</sc>) kabelinin diametri 5 mm olur və şəbəkənin aralarındakı məsafə 300 metrədək olan stansiyalarını birləşdirə bilər; yoğun <i>Ethernet</i> (<sc>THICK ETHERNET</sc>) kabelinin diametri 1 sm olur və 1000 metrə qədər məsafədə olan stansiyaları birləşdirə bilər. <i>Ethernet</i> şəbəkəsində informasiya 1500 verilənlər baytından, eləcə də ünvan və idarəedici informasiyadan ibarət olan dəyişən uzunluqlu kadrlarla ötürülür. Orijinal <i>Ethernet</i> standartı 1 saniyədə 10 Mbit (10 milyon bit) sürətlə modullaşmamış verilişi təmin edir.",
+  "page": 276,
+  "pdf_page": 277,
+  "head": "Ethernet <ezernet>"
+ },
+ {
+  "id": "ethical-hacker",
+  "term": "ethical hacker",
+  "ru": "этический хакер",
+  "tr": "ahlaklı bilgisayar korsanı",
+  "az": "əxlaqlı haker",
+  "body": "<i>Bax</i>: <sc>ETHICAL HACKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ETHICAL HACKING",
+    "id": "ethical-hacking"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "ethical hacker ~ этический хакер ~ ahlaklı bilgisayar korsanı ~ əxlaqlı haker"
+ },
+ {
+  "id": "ethical-hacking",
+  "term": "ethical hacking",
+  "ru": "этическое хакерство",
+  "tr": "ahlaki korsanlık",
+  "az": "əxlaqlı hakerlik",
+  "body": "gələcəkdə pisniyyətlilərin istifadə edə biləcəyi zəif yerləri aşkarlamaq məqsədilə şirkət sahibinin öz razılığı ilə ona məxsus sistemin təhlükəsizliyinə hücum edən kompüter və şəbəkə eksperti. Sistemin təhlükəsizliyini yoxlamaq üçün <i>əxlaqlı hakerlər</i> (<sc>ETHICAL HACKER</sc>) öz “məsləkdaşlarının” metodlarından istifadə edirlər, ancaq aşkarladıqları boşluqlardan istifadə etmək əvəzinə bu haqda rəhbərliyi məlumatlandırırlar. <i>Əxlaqlı hakerlik</i> “soxulma sınağı” (<sc>PENETRATION TESTING</sc>), “müdaxilə sınağı” (<sc>INTRUSION TESTING</sc>) və “qırmızı birlik” (<sc>RED TEAMING</sc>) kimi də tanınır. <i>Əxlaqlı hakerləri</i> bəzən ağ şlyapa (<sc>WHITE HAT</sc>) adlandırırlar; termin əski Qərb filmlərindən qaynaqlanır, belə ki, həmin filmlərdə “yaxşı oğlanlar” başlarına ağ şlyapa, “pis oğlanlar” isə qara şlyapa qoyurdular.",
+  "page": 277,
+  "pdf_page": 278,
+  "head": "ethical hacking ~ этическое хакерство ~ ahlaki korsanlık ~ əxlaqlı hakerlik"
+ },
+ {
+  "id": "e-time",
+  "term": "E-time",
+  "body": "<i>Bax</i>: <sc>EXECUTION TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXECUTION TIME",
+    "id": "execution-time"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "E-time"
+ },
+ {
+  "id": "etoys",
+  "term": "eToys",
+  "body": "uşaqlar üçün nəzərdə tutulmuş və təhsildə istifadə olunan proqramlaşdırma mühiti. Sərbəst və açıq proqram təminatıdır (<sc>FREE AND OPEN-SOURCE SOFTWARE, FOSS</sc>). Squeak proqramlaşdırma dilinin bazasında yaradılıb. <i>eToys</i> mühiti proqram-ssenariləri reallaşdırmaq üçün güclü multimedia imkanlarına malikdir və müxtəlif aparat-proqram platformalarında işləyir. <i>eToys</i> proqramlaşdırma mühiti gəlişdiricilərə istifadəçilərin yaratdığı çoxlu növ obyektlər üçün sadə və eyni zamanda güclü ssenarilər gerçəkləşdirməyə imkan verir. Bunlar 2D və 3D qrafika, görüntülər, mətn, təqdimatlar, veb-səhifələr, video, səs və MIDI, real zaman rejimində İş masasının başqa eToys istifadəçiləri ilə birgə istifadə edilməsi olur. <i>Bax</i>: <sc>SCRATCH, SQUEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCRATCH",
+    "id": "scratch"
+   },
+   {
+    "type": "see",
+    "text": "SQUEAK",
+    "id": "squeak"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "eToys"
+ },
+ {
+  "id": "etx",
+  "term": "ETX",
+  "body": "<i>Bax</i>: <sc>END-OF-TEXT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "END-OF-TEXT",
+    "id": "end-of-text"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "ETX"
+ },
+ {
+  "id": "eudora",
+  "term": "Eudora",
+  "body": "1988-ci ildə Steve Dorner tərəfindən işlənib hazırlanmış və havayı yayılan ilk e-poçt proqramı. Poçtun vacibliyi haqqında “Why I Live at the P.O.” adlı qısa hekayənin müəllifi yazıçı Yudora Ueltinin (Eudora Welty, 1909– 2001) şərəfinə adlandırılıb.",
+  "page": 277,
+  "pdf_page": 278,
+  "head": "Eudora"
+ },
+ {
+  "id": "eula",
+  "term": "EULA",
+  "expansion": "End-User License Agreement",
+  "ru": "лицензионное соглашение для конечного пользователя",
+  "tr": "Son Kullanıcı Lisans Sözleşmesi",
+  "az": "son istifadəçi üçün lisenziya anlaşması",
+  "body": "proqram təminatını quraşdırarkən istifadəçinin qəbul etməli olduğu anlaşma. <i>Bax</i>: <sc>LICENSE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LICENSE"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "EULA (End-User License Agreement ~ лицензионное соглашение для конечного пользователя ~ Son Kullanıcı Lisans Sözleşmesi ~ son istifadəçi üçün lisenziya anlaşması)"
+ },
+ {
+  "id": "european-association-for-standardizing-information--computer-systems",
+  "term": "European Association for Standardizing Information & Computer Systems",
+  "body": "<i>Bax</i>: <sc>ECMA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ECMA",
+    "id": "ecma"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "European Association for Standardizing Information & Computer Systems"
+ },
+ {
+  "id": "european-computer-manufacturers-association",
+  "term": "European Computer Manufacturers Association",
+  "body": "<i>Bax</i>: <sc>ECMA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ECMA",
+    "id": "ecma"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "European Computer Manufacturers Association"
+ },
+ {
+  "id": "european-paper-sizes",
+  "term": "European paper sizes",
+  "body": "<i>Bax</i>: <sc>PAPER SIZES (ISO)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAPER SIZES (ISO)",
+    "id": "paper-sizes"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "European paper sizes"
+ },
+ {
+  "id": "evaluation",
+  "term": "evaluation",
+  "ru": "оценка, оценивание",
+  "tr": "değerlendirme",
+  "az": "qiymətləndirmə",
+  "body": "ifadə şəklində verilmiş qiymətlərin müəyyən olunmasının proqram yolu ilə yerinə yetirilməsi və ya proqram deyimi ilə verilən əməllər. Kompilyasiya və ya çalışma mərhələsində baş verir; məsələn, proqram mürəkkəb ifadəni bərabərlik şəklində <i>qiymətləndirə</i> və sonra bu nəticəni müəyyən dəyişənə mənimsədə bilər. Eləcə də altproqramı çağıran deyimin qiymətini hesablaya və sonra <i>qiymətləndirmənin</i> nəticəsindən asılı olaraq, idarəetməni altproqrama verə bilər. <i>Bax</i>: <sc>EXPRESSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPRESSION",
+    "id": "expression"
+   }
+  ],
+  "page": 277,
+  "pdf_page": 278,
+  "head": "evaluation ~ оценка, оценивание ~ değerlendirme ~ qiymətləndirmə"
+ },
+ {
+  "id": "even-parity",
+  "term": "even parity",
+  "ru": "проверка четности",
+  "tr": "çift eşlik",
+  "az": "cütlük yoxlaması",
+  "body": "<i>Bax</i>: <sc>PARITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PARITY",
+    "id": "parity"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "even parity ~ проверка четности ~ çift eşlik ~ cütlük yoxlaması"
+ },
+ {
+  "id": "even-smalls",
+  "term": "even smalls",
+  "body": "<b>eyniboylu kiçik hərflər</b>; heç bir baş hərf olmadan bütün hərflərin kiçik baş hərflərlə (<sc>SMALL CAPS</sc>) yazılması; məsələn: <sc>BAX BELƏ</sc>. Bu kitabdakı çarpaz istinadlar (<sc>CROSS-REFERENCE</sc>) <i>eyniboylu kiçik hərflərlə</i> verilib. <i>Tut</i>: <sc>C/SC</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "C/SC",
+    "id": "csc"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "even smalls"
+ },
+ {
+  "id": "event",
+  "term": "event",
+  "ru": "событие",
+  "tr": "olay",
+  "az": "hadisə",
+  "body": "çox zaman istifadəçinin törətdiyi və proqramın müəyyən reaksiya göstərməsini tələb edə bilən hər hansı hərəkət (əməl) və ya situasiya. Tipik <i>hadisələrə</i> misal olaraq klavişlərin basılmasını, qrafik interfeysdə düymənin basılmasını, siçanın yerdəyişməsini və s.-ni göstərmək olar. <i>Bax</i>: <sc>EVENT-DRIVEN PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EVENT-DRIVEN PROGRAMMING",
+    "id": "event-driven-programming"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "event ~ событие ~ olay ~ hadisə"
+ },
+ {
+  "id": "event-driven-programming",
+  "term": "event-driven programming",
+  "ru": "событийно-управляемое программирование",
+  "tr": "olay güdümlü programlama",
+  "az": "hadisə-güdümlü proqramlaşdırma, hadisələrlə idarə olunan proqramlaşdırma",
+  "body": "proqramın daim hər hansı hadisənin baş verib-vermədiyini (məsələn, klavişin basılmasını və ya siçanın yerdəyişməsini) “izləməsi” və onlara reaksiya verməsinə əsaslanan proqramlaşdırma üslubu. Belə yanaşma Apple Macintosh kompüterlərində işləyən, demək olar ki, bütün proqramlar üçün tələb olunur; o, Microsoft Windows kimi qrafik istifadəçi interfeyslərinin əksəriyyətində də tətbiq olunur. <i>Bax</i>: <sc>EVENT, INTERRUPT-DRIVEN, PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EVENT",
+    "id": "event"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT-DRIVEN",
+    "id": "interrupt-driven"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMING",
+    "id": "programming"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "event-driven programming ~ событийно-управляемое программирование ~ olay güdümlü programlama ~ hadisə-güdümlü proqramlaşdırma, hadisələrlə idarə olunan proqramlaşdırma"
+ },
+ {
+  "id": "event-processing",
+  "term": "event processing",
+  "ru": "обработка событий",
+  "tr": "olay işleme",
+  "az": "hadisələrin emalı",
+  "body": "əməliyyat sistemlərinin Mac OS, Microsoft Windows, UNIX və OS/2 kimi güclü arxitekturalarında dəstəklənən proqram funksiyası. Əvvəllər proqramlar qarşılıqlı əlaqədə ola biləcəyi bütün qurğuları (məsələn: klaviatura, siçan, printer, disksürən, ardıcıl port) soruşmalı (mahiyyətcə qabaqcadan duymalı) idi. Proqram vasitəsi çox həssas deyildisə, tez-tez eyni anda baş verən iki hadisədən biri itə bilərdi. <i>Hadisələrin emalı</i> bu problemi həll etməyə imkan verir: ən tez-tez baş verən hadisələrin növbəsi təşkil olunur ki, onları da proqram ardıcıl olaraq emal edir (yeri gəlmişkən, hadisələrin bəzi tipləri daha yüksək öncəlikləri hesabına üstünlüyə malik ola bilər). Hadisələr konkret əməliyyat sisteminin müəyyənləşdirdiyi bir neçə tipdən birinə aid ola bilər: siçanın düyməsinin və ya klaviaturanın klavişinin basılması, diskin dəyişdirilməsi, siçanın pəncərədə çıqqıldadılması, qurğunun drayverindən informasiyanın alınması və s. <i>Bax</i>: <sc>EVENT, INTERRUPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EVENT",
+    "id": "event"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT",
+    "id": "interrupt"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "event processing ~ обработка событий ~ olay işleme ~ hadisələrin emalı"
+ },
+ {
+  "id": "evil-twin",
+  "term": "evil twin",
+  "ru": "“близнец-злодей”",
+  "tr": "kötü ikiz",
+  "az": "“pis əkiz”",
+  "body": "(<i>slenq</i>) qanuni kimi görünən, ancaq pis niyyətlə yaradılmış simsiz qaynar nöqtə (<sc>HOT SPOT</sc> (3)); belə nöqtələr fırıldaqçılar tərəfindən heç nədən şübhələnməyən istifadəçilərin fərdi informasiyasını ələ keçirmək üçün təşkil olunur.",
+  "page": 278,
+  "pdf_page": 279,
+  "head": "evil twin ~ “близнец-злодей” ~ kötü ikiz ~ “pis əkiz”"
+ },
+ {
+  "id": "e-wallet",
+  "term": "e-wallet",
+  "body": "<i>Bax</i>: <sc>ELECTRONIC WALLET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC WALLET",
+    "id": "electronic-wallet"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "e-wallet"
+ },
+ {
+  "id": "ex",
+  "term": "EX",
+  "body": "satış üçün malların təsvirində: “<b>ex</b>cellent” (“əla”), yəni tam funksional və zədəsi olmayan.",
+  "page": 278,
+  "pdf_page": 279,
+  "head": "EX"
+ },
+ {
+  "id": "ex+",
+  "term": "EX+",
+  "body": "satış üçün malların təsvirində: EX-dən yaxşı, yəni tam funksional və yalnız azca köhnəlmiş. <i>Tut</i>: <sc>LN+, LN–.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LN+"
+   },
+   {
+    "type": "compare",
+    "text": "LN–"
+   }
+  ],
+  "page": 278,
+  "pdf_page": 279,
+  "head": "EX+"
+ },
+ {
+  "id": "exa",
+  "term": "exa-",
+  "ru": "экса-",
+  "tr": "eksa-",
+  "az": "eksa-",
+  "body": "bir kvintilyonu (10<sup>18</sup>) göstərən önşəkilçi. İkilik say sistemindən (2 əsaslı) istifadə edən hesablama texnikasında bu prefiksə 1 152 921 504 606 846 976 qiyməti uygun gəlir ki, bu da 2-nin kvintilyona ən yaxın qüvvətinə (2<sup>18</sup>) bərabərdir.",
+  "page": 278,
+  "pdf_page": 279,
+  "head": "exa- ~ экса- ~ eksa- ~ eksa-"
+ },
+ {
+  "id": "exabyte",
+  "term": "exabyte",
+  "expansion": "EB",
+  "ru": "эксабайт",
+  "tr": "eksabayt",
+  "az": "eksabayt",
+  "body": "bir kvadrilyon kilobayt və ya 1 152 921 504 606 846 976 bayt.",
+  "page": 279,
+  "pdf_page": 280,
+  "head": "exabyte (EB) ~ эксабайт ~ eksabayt ~ eksabayt"
+ },
+ {
+  "id": "excel",
+  "term": "Excel",
+  "body": "Microsoft şirkətinin populyar elektron cədvəl proqramı. İlk versiyası 1985-ci ildə Macintosh əməliyyat sistemi üçün hazırlanıb, sonra isə Microsoft Windows əməliyyat sistemi üçün uyğunlaşdırılıb. <i>Excel</i> iqtisadi-statistik hesablama imkanları, qrafik alətlər və VBA (Visual Basic for Application) mikroproqramlaşdırma dilini təqdim edir. Microsoft Office paketinə daxil olan <i>Excel</i> hazırda dünyada ən populyar tətbiqi proqramlardan biridir. İlk cədvəl prosessorları ilə müqayisədə <i>Excel</i> çoxlu sayda yeni funksiyalar təqdim edir, ancaq mahiyyət əvvəlki kimi qalır: sətir və sütunlar şəklində təşkil olunmuş “əcdadı” VisiCalc kimi onun da xanalarına verilənlər, yaxud başqa xanalara nisbi və ya mütləq istinadı olan düsturlar yazıla bilər. <i>Excel</i> istifadəçiyə ekranda cədvəlin xarici görünüşünü (şriftləri, simvolları və xananın xarici görünüşünü) dəyişmək imkanı verən ilk cədvəl prosessoru olub. <i>Bax</i>: <sc>SPREADSHEET, VBA.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPREADSHEET",
+    "id": "spreadsheet"
+   },
+   {
+    "type": "see",
+    "text": "VBA",
+    "id": "vba"
+   }
+  ],
+  "figures": [
+   "E-21"
+  ],
+  "page": 279,
+  "pdf_page": 280,
+  "head": "Excel"
+ },
+ {
+  "id": "exception",
+  "term": "exception",
+  "ru": "исключительная ситуация",
+  "tr": "olağandışı durum",
+  "az": "müstəsna vəziyyət",
+  "body": "proqramlaşdırmada və informasiyanın emalı vasitələrində: kompüterin mikroprosessorunu cari anda yerinə yetirilən əməliyyatları durdurmağa vadar edən, sonra isə oxşar durumu emal edən xüsusi altproqramı tapıb çalışdıran problem və ya hadisə. <i>Müstəsna vəziyyət</i> kəsilmə (<sc>INTERRUPT</sc>) kimidir, çünki o da mikroprosessoru ayrıca göstərişlər toplusuna yönəldir. Bununla belə, MS-DOS əməliyyat sistemi altında işləyən kompüterlərdə <i>müstəsna vəziyyət</i> kəsilmədən onunla fərqlənir ki, o, proqramın çalışması ilə bağlı olur və potensial surətdə proqramın durdurulmasına gətirib çıxara bilər. <i>Bax</i>: <sc>EXCEPTION HANDLING.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXCEPTION HANDLING",
+    "id": "exception-handling"
+   }
+  ],
+  "page": 279,
+  "pdf_page": 280,
+  "head": "exception ~ исключительная ситуация ~ olağandışı durum ~ müstəsna vəziyyət"
+ },
+ {
+  "id": "exception-handling",
+  "term": "exception handling",
+  "ru": "обработка исключительных ситуаций",
+  "tr": "olağandışı durum işleme",
+  "az": "müstəsna vəziyyətlərin emalı",
+  "body": "<i>Bax</i>: <sc>ERROR HANDLING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR HANDLING",
+    "id": "error-handling"
+   }
+  ],
+  "page": 279,
+  "pdf_page": 280,
+  "head": "exception handling ~ обработка исключительных ситуаций ~ olağandışı durum işleme ~ müstəsna vəziyyətlərin emalı"
+ },
+ {
+  "id": "exchangeable-disk",
+  "term": "exchangeable disk",
+  "ru": "сменный диск",
+  "tr": "değiştirilebilir disk",
+  "az": "dəyişdiriləbilən disk",
+  "body": "<i>Bax</i>: <sc>REMO VABLE DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "REMO VABLE DISK",
+    "match": "fuzzy",
+    "id": "removable-disk"
+   }
+  ],
+  "figures": [
+   "p280-2"
+  ],
+  "page": 279,
+  "pdf_page": 280,
+  "head": "exchangeable disk ~ сменный диск ~ değiştirilebilir disk ~ dəyişdiriləbilən disk"
+ },
+ {
+  "id": "exchange-server",
+  "term": "Exchange Server",
+  "body": "məlumat mübadiləsi və birgə iş üçün nəzərdə tutulmuş proqram. İlk versiyası 1993-cü ildə Microsoft şirkəti tərəfindən işlənib hazırlanıb. Əsas funksiyaları: poçt məlumatlarının emalı və göndərilməsi, təqvim və tapşırıqlara birgə erişmə, mobil qurğuların dəstəklənməsi və veb-erişim, səsli məlumat sistemləri ilə inteqrasiya (Exchange 2007 versiyasından başlayaraq), ani məlumat mübadiləsi sistemlərinin dəstəklənməsi.",
+  "page": 279,
+  "pdf_page": 280,
+  "head": "Exchange Server"
+ },
+ {
+  "id": "exchange-sort",
+  "term": "exchange sort",
+  "ru": "обменная сортировка",
+  "tr": "değiştokuşlu sıralama",
+  "az": "mübadilə çeşidləməsi",
+  "body": "<i>Bax</i>: <sc>BUBBLE SORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUBBLE SORT",
+    "id": "bubble-sort"
+   }
+  ],
+  "page": 279,
+  "pdf_page": 280,
+  "head": "exchange sort ~ обменная сортировка ~ değiştokuşlu sıralama ~ mübadilə çeşidləməsi"
+ },
+ {
+  "id": "exclusive-or",
+  "term": "exclusive-OR",
+  "expansion": "XOR",
+  "ru": "исключающее ИЛИ",
+  "tr": "dışlamalı VEYA",
+  "az": "müstəsna VƏYA",
+  "body": "nəticəsi yalnız və yalnız operandlardan birinin qiyməti “doğru” (“true”), o birinin isə “yalan” (“false”) olduqda “doğru” olan Bul əməli. <i>Tut</i>: <sc>AND, OR</sc>; <i>Bax</i>: <sc>BOOLEAN OPERATOR, TRUTH TABLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "AND",
+    "id": "and"
+   },
+   {
+    "type": "compare",
+    "text": "OR",
+    "id": "or"
+   },
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   },
+   {
+    "type": "see",
+    "text": "TRUTH TABLE",
+    "id": "truth-table"
+   }
+  ],
+  "figures": [
+   "E-22"
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "exclusive-OR (XOR) ~ исключающее ИЛИ ~ dışlamalı VEYA ~ müstəsna VƏYA"
+ },
+ {
+  "id": "exe",
+  "term": "EXE",
+  "body": "MS-DOS, Windows və OS/2 sistemlərində: faylın çalışdırılan proqram olduğunu bildirən uzantısı (adının uzantısı). Bu proqramı çalışdırmaq üçün sistemin dəvətindən sonra istifadəçinin onun təkcə adını (EXE uzantısız) yığması və Enter klavişini basması yetərlidir. <i>Bax</i>: <sc>EXTENSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXTENSION",
+    "id": "extension"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "EXE"
+ },
+ {
+  "id": "executable-program",
+  "term": "executable program",
+  "ru": "исполняемая программа",
+  "tr": "yürütülebilir program",
+  "az": "çalışdırılabilən proqram, icra proqramı",
+  "body": "yerinə yetirilməyə (çalışmağa) hazır olan kompüter proqramı. Bu termin, adətən, yaddaşa yüklənə və çalışdırıla bilən kompilyasiya olunmuş proqrama aid işlədilir; bununla belə, interpretasiya olunan proqramlaşdırma dillərində həmin termin müəyyən formatda olan ilkin kodu da bildirə bilər. <i>Bax</i>: <sc>CODE, COMPILER, COMPUTER PROGRAM, INTERPRETER, SOURCE CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CODE",
+    "id": "code"
+   },
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "COMPUTER PROGRAM",
+    "id": "computer-program"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETER",
+    "id": "interpreter"
+   },
+   {
+    "type": "see",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "executable program ~ исполняемая программа ~ yürütülebilir program ~ çalışdırılabilən proqram, icra proqramı"
+ },
+ {
+  "id": "execute",
+  "term": "execute",
+  "ru": "выполнять",
+  "tr": "çalıştırmak",
+  "az": "çalışdırmaq",
+  "body": "bir və ya bir neçə göstərişə (<sc>INSTRUCTION</sc>) uyğun olan əməli həyata keçirmək. Proqramlaşdırmada <i>çalışdırmaq</i> dedikdə proqramın maşın dilindəki kodunun yaddaşa yüklənməsi və sonra komandaların yerinə yetirilməsi nəzərdə tutulur.",
+  "page": 280,
+  "pdf_page": 281,
+  "head": "execute ~ выполнять ~ çalıştırmak ~ çalışdırmaq"
+ },
+ {
+  "id": "execution-time",
+  "term": "execution time",
+  "expansion": "E-time",
+  "ru": "время выполнения",
+  "tr": "yürütme zamanı",
+  "az": "çalışdırma zamanı",
+  "body": "komandaları yaddaşdan götürdükdən sonra onların kodunu açmaq və yerinə yetirmək üçün mikroprosessora gərəkli olan taktların (kompüterin daxili taymerinin impulslarının) sayı. <i>Çalışdırma zamanı</i> komanda dövrünün (<sc>INSTRUCTION CYCLE</sc>) ikinci hissəsidir (birinci hissə komandanın götürülməsi zamanıdır). <i>Bax</i>: <sc>INSTRUCTION TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INSTRUCTION TIME",
+    "id": "instruction-time"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "execution time (E-time) ~ время выполнения ~ yürütme zamanı ~ çalışdırma zamanı"
+ },
+ {
+  "id": "executive",
+  "term": "executive",
+  "body": "<i>Bax</i>: <sc>OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "executive"
+ },
+ {
+  "id": "exe-file",
+  "term": "exe file",
+  "body": "uzantısı “.ехе” olan fayl; icra faylı. <i>Bax</i>: <sc>EXE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXE",
+    "id": "exe"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "exe file"
+ },
+ {
+  "id": "exerciser-program",
+  "term": "exerciser program",
+  "ru": "испытательная программа",
+  "tr": "test programı",
+  "az": "sınayıcı proqram",
+  "body": "aparat və ya proqram təminatının müəyyən komponentini yoxlamaq üçün onun üzərində çoxlu sayda əməliyyat aparan proqram; məsələn, qrafik displey <i>sınayıcısı</i> periodik olaraq bütün mümkün qrafik rejimləri seçərək onların hər birində müxtəlif palitralardan istifadə etməklə çoxlu sayda görüntülər çəkə bilər.",
+  "page": 280,
+  "pdf_page": 281,
+  "head": "exerciser program ~ испытательная программа ~ test programı ~ sınayıcı proqram"
+ },
+ {
+  "id": "exhaustive-search",
+  "term": "exhaustive search",
+  "ru": "исчерпывающий поиск, полный перебор",
+  "tr": "tam kapsamlı arama",
+  "az": "tam ətraflı axtarış",
+  "body": "<b>1.</b> Verilənlər bazasının hər bir yazısında, yaxud axtarış ağacının bütün bəndləri üzrə axtarış. <i>Bax</i>: <sc>BINARY SEARCH</sc>. <b>2.</b> Bütün variantları araşdırmaqla məsələnin həlli. <i>Tam ətraflı axtarış</i> alqoritmlərinin tətbiqinə variantların sayının kombinator partlayışı (<sc>COMBINATORIAL EXPLOSION</sc>) mane olur; məsələn, şahmat lövhəsində mümkün vəziyyətlərin sayı 10 üstü 120 olur, yəni onların <i>tam ətraflı axtarışı</i> praktik olaraq mümkün deyil.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY SEARCH",
+    "id": "binary-search"
+   }
+  ],
+  "page": 280,
+  "pdf_page": 281,
+  "head": "exhaustive search ~ исчерпывающий поиск, полный перебор ~ tam kapsamlı arama ~ tam ətraflı axtarış"
+ },
+ {
+  "id": "exit",
+  "term": "exit",
+  "ru": "выход",
+  "tr": "çıkış",
+  "az": "çıxış",
+  "body": "çağırılan proqramdan çağıran proqrama qayıdış. Proqramın çox zaman bir <i>çıxış</i> nöqtəsi – proqramın başaçatma (son) nöqtəsi olur. Bununla belə, hansısa şərtin ödənilməsindən asılı olaraq, proqramı durdurmaq üçün onun bir neçə <i>çıxış</i> nöqtəsi ola bilər.",
+  "page": 280,
+  "pdf_page": 281,
+  "head": "exit ~ выход ~ çıkış ~ çıxış"
+ },
+ {
+  "id": "exp",
+  "term": "exp",
+  "body": "bir çox proqramlaşdırma dilində e<sup>x</sup> qiymətini hesablayan funksiya. <i>Bax</i>: <sc>E</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E",
+    "id": "e"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "exp"
+ },
+ {
+  "id": "expanded",
+  "term": "expanded",
+  "ru": "расширенный",
+  "tr": "genişletilmiş",
+  "az": "genişləndirilmiş",
+  "body": "bəzi tətbiqi proqramlarda istifadə edilən şrift üslubu; simvollar arasındakı məsafə adi halda olduğundan daha çox olur. <i>Tut</i>: <sc>CONDENSED</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CONDENSED",
+    "id": "condensed"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expanded ~ расширенный ~ genişletilmiş ~ genişləndirilmiş"
+ },
+ {
+  "id": "expanded-memory",
+  "term": "expanded memory",
+  "ru": "расширенная память",
+  "tr": "genişletilmiş bellek",
+  "az": "genişləndirilmiş yaddaş",
+  "body": "<i>Bax</i>: <sc>EMS (1).</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EMS (1)",
+    "id": "ems"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expanded memory ~ расширенная память ~ genişletilmiş bellek ~ genişləndirilmiş yaddaş"
+ },
+ {
+  "id": "expanded-memory-manager",
+  "term": "Expanded Memory Manager",
+  "expansion": "EMM",
+  "ru": "диспетчер расширенной памяти",
+  "tr": "genişletilmiş bellek yöneticisi",
+  "az": "genişləndirilmiş yaddaş meneceri",
+  "body": "Expanded Memory Specification (EMS) spesifikasiyasının proqram hissəsini gerçəkləşdirən qurğu drayveri. Adətən, EMS-sistemlər üçün əlavə aparat təminatı tələb olunsa da, Intel firmasının 80386 və 80486 prosessorları üçün yazılmış menecer-proqramlar bu mikrosxemlərin xüsusi imkanlarının vasitəsilə yardımçı yaddaşın bazasında EMS modelini hazırlaya bilər. <i>Bax</i>: <sc>EMS, EXPANDED MEMORY, EXTENDED MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EMS",
+    "id": "ems"
+   },
+   {
+    "type": "see",
+    "text": "EXPANDED MEMORY",
+    "id": "expanded-memory"
+   },
+   {
+    "type": "see",
+    "text": "EXTENDED MEMORY",
+    "id": "extended-memory"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "Expanded Memory Manager (EMM) ~ диспетчер расширенной памяти ~ genişletilmiş bellek yöneticisi ~ genişləndirilmiş yaddaş meneceri"
+ },
+ {
+  "id": "expanded-memory-specification",
+  "term": "Expanded Memory Specification",
+  "body": "<i>Bax</i>: <sc>EMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EMS",
+    "id": "ems"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "Expanded Memory Specification"
+ },
+ {
+  "id": "expansion",
+  "term": "expansion",
+  "ru": "расширение",
+  "tr": "genişletme",
+  "az": "genişləndirmə",
+  "body": "kompüterin təməl sistemində gerçəkləşdirilməmiş funksiyaları yerinə yetirmək üçün yardımçı (əlavə) qurğular qoşmaq yolu ilə onun imkanlarının artırılması. <i>Genişləndirmə</i> dedikdə, adətən, kompüterin içərisində və ya onun korpusunda nəzərdə tutulmuş (genişləndirmə yuvalarına) əlavə çap lövhələrinin (genişləndirmə lövhələrinin) qoşulması başa düşülür. <i>Bax</i>: <sc>EXPANSION SLOT, OPEN ARCHITECTURE, PC CARD, PCMCIA SLOT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION SLOT",
+    "id": "expansion-slot"
+   },
+   {
+    "type": "see",
+    "text": "OPEN ARCHITECTURE",
+    "id": "open-architecture"
+   },
+   {
+    "type": "see",
+    "text": "PC CARD",
+    "id": "pc-card"
+   },
+   {
+    "type": "see",
+    "text": "PCMCIA SLOT",
+    "id": "pcmcia-slot"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expansion ~ расширение ~ genişletme ~ genişləndirmə"
+ },
+ {
+  "id": "expansion-board",
+  "term": "expansion board",
+  "ru": "плата расширения",
+  "tr": "genişletme kartı",
+  "az": "genişləndirmə lövhəsi",
+  "body": "üzərində mikrosxemlər və bir-biri ilə keçirici cığırlarla birləşdirilmiş digər elektron komponentlər yerləşən və əlavə funksiyalar və ya resurslar təmin etmək üçün kompüterin şininə (verilənlərin ötürülməsinin əsas yoluna) qoşulan montaj lövhəsi. Tipik <i>genişləndirmə lövhələrində</i> əlavə yaddaş, disklərin kontrolleri, videoadapterlər, paralel və ardıcıl portlar, daxili modemlər gerçəkləşdirilir. Genişləndirmə lövhələrinə çox zaman, sadəcə, lövhə (<sc>BOARD</sc>) və ya kart (<sc>CARD</sc>) deyilir. <i>Bax</i>: <sc>EXPANSION SLOT</sc>. Daşınabilir kompüterlər (dizüstü, ovuciçi və s.) üçün genişləndirmə lövhələri, adətən, kompüterin yanlarında və ya arxasında olan yuvalara taxılan PC Card tipli lövhələr şəklində (kredit kartı ölçüsündə) buraxılır. <i>Bax</i>: <sc>PC CARD, PCMCIA SLOT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION SLOT",
+    "id": "expansion-slot"
+   },
+   {
+    "type": "see",
+    "text": "PC CARD",
+    "id": "pc-card"
+   },
+   {
+    "type": "see",
+    "text": "PCMCIA SLOT",
+    "id": "pcmcia-slot"
+   }
+  ],
+  "figures": [
+   "E-23"
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expansion board ~ плата расширения ~ genişletme kartı ~ genişləndirmə lövhəsi"
+ },
+ {
+  "id": "expansion-bus",
+  "term": "expansion bus",
+  "ru": "шина расширения",
+  "tr": "genişletme veri yolu",
+  "az": "genişləndirmə şini",
+  "body": "<i>Bax</i>: <sc>AT BUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AT BUS",
+    "id": "at-bus"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expansion bus ~ шина расширения ~ genişletme veri yolu ~ genişləndirmə şini"
+ },
+ {
+  "id": "expansion-card",
+  "term": "expansion card",
+  "body": "<i>Bax</i>: <sc>EXPANSION BOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION BOARD",
+    "id": "expansion-board"
+   }
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expansion card"
+ },
+ {
+  "id": "expansion-slot",
+  "term": "expansion slot",
+  "ru": "гнездо расширения",
+  "tr": "genişletme yuvası",
+  "az": "genişləndirmə yuvası",
+  "body": "kompüter konsolunun içərisində genişləndirmə lövhələrini yerləşdirmək üçün nəzərdə tutulmuş və onları sistem şininə (verilənlər magistrallarına) qoşan yuva. Fərdi kompüterlərin əksəriyyətində üçdən səkkizədək <i>genişləndirmə yuvası</i> olur; Apple Macintosh və Macintosh Plus kompüterlərində, ümumiyyətlə, <i>genişləndirmə yuvası</i> olmur, Macintosh SE də isə bir yuva olur. <i>Genişləndirmə yuvaları</i> sistemin mövcud imkanlarını və ya yaddaşını artırmağa və ya yenilərini əlavə etməyə imkan verir. <i>Bax</i>: <sc>EXPANSION BOARD</sc>. Daşınabilir kompüterlərdə <i>genişləndirmə yuvası</i> PCMCIA sinifli yuva formasında olur ki, ora da PC Card lövhəsi qoyulur. <i>Bax</i>: <sc>PC CARD, PCMCIA SLOT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION BOARD",
+    "id": "expansion-board"
+   },
+   {
+    "type": "see",
+    "text": "PC CARD",
+    "id": "pc-card"
+   },
+   {
+    "type": "see",
+    "text": "PCMCIA SLOT",
+    "id": "pcmcia-slot"
+   }
+  ],
+  "figures": [
+   "E-24"
+  ],
+  "page": 281,
+  "pdf_page": 282,
+  "head": "expansion slot ~ гнездо расширения ~ genişletme yuvası ~ genişləndirmə yuvası"
+ },
+ {
+  "id": "expert-set",
+  "term": "expert set",
+  "body": "standart şrift dəstini genişləndirmək üçün işlənib hazırlanmış əlavə şrift. Bu əlavələr vurğulu saitlərin (<sc>ACCENTED VOWALS</sc>), liqaturaların (<sc>LIGATURES</sc>), kiçik baş hərflərin (<sc>SMALL CAPS</sc>) və başqa xüsusi simvolların, məsələn, bütöv kəsrlərin (<sc>CASE FRACTIONS</sc>) tam yığınından ibarət olur. Nəzərə almaq lazımdır ki, hər şrift belə əlavə yığına malik olmur. THE NATURE OF SPACE &amp; TIME\nff fi fl ffi ffl ɠi st Tƈh fä <i>fk</i>",
+  "figures": [
+   "p283-1",
+   "p283-2",
+   "E-25"
+  ],
+  "page": 282,
+  "pdf_page": 283,
+  "head": "expert set"
+ },
+ {
+  "id": "expert-system",
+  "term": "expert system",
+  "ru": "экспертная система",
+  "tr": "uzman sistem",
+  "az": "ekspert sistemi",
+  "body": "müəyyən bilgilərə və tətbiq olunduğu sahənin (məsələn, maliyyə və tibb) ekspertləri tərəfindən qoyulmuş analitik qaydalara əsaslanmaqla həmin sahədə problemləri həll edən, tövsiyələr (məsləhətlər) verən və hətta qərarlar qəbul edən tətbiqi proqramın bir növü. Ekspert-insanlar problemləri həll edərkən mühakimə yürütmək qabiliyyətlərindən istifadə edərək faktoqrafik biliklərini tətbiq edirlər. <i>Ekspert sistemində</i> bu iki əsas prinsip bir-biri ilə əlaqəli olan iki ayrıca komponent kimi gerçəkləşdirilib: biliklər bazası və məntiqi nəticə (çıxarma) mexanizmi. Biliklər bazası (<sc>KNOWLEDGE BASE</sc>) verilmiş mövzuya aid olan spesifik fakt və qaydaları təqdim edir, <i>məntiqi nəticə (çıxarma) mexanizmi</i> (<sc>INFERENCE ENGINE</sc>) isə ekspert sisteminə nəticə çıxarmağa imkan verən mühakiməyürütmə qabiliyyətini gerçəkləşdirir. <i>Ekspert sistemləri</i> istifadəçi interfeysi və həllin (qərarın) əsaslandırılması kimi əlavə vasitələri də özündə birləşdirir. Başqa tətbiqi proqramlarda olduğu kimi, istifadəçi interfeysləri sorğuları formalaşdırmağa, informasiyanı təqdim etməyə və sistemlə özgə yollarla qarşılıqlı əlaqədə olmağa imkan verir. <i>Ekspert sistemlərinin</i> ən maraqlı komponentlə- rindən biri olan əsaslandırma vasitələri sistemə çıxardığı nəticələri izah etməyə imkan verir; bu vasitələr sistemi hazırlayanlara həmin sistemlərin işini yoxlamağa imkan verir. İlk <i>ekspert sistemləri</i> 1960-cı illərdə meydana çıxıb; onlar kimya, geologiya, tibb, bank işi və investisiya, sığorta sistemi kimi sahələrdə tətbiq olunur. <i>Bax</i>: <sc>ARTIFICIAL INTELLIGANCE, INTELLIGENT DATABASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICIAL INTELLIGANCE"
+   },
+   {
+    "type": "see",
+    "text": "INTELLIGENT DATABASE",
+    "id": "intelligent-database"
+   }
+  ],
+  "page": 282,
+  "pdf_page": 283,
+  "head": "expert system ~ экспертная система ~ uzman sistem ~ ekspert sistemi"
+ },
+ {
+  "id": "exploded-view",
+  "term": "exploded view",
+  "ru": "покомпонентное представление изображения",
+  "tr": "sökülmüş hali gösteren çizim",
+  "az": "sökülmüş halın təsviri",
+  "body": "hər hansı strukturun hissə-hissə çəkildiyi və bu hissələrin öz aralarında necə əlaqədə olduğunun göstərildiyi görüntü növü.",
+  "page": 282,
+  "pdf_page": 283,
+  "head": "exploded view ~ покомпонентное представление изображения ~ sökülmüş hali gösteren çizim ~ sökülmüş halın təsviri"
+ },
+ {
+  "id": "exploit",
+  "term": "exploit",
+  "ru": "эксплойт",
+  "tr": "exploit",
+  "az": "eksployt",
+  "body": "<b>1.</b> Sistemin təhlükəsizliyinin pozulması üsulu, yaxud erişilməz olmalı imkanlardan istifadə. Çox zaman <sc>SPLOIT</sc> kimi yazılır və oxunur. <i>Bax</i>: <sc>ATTACK.</sc> <b>2.</b> Proqram təminatında olan zəif yerlərdən istifadə edən və hesablama sisteminə hücumu həyata keçirmək üçün tətbiq olunan kompüter proqramı, proqram kodunun fraqmenti və ya komandalar ardıcıllığı. Hücumun məqsədi həm sistem üzərində nəzarəti ələ almaq (səlahiyyətləri artırmaq), həm də onun fəaliyyətini pozmaq ola bilər (DoS-hücum). Zəif yerləri olan proqram təminatına giriş imkanı almaq metodundan asılı olaraq, <i>eksploytlar</i> iki yerə bölünür: uzaq (<sc>REMOTE</sc>) və lokal (<sc>LOCAL</sc>). Uzaq <i>eksployt</i> şəbəkədə işləyir və zəif yeri olan sistemə qabaqcadan girmədən mühafizədə olan zəiflikdən istifadə edir. Lokal <i>eksployt</i> isə qabaqcadan giriş (adətən, ən yüksək hüquq) almaqla bilavasitə zəif yeri olan sistemdə başladılır. <i>Eksployt</i> hücumu hesablama sisteminin müxtəlif komponentlərinə yönələ bilər: server proqramlarına, müştəri proqramlarına və ya əməliyyat sisteminin modullarına. Serverdəki zəif yerlərdən istifadə etmək üçün <i>eksploytun</i> ziyanverici koda malik sorğu formalaşdırıb serverə göndərməsi kifayətdir. Müştəri kompüterindəki zəif yerlərdən istifadə etmək bir qədər çətindir: bunun üçün istifadəçini saxta serverə qoşulmanın zəruriliyinə inandırmaq lazımdır. <i>Eksployt</i> ilkin mətnlər, icra modulları, yaxud zəif yerlərdən istifadənin sözlə təsviri şəklində yayıla bilər. O, istənilən kompilyasiya və ya interpretasiya olunan proqramlaşdırma dilində (çox zaman C/C++, Perl, PHP, HTML+JavaScript) yazıla bilər. Zəif yerlərin aşkarlanması haqqında informasiya həm <i>eksploytun</i> yazılması üçün, həm də zəifliklərin aradan qaldırılması üçün istifadə oluna bilər.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ATTACK"
+   }
+  ],
+  "page": 283,
+  "pdf_page": 284,
+  "head": "exploit ~ эксплойт ~ exploit ~ eksployt"
+ },
+ {
+  "id": "exponent",
+  "term": "exponent",
+  "ru": "Показатель степени, степень",
+  "tr": "üst, kuvvet",
+  "az": "qüvvət üstü, qüvvət",
+  "head_sense": 1,
+  "body": "eksponent ifadəsinin əsasının yüksəldiyi qüvvətin qiyməti; məsələn, 2<sup>3</sup> ifadəsi 3-cü <i>qüvvətə</i> yüksəldilmiş 2 ədədini göstərir. <i>Qüvvətin</i> qiyməti tam müsbət ədəd olduqda əsası qüvvətin göstərdiyi dəfə öz-özünə vurmaq lazımdır; məsələn: 2<sup>3</sup>=2×2×2. <i>Qüvvətin</i> qiyməti tam mənfi ədəd olduqda nəticə qüvvətin moduluna yüksəldilmiş tərs kəsrə bərabər olur, yəni:\n2<sup>-3</sup> = 1/2<sup>|-3|</sup> = 1/2<sup>3</sup>.\n<i>Qüvvət</i> surəti 1 olan adi kəsrdirsə, onda bu kəsrin məxrəcindəki ədədin dərəcəsinin kökünü almaq lazımdır:\n⎯ ½ 2 = √ 2 .\nƏsasları eyni olan fərqli <i>qüvvətli</i> ifadələri bir-birinə vurduqda onların qüvvətləri toplanır, yəni 2<sup>2</sup>×2<sup>3</sup>= 2<sup>2+3</sup> = 2<sup>5</sup>. Bundan istifadə etməklə kəsr <i>qüvvətli</i> ifadəni tam və surəti 1 olan adi kəsrdən ibarət iki ifadənin hasili şəklində göstərmək olar; məsələn:\n⎯ 2 = 2 ×2 =2 ×√ 2 <b>2. Порядок</b> ~ <b>kuvvet</b> ~ <b>tərtib</b> – adətən, kompüterlərdə istifadə olunan sürüşkən nöqtəli ədədlərin yazılış (eksponensial yazılış) formatında: mantissa üçün vurma əmsalını müəyyən edən, 10 ədədinin qüvvət göstəricisi; məsələn, 1.2E3 = 1.2×10<sup>3</sup> yazılışında 1.2 – mantissa, 3 isə <i>tərtibdir</i>. Mahiyyətcə sürüşkən nöqtəli ədədin <i>tərtibi</i>, əgər ədəd onluq şəklində yazılmışsa, onluq nöqtənin neçə mövqe sağa (müsbət <i>tərtib</i>) və ya sola (mənfi <i>tərtib</i>) yerinin dəyişdirilməsinin lazım olduğunu göstərir; məsələn, 1.2E3 sürüşkən nöqtəli ədədinin 3 <i>tərtibi</i> onu göstərir ki, onluq nöqtəni üç mövqe sağa keçirmək lazımdir: 1200 (hesablama ardıcıllığı belə olur: 10 əsası kuba yüksəldilir və 1.2-yə vurulur). Analoji olaraq 1.2E-3 yazılışı onluq nöqtənin üç mövqe sola sürüşdürülməli olduğunu göstərir: 0.0012.",
+  "figures": [
+   "E-26"
+  ],
+  "page": 283,
+  "pdf_page": 284,
+  "head": "exponent ~ 1. Показатель степени, степень ~ üst, kuvvet ~ qüvvət üstü, qüvvət"
+ },
+ {
+  "id": "exponential-function",
+  "term": "exponential function",
+  "ru": "показательная функция, экспоненциальная функция",
+  "tr": "üstel fonksiyon",
+  "az": "üstlü funksiya",
+  "body": "<i>y</i> = <i>a</i><sup><i>x</i></sup> şəklində olan funksiya; burada <i>a</i> funksiyanın <i>əsası</i> adlanır və 1-dən fərqli istənilən müsbət ədəd ola bilər. Ən geniş istifadə olunan <i>üstlü funksiya</i> <i>e</i><sup><i>x</i></sup> funksiyasıdır. <i>Bax</i>: <sc>E</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "E",
+    "id": "e"
+   }
+  ],
+  "page": 284,
+  "pdf_page": 285,
+  "head": "exponential function ~ показательная функция, экспоненциальная функция ~ üstel fonksiyon ~ üstlü funksiya"
+ },
+ {
+  "id": "exponential-notation",
+  "term": "exponential notation",
+  "ru": "экспоненциальное представление",
+  "tr": "üstel gösterim",
+  "az": "eksponensial yazılış",
+  "body": "<i>Bax</i>: <sc>FLOATING-POINT NOTATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOATING-POINT NOTATION",
+    "id": "floating-point-notation"
+   }
+  ],
+  "page": 284,
+  "pdf_page": 285,
+  "head": "exponential notation ~ экспоненциальное представление ~ üstel gösterim ~ eksponensial yazılış"
+ },
+ {
+  "id": "exponentiation",
+  "term": "exponentiation",
+  "ru": "возведение в степень",
+  "tr": "üst alma",
+  "az": "qüvvətə yüksəltmə",
+  "body": "əsas riyazi əməllərdən biri. Proqramlarda və proqramlaşdırma dillərində bu əməl, adətən, ^ (<sc>CARET</sc>) simvolu ilə göstərilir; məsələn: 2^3. Proqramlaşdırma dillərində çox zaman standart <i>qüvvətə yüksəltmə</i> funksiyaları olur; məsələn, BASIC və C dillərində <i>e</i> (2,71828...) ədədinin <i>x</i> qüvvətini (<i>e</i>^<i>x</i>) hesablayan funksiya var.",
+  "page": 284,
+  "pdf_page": 285,
+  "head": "exponentiation ~ возведение в степень ~ üst alma ~ qüvvətə yüksəltmə"
+ },
+ {
+  "id": "export",
+  "term": "export",
+  "ru": "экспортировать",
+  "tr": "dışa aktarım",
+  "az": "ixrac",
+  "body": "informasiyanın bir sistemdən və ya proqramdan başqasına ötürülməsi; idxal (<sc>IMPORT</sc>) əməlinin əksidir. Verilənlərin, xüsusən görüntüləri olan sənədlərin <i>ixracı</i> informasiyanı qəbul edən proqram və ya sistem tərəfindən bu və ya başqa formada dəstəklənməlidir. Bəzi tətbiqi proqramlarda başqa proqramların istifadə etdiyi fayl formatlarının dəstəklənməsi nəzərdə tutulub ki, onların arasında verilənləri asanca ötürmək mümkün olsun. Başqa imkanlar olmadıqda sırf mətn fayllarını özgə proqrama ASCII formatında (adi mətn, yəni formatlanmamış) <i>ixrac</i> etmək olar. <i>Tut</i>: <sc>IMPORT</sc>; <i>Bax</i>: <sc>ENCAPSULATED POSTSCRIPT, TAG IMAGE FILE FORMAT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "IMPORT",
+    "id": "import"
+   },
+   {
+    "type": "see",
+    "text": "ENCAPSULATED POSTSCRIPT",
+    "id": "encapsulated-postscript"
+   },
+   {
+    "type": "see",
+    "text": "TAG IMAGE FILE FORMAT",
+    "id": "tag-image-file-format"
+   }
+  ],
+  "page": 284,
+  "pdf_page": 285,
+  "head": "export ~ экспортировать ~ dışa aktarım ~ ixrac"
+ },
+ {
+  "id": "expression",
+  "term": "expression",
+  "ru": "выражение",
+  "tr": "ifade",
+  "az": "ifadə",
+  "body": "dəyişənlərin, sabitlərin, funksiyaların (hamısı operand adlanır) və əməllərin (operatorların) müəyyən nəticə verən kombinasiyası; məsələn, 2 + 3 <i>ifadədir</i> və qiyməti 5-ə bərabərdir. Proqramda <i>ifadənin</i> son nəticəsini dəyişənə mənimsətmək, arqument kimi vermək, idarəedici deyim vasitəsilə yoxlamaq va ya başqa ifadənin tərkibində istifadə etmək olar.",
+  "page": 284,
+  "pdf_page": 285,
+  "head": "expression ~ выражение ~ ifade ~ ifadə"
+ },
+ {
+  "id": "extended-ascii",
+  "term": "extended ASCII",
+  "ru": "расширенный набор ASCII",
+  "tr": "genişletilmiş ASCII",
+  "az": "genişləndirilmiş ASCII yığını",
+  "body": "kodları ASCII yığınının 128–255 (onaltılıq 80h–FFh) aralığında olan hər hansı simvollar yığını. <i>Genişləndirilmiş ASCII yığınının</i> standart yığından fərqi ondadır ki, o, sabit deyil və kompüterdən, əməliyyat sistemindən, proqramlardan, şriftlərdən, qrafik simvollar yığınından asılı olur. Standart ASCII yığını bütün kompüterlərin işləməli olduğu ən vacib simvolları (hərfləri, rəqəmləri və durğu işarələrini) əhatə edir, <i>genişləndirilmiş ASCII yığınına</i> isə vurğulu hərflər, qrafik simvollar və xüsusi simvollar kimi əlavə 128 simvol daxildir. <i>Genişləndirilmiş ASCII yığınını</i> kodlaşdırmaq üçün baytda olan səkkiz bitin hamısından (standart ASCII yığınında 7 bitdən) istifadə olunur. <i>Tut</i>: <sc>ASCII</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ASCII",
+    "id": "ascii"
+   }
+  ],
+  "page": 284,
+  "pdf_page": 285,
+  "head": "extended ASCII ~ расширенный набор ASCII ~ genişletilmiş ASCII ~ genişləndirilmiş ASCII yığını"
+ },
+ {
+  "id": "extended-industry-standard-architecture",
+  "term": "Extended Industry Standard Architecture",
+  "body": "<i>Bax</i>: <sc>EISA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EISA",
+    "id": "eisa"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "Extended Industry Standard Architecture"
+ },
+ {
+  "id": "extended-memory",
+  "term": "extended memory",
+  "ru": "дополнительная память",
+  "tr": "genişletilmiş bellek",
+  "az": "artırılmış yaddaş",
+  "body": "Intel firmasının 80286/386/486 mikroprosessorlarının olduğu kompüterlərdə 1 Mbayt-ın üstündə yerləşən operativ yaddaş. Bu yaddaşa ancaq prosessor təhlükəsiz (386/486 prosessorlarında virtual) rejimdə işləyən zaman erişmək mümkün olur. <i>Artırılmış yaddaş</i> adi MS-DOS proqramları üçün erişilməzdir, ancaq OS/2 və Windows proqramlarına açıqdır; ancaq prosessoru lazım olan müddətdə qorunmuş rejimə keçirən proqram təminatının köməyi ilə həmin yaddaşı MS-DOS proqramları üçün də erişilən etmək olar. <i>Bax</i>: <sc>DOS EXTENDER, PROTECTED MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOS EXTENDER",
+    "id": "dos-extender"
+   },
+   {
+    "type": "see",
+    "text": "PROTECTED MODE",
+    "id": "protected-mode"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extended memory ~ дополнительная память ~ genişletilmiş bellek ~ artırılmış yaddaş"
+ },
+ {
+  "id": "extended-memory-specification",
+  "term": "extended memory specification",
+  "expansion": "XMS",
+  "ru": "спецификация дополнительной памяти",
+  "tr": "genişletilmiş bellek belirtimi",
+  "az": "artırılmış yaddaş spesifikasiyası",
+  "body": "Lotus, Intel, Microsoft və AST Research şirkətləri tərəfindən hazırlanmış spesifikasiya; real rejimdə işləyən tətbiqi proqramlara artırılmış yaddaşdan istifadə etməyə imkan verən proqram interfeysinin təsviri. Bu artırılmış yaddaşın idarə olunması Microsoft şirkətinin HIMEM.SYS faylı şəklində təqdim etdiyi xüsusi quraşdırılan qurğu drayveri vasitəsilə həyata keçirilir. Tətbiqi proqram artırılmış yaddaşla işləmək istəyirsə, bu drayverdən istifadə etməlidir; özlüyündə təkcə drayverin varlığı hələ bu yaddaşı erişilən etmir. <i>Bax</i>: <sc>EXTENDED MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXTENDED MEMORY",
+    "id": "extended-memory"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extended memory specification (XMS) ~ спецификация дополнительной памяти ~ genişletilmiş bellek belirtimi ~ artırılmış yaddaş spesifikasiyası"
+ },
+ {
+  "id": "extended-technology",
+  "term": "Extended Technology",
+  "expansion": "XT",
+  "ru": "расширенная технология",
+  "tr": "genişletilmiş teknoloji",
+  "az": "genişləndirilmiş texnologiya",
+  "body": "<i>Bax</i>: <sc>XT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "XT",
+    "id": "extended-technology"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "Extended Technology (XT) ~ расширенная технология ~ genişletilmiş teknoloji ~ genişləndirilmiş texnologiya"
+ },
+ {
+  "id": "extender-board",
+  "term": "extender board",
+  "body": "<i>Bax</i>: <sc>EXPANSION BOARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION BOARD",
+    "id": "expansion-board"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extender board"
+ },
+ {
+  "id": "extensible-language",
+  "term": "extensible language",
+  "ru": "расширяемый язык",
+  "tr": "genişletilebilir dil",
+  "az": "genişlənəbilən dil",
+  "body": "sintaksisinin və semantikasının genişlənməsinə və ya dəyişdirilməsinə imkan verən kompüter dili. Sözün ən geniş anlamında dillərin əksəriyyəti <i>genişlənəbiləndir</i> (prosedurların və funksiyaların daxiledilməsi imkanları nəzərdə tutulur), ancaq dəqiq anlamda bu termini yalnız geniş yayılmış dillərin bir neçəsinə (məsələn, Forth dilinə) aid etmək olar ki, onlar proqramçıya dilin özünü dəyişərək yeni variantını yaratmağa imkan verir. <i>Bax</i>: <sc>COMPUTER LANGUAGE, FUNCTION, PROCEDURE, SEMANTICS, SYNTAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER LANGUAGE",
+    "id": "computer-language"
+   },
+   {
+    "type": "see",
+    "text": "FUNCTION",
+    "id": "function"
+   },
+   {
+    "type": "see",
+    "text": "PROCEDURE",
+    "id": "procedure"
+   },
+   {
+    "type": "see",
+    "text": "SEMANTICS",
+    "id": "semantics"
+   },
+   {
+    "type": "see",
+    "text": "SYNTAX",
+    "id": "syntax"
+   }
+  ],
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extensible language ~ расширяемый язык ~ genişletilebilir dil ~ genişlənəbilən dil"
+ },
+ {
+  "id": "extension",
+  "term": "extension",
+  "ru": "расширение",
+  "tr": "uzantı",
+  "az": "Uzantı",
+  "head_sense": 1,
+  "body": "faylın adında: faylın adını tamamlamaq və ya faylı təsvir etmək məqsədilə onun adına artırılan simvollar yığını; məsələn, MS-DOS əməliyyat sistemində faylın adı səkkizədək simvoldan, sonra nöqtədən (.) və uzunluğu üçədək olan <i>uzantıdan</i> ibarət olur. <i>Uzantını</i> istifadəçi də verə bilər, proqram da (məsələn: MYDATA.NEW); ikinci halda bu <i>uzantı</i> həmin proqram üçün xüsusi anlam daşıyır; məsələn, <i>uzantısı</i> BAS olan fayllar, adətən, BASIC dilinin proqramları olur, <i>uzantıları</i> COM və EXE olan fayllar isə MS-DOS sisteminin yükləyə və başlada bildiyi icra (çalışdırılabilən) proqramlardır. <b>2. Genişləndirmə</b> – hesablama texnikasının müxtəlif (çeşidli) sahələrində bu termin fərqli anlamlar daşıya bilər; məsələn, o hər hansı konkret yığına əlavə simvollar artırmaq üçün istifadə olunan kodların genişləndirilmiş yığını ola bilər. Proqramlaşdırmada <i>genişləndirmə</i> proqramın imkanlarını artıran və ya onun səmərəliliyini yüksəldən proqram və ya proqram modulu ola bilər.",
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extension ~ расширение ~ uzantı ~ 1. Uzantı"
+ },
+ {
+  "id": "extent",
+  "term": "extent",
+  "ru": "экстент",
+  "tr": "kaplam",
+  "az": "ekstent",
+  "body": "diskdə və ya başqa birbaşa erişim qurğusunda əməliyyat sistemi tərəfindən konkret fayl və ya proqram üçün ehtiyatda saxlanılan kəsilməz yaddaş bloku.",
+  "page": 285,
+  "pdf_page": 286,
+  "head": "extent ~ экстент ~ kaplam ~ ekstent"
+ },
+ {
+  "id": "external-command",
+  "term": "external command",
+  "ru": "внешняя команда",
+  "tr": "dış komut",
+  "az": "xarici komanda",
+  "body": "əməliyyat sisteminin tərkibinə daxil edilmiş faylda saxlanılan proqram. Onun əksi olan daxili komanda isə komanda prosessorunda saxlanılan proqramdır. <i>Xarici komanda</i> özlüyündə proqram olsa da, komanda adlandırılır, çünki o, əməliyyat sisteminin tərkibində olur və onun yerinə yetirdiyi funksiya əməliyyat sisteminə həvalə olunan məsələlərlə bağlı olur. <i>Tut</i>: <sc>INTERNAL COMMAND</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERNAL COMMAND",
+    "id": "internal-command"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external command ~ внешняя команда ~ dış komut ~ xarici komanda"
+ },
+ {
+  "id": "external-interrupt",
+  "term": "external interrupt",
+  "ru": "внешнее прерывание",
+  "tr": "dış kesilme",
+  "az": "xarici kəsilmə",
+  "body": "mikroprosessora nəzərən xarici olan aparatura elementləri (məsələn, sistem taymeri və ya klaviatura) tərəfindən generasiya olunan kəsilmə (xidmət üçün sorğu); aparat kəsilməsinin bir növü. <i>Tut</i>: <sc>INTERNAL INTERRUPT</sc>; <i>Bax</i>: <sc>HARDWARE INTERRUPT, INTERRUPT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERNAL INTERRUPT",
+    "id": "internal-interrupt"
+   },
+   {
+    "type": "see",
+    "text": "HARDWARE INTERRUPT",
+    "id": "hardware-interrupt"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT",
+    "id": "interrupt"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external interrupt ~ внешнее прерывание ~ dış kesilme ~ xarici kəsilmə"
+ },
+ {
+  "id": "external-modem",
+  "term": "external modem",
+  "ru": "внешний модем",
+  "tr": "dış modem",
+  "az": "xarici modem",
+  "body": "kompüterin və ya terminalın ardıcıl kommunikasiya portuna (COM) kabel vasitəsilə qoşulan avtonom modem. <i>Tut</i>: <sc>INTERNAL MODEM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERNAL MODEM",
+    "id": "internal-modem"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external modem ~ внешний модем ~ dış modem ~ xarici modem"
+ },
+ {
+  "id": "external-referance",
+  "term": "external referance",
+  "ru": "внешняя ссылка",
+  "tr": "dış başvuru",
+  "az": "xarici istinad",
+  "body": "proqramın içindən orada elan olunmamış identifikatora (koda və ya verilənlərə) istinad olunması. Bu termin, adətən, ayrıca kompilyasiya olunan kodda elan edilmiş identifikatoru göstərir; proqramın yaradılması zamanı bağlantı (<sc>LINK</sc>) mərhələsinin əsas funksiyası bütün bu istinadların həll edilməsindən ibarətdir. <i>Bax</i>: <sc>LINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINK",
+    "id": "link"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external referance ~ внешняя ссылка ~ dış başvuru ~ xarici istinad"
+ },
+ {
+  "id": "external-schema",
+  "term": "external schema",
+  "ru": "внешняя схема",
+  "tr": "dış şema",
+  "az": "xarici sxem",
+  "body": "verilənlər bazasının fiziki strukturu; verilənlərin yaddasaxlama qurğusunda necə görünməsinin hesablama sistemi mövqeyindən təsviri. <i>Bax</i>: <sc>CONCEPTUAL SCHEMA, INTERNAL SCHEMA, SCHEMA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONCEPTUAL SCHEMA",
+    "id": "conceptual-schema"
+   },
+   {
+    "type": "see",
+    "text": "INTERNAL SCHEMA",
+    "id": "internal-schema"
+   },
+   {
+    "type": "see",
+    "text": "SCHEMA",
+    "id": "schema"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external schema ~ внешняя схема ~ dış şema ~ xarici sxem"
+ },
+ {
+  "id": "external-sort",
+  "term": "external sort",
+  "aliases": [
+   "external sorting"
+  ],
+  "ru": "внешняя сортировка",
+  "tr": "dış sıralama",
+  "az": "xarici çeşidləmə",
+  "body": "verilənlər faylının həcminin böyük olması səbəbindən çeşidləmə əməlinin xarici yaddasaxlama qurğularının yaddaşından istifadə edilməklə yerinə yetirilməsi. <i>Tut</i>: <sc>INTERNAL SORT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INTERNAL SORT",
+    "id": "internal-sort"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external sort (= external sorting) ~ внешняя сортировка ~ dış sıralama ~ xarici çeşidləmə"
+ },
+ {
+  "id": "external-storage",
+  "term": "external storage",
+  "ru": "внешнее запоминающее устройство",
+  "tr": "dış saklama birimi",
+  "az": "xarici yaddasaxlama qurğusu",
+  "body": "kompüterin sistem blokunun xaricində yerləşən verilənlər daşıyıcısı (məsələn: maqnit diskləri və lentləri). Daha formal olaraq prosessorun yalnız giriş-çıxış kanalları vasitəsilə əlaqədə ola bildiyi yaddaş. <i>Bax</i>: <sc>BULK STORAGE, SECONDARY STORAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BULK STORAGE",
+    "id": "bulk-storage"
+   },
+   {
+    "type": "see",
+    "text": "SECONDARY STORAGE",
+    "id": "secondary-storage"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external storage ~ внешнее запоминающее устройство ~ dış saklama birimi ~ xarici yaddasaxlama qurğusu"
+ },
+ {
+  "id": "external-viewer",
+  "term": "external viewer",
+  "body": "<i>Bax</i>: <sc>VIEWER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VIEWER",
+    "id": "viewer"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "external viewer"
+ },
+ {
+  "id": "extract",
+  "term": "extract",
+  "ru": "извлекать, выделять",
+  "tr": "çıkartmak",
+  "az": "çıxartmaq",
+  "body": "müəyyən seçim qaydalarına əməl etməklə hər hansı böyük qrupdan sistemli olaraq elementlərin uzaqlaşdırılması və ya onların təkrarlanması. Proqramlaşdırmada <i>çıxartmaq</i> dedikdə hansı simvolların uzaqlaşdırılmasını, hansıların isə saxlanmasını müəyyənləşdirən maskadan (şablondan) istifadə etməklə bir simvollar yığınından başqa birinin alınması nəzərdə tutulur.",
+  "page": 286,
+  "pdf_page": 287,
+  "head": "extract ~ извлекать, выделять ~ çıkartmak ~ çıxartmaq"
+ },
+ {
+  "id": "extranet",
+  "term": "extranet",
+  "ru": "экстранет",
+  "tr": "ekstranet",
+  "az": "ekstranet",
+  "body": "şirkətdaxili məqsədlər üçün istifadə olunan, eləcə də korporativ informasiyanın və korporativ tətbiqi proqramların bir hissəsini şirkətin iş partnyorlarına verən, İnternet texnologiyalarına əsaslanan korporativ (özəl) şəbəkə. Belə şəbəkədə təhlükəsizlik məsələləri intranetlə müqayisədə daha ciddi qoyulur. <i>Ekstranet</i> şəbəkəsi üçün istifadəçinin tanınması (<sc>AUTHENTICATION</sc>) və ona hansı səlahiyyətlərin verilməsi xüsusilə vacibdir, çünki o, şirkətin əməkdaşı olmaya da bilər. <i>Ekstranet</i> şəbəkəsində yalnız şirkətin səlahiyyətli işçilərinin istifadə edə bildiyi və qapalı materialların yerləşdirildiyi korporativ portallar tətbiq edilir. Bundan başqa, <i>ekstranetdə</i> İnternetin elektron poçt (<sc>ELECTRONIC MAIL</sc>), <sc>FTP</sc> və başqa xidmətləri də tətbiq oluna bilər. <i>Bax</i>: <sc>INTRANET, WWW.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTRANET",
+    "id": "intranet"
+   },
+   {
+    "type": "see",
+    "text": "WWW",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 286,
+  "pdf_page": 287,
+  "head": "extranet ~ экстранет ~ ekstranet ~ ekstranet"
+ },
+ {
+  "id": "extreme-programming",
+  "term": "Extreme Programming",
+  "expansion": "XP",
+  "ru": "экстремальное программирование",
+  "tr": "uç programlama",
+  "az": "ekstremal proqramlaşdırma",
+  "body": "proqram təminatının işlənib hazırlanması metodologiyalarından biri. 1999-cu ildə Kent Bek (Kent Beck), Uord Kanningem (Ward Cunningham), Martin Fauler (Martin Fowler) və başqaları tərəfindən işlənib hazırlanıb. Bu metodologiya o qədər də aydın olmayan, yaxud sürətlə dəyişən tələblər şəraitində proqram təminatının yaradılması ilə məşğul olan kiçik və orta ölçülü gəlişdiricilər komandası üçün proqramların işlənib hazırlanmasının təşkilini nəzərdə tutur. <i>Ekstremal proqramlaşdırmanın</i> başlıca məqsədləri gəlişdirmə prosesinin uğurla getməsi haqqında gerçək sübutlar təqdim etmək yolu ilə sifarişçinin proqram məhsuluna inamını yüksəltməkdən və məhsulun işlənib hazırlanması müddətlərini kəskin azaltmaqdan ibarətdir. <i>Bax</i>: <sc>PROGRAMMING METHODOLOGY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PROGRAMMING METHODOLOGY"
+   }
+  ],
+  "page": 287,
+  "pdf_page": 288,
+  "head": "Extreme Programming (XP) ~ экстремальное программирование ~ uç programlama ~ ekstremal proqramlaşdırma"
+ },
+ {
+  "id": "extrude",
+  "term": "extrude",
+  "body": "“<b>sıxıb çıxarılmış</b>”; rəsm proqramlarında: üçölçülü kölgədən ibarət xüsusi effekt.",
+  "figures": [
+   "p288-4"
+  ],
+  "page": 287,
+  "pdf_page": 288,
+  "head": "extrude"
+ },
+ {
+  "id": "eyedropper",
+  "term": "eyedropper",
+  "ru": "“пипетка”",
+  "tr": "damlalık",
+  "az": "damcıtökən",
+  "body": "qrafik redaktorlarda: mövcud obyektin rəngini “özünə çəkən” və onu aktiv rəng edən alət. Bunun üçün, sadəcə, həmin aləti istədiyiniz sahənin üzərinə aparıb çıqqıldatmaq lazımdır.",
+  "figures": [
+   "E-27"
+  ],
+  "page": 287,
+  "pdf_page": 288,
+  "head": "eyedropper ~ “пипетка” ~ damlalık ~ damcıtökən"
+ },
+ {
+  "id": "eyeglasses-computer",
+  "term": "eyeglasses, computer",
+  "ru": "компьютерные очки",
+  "tr": "bilgisayar gözlüğü",
+  "az": "kompüter gözlüyü",
+  "body": "kompüterin ekranına iki və ya üç fut (1 fut = 30.48 sm) məsafədən baxmaq üçün gözlük. <i>Kompüter gözlüklərinin</i> linzalarının üzərinə süzgəc funksiyasını yerinə yetirən bir neçə qatdan ibarət xüsusi örtük çəkilir. Belə çoxqatlı “süzgəc” monitordan şüalanan və spektrlərin göz üçün ziyanlı olan sahələrinin qarşısını alır və gözü daimi titrəmələrdən qorumağa kömək edir. Bundan başqa, <i>kompüter gözlüyünün</i> örtüyündə antistatik qat da var ki, linzaları maqnitləşmədən, gözləri isə maqnit sahəsinin təsirindən qoruyur.",
+  "figures": [
+   "E-28",
+   "p288-3"
+  ],
+  "page": 287,
+  "pdf_page": 288,
+  "head": "eyeglasses, computer ~ компьютерные очки ~ bilgisayar gözlüğü ~ kompüter gözlüyü"
+ },
+ {
+  "id": "e-zine",
+  "term": "e-zine",
+  "aliases": [
+   "ezine",
+   "digizine",
+   "zine"
+  ],
+  "ru": "э-журнал",
+  "tr": "e-dergi",
+  "az": "e-dərgi",
+  "body": "İnternetdə, yaxud başqa onlayn xidmətdə yerləşdirilmiş və çox zaman havayı olan nəşr məhsulu. <i>Bax</i>: <sc>WORLD WIDE WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORLD WIDE WEB",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 287,
+  "pdf_page": 288,
+  "head": "e-zine (= ezine, = digizine, = zine) ~ э-журнал ~ e-dergi ~ e-dərgi"
+ }
+]

@@ -1,0 +1,3870 @@
+[
+ {
+  "id": "h",
+  "term": "H",
+  "aliases": [
+   "h"
+  ],
+  "body": "<b>1.</b> Onaltılıq ədədin şəkilçisi, məsələn, <i>0F5h</i>. <i>Bax</i>: <sc>HEXADECIMAL</sc>. <b>2.</b> <i>Bax</i>: <sc>HENRY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEXADECIMAL",
+    "id": "hexadecimal"
+   },
+   {
+    "type": "see",
+    "text": "HENRY",
+    "id": "henry"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "H (= h)"
+ },
+ {
+  "id": "h-media",
+  "term": "H-media",
+  "body": "<i>Bax</i>: <sc>HYPERMEDIA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPERMEDIA",
+    "id": "hypermedia"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "H-media"
+ },
+ {
+  "id": "hw",
+  "term": "H/W",
+  "body": "<i>Bax</i>: <sc>HARDWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARDWARE",
+    "id": "hardware"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "H/W"
+ },
+ {
+  "id": "h4x",
+  "term": "h4x",
+  "body": "“hacks” sözünün “elit danışıq” (<sc>LEETSPEAK</sc>) forması. <i>Bax</i>: <sc>HACK</sc> (4).",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HACK (4)",
+    "id": "hack"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "h4x"
+ },
+ {
+  "id": "ha",
+  "term": "HA",
+  "body": "<i>Bax</i>: <sc>HIGH AVAILABILITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH AVAILABILITY",
+    "id": "high-availability"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "HA"
+ },
+ {
+  "id": "ha-enabled",
+  "term": "HA-enabled",
+  "body": "<i>Bax</i>: <sc>HIGH AVAILABILITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH AVAILABILITY",
+    "id": "high-availability"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "HA-enabled"
+ },
+ {
+  "id": "hack",
+  "term": "hack",
+  "ru": "Взломать, влезать",
+  "tr": "kırmak, sokulmak",
+  "az": "sındırmaq, soxulmaq",
+  "head_sense": 1,
+  "body": "proqram kodunu modifikasiya etmək yolu ilə onu və ya əməliyyat sistemini hansısa tərəfdən dəyişdirmək; məsələn, Apple Macintosh əməliyyat sistemində susqunluqla istifadə olunan sistem şriftini Chicago-dan Helvetica-ya dəyişdirmək. <i>Bax</i>: <sc>HACKER</sc>. <b>2.</b> Səliqəsiz görülmüş iş, yaxud gözəl həll tapmaq üçün özünü yormayan proqramçı tərəfindən proqram kodunun dəyişdirilməsi. <i>Bax</i>: <sc>KLUDGE, PATCH</sc>. <b>3.</b> Kompüter sisteminə “soxulmaq”, yaxud başqa yolla onun işinə zərər vurmaq. <i>Bax</i>: <sc>ETHICAL HACKING</sc>. <b>4.</b> Ağıllı proqramlaşdırma texnikası: “This <i>hack</i> enables a console-mode program to change the title bar of this window” (“Bu '<i>hack</i>' konsol rejimində işləyən proqrama pəncərənin başlıq zolağını dəyişməyə imkan verir”).",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HACKER",
+    "id": "hacker"
+   },
+   {
+    "type": "see",
+    "text": "KLUDGE",
+    "id": "kludge"
+   },
+   {
+    "type": "see",
+    "text": "PATCH",
+    "id": "patch"
+   },
+   {
+    "type": "see",
+    "text": "ETHICAL HACKING",
+    "id": "ethical-hacking"
+   }
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "hack ~ 1. Взломать, влезать ~ kırmak, sokulmak ~ sındırmaq, soxulmaq"
+ },
+ {
+  "id": "hacker",
+  "term": "hacker",
+  "ru": "хакер",
+  "tr": "bilgisayar korsanı",
+  "az": "çapqınçı, haker",
+  "body": "ilkin anlamda: proqramlaşdırma və kompüter texnologiyaları problemlərinə “qərq olmuş” kompüter fanatı. Termin ötən əsrin 50-ci illərində Massaçusets Texnologiya İnstitutunda meydana çıxmışdır. Həmin dövrün gəncləri arasında hətta müəyyən <i>haker</i> mədəniyyəti də yaranmışdı. Bu mədəniyyət dostlar arasında proqramların açıq mübadiləsi prinsipinə əsaslanırdı. 1980-ci illərdə fərdi kompüterlərin və kommutasiya olunan şəbəkələrin yaranması ilə bu termin mənfi çalar qazandı: özgəsinin kompüterinə və şəbəkəsinə gizli girərək orada saxlanılan proqramlara və verilənlərə baxan, hətta onların “içinə girən” şəxslər <i>haker</i> adlandırıldı (yeri gəlmişkən, belə insanları “ev yaran oğru” adlandırmaq daha doğru olardı). Təkcə proqramlaşdırma ilə kifayətlənməyən, həm də əməliyyat sistemlərinin və proqramların necə işləməsini öyrənmək üçün onları “hissə-hissə sökən” həvəskarlara da <i>haker</i> deyilir. <i>Bax</i>: <sc>INTRUDER, PHREAKER, SECURITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTRUDER",
+    "id": "intruder"
+   },
+   {
+    "type": "see",
+    "text": "PHREAKER",
+    "id": "phreaker"
+   },
+   {
+    "type": "see",
+    "text": "SECURITY",
+    "id": "security"
+   }
+  ],
+  "figures": [
+   "H-01"
+  ],
+  "page": 348,
+  "pdf_page": 349,
+  "head": "hacker ~ хакер ~ bilgisayar korsanı ~ çapqınçı, haker"
+ },
+ {
+  "id": "hacker-ethic",
+  "term": "hacker ethic",
+  "ru": "хакерская этика",
+  "tr": "korsan ahlaki",
+  "az": "çapqınçı əxlaqı, haker etikası",
+  "body": "haker cəmiyyətində standart olan əxlaqi və fəlsəfi dəyərləri təsvir edən ümumi ifadə. Erkən haker mədəniyyəti və ondan çıxan fəlsəfə 1950-ci və 1960-cı illərdə Massaçusets Texnologiya İnstitutunda yaranıb. <i>Haker etikası</i> termininin ilk dəfə jurnalist Stiven Levinin (Steven Levy) 1984-cü ildə yazdığı “Hackers: Heroes of the Computer Revolution” (“Hakerlər: kompüter inqilabının qəhrəmanları”) adlı kitabında təsvir edildiyi hesab olunur. <i>Haker etikasının</i> önəmli nöqtələri bunlardır: erişim, sərbəst (ödənişsiz) informasiya və həyat standartlarının yüksəldilməsi.",
+  "page": 348,
+  "pdf_page": 349,
+  "head": "hacker ethic ~ хакерская этика ~ korsan ahlaki ~ çapqınçı əxlaqı, haker etikası"
+ },
+ {
+  "id": "hago",
+  "term": "HAGO",
+  "body": "“<b>H</b>ave <b>a g</b>ood <b>o</b>ne” (“sağ olun, salamat qalın, hələlik”). Elektron poçtda və telekonfranslarda məktubun sonunda istifadə olunan qısaltma. <i>Bax</i>: <sc>DIGISPEAK, SYL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "SYL"
+   }
+  ],
+  "page": 349,
+  "pdf_page": 350,
+  "head": "HAGO"
+ },
+ {
+  "id": "hairline",
+  "term": "hairline",
+  "ru": "волосная линия",
+  "tr": "ince çizgi",
+  "az": "tük cizgi",
+  "body": "kağızda çap zamanı texniki cəhətdən alınması mümkün olan ən nazik xətt, “tükcük”, yaxud ayırd edilən ən kiçik aralıq. İstifadə olunan materiallar müxtəlif fiziki xassələrə malik olduğun-\n0,003 0,25 0,007 0,50 0,010 0,75 dan (məsələn, kağızın və boyaq maddəsinin növü, onların bir-birinə nəzərən təzadlılığı) bu kəmiyyətin dəqiq spesifikasiyası yoxdur. Bəzi qurumlar və çap məhsullarının istehsalçıları özləri üçün <i>tük xəttinin</i> konkret qiymətini müəyyənləşdirir: ABŞ-in poçt rabitəsi xidmətində bu qiymət yarım punkt, Graphic Arts Technical Foundation (GATF) təşkilatında 3/1000 düym, Aldus PageMaker masaüstü nəşriyyat proqramında isə 1/4 punkt (1/288 düym) müəyyənləşdirilib. <i>Bax</i>: <sc>POINT, RULE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POINT",
+    "id": "point"
+   },
+   {
+    "type": "see",
+    "text": "RULE",
+    "id": "rule"
+   }
+  ],
+  "figures": [
+   "H-02",
+   "p350-3"
+  ],
+  "page": 349,
+  "pdf_page": 350,
+  "head": "hairline ~ волосная линия ~ ince çizgi ~ tük cizgi"
+ },
+ {
+  "id": "hakspek",
+  "term": "hakspek",
+  "body": "gap-forumlarda və BBS-də: mnemonik və fonetik qısaltmalardan istifadə; məsələn, “for” əvəzinə “4”, “two”, “too” və “to” əvəzinə “2” və s. <i>Bax</i>: <sc>CHAT, HACKERESE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHAT",
+    "id": "chat"
+   },
+   {
+    "type": "see",
+    "text": "HACKERESE"
+   }
+  ],
+  "page": 349,
+  "pdf_page": 350,
+  "head": "hakspek"
+ },
+ {
+  "id": "half-adder",
+  "term": "half adder",
+  "ru": "полусумматор",
+  "tr": "yarı toplayıcı",
+  "az": "yarı toplayıcı",
+  "body": "ikilik rəqəmlərin (bitlərin) toplanması üçün məntiqi sxem. <i>Yarı toplayıcının</i> iki girişi və iki çıxışı olur. Girişlərə toplanması lazım gələn iki bit daxil olur. Çıxışlardan biri cəm, o biri köçürmə biti üçündür. <i>Yarı toplayıcı</i> köçürmə qiymətini formalaşdırsa da, öncəki toplama əməlindən köçürmə bitini götürə bilməz. Köçürmə bitini nəzərə almaqla iki bitin toplanmasını tam toplayıcı (<sc>FULL ADDER</sc>) yerinə yetirir. Kompüterdə bir <i>yarı toplayıcını</i> və bir, yaxud bir neçə tam toplayıcını birləşdirməklə birdəfəyə dörd və ya daha artıq biti cəmləmək olar. <i>Bax</i>: <sc>CARRY BIT, FULLADDER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARRY BIT",
+    "id": "carry-bit"
+   },
+   {
+    "type": "see",
+    "text": "FULLADDER",
+    "match": "fuzzy",
+    "id": "full-adder"
+   }
+  ],
+  "page": 349,
+  "pdf_page": 350,
+  "head": "half adder ~ полусумматор ~ yarı toplayıcı ~ yarı toplayıcı"
+ },
+ {
+  "id": "half-card",
+  "term": "half-card",
+  "body": "<i>Bax</i>: <sc>SHORT CARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SHORT CARD",
+    "id": "short-card"
+   }
+  ],
+  "page": 349,
+  "pdf_page": 350,
+  "head": "half-card"
+ },
+ {
+  "id": "half-duplex-transmission",
+  "term": "half-duplex transmission",
+  "ru": "полудуплексная передача",
+  "tr": "yarı çift yönlü gönderme",
+  "az": "yarı-ikiyönlü veriliş",
+  "body": "hər bir anda verilənlərin yalnız bir istiqamətdə ötürüldüyü ikitərəfli elektron rabitə. Normal halda insanlar arasındakı rabirə <i>yarı-ikiyönlü</i> olur. Alternativ rabitə üsulları verilişin eyni zamanda hər iki istiqamətdə aparıldığı ikiyönlü (<sc>DUPLEX, FULL-DUPLEX</sc>) və biryönlü – simpleks (<sc>SIMPLEX</sc>) verilişdir. <i>Bax</i>: <sc>TRANSMISSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRANSMISSION",
+    "id": "transmission"
+   }
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "half-duplex transmission ~ полудуплексная передача ~ yarı çift yönlü gönderme ~ yarı-ikiyönlü veriliş"
+ },
+ {
+  "id": "halftone",
+  "term": "halftone",
+  "ru": "полутон",
+  "tr": "yarı ton",
+  "az": "yarımton",
+  "body": "çapda fotoqrafiyanın və başqa görüntülərin diametrləri müxtəlif olan çox kiçik, müntəzəm paylanmış “ləkələr” şəklində verilməsindən ibarət texnologiya; çapda onların qarışığından boz rəngin bu və ya digər çaları əmələ gəlir. Nəşriyyat işində istifadə olunan printerlərin çoxu (xüsusən də lazerli printerlər və fotoyığım maşınları) <i>yarımton</i> görüntülər çap edə bilər. Adi nəşriyyat işində <i>yarımton</i> görüntünün xüsusi ekran vasitəsilə fotoşəklinin çəkilməsi yolu ilə alınır; görüntünün hər hansı nöqtəsinin çaları nə qədər tünd olarsa, alınan fotoşəkildə uyğun ləkələrin sayı da bir o qədər çox olacaq. Nəşriyyat proqramlarında <i>yarımton</i> ləkələr elektron üsulla yaradılır: boz rəngin hər bir səviyyəsi lazerli printerdə və ya fotoyığım qurğusunda çap edilən nöqtələr çoxluğu kimi göstərilir. <i>Yarımton</i> görüntünün keyfiyyətinə iki əsas amil təsir edir: printerin çözümlülüyü nə qədər çox olarsa, ləkələr arasındakı keçidlər də bir o qədər müntəzəm olacaq və boz rəngin bir o qədər çox səviyyəsini əks etdirmək mümkün olacaq, çünki hər bir ləkə nöqtələrin daha geniş diapazonu ilə göstərilə biləcək. (PostScript-uyumlu printerlərin ən geniş yayılmış çözümlülük qiymətləri bir düymə 300-dən 2540-dək nöqtə aralığında yerləşir). <i>Yarımtonların</i> ekran tezliyi verilmiş sahədə boz rəngin səviyyələrini göstərmək üçün istifadə olunan ləkələrin sayını müəyyən edir: adi nəşriyyat işində ekran tezlikləri bir düymdəki xətlərin sayı ilə, nəşriyyat proqramlarında isə bir düymdəki nöqtələrin sayı ilə ölçülür. <i>Bax</i>: <sc>DITHERING, GRAY SCALE, IMAGESETTER, SPOT FUNCTION.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DITHERING",
+    "id": "dithering"
+   },
+   {
+    "type": "see",
+    "text": "GRAY SCALE",
+    "id": "grayscale"
+   },
+   {
+    "type": "see",
+    "text": "IMAGESETTER",
+    "id": "imagesetter"
+   },
+   {
+    "type": "see",
+    "text": "SPOT FUNCTION",
+    "id": "spot-function"
+   }
+  ],
+  "figures": [
+   "H-03"
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "halftone ~ полутон ~ yarı ton ~ yarımton"
+ },
+ {
+  "id": "halftone-cell",
+  "term": "halftone cell",
+  "ru": "полутоновая ячейка",
+  "tr": "yarı ton hücre",
+  "az": "yarımton xana",
+  "body": "<i>Bax</i>: <sc>HALFTONE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HALFTONE",
+    "id": "halftone"
+   }
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "halftone cell ~ полутоновая ячейка ~ yarı ton hücre ~ yarımton xana"
+ },
+ {
+  "id": "half-word",
+  "term": "half-word",
+  "ru": "полуслово",
+  "tr": "yarım sözcük",
+  "az": "yarımsöz",
+  "body": "sözün yarısı. Adətən, hesablama texnikasında sözün ölçüsü 2 və ya 4 bayt götürülür. Buna uyğun olaraq yarımsözün ölçüsü 1 və ya 2 bayt olur. <i>Bax</i>: <sc>WORD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WORD",
+    "id": "word"
+   }
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "half-word ~ полуслово ~ yarım sözcük ~ yarımsöz"
+ },
+ {
+  "id": "halt",
+  "term": "halt",
+  "ru": "останов",
+  "tr": "durdurmak",
+  "az": "durdurmaq",
+  "body": "kompüterin işinin aparat və ya proqram vasitələri ilə dayandırılması. Söndürmədən (<sc>POWER DOWN, CYCLE POWER</sc>), yaxud yenidən yükləmədən (<sc>REBOOT</sc>) onunla fərqlənir ki, operativ yaddaşdakı verilənlər itmir. Cərəyanın kəsilməsindən öncə sistem proqram təminatının sazlanması üçün, eləcə də sistemin sındırılmasının nəticələrinin araşdırılması zamanı istifadə olunur. <i>Durdurmalardan</i> xüsusən ilk üç nəsil kompüterlərdə geniş istifadə olunurdu. <i>Bax</i>: <sc>DEAD HALT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEAD HALT",
+    "id": "dead-halt"
+   }
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "halt ~ останов ~ durdurmak ~ durdurmaq"
+ },
+ {
+  "id": "hammer",
+  "term": "hammer",
+  "ru": "молоточек",
+  "tr": "çekiç",
+  "az": "toxmaqcıq",
+  "body": "zərb printerin detalı; simvolu kağızda çap etmək üçün lentə zərbə endirir (və ya zərbəni mexaniki olaraq başqa detala ötürür). İynə başcıqlı matrisli printerlərdə iynələr <i>toxmaqcıq</i> rolunu oynayır. Tam formalaşmış simvolları çap edən ləçəkli printerlərdə və başqa qurğularda <i>toxmaqcıq</i> “çobanyastığı”nın və ya literin olduğu başqa elementin arxa tərəfinə zərbə endirən ayrıca mexanizmdir.",
+  "page": 350,
+  "pdf_page": 351,
+  "head": "hammer ~ молоточек ~ çekiç ~ toxmaqcıq"
+ },
+ {
+  "id": "hamming-code",
+  "term": "Hamming code",
+  "ru": "код Хемминга",
+  "tr": "Hamming kodu",
+  "az": "Hemminq kodu",
+  "body": "ötürülən verilənlərin ayrı-ayrı bitlərində xətaların aşkarlanması və düzəldilməsi üçün istifadə olunan kod. <i>Hemminq kodu</i> hər bir dörd verilən bitdən sonra üç nəzarət bitinin artırılmasını nəzərdə tutur. Hər bir nəzarət biti dörd verilən bitindən üçünün müəyyən kombinasiyasına uyğun hesablanan kəmiyyətdir. Qəbuledici qurğu nəzarət bitlərinin qiymətlərini yenidən hesablamaqla qəbul etdiyi dörd verilən bitindən hər birinin düzgünlüyünü müəyyənləşdirə, bəzi hallarda isə yanlış bitləri düzəldə bilər. <i>Bax</i>: <sc>FORWARD ERROR CORRECTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FORWARD ERROR CORRECTION",
+    "id": "forward-error-correction"
+   }
+  ],
+  "page": 350,
+  "pdf_page": 351,
+  "head": "Hamming code ~ код Хемминга ~ Hamming kodu ~ Hemminq kodu"
+ },
+ {
+  "id": "hand",
+  "term": "HAND",
+  "expansion": "Have a nice day",
+  "body": "“Gününüz xoş olsun”. Gap-forumlarda və elektron poçtda qəbul olunmuş qısaltma. Adətən, istehza ilə işlədilir. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 351,
+  "pdf_page": 352,
+  "head": "HAND (Have a nice day)"
+ },
+ {
+  "id": "hand-held-computer",
+  "term": "hand-held computer",
+  "ru": "“ручной” компьютер",
+  "tr": "el bilgisayarı",
+  "az": "əl kompüteri",
+  "body": "ölçüləri kiçik olan və bir əldə saxlamaqla o biri əllə işlənilə bilən kompüter; adətən, onlardan yükdaşıma xidmətlərində və səfərlərlə (yollarla) bağlı başqa fəaliyyət sahələrində istifadə edirlər. <i>Əl kompüteri,</i> adətən, ovuciçi kompüterdən (<sc>PALMTOP</sc>) daha ensiz, daha uzun və daha qalın olur; bu kontekstdə belə qurğulara bəzən “əl terminalları” da deyirlər. Bundan başqa, <i>əl kompüterləri</i> bəzən kiçikölçülü displeylərlə təchiz olunur, çünki onların istifadə edildikləri işlərin xarakteri elədir ki, çətin ki hər bir anda irihəcmli informasiyaların göstərilməsi (əks etdirilməsi) tələb olunsun. <i>Əl kompüterlərinin</i> çoxunda onların tətbiq olunduqları sahələr üçün spesifik olan patentli proqramlar işləyir; bu proqramlar, adətən, daimi yaddaşda (ROM) saxlanılır. <i>Əl kompüterləri,</i> bir qayda olaraq, onları mərkəzi kompüterlə birləşdirən rabitə vasitələri ilə təchiz olunur və onların bir çoxunun özəl periferiya qurğuları, məsələn, verilənləri tez daxil etmək üçün istifadə olunan zolaqlı kodları (strixli kodları) oxuyan qurğusu olur. <i>Əl kompüterlərinin,</i> demək olar ki, hamısının klaviaturası (ölçüləri çox böyük olan QWERTY tipli adi klaviatura yox) olmasına baxmayaraq onların nadir hallarda əyilgən disklər kimi daşıyıcıları olur. <i>Tut</i>: <sc>PALMTOP</sc>; <i>Bax</i>: <sc>QWERTY KEYBOARD, ROM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PALMTOP",
+    "id": "palmtop"
+   },
+   {
+    "type": "see",
+    "text": "QWERTY KEYBOARD",
+    "id": "qwerty-keyboard"
+   },
+   {
+    "type": "see",
+    "text": "ROM",
+    "id": "rom"
+   }
+  ],
+  "figures": [
+   "H-04"
+  ],
+  "page": 351,
+  "pdf_page": 352,
+  "head": "hand-held computer ~ “ручной” компьютер ~ el bilgisayarı ~ əl kompüteri"
+ },
+ {
+  "id": "handheld-scanner",
+  "term": "handheld scanner",
+  "ru": "ручной сканер",
+  "tr": "taşınabilir tarayıcı",
+  "az": "əl skaneri",
+  "body": "oxuma başcığının daranan mühitin üzəri ilə hərəkətinin istifadəçi tərəfindən aparılmasına əsaslanan daşınabilir (portativ) skaner növü. <i>Bax</i>: <sc>FLATBED SCANNER, SCANNER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLATBED SCANNER",
+    "id": "flatbed-scanner"
+   },
+   {
+    "type": "see",
+    "text": "SCANNER",
+    "id": "scanner"
+   }
+  ],
+  "figures": [
+   "H-05"
+  ],
+  "page": 351,
+  "pdf_page": 352,
+  "head": "handheld scanner ~ ручной сканер ~ taşınabilir tarayıcı ~ əl skaneri"
+ },
+ {
+  "id": "handle",
+  "term": "handle",
+  "ru": "Идентификационный номер",
+  "tr": "tanıtıcı",
+  "az": "tanıdıcı",
+  "head_sense": 1,
+  "body": "qurğuya və ya fayl, pəncərə, yaxud qrafik interfeys dialoqu kimi obyektə erişmək üçün istifadə olunan nömrə. Belə nömrə obyekti birmənalı tanıdır. <b>2. Двойной указатель</b> ~ <b>çift ​göstergeç</b> ~ <b>ikiqat göstərici</b> – proqramlaşdırmada: göstəricinin göstəricisi, yəni başqa bir dəyişənin ünvanını özündə saxlayan dəyişən; ikinci dəyişən də, öz növbəsində, daha bir dəyişənin ünvanıdır. <i>Bax</i>: <sc>POINTER.</sc> <b>3. Маркер</b> ~ <b>tutacak</b> ~ <b>tutacaq</b> – kompüter qrafikasında: qrafik obyektlə bağlı olan və görüntünün yerinin dəyişdirilməsi və ya formasının dəyişdirlməsi üçün istifadə olunan kiçik kvadrat. <i>Bax</i>: <sc>STRETCH.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "POINTER",
+    "id": "pointer"
+   },
+   {
+    "type": "see",
+    "text": "STRETCH",
+    "id": "stretch"
+   }
+  ],
+  "figures": [
+   "H-06",
+   "p353-2",
+   "p353-3"
+  ],
+  "page": 351,
+  "pdf_page": 352,
+  "head": "handle ~ 1. Идентификационный номер ~ tanıtıcı ~ tanıdıcı"
+ },
+ {
+  "id": "handler",
+  "term": "handler",
+  "ru": "обработчик",
+  "tr": "işleyici",
+  "az": "emalçı",
+  "body": "hər hansı tez-tez rastlaşılan və nisbətən sadə vəziyyəti və ya əməliyyatı (məsələn, verilənlərin xətadan sonra bərpası və ya başqa yerə köçürülməsini) emal edən proqram. Məlumatların ötürülməsini dəstəkləyən bəzi obyekt-yönlü proqramlaşdırma dillərində (məsələn, HyperTalk kimi) bu termin, adətən, altproqramı bildirir (məsələn: mesaj <i>emalçısı</i>). <i>Bax</i>: <sc>MESSAGE, OBJECT-ORIENTED PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MESSAGE",
+    "id": "message"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "page": 352,
+  "pdf_page": 353,
+  "head": "handler ~ обработчик ~ işleyici ~ emalçı"
+ },
+ {
+  "id": "handshake",
+  "term": "handshake",
+  "ru": "предварительное согласование",
+  "tr": "anlaşma, öntanışma",
+  "az": "ilkin razılaşma",
+  "body": "hərfi tərcüməsi: “əl sıxma”; rabitənin qurulmasının və ya informasiyanın ötürülməsinin mümkünlüyünü təsdiq edən siqnal. Belə siqnalların verilməsinə həm aparat, həm də proqram vasitələri ilə nəzarət edilə bilər. Aparat <i>razılaşması</i> (məsələn, kompüterlə printer və ya modem arasında) xüsusi kabellə siqnal mübadiləsindən ibarətdir və bu zaman hər bir qurğu verilənlərin göndərilməsinə və alınmasına hazır olduğunu başqalarına bildirir. Adətən, modemlər arasındakı əlaqə prosesində rastlaşılan proqram <i>razılaşması</i> faktik informasiyanın göndərən və qəbul edən qurğular arasında ötürülməsindən ibarətdir. Beləliklə, aparat <i>razılaşması</i> insanların görüşərkən bir-birinin əlini sıxmasına oxşayır; proqram <i>razılaşmasını</i> isə iki adamın hansı dildə ünsiyyətdə olacaqları haqqında razılaşma ilə müqayisə etmək olar.",
+  "page": 352,
+  "pdf_page": 353,
+  "head": "handshake ~ предварительное согласование ~ anlaşma, öntanışma ~ ilkin razılaşma"
+ },
+ {
+  "id": "hands-on",
+  "term": "hands-on",
+  "ru": "практический",
+  "tr": "uygulamalı",
+  "az": "əməli",
+  "body": "nəzəri biliklərdən fərqli olaraq, əməli təcrübə və ya fəal şəxsi iştirak ilə bağlı olan. Hesablama texnikasında bu termin kompüterlər və ya proqramla dialoq rejimində işi xarakterizə edir.",
+  "page": 352,
+  "pdf_page": 353,
+  "head": "hands-on ~ практический ~ uygulamalı ~ əməli"
+ },
+ {
+  "id": "handwriting-recognition",
+  "term": "handwriting recognition",
+  "ru": "распознование рукописного текста",
+  "tr": "elyazısı tanıma",
+  "az": "əlyazısının tanınması",
+  "body": "əllə yazılmış mətnin (xüsusi halda: imzanın) “başa düşülməsi” imkanı; eləcə də (kağızda və ya xüsusi planşetdə) əllə yazılmış mətnin emal edilə və saxlanıla bilən verilənlərə çevrilməsi. Hətta bir adamın xətti çox kəskin dəyişə bildiyindən <i>əlyazısını tanıyan</i> xüsusi proqramların hazırlanması elə də asan iş deyil.",
+  "page": 352,
+  "pdf_page": 353,
+  "head": "handwriting recognition ~ распознование рукописного текста ~ elyazısı tanıma ~ əlyazısının tanınması"
+ },
+ {
+  "id": "hang",
+  "term": "hang",
+  "ru": "зависание",
+  "tr": "asılmak, tutunmak",
+  "az": "asılıb qalmaq, “ilişmək”",
+  "body": "kompüter sisteminin, adətən, hər hansı tətbiqi proqramın işləməsi zamanı gözlənilmədən dayanması. “<i>İlişmış</i>” maşın hansısa giriş qurğusundan daxil olan siqnallara heç bir reaksiya vermir və istifadəçinin kompüteri söndürüb yenidən yandırmaqdan başqa çarəsi qalmır. <i>Asılıb qalma</i> ilə qəza (<sc>CRASH</sc>) arasında fərq, əsasən, zahiridir: “<i>İlişmiş</i>” sistemdə ekran normal işdəki kimi olur, qəza halında isə ekran ya boş olur, ya da qarma-qarışıq simvollar yığınından və ya xəta haqqında məlumatdan ibarət olur. <i>Sin</i>: <sc>FREEZE UP</sc>; <i>Bax</i>: <sc>CRASH</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "FREEZE UP",
+    "id": "freeze-up"
+   },
+   {
+    "type": "see",
+    "text": "CRASH",
+    "id": "crash"
+   }
+  ],
+  "page": 352,
+  "pdf_page": 353,
+  "head": "hang ~ зависание ~ asılmak, tutunmak ~ asılıb qalmaq, “ilişmək”"
+ },
+ {
+  "id": "hanging-indent",
+  "term": "hanging indent",
+  "ru": "обратный отступ",
+  "tr": "asılı girinti",
+  "az": "asılı girinti",
+  "body": "abzasın və ya mətn blokunun ilk sətrinin o biri sətirlərdən solda yazılması. Bəzən <i>çıxıntı</i> (<sc>OUTDENT</sc>) adlandırılır. <i>Tut</i>: <sc>INDENT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INDENT",
+    "id": "indent"
+   }
+  ],
+  "figures": [
+   "p354-1"
+  ],
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hanging indent ~ обратный отступ ~ asılı girinti ~ asılı girinti"
+ },
+ {
+  "id": "happy-mac",
+  "term": "Happy Mac",
+  "body": "Apple Macintosh kompüterlərində Mac OS əməliyyat sisteminin əski versiyalarının normal önyüklənməsini bildirən simgə. <i>Tut</i>: <sc>SAD MAC</sc>; <i>Bax</i>: <sc>BOOT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SAD MAC",
+    "id": "sad-mac"
+   },
+   {
+    "type": "see",
+    "text": "BOOT",
+    "id": "boot"
+   }
+  ],
+  "figures": [
+   "H-07"
+  ],
+  "page": 353,
+  "pdf_page": 354,
+  "head": "Happy Mac"
+ },
+ {
+  "id": "hard",
+  "term": "hard",
+  "ru": "жесткий, твердый, постоянный",
+  "tr": "sabit, sert",
+  "az": "sərt, bərk, sabit",
+  "body": "qeyd edilmiş, uzunmüddətli və ya fiziki yolla müəyyən olunmuş; məsələn, <i>hard</i> copy (<i>möhkəm</i> kopiya) – çap olunmuş sənəd və ya verilənlər; <i>hard</i> error (<i>sabit</i> xəta) – çox zaman nasaz avadanlıq ucbatından periodik olaraq meydana çıxan və aradan qaldırılması mümkün olmayan problem; <i>hard</i>-sectored disk (fiziki bölünmüş disk) – ayrı-ayrı blokları (sektorları), üzərlərində açılmış dəliklər və ya silinməyən maqnit nişanlar ilə təyin olunan disk; <i>hard</i> return (<i>sərt</i> karet dönüşü) – Enter və ya Return klavişləri basılarkən qoyulan sətirsonu simvolu. “<i>Hard</i>” termini nə isə keçici, dəyişkən anlamını verən “soft” termininin əksidir. Elektronikada: maqnit sahəsindən çıxarıldıqda öz maqnitləşməsini saxlayan maqnitə <i>sabit</i> maqnit deyilir.",
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hard ~ жесткий, твердый, постоянный ~ sabit, sert ~ sərt, bərk, sabit"
+ },
+ {
+  "id": "hard-card",
+  "term": "hard card",
+  "ru": "плата жёсткого диска",
+  "tr": "disk kartı",
+  "az": "sərt disk kartı",
+  "body": "sərt diskdən və bu diskin idarəedilməsi sxemindən (disk kontrollerindən) ibarət olan genişləndirmə kartı. <i>Sərt disk kartı</i>, sadəcə, kompüterin genişləndirmə yuvasına (slotuna) taxılır və kompüter işə salınarkən tanınır. <i>Sərt disk kartının</i> adi sərt diskdən yeganə önəmli fərqi onların fiziki konfiqurasiyasındadır. Standart sərt disk kompüterin korpusunda olan disksürən taxçasına quraşdırılan sərt disk üçün disksürəndən və genişləndirmə yuvasına taxılan disk kontrolleri kartından ibarət olur; sərt disk və kontroller kartı lentşəkilli kabel vasitəsilə birləşdirilir, kompüterin əsas qida mənbəyindən qidalanır. Ondan fərqli olaraq, <i>sərt disk kartı</i> bir blokdan ibarətdir və ona heç bir kabel lazım deyil (qidanı da genişləndirmə yuvasından alır). <i>Bax</i>: <sc>CONTROLLER, DRIVE BAY, EXPANSION SLOT, RIBBON CABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONTROLLER",
+    "id": "controller"
+   },
+   {
+    "type": "see",
+    "text": "DRIVE BAY",
+    "id": "drive-bay"
+   },
+   {
+    "type": "see",
+    "text": "EXPANSION SLOT",
+    "id": "expansion-slot"
+   },
+   {
+    "type": "see",
+    "text": "RIBBON CABLE",
+    "id": "ribbon-cable"
+   }
+  ],
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hard card ~ плата жёсткого диска ~ disk kartı ~ sərt disk kartı"
+ },
+ {
+  "id": "hard-coded",
+  "term": "hard-coded",
+  "ru": "жестко запрограммированный",
+  "tr": "sabit kodlanmış",
+  "az": "sərt proqramlaşdırılmış",
+  "body": "kompüter proqramının içərisinə yazılmış; dəyişdirilməsi asan olmayan, məsələn, orijinal IBM PC kompüterində video yaddaşın yeri BIOS-un içərisinə <i>sərt proqramlaşdırılmış</i> olur.",
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hard-coded ~ жестко запрограммированный ~ sabit kodlanmış ~ sərt proqramlaşdırılmış"
+ },
+ {
+  "id": "hard-copy",
+  "term": "hard copy",
+  "ru": "твердая копия",
+  "tr": "basılı kopya",
+  "az": "möhkəm kopiya",
+  "body": "kağızda, “plyonkada” və ya başqa maddi daşıyıcıda çap olunmuş sənəd və ya verilənlər. Bunun antonimi olan “yumşaq kopiya” (<sc>SOFT COPY</sc>) informasiyanın əyilgən, sərt və ya kompakt diskdə, lentdə, displeydə və ya azömürlü başqa daşıyıcıda saxlanılan elektron versiyasıdır. <i>Sin</i>: <sc>PRINTOUT</sc>; <i>Tut</i>: <sc>SOFT COPY</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "PRINTOUT",
+    "id": "printout"
+   },
+   {
+    "type": "compare",
+    "text": "SOFT COPY",
+    "id": "soft-copy"
+   }
+  ],
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hard copy ~ твердая копия ~ basılı kopya ~ möhkəm kopiya"
+ },
+ {
+  "id": "hard-disk",
+  "term": "hard disk",
+  "ru": "жесткий диск",
+  "tr": "sabit disk",
+  "az": "sərt disk",
+  "body": "kompüterdə verilənlərin maqnit yazılışına imkan verən materialla örtülmüş bir və ya bir neçə əyilməyən disk lövhə. Tipik <i>sərt disk</i> 3600 dövrə/dəqiqə sürətlə fırlanır, oxuma-yazma başcıqları isə diskin səthi boyunca qalınlığı düymün 10-25 milyonda bir hissəsinə bərabər olan hava yastığı üzərində sürüşür. <i>Sərt disk</i> korpusa salınıb ki, heç bir çirkləndirici maddə disklə başcıq arasındakı mikroskopik keçidi korlamasın. <i>Sərt disklərdə</i> verilənlərə erişmək əyilgən disklərdən daha tez olur və onlar əyilgən disklərlə müqayisədə xeyli çox informasiya saxlaya bilir. Disk lövhələri bərk olduqlarından onları elə yerləşdirmək olur ki, <i>sərt disklər</i> üçün bir disksürən bir neçə belə disk lövhələrə müraciəti gerçəkləşdirə bilir. <i>Sərt disklərin</i> çoxunda ikidən səkkizədək disk lövhəsi olur. <i>Tut</i>: <sc>FLOPPY DISK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FLOPPY DISK",
+    "id": "floppy-disk"
+   }
+  ],
+  "figures": [
+   "H-08"
+  ],
+  "page": 353,
+  "pdf_page": 354,
+  "head": "hard disk ~ жесткий диск ~ sabit disk ~ sərt disk"
+ },
+ {
+  "id": "hard-disk-type",
+  "term": "hard disk type",
+  "ru": "тип жесткого диска",
+  "tr": "sabit disk tipi",
+  "az": "sərt diskin tipi",
+  "body": "kompüterdə istifadə olunan sərt diskin bəzi xarakteristikalarının (məsələn, oxuma-yazma başcıqlarının sayı və diskdəki silindrlərin sayı) kodlaşdırıldığı ədəd. <i>Sərt diskin tipi</i>, adətən, diskin üst qapağının üzərindəki yarlıqda göstərilir; bir qayda olaraq, bu qiyməti sərt diskin quraşdırılması və onun konfiqurasiyasının sazlanması zamanı kompüterə bildirmək lazımdır. Kompüterin istifadə olunan sərt diskə uyğun qoyduğu tipin qiymətini quraşdırmaq, yoxlamaq və ya dəyişdirmək üçün kompüterlə birlikdə əyilgən diskdə verilən xüsusi utiliti çalışdırmaq, ya da (xüsusən də klon kompüterlərdə) bu qiyməti ROM BIOS quraşdırma proqramında göstərmək lazımdır. <i>Bax</i>: <sc>CLONE, ROM BIOS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLONE",
+    "id": "clone"
+   },
+   {
+    "type": "see",
+    "text": "ROM BIOS",
+    "id": "rom-bios"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard disk type ~ тип жесткого диска ~ sabit disk tipi ~ sərt diskin tipi"
+ },
+ {
+  "id": "hard-drive",
+  "term": "hard drive",
+  "body": "<i>Bax</i>: <sc>HARD DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard drive"
+ },
+ {
+  "id": "hard-edge",
+  "term": "hard edge",
+  "ru": "резкая граница",
+  "tr": "sert kenar",
+  "az": "sərt qıraq",
+  "body": "görüntüdə: sərhədində heç bir qarışdırma və ya bulanıqlıq olmayan hamar və iti qıraq. <i>Tut</i>: <sc>SOFT EDGE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOFT EDGE",
+    "id": "soft-edge"
+   }
+  ],
+  "figures": [
+   "H-09"
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard edge ~ резкая граница ~ sert kenar ~ sərt qıraq"
+ },
+ {
+  "id": "hard-error",
+  "term": "hard error",
+  "ru": "постоянная ошибка",
+  "tr": "onulmaz hata, donanım hatası",
+  "az": "sabit xəta, ağır xəta",
+  "body": "aparat nasazlığından və ya uyuşmaz avadanlığa müraciət zamanı yaranan xəta; eləcə də proqramın işini davam etdirməsinə mane olan istənilən xəta. <i>Tut</i>: <sc>SOFT ERROR</sc>; <i>Bax</i>: <sc>FATAL ERROR, HARD FAILURE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOFT ERROR",
+    "id": "soft-error"
+   },
+   {
+    "type": "see",
+    "text": "FATAL ERROR",
+    "id": "fatal-error"
+   },
+   {
+    "type": "see",
+    "text": "HARD FAILURE",
+    "id": "hard-failure"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard error ~ постоянная ошибка ~ onulmaz hata, donanım hatası ~ sabit xəta, ağır xəta"
+ },
+ {
+  "id": "hard-failure",
+  "term": "hard failure",
+  "ru": "устойчивый отказ",
+  "tr": "donanım hatası",
+  "az": "ağır nasazlıq",
+  "body": "qurğunun bərpası mümkün olmayan sıradançıxması. Belə problemi aradan qaldırmaq üçün, adətən, avadanlıqların təmiri üzrə mütəxəssis çağırmaq lazımdır. <i>Sin</i>: <sc>HARDWARE FAILURE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "HARDWARE FAILURE",
+    "id": "hardware-failure"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard failure ~ устойчивый отказ ~ donanım hatası ~ ağır nasazlıq"
+ },
+ {
+  "id": "hard-hyphen",
+  "term": "hard hyphen",
+  "ru": "жесткий дефис, обязательный дефис",
+  "tr": "istenen tire, zorunlu tire",
+  "az": "sərt defis, vacib defis",
+  "body": "sözün yazılışının bir hissəsi olan adi defis; məsələn, “fizika-riyaziyyat” kimi. <i>Sərt defislər</i> sətrin hansı yerinə düşmələrindən asılı olmayaraq həmişə çap olunur. <i>Sin</i>: <sc>REQUIRED HYPHEN</sc>; <i>Bax</i>: <sc>HYPHEN</sc>; <i>Tut</i>: <sc>SOFT HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "REQUIRED HYPHEN",
+    "id": "required-hyphen"
+   },
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   },
+   {
+    "type": "compare",
+    "text": "SOFT HYPHEN",
+    "id": "soft-hyphen"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard hyphen ~ жесткий дефис, обязательный дефис ~ istenen tire, zorunlu tire ~ sərt defis, vacib defis"
+ },
+ {
+  "id": "hard-page-break",
+  "term": "hard page break",
+  "body": "<i>Bax</i>: <sc>FORCED PAGE BREAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FORCED PAGE BREAK",
+    "id": "forced-page-break"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard page break"
+ },
+ {
+  "id": "hard-return",
+  "term": "hard return",
+  "ru": "жесткий возврат каретки",
+  "tr": "zorunlu dönüş",
+  "az": "sərt karet dönüşü",
+  "body": "kursorun (və ya printerin) yeni sətrin başlanğıcına keçməsinin gərəkliyini proqrama bildirən siqnal. Səhifə sahəsindən kənara çıxan sətirləri avtomatik ayıran mətn emalı proqramlarında <i>sərt karet dönüşü</i> simvollarından abzasları bildirmək üçün istifadə olunur. Sözlərin avtomatik sətirdən-sətrə keçirilməsi funksiyası olmayan mətn emalı proqramlarında hər bir sətri <i>sərt karet dönüşü</i> ilə bildirmək lazımdır. <i>Sərt karet dönüşləri</i> müxtəlif proqramlarda eyni mənanı daşımaya bilər, buna görə də sənədi bir proqramdan başqasına ötürdükdə mətndə sətirlərin ayrılması çox qəribə ola bilər, artıq sətirlər və sətirlərarası intervallar yarana bilər. <i>Tut</i>: <sc>SOFT RETURN</sc>; <i>Bax</i>: <sc>WORDWRAP</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOFT RETURN",
+    "id": "soft-return"
+   },
+   {
+    "type": "see",
+    "text": "WORDWRAP",
+    "id": "wordwrap"
+   }
+  ],
+  "page": 354,
+  "pdf_page": 355,
+  "head": "hard return ~ жесткий возврат каретки ~ zorunlu dönüş ~ sərt karet dönüşü"
+ },
+ {
+  "id": "hard-sectored-disk",
+  "term": "hard-sectored disk",
+  "ru": "диск с жесткой разметкой",
+  "tr": "fiziksel kesimli disk",
+  "az": "fiziki bölünmüş disk",
+  "body": "sektorları açılmış dəliklər vasitəsilə nişanlanmış əyilgən disk. Disksürən işləyərkən bu dəliklər həssas vericilər tərəfindən tanınır və disksürənə lazım olan sektorun başlanğıcını tapmağa imkan verir. <i>Disklərin fiziki bölünməsi</i> texnologiyası hazırda köhnəlib və proqram yolu ilə böyüməyə nisbətən çox az istifadə olunur. <i>Tut</i>: <sc>SOFTSECTORED DISK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOFTSECTORED DISK"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hard-sectored disk ~ диск с жесткой разметкой ~ fiziksel kesimli disk ~ fiziki bölünmüş disk"
+ },
+ {
+  "id": "hardware",
+  "term": "hardware",
+  "aliases": [
+   "HW"
+  ],
+  "ru": "аппаратное обеспечение, оборудование",
+  "tr": "donanım",
+  "az": "aparat təminatı, avadanlıq",
+  "body": "kompüterin fiziki qurğularının və ya onun ayrı-ayrı hissələrinin, o cümlədən periferiya qurğularının ümumi adı; bunun əksinə olaraq, proqramlar və verilənlər kompüterin proqram təminatını (<sc>SOFTWARE</sc>) təşkil edir. <i>Tut</i>: <sc>FIRMWARE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FIRMWARE",
+    "id": "firmware"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hardware (= HW) ~ аппаратное обеспечение, оборудование ~ donanım ~ aparat təminatı, avadanlıq"
+ },
+ {
+  "id": "hardware-check",
+  "term": "hardware check",
+  "ru": "аппаратный контроль",
+  "tr": "donanım denetimi",
+  "az": "aparat yoxlaması",
+  "body": "daxili xətaların və ya problemlərin aşkarlanması məqsədilə aparat vasitələrilə yerinə yetirilən avtomatik yoxlama (məsələn, verilənlərin ötürülməsi prosesində). <i>Bax</i>: <sc>ERROR CHECKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR CHECKING",
+    "id": "error-checking"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hardware check ~ аппаратный контроль ~ donanım denetimi ~ aparat yoxlaması"
+ },
+ {
+  "id": "hardware-dependent",
+  "term": "hardware-dependent",
+  "ru": "аппаратнозависимый",
+  "tr": "donanıma bağımlı",
+  "az": "aparatdan asılı",
+  "body": "konkret kompüter sistemi və ya onun konfiqurasiyası ilə “bağlanmış” proqramlar, proqramlaşdırma dilləri, yaxud kompüter hissələri və qurğular haqqında işlədilən termini; məsələn, assembler dili <i>aparatdan asılıdır</i>, çünki o, mikroprosessorun müəyyən marka və ya modeli üçün hazırlanır və yalnız onunla işləyə bilər. <i>Sin</i>: <sc>MACHINE-DEPENDENT</sc>; <i>Bax</i>: <sc>DEVICE DEPENDENCE, DEVICE DRIVER, DEVICE INDEPENDENCE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "MACHINE-DEPENDENT",
+    "id": "machine-dependent"
+   },
+   {
+    "type": "see",
+    "text": "DEVICE DEPENDENCE",
+    "id": "device-dependence"
+   },
+   {
+    "type": "see",
+    "text": "DEVICE DRIVER",
+    "id": "device-driver"
+   },
+   {
+    "type": "see",
+    "text": "DEVICE INDEPENDENCE",
+    "id": "device-independence"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hardware-dependent ~ аппаратнозависимый ~ donanıma bağımlı ~ aparatdan asılı"
+ },
+ {
+  "id": "hardware-failure",
+  "term": "hardware failure",
+  "ru": "аппаратный сбой",
+  "tr": "donanım hatası",
+  "az": "aparat nasazlığı",
+  "body": "<i>Bax</i>: <sc>HARD FAILURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD FAILURE",
+    "id": "hard-failure"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hardware failure ~ аппаратный сбой ~ donanım hatası ~ aparat nasazlığı"
+ },
+ {
+  "id": "hardware-interrupt",
+  "term": "hardware interrupt",
+  "ru": "аппаратное прерывание",
+  "tr": "donanım kesme",
+  "az": "aparat kəsilməsi",
+  "body": "ya klaviatura, disksürən və giriş-çıxış portları kimi xarici qurğular, ya da “daxildən” – mikroprosessor tərəfindən generasiya olunan kəsilmə növü. Qurğular xarici <i>aparat kəsilmələri</i> vasitəsilə kompüterin mikroprosessorunu onlara diqqət yetirməyə “çağırır”. Daxili <i>aparat kəsilmələri</i> mikroprosessor tərəfindən müəyyən hadisələrə nəzarət edilməsi üçün (məsələn, proqram sıfıra bölməyə cəhd etdikdə) generasiya olunur. <i>Aparat kəsilmələri</i> istənilən vaxt (məsələn, simvollar klaviaturadan alındıqda) və ya gözlənilən ardıcıllığa uyğun olaraq (kompüterin taymerindən gələn kəsilmələrdə olduğu kimi) baş verə bilər. Mikroprosessorun təcili sorğuları təcili olmayanlardan fərqləndirməsi üçün <i>aparat kəsilmələrinə</i> müxtəlif səviyyəli öncəliklər təyin olunur. Ən yüksək öncəlik maskalanmayan adlanan kəsilmənin olur; bu kəsilmə ciddi xəta (məsələn, yaddaşda nasazlıq) haqqında xəbər verir və dərhal xidmət göstərilməsini tələb edir. <i>Bax</i>: <sc>EXTERNAL INTERRUPT, INTERRUPT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXTERNAL INTERRUPT",
+    "id": "external-interrupt"
+   },
+   {
+    "type": "see",
+    "text": "INTERRUPT",
+    "id": "interrupt"
+   }
+  ],
+  "page": 355,
+  "pdf_page": 356,
+  "head": "hardware interrupt ~ аппаратное прерывание ~ donanım kesme ~ aparat kəsilməsi"
+ },
+ {
+  "id": "hardware-key",
+  "term": "hardware key",
+  "ru": "аппаратный ключ",
+  "tr": "donanım anahtarı",
+  "az": "aparat açarı",
+  "body": "kompüter sistemini icazəsiz erişmələrdən qorumaq üçün istifadə olunan fiziki qurğu; məsələn, IBM PC/AT kompüterinin qabaq panelində yerləşən kilidin açarı təkcə kompüterin qapağını kilidləmir, həm də onun klaviaturasını bloklayır (bağlayır). Güclü proqram paketlərinin çoxusu, məsələn, avtomatlaşdırılmış layihələndirmə (<sc>CAD</sc>) proqramları kompüterin giriş-çıxış portlarının birinə birləşdirilən <i>aparat açarından</i> istifadə edir. Proqram başladılarkən bu portda <i>açar</i> olub-olmaması yoxlanılır; <i>açar</i> olmadıqda proqramın icrası yarıda dayandırılır. Belə qoruma üsulu proqram məhsulunun ehtiyat üzünün çıxarılmasına imkan verir, ancaq onu birdən artıq maşında istifadə etmək olmur. <i>Bax</i>: <sc>COPY PROTECTION, DONGLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COPY PROTECTION",
+    "id": "copy-protection"
+   },
+   {
+    "type": "see",
+    "text": "DONGLE",
+    "id": "dongle"
+   }
+  ],
+  "page": 356,
+  "pdf_page": 357,
+  "head": "hardware key ~ аппаратный ключ ~ donanım anahtarı ~ aparat açarı"
+ },
+ {
+  "id": "hardware-monitor",
+  "term": "hardware monitor",
+  "ru": "аппаратный монитор",
+  "tr": "donanım gözcüsü",
+  "az": "aparat monitoru",
+  "body": "aparat-proqram sisteminin iş parametrlərinə nəzarət edən və lövhədə yerləşdirilmiş xüsusi sxem, yaxud bu sxemin verdiyi informasiyanı ekrana çıxaran proqram. Buradan prosessorun temperaturu, ventilyatorun fırlanma sürəti kimi informasiya almaq olar. <i>Aparat monitoru</i> sazlayıcı adlandırılan proqram monitorunun aşkarlaya bilmədiyi qaçılmaz xətaların (məsələn, sistem qəzasının) səbəblərini də aşkarlaya bilər.",
+  "figures": [
+   "H-10"
+  ],
+  "page": 356,
+  "pdf_page": 357,
+  "head": "hardware monitor ~ аппаратный монитор ~ donanım gözcüsü ~ aparat monitoru"
+ },
+ {
+  "id": "hardwired",
+  "term": "hardwired",
+  "aliases": [
+   "hard-wired"
+  ],
+  "ru": "“зашитый”, с фиксированным монтажом",
+  "tr": "fiziksel bağlantılı",
+  "az": "fiziki bağlanmış",
+  "body": "kompüter arxitekturasında və elektronikada: sistemə məntiqi sxemlər kimi aparat vasitələrinin köməyi ilə daxil edilmiş funksiya və ya imkan haqqında işlədilən termin; bunun əksi olan funksiyaya erişmək proqram vasitələriylə gerçəkləşdirilir. Daha geniş anlamda bu termin sistemə və ya şəbəkəyə fiziki qoşulmuş kompüter və ya başqa qurğu haqqında işlədilir; məsələn, kompüter o zaman lokal şəbəkəyə <i>fiziki bağlanmış</i> hesab edilir ki, o, şəbəkəyə şəbəkə bağlayıcısı (<sc>CONNECTOR</sc>) və kabel vasitəsilə birləşmiş olur; belə bağlanma sxeminə bəzən “sıx bağlanmış” (<sc>TIGHTLY COUPLED</sc>) da deyirlər.",
+  "page": 356,
+  "pdf_page": 357,
+  "head": "hardwired (= hard-wired) ~ “зашитый”, с фиксированным монтажом ~ fiziksel bağlantılı ~ fiziki bağlanmış"
+ },
+ {
+  "id": "harvard-architecture",
+  "term": "Harvard architecture",
+  "ru": "Гарвардская архитектура",
+  "tr": "Harvard mimarisi",
+  "az": "Harvard arxitekturası",
+  "body": "məhsuldarlığı yüksəltmək üçün iki fərqli yaddaşdan (komandalar yaddaşından və verilənlər yaddaşından) istifadə edən prosessor arxitekturası. Başqa sözlə, <i>Harvard arxitekturasında</i> proqramlar və verilənlər fon Neyman arxitekturasından fərqli olaraq, müxtəlif yaddaşlarda saxlanılır. <i>Tut</i>: <sc>VON NEUMANN ARCHITECTURE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VON NEUMANN ARCHITECTURE",
+    "id": "von-neumann-architecture"
+   }
+  ],
+  "figures": [
+   "H-11"
+  ],
+  "page": 356,
+  "pdf_page": 357,
+  "head": "Harvard architecture ~ Гарвардская архитектура ~ Harvard mimarisi ~ Harvard arxitekturası"
+ },
+ {
+  "id": "harvard-mark-i",
+  "term": "Harvard Mark I",
+  "body": "<i>Bax</i>: <sc>MARK I</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MARK I",
+    "id": "mark-i"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "Harvard Mark I"
+ },
+ {
+  "id": "hash",
+  "term": "hash",
+  "ru": "случайные данные, “мусор”",
+  "tr": "kargaşa",
+  "az": "çözənək",
+  "body": "kompüterin ekranında, rabitə kanalında və s.-də təhrif olunmuş simvollar və ya maneələr.",
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hash ~ случайные данные, “мусор” ~ kargaşa ~ çözənək"
+ },
+ {
+  "id": "hash-coding",
+  "term": "hash coding",
+  "ru": "хэш-кодирование",
+  "tr": "karma kodlaması",
+  "az": "doğrama kodlaşdırması",
+  "body": "<i>Bax</i>: <sc>HASHING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HASHING",
+    "id": "hashing"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hash coding ~ хэш-кодирование ~ karma kodlaması ~ doğrama kodlaşdırması"
+ },
+ {
+  "id": "hashing",
+  "term": "hashing",
+  "ru": "хэширование",
+  "tr": "karma",
+  "az": "doğrama",
+  "body": "verilənlər bazalarının idarəedilməsi sistemlərində: açara uyğun yazının faylda yerinin birbaşa hesablanması, yaxud bu yazının axtarışı üçün başlanğıc nöqtənin hesablanması məqsədilə həmin açarın qiymətinin (yazının identifikatorunun) ədədi manipulyasiyaya məruz qaldığı indeksləmə üsulu. Əgər açarın qiyməti simvol sətridirsə, hər bir mümkün simvola ədədi kod qarşı qoyulur ki, onunla manipulyasiya etmək olar. Açarın qiyməti ilə konkret manipulyasiyalar <i>doğrama</i> finksiyaları ilə müəyyən olunur; məsələn, tutaq ki, iki açar var: “Cat” və “Mouse”. Əgər bu sözlərdəki simvollara onların ASCII-kodlarını cəmləmək yolu ilə ədədi qiymətlər mənimsətsək, onda elə düstur (<i>doğrama</i> funksiyası) qurmaq olar ki, “Cat” üçün 10, “Mouse” üçünsə 18 qiymətini versin. Beləliklə, 10 nömrəli yazı “Cat” açarının qiymətini, 18 nömrəli yazı isə “Mouse” açarının qiymətini özündə saxlayacaq.",
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hashing ~ хэширование ~ karma ~ doğrama"
+ },
+ {
+  "id": "hash-search",
+  "term": "hash search",
+  "ru": "хэш-поиск",
+  "tr": "karma arama",
+  "az": "doğramaqla arama",
+  "body": "siyahının elementini doğrama üsulu ilə tapan axtarış alqoritmi. <i>Doğramaqla arama</i> yüksək səmərəliliyə malikdir, çünki doğrama axtarılan elementə bilavasitə (yaxud, demək olar ki, bilavasitə) erişməyə imkan verir. <i>Bax</i>: <sc>BINARY SEARCH, HASHING, LINEAR SEARCH, SEARCH ALGORITHM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY SEARCH",
+    "id": "binary-search"
+   },
+   {
+    "type": "see",
+    "text": "HASHING",
+    "id": "hashing"
+   },
+   {
+    "type": "see",
+    "text": "LINEAR SEARCH",
+    "id": "linear-search"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH ALGORITHM",
+    "id": "search-algorithm"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hash search ~ хэш-поиск ~ karma arama ~ doğramaqla arama"
+ },
+ {
+  "id": "hash-total",
+  "term": "hash total",
+  "ru": "контрольная сумма",
+  "tr": "karma toplam",
+  "az": "doğrama cəmi",
+  "body": "hər hansı emaldan keçəcək verilənlərdən (ədədi olmaya da bilər) götürülmüş bir sıra ədədlərin toplanması nəticəsində alınan və xətaların düzəldilməsi üçün istifadə olunan qiymət. Emaldan sonra <i>doğrama cəmi</i> yenidən hesablanır. Bu cəmlər üst-üstə düşmürsə, demək, ilkin verilənlərdə dəyişiklik olub.",
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hash total ~ контрольная сумма ~ karma toplam ~ doğrama cəmi"
+ },
+ {
+  "id": "haskell",
+  "term": "Haskell",
+  "body": "standartlaşdırılmış, sırf funksional, ümumi təyinatlı proqramlaşdırma dili. İlk versiyası 1990-cı ildə işlənib hazırlanıb. “Astagəl” qiymətləndirməni (<sc>LAZY EVALUATION</sc>) dəstəkləyən ən geniş yayılmış proqramlaşdırma dillərindən biridir. Tipləşdirməyə ciddi münasibəti ilə seçilir; tiplər nəzəriyyəsinin tədqiqatçısı və kombinator məntiqin yaradıcısı Haskell Karrinin şərəfinə adlandırılıb. Etibarlı, qısa və korrekt proqramların sürətlə hazırlanması dili hesab olunur. Başqa proqramlaşdırma dillərində olan kodla qarşılıqlı əlaqə vasitələrinə malikdir. Çoxtapşırıqlı və paralel proqramlaşdırmanı dəstəkləyir, açıq ilkin kodlu bir neçə min kitabxanası var. <i>Bax</i>: <sc>FUNCTIONAL PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTIONAL PROGRAMMING",
+    "id": "functional-programming"
+   }
+  ],
+  "figures": [
+   "p358-1",
+   "p358-2"
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "Haskell"
+ },
+ {
+  "id": "hat",
+  "term": "hat",
+  "ru": "шляпа",
+  "tr": "şapka",
+  "az": "şlyapa",
+  "body": "<b>1.</b> \"^\" simvolunun (ASCII 94) adı. <i>Bax</i>: <sc>CARET</sc>. <b>2.</b> <i>Bax</i>: <sc>BLACK HAT, RED HAT LINUX, WHITE HAT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARET",
+    "id": "caret"
+   },
+   {
+    "type": "see",
+    "text": "BLACK HAT",
+    "id": "black-hat"
+   },
+   {
+    "type": "see",
+    "text": "RED HAT LINUX",
+    "id": "red-hat-linux"
+   },
+   {
+    "type": "see",
+    "text": "WHITE HAT",
+    "id": "white-hat"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "hat ~ шляпа ~ şapka ~ şlyapa"
+ },
+ {
+  "id": "hayes-compatible",
+  "term": "Hayes-compatible",
+  "ru": "Hаyes-совместимый",
+  "tr": "Hayes-uyumlu",
+  "az": "Hayes-uyumlu",
+  "body": "Hayes Microcomputer Products şirkətinin hazırladığı modemlərin işlədiyi komandalara reaksiya verən modem haqqında işlədilən termin. Kompüter modemləri üçün de-fakto standarta çevrilib. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "Hayes-compatible ~ Hаyes-совместимый ~ Hayes-uyumlu ~ Hayes-uyumlu"
+ },
+ {
+  "id": "hd",
+  "term": "HD",
+  "body": "<i>Bax</i>: <sc>HARD DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "HD"
+ },
+ {
+  "id": "hdd",
+  "term": "HDD",
+  "pron": "eyç-di-di, yaxud haş-di-di",
+  "expansion": "Hard Disk Drive",
+  "body": "<i>Bax</i>: <sc>HARD DISK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HARD DISK",
+    "id": "hard-disk"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "HDD <eyç-di-di>, yaxud <haş-di-di> (Hard Disk Drive)"
+ },
+ {
+  "id": "hdlc",
+  "term": "HDLC",
+  "expansion": "High-level Data Link Control",
+  "ru": "высокоуровневое управление каналом передачи данных",
+  "tr": "yüksek düzeyli veri bağlaç denetimi",
+  "az": "verilənlərin ötürülməsi kanalının yüksək səviyyədə idarəolunması",
+  "body": "Beynəlxalq Standartlaşdırma Təşkilatı (ISO) tərəfindən hazırlanmış və informasiyanın ötürülməsinin idarəolunmasında istifadə olunan geniş yayılmış beynəlxalq protokol. <i>HDLC</i> bit-yönümlü kanal səviyyəli sinxron protokoldur. <i>HDLS</i> protokoluna uyğun olaraq məlumatlar kadr adlandırılan bloklarla ötürülür. Blokların hər birində dəyişən həcmli verilənlər ola bilər, ancaq onlar müəyyən qaydada təşkil olunmalıdır. <i>Bax</i>: <sc>FRAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FRAME",
+    "id": "frame"
+   }
+  ],
+  "page": 357,
+  "pdf_page": 358,
+  "head": "HDLC (High-level Data Link Control ~ высокоуровневое управление каналом передачи данных ~ yüksek düzeyli veri bağlaç denetimi ~ verilənlərin ötürülməsi kanalının yüksək səviyyədə idarəolunması)"
+ },
+ {
+  "id": "hdml",
+  "term": "HDML",
+  "expansion": "Handheld Device Markup Language",
+  "ru": "язык разметки страниц для мобильных устройств",
+  "tr": "el cihazları için işaretleme dili",
+  "az": "əl qurğuları üçün nişanlama dili",
+  "body": "simsiz qurğulardan İnternetə bağlanmaq üçün HTML tipli dil; WML dilinin sələfi. Phone.com şirkəti tərəfindən işlənib hazırlanıb. <i>Bax</i>: <sc>WAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WAP",
+    "id": "wireless-access-point"
+   }
+  ],
+  "page": 358,
+  "pdf_page": 359,
+  "head": "HDML (Handheld Device Markup Language ~ язык разметки страниц для мобильных устройств ~ el cihazları için işaretleme dili ~ əl qurğuları üçün nişanlama dili)"
+ },
+ {
+  "id": "hdsl",
+  "term": "HDSL",
+  "expansion": "High-bit-rate Digital Subscriber Line",
+  "ru": "высокоскоростная цифровая абонентская линия связи",
+  "tr": "yüksek hızlı sayısal abone hattı",
+  "az": "yüksəksürətli rəqəmsal abunəçi xətti",
+  "body": "uzunluğu 4.5 km-ə qədər olan dördnaqilli xətlə verilənləri 2 Mbit/san-dək sürətlə simmetrik ötürməyə imkan verən texnologiya. 1990-cı ildə Bellcore firması tərəfindən təklif olunub. <i>Bax</i>: <sc>ADSL, DSL, XDSL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ADSL",
+    "id": "adsl"
+   },
+   {
+    "type": "see",
+    "text": "DSL"
+   },
+   {
+    "type": "see",
+    "text": "XDSL",
+    "id": "xdsl"
+   }
+  ],
+  "page": 358,
+  "pdf_page": 359,
+  "head": "HDSL (High-bit-rate Digital Subscriber Line ~ высокоскоростная цифровая абонентская линия связи ~ yüksek hızlı sayısal abone hattı ~ yüksəksürətli rəqəmsal abunəçi xətti)"
+ },
+ {
+  "id": "hdtv",
+  "term": "HDTV",
+  "expansion": "High-Definition Television",
+  "ru": "телевидение высокой четкости",
+  "tr": "yüksek çözünürlüklü televizyon",
+  "az": "yüksək dəqiqlikli televiziya",
+  "body": "görüntünün adi televiziya texnologiyasında olduğundan daha yüksək çözmə imkanı və dəqiqliklə yaradılması üçün siqnalların verilmə və alınma (qəbulu) üsulu. Müəyyən standartlarda <i>HDTV</i> görüntüsünün keyfiyyəti kino görüntüsünün keyfiyyətinə yaxınlaşa bilər.",
+  "page": 358,
+  "pdf_page": 359,
+  "head": "HDTV (High-Definition Television ~ телевидение высокой четкости ~ yüksek çözünürlüklü televizyon ~ yüksək dəqiqlikli televiziya)"
+ },
+ {
+  "id": "head",
+  "term": "head",
+  "ru": "Головка",
+  "tr": "başlık",
+  "az": "başcıq",
+  "head_sense": 1,
+  "body": "disk və ya lent sürücüsünün tökmə korpusa salınmış bir və ya bir neçə elektromaqnit sarğacdan ibarət olan oxuma və yazma mexanizmi (<i>Bax</i>: H-08). İnformasiyanın maqnit daşıyıcısının hissəciklərinin yaratdıgı maqnit sahəsi sarğacdan keçdikdə orada ikilik siqnallara çevrilən elektrik cərəyanı generasiya olunur. Verilənləri diskə və ya lentə yazmaq üçün yaddasaxlama qurğusu <i>başcığın</i> sarğaclarından cərəyan buraxır ki, həmin cərəyan <i>başcığın</i> altından keçən maqnit selini, yəni maqnit hissəciklərinin səmtini dəyişir. Bipolyar axının istiqaməti (quzeydən güneyə və ya əksinə) daşıyıcının verilmiş elementində ikilik vahidin, yoxsa ikilik sıfırın saxlandığını müəyyənləşdirir. <i>Bax</i>: <sc>CYLINDER, DISK DRIVE</sc>. <b>2. Заголовок списка</b> ~ <b>liste başı</b> ~ <b>siyahının başı</b> – siyahının, yaxud yazının birinci elementi. <i>Bax</i>: <sc>LIST</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CYLINDER",
+    "id": "cylinder"
+   },
+   {
+    "type": "see",
+    "text": "DISK DRIVE",
+    "id": "disk-drive"
+   },
+   {
+    "type": "see",
+    "text": "LIST",
+    "id": "list"
+   }
+  ],
+  "figures": [
+   "H-08"
+  ],
+  "page": 358,
+  "pdf_page": 359,
+  "head": "head ~ 1. Головка ~ başlık ~ başcıq"
+ },
+ {
+  "id": "head-cleaning-device",
+  "term": "head-cleaning device",
+  "ru": "устройство для очистки головки",
+  "tr": "kafa temizleme aygıtı",
+  "az": "başcıq təmizləmə qurğusu",
+  "body": "maqnit başcığından çirki təmizləmək üçün onu azacıq təmizləyici maye ilə yuyan mexanizm.",
+  "page": 358,
+  "pdf_page": 359,
+  "head": "head-cleaning device ~ устройство для очистки головки ~ kafa temizleme aygıtı ~ başcıq təmizləmə qurğusu"
+ },
+ {
+  "id": "head-crash",
+  "term": "head crash",
+  "ru": "авария головки",
+  "tr": "kafa çarpması",
+  "az": "başcıq qəzası",
+  "body": "informasiyanın saxlandığı disk lövhəsinin səthinə oxuma-yazma başcığının toxunması nəticəsində sərt diskin sıradan çıxması. Sərt diskdə oxuma-yazma başcıqları fırlanan disk lövhələrinin səthləri üzərində diskdən də nazik hündürlükdə sürüşür. Diskdə qəza baş verdikdə oxuma-yazma başcığı disk lövhəsinə toxunmaqla onun maqnit qatında şırım aça bilər. Belə qəzaya mexaniki nasazlıq və ya disksürənin güclü silkələnməsi səbəb ola bilər. Bu, adətən, informasiyanın itməsi ilə nəticələnə bilər, ancaq başcıq toza batdıqda daha ciddi pozuntular da mümkündür. <i>Başcıq qəzasının</i> sonucları, xüsusən də o, diskin sistem sahəsinin cığırında baş verərsə, cox ağır ola bilər; bu halda diskdə olan bütün faylların yerləşmə yerini göstərən verilənlər dağılır və disk daha oxunmur.",
+  "page": 358,
+  "pdf_page": 359,
+  "head": "head crash ~ авария головки ~ kafa çarpması ~ başcıq qəzası"
+ },
+ {
+  "id": "header",
+  "term": "header",
+  "ru": "Верхний колонтитул",
+  "tr": "üst bilgi, üstlük",
+  "az": "səhifə başlığı, yuxarı kolontitul",
+  "head_sense": 1,
+  "body": "mətinlərin emalı və çap sistemlərində: səhifənin yuxarısında çap edilən bir və ya bir neçə sətir. <i>Yuxarı kolontitul</i> yalnız birinci səhifədə, yaxud bütün səhifələrdə çap edilə bilər, cüt və tək səhifələrdə müxtəlif ola bilər, mərkəzə, sol qırağa və sağ qırağa görə düzləndirilə bilər. <i>Yuxarı kolontitul</i>, adətən, səhifənin nömrəsindən və eləcə də tarixdən, müəllifin adından və ya sənədin titul başlığından ibarət olur. <i>Sin</i>: <sc>RUNNING HEAD</sc>; <i>Tut</i>: <sc>FOOTER</sc>. <b>2. Заголовок</b> ~ <b>başlık</b> ~ <b>başlıq</b> – sənədi tanıdan və onun qalan tərkibindən öndə gələn müəyyən informasiya elementi. <i>Başlığın</i> özəlliyi onun istifadə olunduğu kontekstlə müəyyənləşir, məsələn: • rabitə sistemlərində <i>başlıq</i>, verilənlər paketindən öndə gələn və idarəedici simvollardan, məsələn, göndərən və alan stansiyanın identifikasiyalarından ibarət olan baytlar qrupudur; • verilənlər bazasında <i>başlıq</i>, sahələri və verilənlər yazılarında olan informasiyaların tiplərini müəyyənləşdirən yazıdır; • verilənlərin saxlanması sistemlərində faylın <i>başlığı</i> verilənlər faylının “kimliyini” müəyyənləşdirir; o, faylın adından, ölçüsündən, yaradılma və ya dəyişdirilmə tarixindən və vaxtından ibarət olur; <i>başlıq</i> verilmiş faylı yaradan proqramın da “kimliyini” müəyyənləşdirə bilər; • proqramlaşdırmada <i>başlıq</i> (<i>header</i> və ya <i>heading</i>), ondan dərhal sonra gələn proqramı, funksiyanı və proseduru tanıdan sətirdir; • çalışdırılabilən proqramlarda <i>başlıq</i> proqramın ölçüsünü, yerləşmə yerini və onun haqqında başqa məlumatları özündə saxlayan verilənlər blokudur; • qurğuların idarəedilməsi vasitələrində qurğunun <i>başlığı</i> bu qurğunun idarəolunması proqramının (qurğunun drayverinin) başlanğıcında həmin qurğu haqqında təsviri xarakterli informasiya blokudur.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "RUNNING HEAD",
+    "id": "running-head"
+   },
+   {
+    "type": "compare",
+    "text": "FOOTER",
+    "id": "footer"
+   }
+  ],
+  "page": 359,
+  "pdf_page": 360,
+  "head": "header ~ 1. Верхний колонтитул ~ üst bilgi, üstlük ~ səhifə başlığı, yuxarı kolontitul"
+ },
+ {
+  "id": "header-file",
+  "term": "header file",
+  "ru": "заголовочный файл",
+  "tr": "başlık dosyası",
+  "az": "başlıq faylı",
+  "body": "C və C++ proqramlaşdırma dillərində: proqramın başlanğıcında verilən və həmin proqramın funksiyalarının istifadə etdiyi verilənlərin və dəyişənlərin tiplərinin təyin olunduğu verilənlər faylı. <i>Başlıq faylının</i> uzantısı (<sc>FILE EXTENSION</sc>) <code>.h</code> olur. <i>Başlıq faylı</i> proqramın başlanğıcına <code>include</code> direktivi vasitəsilə yerləşdirilir (məsələn: #<code>include “add.h”</code>).",
+  "page": 359,
+  "pdf_page": 360,
+  "head": "header file ~ заголовочный файл ~ başlık dosyası ~ başlıq faylı"
+ },
+ {
+  "id": "header-label",
+  "term": "header label",
+  "ru": "головная метка",
+  "tr": "başlık etiketi",
+  "az": "başlıq damğası",
+  "body": "faylın və ya göndərilən informasiyanın xətti təşkilində: sonra gələn verilənlərin uzunluğunu, tipini və strukturunu təsvir edən başlanğıc struktur (məsələn: açılış yazısı). <i>Tut</i>: <sc>TRAILER LABEL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TRAILER LABEL",
+    "id": "trailer-label"
+   }
+  ],
+  "page": 359,
+  "pdf_page": 360,
+  "head": "header label ~ головная метка ~ başlık etiketi ~ başlıq damğası"
+ },
+ {
+  "id": "header-record",
+  "term": "header record",
+  "ru": "запись-заголовок",
+  "tr": "başlık kaydı",
+  "az": "başlıq yazısı",
+  "body": "yazılar ardıcıllığında birinci yazı. <i>Sin</i>: <sc>HOME RECORD</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "HOME RECORD",
+    "id": "home-record"
+   }
+  ],
+  "page": 359,
+  "pdf_page": 360,
+  "head": "header record ~ запись-заголовок ~ başlık kaydı ~ başlıq yazısı"
+ },
+ {
+  "id": "headless",
+  "term": "headless",
+  "body": "<b>“başsız”</b>; klaviaturası, ekranı və siçanı olmayan kompüter haqqında işlədilən termin.",
+  "page": 359,
+  "pdf_page": 360,
+  "head": "headless"
+ },
+ {
+  "id": "head-per-track-disk-drive",
+  "term": "head-per-track disk drive",
+  "body": "verilənlərin hər bir cığırına bir oxuma-yazma başcığı nəzərdə tutulmuş disksürən. Belə disksürənə çox kiçik arama zamanı xasdır, çünki verilənləri oxumaq və ya yazmaq üçün başcığı diskin səthi üzrə lazım olan cığıra hərəkət etdirməyə gərək yoxdur. Oxuma-yazma başcıqları baha olduğundan bu tip disksürənlərə çox az-az rast gəlinir.",
+  "page": 359,
+  "pdf_page": 360,
+  "head": "head-per-track disk drive"
+ },
+ {
+  "id": "head-positioning",
+  "term": "head positioning",
+  "ru": "позиционирование головки",
+  "tr": "kafa konumlanması",
+  "az": "başcığın mövqeyə aparılması",
+  "body": "disksürəndə: tələb olunan verilənləri oxumaq və ya yazmaq üçün oxuma-yazma başcığının lazım olan cığıra hərəkət etdirilməsi prosesi.",
+  "page": 359,
+  "pdf_page": 360,
+  "head": "head positioning ~ позиционирование головки ~ kafa konumlanması ~ başcığın mövqeyə aparılması"
+ },
+ {
+  "id": "head-slot",
+  "term": "head slot",
+  "ru": "щель для головки",
+  "tr": "kafa yuvası",
+  "az": "başcıq yarığı",
+  "body": "əyilgən diskin qınında (zərfində) olan və oxuma-yazma başcığının diskin maqnit səthinə erişimini açan uzun yarıq.",
+  "figures": [
+   "H-12"
+  ],
+  "page": 360,
+  "pdf_page": 361,
+  "head": "head slot ~ щель для головки ~ kafa yuvası ~ başcıq yarığı"
+ },
+ {
+  "id": "heap",
+  "term": "heap",
+  "ru": "Куча",
+  "tr": "yığın",
+  "az": "qalaq, yığın",
+  "head_sense": 1,
+  "body": "qabaqcadan həcmi məlum olmayan verilənləri yerləşdirmək üçün proqrama ayrılmış yaddaş sahəsi. Proqram belə verilənləri saxlamaq üçün <i>qalaqdan</i> boş sahə istəyə bilər, bu yaddaşı öz bildiyi kimi istifadə edə, sonra isə boşalda bilər. C və Pascal proqramlaşdırma dillərində <i>qalaqda</i> işləmək üçün funksiyalar və prosedurlar nəzərdə tutulub. Ehtiyat üçün ayrılan digər yaddaş sahəsi stekdən (<sc>STACK</sc>) fərqli olaraq, proqramın tələbinə əsasən, müxtəlifölçülü bloklarla bölüşdürülür; münasib ölçülü blok <i>qalagın</i> hansı yerində tapılırsa, o yer ayrılır. Nəticədə proqram işlədikcə <i>qalağın</i> fraqmentasiyası artır və onun sıxlaşdırılmasına zərurət yaranır; sıxlaşdırmada kiçik bloklar daha iri sahələrdə birləşirlər ki, bu da yaddaşın daha səmərəli istifadəsinə imkan verir. <i>Tut</i>: <sc>STACK</sc>. <b>2. Пирамида</b> ~ <b>yığın</b> ~ <b>qalaq</b>, <b>piramida</b> – çeşidləmədə: hər bir təpəsinin qiyməti həmin təpənin istənilən törəmə (bala) təpəsinin qiymətindən kiçik olmayan bütöv ikilik agac.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "STACK",
+    "id": "stack"
+   }
+  ],
+  "page": 360,
+  "pdf_page": 361,
+  "head": "heap ~ 1. Куча ~ yığın ~ qalaq, yığın"
+ },
+ {
+  "id": "heap-sort",
+  "term": "heap sort",
+  "aliases": [
+   "heapsort"
+  ],
+  "ru": "пирамидальная сортировка",
+  "tr": "yığın sıralaması",
+  "az": "qalaq çeşidləməsi",
+  "body": "yaddaşdan səmərəli istifadəsi ilə seçilən çeşidləmə üsulu: öncə açar sahəsi ikilik ağacın bir növü olan qalağa (<sc>HEAP</sc>) çevrilir, sonra isə hər addımda qalağın (piramidanın) kökünü kəsən və onu yenidən formalaşdıran iterasiya prosesi yerinə yetirilir. 1964-cü ildə C.Uilyams (J.W.J.Williams) tərəfindən təklif olunub. <i>Bax</i>: <sc>BINARY TREE, SORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY TREE",
+    "id": "binary-tree"
+   },
+   {
+    "type": "see",
+    "text": "SORT",
+    "id": "sort"
+   }
+  ],
+  "figures": [
+   "H-13"
+  ],
+  "page": 360,
+  "pdf_page": 361,
+  "head": "heap sort (= heapsort) ~ пирамидальная сортировка ~ yığın sıralaması ~ qalaq çeşidləməsi"
+ },
+ {
+  "id": "heat-sink",
+  "term": "heat sink",
+  "ru": "теплоотвод",
+  "tr": "ısı giderici, ısı azaltıcı",
+  "az": "istilikudan, soyuducu",
+  "body": "elektrik avadanlığının işləməsi nəticəsində yaranan istiliyi udan və dağıdan qurğu. <i>İstilikudanlar</i>, adətən, metaldan hazırlanır və çox zaman istiliyi atmosferdə dağıtmağa kömək edən lövhələrdən ibarət olur. Qızmanın qarşısını almaq üçün tranzistorlarda, düzləndiricilərdə, inteqral sxemlərdə və başqa elektrik komponentlərində <i>istilikudanlardan</i> istifadə olunur. <i>Bax</i>: <sc>COOLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COOLER",
+    "id": "cooler"
+   }
+  ],
+  "figures": [
+   "H-14"
+  ],
+  "page": 360,
+  "pdf_page": 361,
+  "head": "heat sink ~ теплоотвод ~ ısı giderici, ısı azaltıcı ~ istilikudan, soyuducu"
+ },
+ {
+  "id": "heavy-metal",
+  "term": "heavy metal",
+  "ru": "тяжёлый металл",
+  "tr": "ağır metal",
+  "az": "ağır metal",
+  "body": "<i>Bax</i>: <sc>BIG IRON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIG IRON",
+    "id": "big-iron"
+   }
+  ],
+  "page": 361,
+  "pdf_page": 362,
+  "head": "heavy metal ~ тяжёлый металл ~ ağır metal ~ ağır metal"
+ },
+ {
+  "id": "hecta",
+  "term": "hecta-",
+  "ru": "гекта-",
+  "tr": "hekta-",
+  "az": "hekta-",
+  "body": "metrik sistemdə 100-ü (=10<sup>2</sup>) ifadə edən sözönü. <i>Bax</i>: <sc>METRIC PREFIXES.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "METRIC PREFIXES",
+    "id": "metric-prefixes"
+   }
+  ],
+  "page": 361,
+  "pdf_page": 362,
+  "head": "hecta- ~ гекта- ~ hekta- ~ hekta-"
+ },
+ {
+  "id": "hello-world-program",
+  "term": "hello-world program",
+  "body": "işinin nəticəsi “Hello, world!” (“Salam, dünya!”) ifadəsini ekrana, yaxud başqa bir qurğuya çıxaran proqram. Adətən, proqramlaşdırmaya aid dərsliklərdə bu, ilk proqram olur və tələbələrin bir çoxu üçün belə proqram yeni dil öyrənməkdə ilk təcrübə olur. Bu ənənənin əsası 1978-ci ildə çap olunmuş Brayn Kerniqan və Dennis Pitçi tərəfindən yazılmış kitabda (“The C Programming Language”) qoyulub. <i>Bax</i>: <sc>C</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "C",
+    "id": "c"
+   }
+  ],
+  "figures": [
+   "H-15"
+  ],
+  "page": 361,
+  "pdf_page": 362,
+  "head": "hello-world program"
+ },
+ {
+  "id": "help",
+  "term": "help",
+  "ru": "помощь",
+  "tr": "yardım",
+  "az": "yardım",
+  "body": "diskdə saxlanılan və bir çox tətbiqi proqramlar tərəfindən istifadəçiyə kömək məqsədilə verilən informasiya; verilmiş proqramın istifadəsi üçün gərəkli olan məsləhətlərdən və ya göstərişlərdən ibarət olur. <i>Yardım</i> bilavasitə, yəni cari işi durdurmadan və çap sənədlərinə müraciət edilmədən alına bilər. Bəzi <i>yardım</i> sistemləri kontekstdən-asılı (<sc>CONTEXTSENSITIVE HELP</sc>) adlandırılır, yəni konkret iş görmək üçün <i>yardım</i> istəyən istifadəçi məhz həmin mövzuya və ya situasiyaya uyğun informasiya alır. <i>Yardım</i> vasitələri sənədlərlə (<sc>DOCUMENTATION</sc>) müqayisədə çox geniş olmasa da, onlar yeni başlayan istifadəçilərə gərəkli informasiyaları yaddaşlarında təzələməyə, daha təcrübəli mütəxəssislərə isə proqramın az istifadə edilən imkanlarının kiçik incəlıkləri haqqında tez məlumat almağa imkan verir.",
+  "page": 361,
+  "pdf_page": 362,
+  "head": "help ~ помощь ~ yardım ~ yardım"
+ },
+ {
+  "id": "help-desk",
+  "term": "help desk",
+  "aliases": [
+   "helpdesk"
+  ],
+  "ru": "справочный стол",
+  "tr": "yardım masası",
+  "az": "yardım masası",
+  "body": "yaranan kompüter problemləri ilə bağlı istifadəçilərin suallarını cavablandırmaqda dəstək xidmətinə kömək edən korporativ proqram təminatı. Müraciətlərin qeydiyyatını aparan altsistemdən və biliklər bazasına əsaslanan məsləhətçi sistemdən ibarətdir.",
+  "page": 361,
+  "pdf_page": 362,
+  "head": "help desk (= helpdesk) ~ справочный стол ~ yardım masası ~ yardım masası"
+ },
+ {
+  "id": "help-screen",
+  "term": "help screen",
+  "ru": "экран справки",
+  "tr": "yardım ekranı",
+  "az": "yardım ekranı",
+  "body": "yardım sisteminin informasiyasının əks olunduğu ekran. <i>Bax</i>: <sc>HELP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HELP",
+    "id": "help"
+   }
+  ],
+  "figures": [
+   "p363-2"
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "help screen ~ экран справки ~ yardım ekranı ~ yardım ekranı"
+ },
+ {
+  "id": "helvetica",
+  "term": "Helvetica",
+  "body": "çıxıntısız (Sans Serif ) şrift üslubuna aid neo-qrotesk sinfindən olan şriftlər ailəsi. Akzidenz-Grotesk (1896) və Schelter-Grotesk (1880) şriftlərinin əsasında M.Maydinger (M.Miedinger) tərəfindən 1957-ci ildə işlənib hazırlanıb. Başlanğıcda Neue Haas Grotesk adlanırdı, 1960-cı ildə <i>Helvetica</i> (İsveçrənin qədim latın dilində adı) adlandırılması təklif olundu və nəhayət, <i>Helvetica</i> adlandırıldı. Hazırda bu şrift Linotype şirkətinə məxsusdur. 2001-ci ildə buraxılmış Helvetica World dəstində müxtəlif əlifbaların simvolları, eləcə də psevdoqrafika və riyazi simvollar (ümumilikdə 1866 qlif) var. <i>Helvetica</i> şriftindən bir çox məşhur şirkətlər – 3M, AGFA, AT&amp;T, BASF, Bayer, Blaupunkt, BMW, Energizer, GM, Husqvarna, Intel, Jeep, Lufthansa, Microsoft, Motorola, Nestle, Olympus, Panasonic, Placebo, Stimorol, Samsung, Sanyo, Texaco, Toyota, Zanussi öz loqotiplərində və ticarət markalarında istifadə edir. <i>Bax</i>: <sc>FONT, TYPEFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   },
+   {
+    "type": "see",
+    "text": "TYPEFACE",
+    "id": "typeface"
+   }
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "Helvetica"
+ },
+ {
+  "id": "henry",
+  "term": "henry",
+  "expansion": "H",
+  "ru": "генри",
+  "tr": "henri",
+  "az": "henri",
+  "body": "induktivlik vahidi. 1 saniyədə 1 amper sürətiylə dəyişən cərəyan 1 <i>henri</i> induktivlik sahəsində 1 volt gərginlik yaradır. 1 <i>henri</i> çox böyük induktivlik qiyməti olduğundan praktikada induktivlik çox zaman <i>millihenri</i>, <i>mikrohenri</i> və ya <i>nanohenri</i> ilə ölçülür. <i>Bax</i>: <sc>INDUCTANCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INDUCTANCE",
+    "id": "inductance"
+   }
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "henry (H) ~ генри ~ henri ~ henri"
+ },
+ {
+  "id": "hercules-graphics-card",
+  "term": "Hercules Graphics Card",
+  "body": "<i>Bax</i>: <sc>HGC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HGC",
+    "id": "hgc"
+   }
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "Hercules Graphics Card"
+ },
+ {
+  "id": "hertz",
+  "term": "Hertz",
+  "expansion": "Hz",
+  "ru": "герц (гц)",
+  "tr": "hertz (hz)",
+  "az": "hers (hs)",
+  "body": "tezliyin ölçü vahidi; periodik hadisənin, məsələn, dalğa rəqsinin nə qədər tez (sürətlə) baş verdiyini göstərir. Bir <i>hers</i> bir saniyədəki bir dövrə uyğundur. Tezlik <i>kiloherslə</i> (1 khs = 1000 hers), <i>meqaherslə</i> (1 Mhs = 1000 kilohers), <i>giqaherslə</i> (1 Ghs = 1000 meqahers) və ya <i>teraherslə</i> (1 Ths = 1000 giqahers) ölçülə bilər. 1883-cü ildə elektromaqnit dalğalarını aşkarlamış Henrix Hersin (Heinrich Hertz) şərəfinə adlandırılıb.",
+  "figures": [
+   "p363-1"
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "Hertz (Hz) ~ герц (гц) ~ hertz (hz) ~ hers (hs)"
+ },
+ {
+  "id": "heuristic",
+  "term": "heuristic",
+  "ru": "эвристический",
+  "tr": "sezgisel",
+  "az": "evristik",
+  "body": "formallaşdırılmamış və ya özünüöyrədən metodikaların köməyi ilə proqramlaşdırma məsələsinin düzgün həllinin alınma metodu və ya alqoritmi. Belə yanaşma öncə məsələnin həllinin <i>evristik</i> metodunun işlənib hazırlanmasını, sonra isə onun təkmilləşdirilməsini nəzərdə tutur. Bir çox terminlər kimi bu termin də ilkin olaraq daha dar anlam daşıyırdı, ancaq zaman keçdikcə hədsiz istifadə səbəbindən sərhədləri bir qədər “pozulub”. O, yunan dilindəki “heurisko” (tapmaq, kəşf etmək) sözündən əmələ gəlib və “Evrika” (“Tapdım”) ifadəsi ilə birbaşa bağlıdır.",
+  "page": 362,
+  "pdf_page": 363,
+  "head": "heuristic ~ эвристический ~ sezgisel ~ evristik"
+ },
+ {
+  "id": "heuristics",
+  "term": "heuristics",
+  "ru": "эвристика",
+  "tr": "sezgisel",
+  "az": "evristika",
+  "body": "<i>Bax</i>: <sc>HEURISTIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEURISTIC",
+    "id": "heuristic"
+   }
+  ],
+  "figures": [
+   "p363-4"
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "heuristics ~ эвристика ~ sezgisel ~ evristika"
+ },
+ {
+  "id": "hewlett-packard",
+  "term": "Hewlett-Packard",
+  "pron": "hület-pak-kard",
+  "expansion": "HP (<eyç-pi>)",
+  "body": "kompüter və printerlərin istehsalı üzrə dünyanın aparıcı şirkəti. Mənzil-qərargahı Palo Alto şəhərində (Kaliforniya ştatı, ABŞ) yerləşir. 1939-ci ildə Stenford Universitetinin məzunları Ulyam Hülett (Bill Hewlett), Devid Pakkard (Dave Packard) tərəfindən testləmə və ölçü cihazlarını istehsal edən şirkət kimi qurulmuşdur. Veb ünvanı: <i>http://www.hp.com</i>. <i>Bax</i>: <sc>LASERJET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LASERJET",
+    "id": "laserjet"
+   }
+  ],
+  "figures": [
+   "p363-3",
+   "p363-5"
+  ],
+  "page": 362,
+  "pdf_page": 363,
+  "head": "Hewlett-Packard (HP) <hület-pak-kard> (<eyç-pi>)"
+ },
+ {
+  "id": "hewlett-packard-graphics-language",
+  "term": "Hewlett-Packard Graphics Language",
+  "body": "<i>Bax</i>: <sc>HPGL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HPGL",
+    "id": "hpgl"
+   }
+  ],
+  "page": 363,
+  "pdf_page": 364,
+  "head": "Hewlett-Packard Graphics Language"
+ },
+ {
+  "id": "hexadecimal",
+  "term": "hexadecimal",
+  "expansion": "hex",
+  "ru": "шестнадцатиричная система счисления",
+  "tr": "onaltılı sayı sistemi",
+  "az": "onaltılıq say sistemi",
+  "body": "(yunanca “<i>hex</i>” – “<i>altı</i>” + latınca “<i>decem</i>” – “<i>on</i>”); 0-dan 9-dək rəqəmlərdən və A-dan (onluq 10 ədədinin ekvivalenti) F-dək (15 ədədinin ekvivalenti) baş hərflərdən təşkil olunmuş, əsası 16 olan say sistemi. İkilik ədədləri yığcam göstərmək üçün proqramlaşdırmada tez-tez onaltılıq ədədlərdən istifadə olunur. Onaltılıq ədədlər xüsusən ona görə yaxşıdır ki, onlar kompüterin yaddaşının və yaddasaxlama qurğularının ibarət olduqları 8-bitli baytlara tam yazılır. Bu sistemin 16 rəqəmindən hər biri dörd bitlə göstərilə bildiyindən bir baytda aşağıda göstərildiyi kimi, düz iki rəqəm vermək olar (onaltılıq 53 onluq 83-ə bərabərdir):\n<code>ikilik: 0101 0011</code>\n<code>onaltılıq: 5 3</code>\nBeləliklə, yaddaşın bir baytında 256 müxtəlif onaltılıq ədəddən (0-dan FF-dək) istənilən ədədi saxlamaq olar. Onaltılıq ədədlər onluq ədədlər kimi ancaq yetərincə yavaş “böyüyür”, çünki onlar 10-un qüvvətlərindən deyil, 16-nın qüvvətlərindən düzəlir; məsələn:\n<code>16</code><sup><code>1</code></sup> <code>(onluq 16) = 10h</code>\n<code>16</code><sup><code>2</code></sup> <code>(onluq 256) = 100h</code>\n<code>16</code><sup><code>3</code></sup> <code>(onluq 4096) = 1000h</code>\nEyni zamanda:\n<code>10</code><sup><code>1</code></sup> <code>= 10</code>\n<code>10</code><sup><code>2</code></sup> <code>= 100</code>\n<code>10</code><sup><code>3</code></sup> <code>= 1000</code>\nOnaltılıq ədədləri onluq ədədlərlə qarışdırmamaq üçün onların sonuna “h” hərfi və ya önünə “&amp;”, “$” və ya “0x” önlükləri artırılır; məsələn, 10h ədədi onluq 16 ədədinin onaltılıq ekvivalentidir. İkilik, səkkizlik, onluq və onaltılıq ədədlərin ekvivalentlik cədvəli aşağıda verilib. <i>Bax</i>: <sc>BINARY, OCTAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY",
+    "id": "binary"
+   },
+   {
+    "type": "see",
+    "text": "OCTAL",
+    "id": "octal"
+   }
+  ],
+  "figures": [
+   "H-16"
+  ],
+  "page": 363,
+  "pdf_page": 364,
+  "head": "hexadecimal (hex) ~ шестнадцатиричная система счисления ~ onaltılı sayı sistemi ~ onaltılıq say sistemi"
+ },
+ {
+  "id": "hexadecimal-conversion",
+  "term": "hexadecimal conversion",
+  "ru": "шестнадцатиричное преобразование",
+  "tr": "onaltılık dönüşüm",
+  "az": "onaltılıq çevirmə",
+  "body": "ədədin onaltılıq say sistemindən hər hansı başqasına və ya tərsinə çevrilməsi.",
+  "page": 363,
+  "pdf_page": 364,
+  "head": "hexadecimal conversion ~ шестнадцатиричное преобразование ~ onaltılık dönüşüm ~ onaltılıq çevirmə"
+ },
+ {
+  "id": "hfs",
+  "term": "HFS",
+  "expansion": "hierarchical file system",
+  "ru": "иерархическая файловая система",
+  "tr": "hiyerarşik dosya sistemi",
+  "az": "iyerarxik fayl sistemi",
+  "body": "Apple Macintosh kompüterlərində istifadə olunan ağacşəkilli struktura malik fayl sistemi (qovluqlar başqa qovluqların içərisinə qoyula bilər). Mac OS əməliyyat sisteminin ilkin versiyalarında yalnız “yastı” fayl sistemi (Macintosh File System, MFS) istifadə olunurdu ki, orada da qovluqlar və altkataloqlar yox idi.",
+  "page": 363,
+  "pdf_page": 364,
+  "head": "HFS (hierarchical file system ~ иерархическая файловая система ~ hiyerarşik dosya sistemi ~ iyerarxik fayl sistemi)"
+ },
+ {
+  "id": "hgc",
+  "term": "HGC",
+  "expansion": "Hercules Graphics Card",
+  "body": "1982-ci ildə Hercules Computer Technology şirkətinin buraxdığı və IBM firmasının Monochrome Display Adapter (MDA) adapterindən daha mükəmməl olan videoadapter. <i>HGC</i> kartı MDA ilə uyuşur, ancaq həm də ölçüləri 720×348 piksel olan ekranda monoxrom qrafik rejimdə işləməyi təmin edir. <i>HGC</i> kartının köməyi ilə azacıq xərclə ucuz monoxrom monitorda PC qrafikası əks etdirmək olar. Sonradan <i>HGC</i> kartları və onların klonları öz əhəmiyyətlərini itirərək yerlərini VGA və SVGA kimi yüksək çözmə imkanına malik çox da baha olmayan adapterlərə verdi.",
+  "page": 363,
+  "pdf_page": 364,
+  "head": "HGC (Hercules Graphics Card)"
+ },
+ {
+  "id": "hidden-file",
+  "term": "hidden file",
+  "ru": "скрытый файл",
+  "tr": "gizli dosya",
+  "az": "gizli fayl",
+  "body": "kataloqun adi fayllar siyahısında adı görünməyən fayl. Fayllar dəyişdirilmə və ya uzaqlaşdırılmadan qorunmaq məqsədilə gizlədilir; məsələn, MS-DOS sistemində iki <i>gizli fayl</i> var: IO.SYS və MSDOS.SYS (və ya IBM firmasının PC-DOS sistemində IBMIO.COM və IBMDOS.COM); onların hər ikisində əməliyyat sisteminin çox önəmli hissələri yerləşir. Apple Macintosh sistemində <i>gizli fayllara</i> həm də görünməz fayllar (<sc>INVISIBLE FILE</sc>) deyilir. <i>Bax</i>: <sc>ATTRIBUTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ATTRIBUTE",
+    "id": "attribute"
+   }
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hidden file ~ скрытый файл ~ gizli dosya ~ gizli fayl"
+ },
+ {
+  "id": "hidden-line",
+  "term": "hidden line",
+  "ru": "невидимая линия",
+  "tr": "gizli çizgi",
+  "az": "görünməz xətt",
+  "body": "üçölçülü obyektlərin fəza təsvirlərini formalaşdıran tətbiqi proqramlarda (məsələn, CAD proqramlarında): şəklin, fəza quruluşunun (konstruksiyasının) görüntüsündə gizlədilə bilən və ya gizlədilməli olan xətt; məsələn, üçölçülü kubun görüntüsündə onun aşağı üzünü təşkil edən dörd xətdən ikisi <i>görünməz</i> olacaq. <i>Bax</i>: <sc>HIDDEN SURFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIDDEN SURFACE",
+    "id": "hidden-surface"
+   }
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hidden line ~ невидимая линия ~ gizli çizgi ~ görünməz xətt"
+ },
+ {
+  "id": "hidden-surface",
+  "term": "hidden surface",
+  "ru": "невидимая поверхность",
+  "tr": "gizli yüzey",
+  "az": "görünməz səth",
+  "body": "üçölçülü obyektlərin təsvirini formalaşdıran tətbiqi proqramlarda (məsələn, CAD proqramlarında): müəyyən bucaq altında obyektə baxarkən onun görünməyən səthi (məsələn: təyyarənin qanadlarının alt tərəfi). <i>Bax</i>: <sc>RAY TRACING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RAY TRACING",
+    "id": "ray-tracing"
+   }
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hidden surface ~ невидимая поверхность ~ gizli yüzey ~ görünməz səth"
+ },
+ {
+  "id": "hierarchical",
+  "term": "hierarchical",
+  "ru": "иерархический",
+  "tr": "sıradüzensel, basamaklı, hiyerarşik",
+  "az": "iyerarxik",
+  "body": "məntiqi nizamlanmış ardıcıllıqla, məsələn, önəmlilik dərəcəsinin artma ardıcıllığı ilə təşkil edilmiş. <i>Bax</i>: <sc>HIERARCHY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIERARCHY",
+    "id": "hierarchy"
+   }
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hierarchical ~ иерархический ~ sıradüzensel, basamaklı, hiyerarşik ~ iyerarxik"
+ },
+ {
+  "id": "hierarchical-database",
+  "term": "hierarchical database",
+  "ru": "иерархическая база данных",
+  "tr": "hiyerarşik veritabanı",
+  "az": "iyerarxik verilənlər bazası",
+  "body": "verilənlər arasındakı münasibətlərin ağaca bənzəyən budaqlanan struktur əmələ gətirdiyi verilənlər bazası; belə struktur çox zaman böyük kompüterlər üçün verilənlər bazasında, məsələn, IBM firmasının Information Management System (IMS) sistemində istifadə olunur.",
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hierarchical database ~ иерархическая база данных ~ hiyerarşik veritabanı ~ iyerarxik verilənlər bazası"
+ },
+ {
+  "id": "hierarchical-database-management-system",
+  "term": "hierarchical database management system",
+  "expansion": "HDBMS",
+  "ru": "система управления иерархической базой данных",
+  "tr": "hiyerarşik veritabanı yönetim sistemi",
+  "az": "iyerarxik verilənlər bazasının idarəolunması sistemi",
+  "body": "iyerarxik modeli dəstəkləyən verilənlər bazasının idarəolunması sistemi. <i>Bax</i>: <sc>HIERARCHICAL MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIERARCHICAL MODEL",
+    "id": "hierarchical-model"
+   }
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hierarchical database management system (HDBMS) ~ система управления иерархической базой данных ~ hiyerarşik veritabanı yönetim sistemi ~ iyerarxik verilənlər bazasının idarəolunması sistemi"
+ },
+ {
+  "id": "hierarchical-file-system",
+  "term": "hierarchical file system",
+  "ru": "иерархическая файловая система",
+  "tr": "hiyerarşik dosya sistemi",
+  "az": "iyerarxik fayl sistemi",
+  "body": "<b>1.</b> Kataloqlar və ya qovluqlar adlanan xüsusi faylların iyerarxiyası şəklində qurulmuş fayl sistemi. <i>İyerarxik fayl sistemi</i> kök adlanan əsas kataloqdan başlayır. Sistemin iyerarxiyasında daha aşağıda olan hər bir növbəti səviyyə özündən əvvəlki yuxarı səviyyədən budaqlanaraq növbəti altkataloq əmələ gətirir. Kataloq və ya altkataloqun hər birində həm fayllar, həm də digər kataloqlar ola bilər; kök kataloqdan konkret fayladək kataloqlar zənciri həmin faylın yolu adlanır. <i>Bax</i>: <sc>HIERARCHY</sc>. <b>2.</b> Apple Macintosh kompüterlərində istifadə olunan fayl sisteminin adı. <i>Tut</i>: <sc>FLAT FILE SYSTEM;</sc> <i>Bax</i>: <sc>HFS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIERARCHY",
+    "id": "hierarchy"
+   },
+   {
+    "type": "compare",
+    "text": "FLAT FILE SYSTEM",
+    "id": "flat-file-system"
+   },
+   {
+    "type": "see",
+    "text": "HFS",
+    "id": "hfs"
+   }
+  ],
+  "figures": [
+   "H-17"
+  ],
+  "page": 364,
+  "pdf_page": 365,
+  "head": "hierarchical file system ~ иерархическая файловая система ~ hiyerarşik dosya sistemi ~ iyerarxik fayl sistemi"
+ },
+ {
+  "id": "hierarchical-menu",
+  "term": "hierarchical menu",
+  "ru": "иерархическая меню",
+  "tr": "hiyerarşik menü",
+  "az": "iyerarxik menyu",
+  "body": "bir və ya bir neçə altmenyudan ibarət menyu. Belə menyu-alt-menyu strukturu ona görə <i>iyerarxikdir</i> ki, hər bir səviyyə sonrakı səviyyəni özündə saxlayır. <i>Bax</i>: <sc>MENU, POP-UP MENU, PULLDOWN MENU, ROLL-UP MENU.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MENU",
+    "id": "menu"
+   },
+   {
+    "type": "see",
+    "text": "POP-UP MENU",
+    "id": "pop-up-menu"
+   },
+   {
+    "type": "see",
+    "text": "PULLDOWN MENU",
+    "match": "fuzzy",
+    "id": "pull-down-menu"
+   },
+   {
+    "type": "see",
+    "text": "ROLL-UP MENU",
+    "id": "roll-up-menu"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "hierarchical menu ~ иерархическая меню ~ hiyerarşik menü ~ iyerarxik menyu"
+ },
+ {
+  "id": "hierarchical-model",
+  "term": "hierarchical model",
+  "ru": "иерархическая модель",
+  "tr": "hiyerarşik model",
+  "az": "iyerarxik model",
+  "body": "verilənlər bazasının idarəolunması sistemində: yazılarının strukturları (və ya yazılarının açarları) arasında “ana-bala” münasibətinin olduğu model. Hər bir (“ana”) yazı potensial olaraq eyni və ya müxtəlif yazıların (“balaların”) bir və ya bir neçə nüsxəsinə “sahibdir”. Bu “bala” yazıların strukturu öz “ana”sının strukturu kimi də ola bilər, başqa cür də və hər bir yazının birdən artıq “ana”sı ola bilməz. Deməli, konseptual planda <i>iyerarxik modelə</i> ağac kimi baxıla bilər (praktikada belə də edilir). Ayrı-ayrı yazıların eyni bir faylda olması vacib deyil. <i>Bax</i>: <sc>TREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "hierarchical model ~ иерархическая модель ~ hiyerarşik model ~ iyerarxik model"
+ },
+ {
+  "id": "hierarchical-structure",
+  "term": "hierarchical structure",
+  "ru": "иерархическая структура",
+  "tr": "hiyerarşik yapı",
+  "az": "iyerarxik struktur",
+  "body": "konkret iyerarxik modeldə istifadə olunan yazıların strukturu. <i>Bax</i>: <sc>HIERARCHICAL MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIERARCHICAL MODEL",
+    "id": "hierarchical-model"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "hierarchical structure ~ иерархическая структура ~ hiyerarşik yapı ~ iyerarxik struktur"
+ },
+ {
+  "id": "hierarchy",
+  "term": "hierarchy",
+  "ru": "иерархия",
+  "tr": "hiyerarşi",
+  "az": "iyerarxiya",
+  "body": "hər bir elementin özündən əvvəlki daha yüksək səviyyədə “sahibi” olan təşkilati ağacşəkilli struktur. <i>İyerarxiyalara</i> hesablamalı emalla bağlı bir çox sahələrdə rast gəlinir, çünki onlar ayrı-ayrı yazılar, fayllar və ya avadanlığın komponentləri arasında məntiqi əlaqələri və ya münasibətləri göstərən təşkilati strukturu təmin edir; məsələn, <i>iyerarxiyalardan</i> diskdə qarşılıqlı əlaqəli faylların, verilənlər bazasında qarşılıqlı əlaqəli yazıların və şəbəkədə qarşılıqlı əlaqəli qurğuların təşkilində istifadə olunur. <i>Bax</i>: <sc>HIERARCHICAL FILE SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIERARCHICAL FILE SYSTEM",
+    "id": "hfs"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "hierarchy ~ иерархия ~ hiyerarşi ~ iyerarxiya"
+ },
+ {
+  "id": "high-availability",
+  "term": "high availability",
+  "expansion": "HA",
+  "ru": "высокая готовность",
+  "tr": "yüksek kullanılabilirlik",
+  "az": "yüksək yararlılıq",
+  "body": "yararlılıq səviyyəsi 99,9% olan kompüter sisteminin xarakteristikası. <i>Bax</i>: <sc>AVAILABILITY, FAULT TOLERANCE, HA-ENABLED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AVAILABILITY",
+    "id": "availability"
+   },
+   {
+    "type": "see",
+    "text": "FAULT TOLERANCE",
+    "id": "fault-tolerance"
+   },
+   {
+    "type": "see",
+    "text": "HA-ENABLED",
+    "id": "ha-enabled"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "high availability (HA) ~ высокая готовность ~ yüksek kullanılabilirlik ~ yüksək yararlılıq"
+ },
+ {
+  "id": "high-byte",
+  "term": "high byte",
+  "ru": "старший байт",
+  "tr": "yüksek bayt",
+  "az": "yuxarı bayt",
+  "body": "0-dan 15-dək nömrələnmiş ikibaytlı bitlər qrupunda: yuxarı qiymətli rəqəmlərdən, yəni 8–15 bitlərindən ibarət bayt. <i>Bax</i>: <sc>HEXADECIMAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEXADECIMAL",
+    "id": "hexadecimal"
+   }
+  ],
+  "figures": [
+   "p367-1",
+   "H-18"
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "high byte ~ старший байт ~ yüksek bayt ~ yuxarı bayt"
+ },
+ {
+  "id": "high-definition-television",
+  "term": "high-definition television",
+  "body": "<i>Bax</i>: <sc>HDTV</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HDTV",
+    "id": "hdtv"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "high-definition television"
+ },
+ {
+  "id": "high-density-disk",
+  "term": "high-density disk",
+  "ru": "диск высокой плотности",
+  "tr": "yüksek yoğunluklu disk",
+  "az": "yüksək sıxlıqlı disk",
+  "body": "standart əyilgən diskdən daha çox informasiya tutan əyilgən disk. IBM firmasının və ya onlarla uyumlu kompüterlər üçün <i>yüksək sıxlıqlı disklərin</i> tutumu 1.2 Mbayt (5.25 <code>15 14 13 12 11 10 9 8 7 6 5</code>\n<code>0 1 1 0 1 1 0 0 1 0 1</code>\n<code><b>6 C A</b></code>\ndüymlük disklərdə) və ya 1.44 Mbayt (3.5 düymlük disklərdə) olur. Apple Macintosh kompüterləri üçün <i>yüksək sıxlıqlı</i> əyilgən disklərin tutumu 1.44 Mbaytdır. <i>Tut</i>: <sc>DOUBLE-DENSITY DISK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DOUBLE-DENSITY DISK",
+    "id": "double-density-disk"
+   }
+  ],
+  "page": 365,
+  "pdf_page": 366,
+  "head": "high-density disk ~ диск высокой плотности ~ yüksek yoğunluklu disk ~ yüksək sıxlıqlı disk"
+ },
+ {
+  "id": "high-livel-data-link-control",
+  "term": "High-livel Data Link Control",
+  "body": "<i>Bax</i>: <sc>HDLC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HDLC",
+    "id": "hdlc"
+   }
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "High-livel Data Link Control"
+ },
+ {
+  "id": "high-level-language",
+  "term": "high-level language",
+  "ru": "язык высокого уровня",
+  "tr": "üst düzey dil",
+  "az": "yüksək səviyyəli dil",
+  "body": "təməlində (əsasında) duran maşın dilindən, elanetmələrdən, idarəedici deyimlər və başqa sintaktik strukturlardan istifadə etməklə müəyyən dərəcədə mücərrədləşməni təmin edən proqramlaşdırma dili. Praktikada bu kateqoriyaya assembler dilindən daha yüksək səviyyədə olan proqramlaşdırma dillərinin hamısı aid edilir. <i>Yüksək səviyyəli dillər</i> iki sinfə ayrılır: prosedurlu və deklarativ dillər. <i>Tut</i>: <sc>ASSEMBLY LANGUAGE</sc>; <i>Bax</i>: <sc>COMPILER, INTERPRETER, PROBLEM-ORIENTED LANGUAGE, PROGRAMMING LANGUAGE, PROCEDURAL LANGUAGE, SIMULATION LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ASSEMBLY LANGUAGE",
+    "id": "assembly-language"
+   },
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETER",
+    "id": "interpreter"
+   },
+   {
+    "type": "see",
+    "text": "PROBLEM-ORIENTED LANGUAGE",
+    "id": "problem-oriented-language"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMING LANGUAGE",
+    "id": "programming-language"
+   },
+   {
+    "type": "see",
+    "text": "PROCEDURAL LANGUAGE",
+    "id": "procedural-language"
+   },
+   {
+    "type": "see",
+    "text": "SIMULATION LANGUAGE"
+   }
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "high-level language ~ язык высокого уровня ~ üst düzey dil ~ yüksək səviyyəli dil"
+ },
+ {
+  "id": "highlighting",
+  "term": "highlighting",
+  "ru": "выделение",
+  "tr": "vurgulama",
+  "az": "seçdirmə",
+  "body": "displeydə əks olunmuş simvollara diqqəti yönəltmək üçün və ya onlar üzərində aparılacaq hər hansı əməliyyatdan öncə həmin simvolların xarıcı görünüşünün dəyişdirilməsi, məsələn, simvolların daha yüksək parlaqlıqla və ya neqativ (invers, tərsinə çevrilmiş) təsvirdə əks etdirilməsi. <i>Seçdirmədən</i> çox zaman mətnlərlə işləyərkən (uzaqlaşdırılası, köçürüləsi və ya üzərlərində başqa əməliyyatlar aparılası sim- <code>4 3 2 1 0</code>\n<code>0 0 0 1 0</code>\n<code><b>2</b></code>\nvolları seçərkən) istifadə edilir. <i>Sin</i>: <sc>SELECTION</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "SELECTION",
+    "id": "selection"
+   }
+  ],
+  "figures": [
+   "p367-2",
+   "p367-4"
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "highlighting ~ выделение ~ vurgulama ~ seçdirmə"
+ },
+ {
+  "id": "high-memory",
+  "term": "high memory",
+  "ru": "верхняя память",
+  "tr": "üst bellek",
+  "az": "üst yaddaş",
+  "body": "ən böyük ədədlərlə ünvanlanan yaddaş oyuqları. 0–1 Mbayt ünvan fəzası olan IBM PC tipli kompüterlərdə 0–640 Kbayt oyuqları operativ yaddaş (RAM) üçün ayrılır, yuxarı yaddaş oyuqları isə (640 Kbayt – 1 Mbayt), əsasən, idarəedici avadanlıqlar (videoadapter, ardıcıl portlar və s.) və ROM BIOS sistemi tərəfindən istifadə olunur. <i>Tut</i>: <sc>LOW MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOW MEMORY",
+    "id": "low-memory"
+   }
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "high memory ~ верхняя память ~ üst bellek ~ üst yaddaş"
+ },
+ {
+  "id": "high-memory-area",
+  "term": "high memory area",
+  "ru": "oбласть высокой памяти",
+  "tr": "üst bellek alanı",
+  "az": "yüksək yaddaş sahəsi",
+  "body": "artırılmış yaddaşın (<sc>EXTENDED MEMORY</sc>), yəni 1 Mbayt-dan başlayan və MS-DOS altında işləyən IBM-uyumlu kompüterlər üçün texniki baxımdan erişimli olan yaddaşın ilk 64 Kbayt hissəsi. MS-DOS əməliyyat sisteminin 5.0 və sonrakı versiyalarında istifadəçilərin <i>yüksək yaddaş sahəsinə</i> erişmə imkanını təmin edən HIMEM.SYS faylı var. HIMEM.SYS faylı sistemdə quraşdırıldıqdan sonra MS-DOS özünün bir hissəsini standart yaddaşdan (yaddaşın ilk 640 Kbayt-ı) <i>yüksək yaddaş sahəsinə</i> keçirməklə standart yaddaşı tətbiqi proqramlar üçün boşalda bilər. <i>Bax</i>: <sc>CONVENTIONAL MEMORY, EXTENDED MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONVENTIONAL MEMORY",
+    "id": "conventional-memory"
+   },
+   {
+    "type": "see",
+    "text": "EXTENDED MEMORY",
+    "id": "extended-memory"
+   }
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "high memory area ~ oбласть высокой памяти ~ üst bellek alanı ~ yüksək yaddaş sahəsi"
+ },
+ {
+  "id": "high-order",
+  "term": "high-order",
+  "ru": "старший разряд",
+  "tr": "soldaki (basamak)",
+  "az": "yuxarı mərtəbə",
+  "body": "hər hansı qrupun ən böyük çəkiyə və ya dəyərə malik olan ən sol elementi haqqında işlədilən termin; məsələn, bitlər qrupunda ən soldakı bit ədədin soldakı rəqəmi, baytlar cütlüyündə və ya sözdə ən sol bayt və ya söz (iki baytdan ibarət qrup). <i>Tut</i>: <sc>LOW-ORDER</sc>; <i>Bax</i>: <sc>BIG-ENDIAN, LITTLE-ENDIAN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOW-ORDER",
+    "id": "low-order"
+   },
+   {
+    "type": "see",
+    "text": "BIG-ENDIAN",
+    "id": "big-endian"
+   },
+   {
+    "type": "see",
+    "text": "LITTLE-ENDIAN",
+    "id": "little-endian"
+   }
+  ],
+  "page": 366,
+  "pdf_page": 367,
+  "head": "high-order ~ старший разряд ~ soldaki (basamak) ~ yuxarı mərtəbə"
+ },
+ {
+  "id": "high-order-language",
+  "term": "high-order language",
+  "body": "<i>Bax</i>: <sc>HIGH-LEVEL LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH-LEVEL LANGUAGE",
+    "id": "high-level-language"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "high-order language"
+ },
+ {
+  "id": "highpass-filter",
+  "term": "highpass filter",
+  "ru": "фильтр высоких частот",
+  "tr": "yüksek geçiren süzgeç",
+  "az": "yüksək tezliklər süzgəci",
+  "body": "verilmiş səviyyəni aşan bütün tezlikli siqnalları buraxan elektron sxem. <i>Tut</i>: <sc>BANDPASS FILTER, LOWPASS FILTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BANDPASS FILTER",
+    "id": "bandpass-filter"
+   },
+   {
+    "type": "compare",
+    "text": "LOWPASS FILTER",
+    "match": "fuzzy",
+    "id": "low-pass-filter"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "highpass filter ~ фильтр высоких частот ~ yüksek geçiren süzgeç ~ yüksək tezliklər süzgəci"
+ },
+ {
+  "id": "high-performance-file-system",
+  "term": "High Performance File System",
+  "body": "<i>Bax</i>: <sc>HPFS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HPFS",
+    "id": "hpfs"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "High Performance File System"
+ },
+ {
+  "id": "high-persistence-phosphor",
+  "term": "high-persistence phosphor",
+  "ru": "люминофор с длительным послесвечением",
+  "tr": "uzun ışıma süreli fosfor",
+  "az": "sürəkli işıqlanan lüminofor",
+  "body": "bəzi elektron-şüa borularında (<sc>CRT</sc>) istifadə olunan və elektronların təsirindən sonra uzun müddət davamlı işıqlanan lüminofor. Elektron-şüa borularının əksəriyyətində nisbətən az müddətdə işıqlanan lüminoforlardan istifadə olunur, buna görə də ekranda ötən görüntülərin heç bir izi qalmır. <i>Bax</i>: <sc>CRT, DIRECT VIEW STORAGE TUBE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   },
+   {
+    "type": "see",
+    "text": "DIRECT VIEW STORAGE TUBE",
+    "id": "direct-view-storage-tube"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "high-persistence phosphor ~ люминофор с длительным послесвечением ~ uzun ışıma süreli fosfor ~ sürəkli işıqlanan lüminofor"
+ },
+ {
+  "id": "high-resolution",
+  "term": "high resolution",
+  "expansion": "hi-res",
+  "ru": "высокое разрешение",
+  "tr": "yüksek çözünürlük",
+  "az": "yüksək çözümlülük",
+  "body": "rastr displeylərində və çapda: mətni və qrafikanı kifayət qədər dəqiq (incəliklə) əks etdirən ekranın və ya görüntünün keyfiyyət xarakteristikası. <i>Çözmə</i> kəmiyyəti görüntünü yaratmaq üçün istifadə edilən piksellərin (nöqtələrin) sayı ilə müəyyən olunur: piksellər nə qədər çox olarsa, <i>çözümlülük</i> də bir o qədər yüksək olur; məsələn, IBM Enhanced Graphics Adapter (640×350 piksel) adapteri ilə müqayisədə IBM Video Graphics Array (VGA) adapteri daha yüksək <i>çözümlülüyə</i> malik (640×480 piksel) görüntü yaradir. Displeyin <i>çözmə imkanını</i> kifayət qədər, hətta meqapikselli displeylərin (1000×1000 piksel) göstəricilərini aşaraq artırmaq olar (məsələn, 1600×1200 piksel). Çapa gəldikdə isə yüksək <i>çözümlülük</i> anlayışından, əsasən, lazerli printerlərlə və fotoyığım avadanlıqları ilə bağlı istifadə olunur; bu halda <i>çözmə imkanı</i> bir düymdə çap olunan nöqtələrin sayı ilə ifadə olunur. Lazerli çapda <i>çözümlülük</i> təxminən bir düymdə 300-dən 1200 nöqtəyədək olur; sadə fotoyığım qurğularında <i>çözümlülük</i> təxminən bir düymdə 1000 nöqtə olur, sənaye keyfiyyətli qurğularda isə 1000–2000 və daha artıq nöqtəyə çatır. <i>Bax</i>: <sc>RESOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RESOLUTION",
+    "id": "resolution"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "high resolution (hi-res) ~ высокое разрешение ~ yüksek çözünürlük ~ yüksək çözümlülük"
+ },
+ {
+  "id": "high-sierra-specification",
+  "term": "High Sierra specification",
+  "ru": "спецификация High Sierra",
+  "tr": "High Sierra belirtimi",
+  "az": "High Sierra spesifikasiyası",
+  "body": "CD-ROM diskində verilənlər formatının hamı tərəfindən qəbul olunmuş spesifikasiyası. <i>High Sierra spesifikasiyası</i> CD-ROM diskinin məntiqi strukturunu, fayl strukturunu və yazılarının strukturunu müəyyənləşdirir; o, CD-ROM formatı üçün beynəlxalq standart olan ISO 9660 standartının yaradılması üçün əsas olub. Adını CD-ROM texnologiyasının işlənib hazırlanmasında görüş yerinin (Tahoe gölünün yaxınlığı, 1985-ci il) adından alıb.",
+  "page": 367,
+  "pdf_page": 368,
+  "head": "High Sierra specification ~ спецификация High Sierra ~ High Sierra belirtimi ~ High Sierra spesifikasiyası"
+ },
+ {
+  "id": "high-tech",
+  "term": "high tech",
+  "expansion": "high technology",
+  "ru": "высокая технология",
+  "tr": "yüksek teknoloji",
+  "az": "yüksək texnologiya",
+  "body": "hesablama texnikası və elektronika daxil olmaqla tətbiqi elm və texnika; geniş anlamda: yüksək mürəkkəbliyə malik xüsusi texniki yenilik.",
+  "page": 367,
+  "pdf_page": 368,
+  "head": "high tech (high technology) ~ высокая технология ~ yüksek teknoloji ~ yüksək texnologiya"
+ },
+ {
+  "id": "hiragana",
+  "term": "hiragana",
+  "body": "<i>Bax</i>: <sc>KANA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KANA"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "hiragana"
+ },
+ {
+  "id": "hi-res",
+  "term": "Hi-res",
+  "body": "<i>Bax</i>: <sc>HIGH RESOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH RESOLUTION",
+    "id": "high-resolution"
+   }
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "Hi-res"
+ },
+ {
+  "id": "histogram",
+  "term": "histogram",
+  "ru": "гистограмма",
+  "tr": "histogram",
+  "az": "histoqram",
+  "body": "müxtəlif hündürlüklü (enli) şaquli və ya üfüqi zolaqlardan ibarət olan qrafik; bu zolaqların hər biri verilənlərin müəyyən qiymətinə uyğundur ki, bu da onların kəmiyyətlərinin nisbətini müşahidə etməyə imkan verir. <i>Sin</i>: <sc>BAR CHART</sc>; <i>Bax</i>: <sc>AREA CHART, COMBINATION CHART, BAR GRAPH, DATA POINT, LINE GRAPH, PIE CHART, PRESENTATION GRAPHICS</sc>.\n4 6 8 10 12",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "BAR CHART",
+    "id": "bar-chart"
+   },
+   {
+    "type": "see",
+    "text": "AREA CHART",
+    "id": "area-chart"
+   },
+   {
+    "type": "see",
+    "text": "COMBINATION CHART"
+   },
+   {
+    "type": "see",
+    "text": "BAR GRAPH",
+    "id": "bar-graph"
+   },
+   {
+    "type": "see",
+    "text": "DATA POINT",
+    "id": "data-point"
+   },
+   {
+    "type": "see",
+    "text": "LINE GRAPH"
+   },
+   {
+    "type": "see",
+    "text": "PIE CHART",
+    "id": "pie-chart"
+   },
+   {
+    "type": "see",
+    "text": "PRESENTATION GRAPHICS",
+    "id": "presentation-graphics"
+   }
+  ],
+  "figures": [
+   "H-19"
+  ],
+  "page": 367,
+  "pdf_page": 368,
+  "head": "histogram ~ гистограмма ~ histogram ~ histoqram"
+ },
+ {
+  "id": "history-folder",
+  "term": "history folder",
+  "ru": "папка предыстории",
+  "tr": "geçmiş dizini",
+  "az": "tarixçə qovluğu",
+  "body": "istifadəçinin İnternetdə “ziyarət etdiyi” yerlərin siyahısının saxlandığı qovluq.",
+  "page": 368,
+  "pdf_page": 369,
+  "head": "history folder ~ папка предыстории ~ geçmiş dizini ~ tarixçə qovluğu"
+ },
+ {
+  "id": "hit",
+  "term": "hit",
+  "ru": "Обращение, посещение, попадание",
+  "tr": "başvuru",
+  "az": "başvurma, müraciət",
+  "head_sense": 1,
+  "body": "veb-saytın səhifəsinə və onun qrafik elementlərinə bir müraciət. <i>Müraciətlərin</i> sayı səhifənin populyarlıq göstəricisidir. Adətən, <i>müraciətlərin</i> sayı saytın bənzərsiz (unikal) ziyarətçilərinin sayından xeyli çox olur, çünki bir ziyarətçi saytda onlarca səhifəyə baxa bilər, səhifələrin özündə isə çoxlu sayda qrafik, mətn, səs və başqa elementlər ola bilər. <i>Bax</i>: <sc>VISIT</sc>. <b>2. Успешный результат</b>, <b>хит</b> ~ <b>başarı</b> ~ <b>uğurlu nəticə</b>, <b>hit</b> – onlayn, yoxsa avtonom işləməsindən asılı olmayaraq, verilənlər bazasında hər bir uğurlu axtarışın nəticəsi. <b>3. Ударять</b> ~ <b>vurmak</b> ~ <b>vurmaq</b> – klaviaturada klavişin basılıb buraxılması. <i>Bax</i>: <sc>STRIKE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VISIT",
+    "id": "visit"
+   },
+   {
+    "type": "see",
+    "text": "STRIKE",
+    "id": "strike"
+   }
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "hit ~ 1. Обращение, посещение, попадание ~ başvuru ~ başvurma, müraciət"
+ },
+ {
+  "id": "hls",
+  "term": "HLS",
+  "pron": "eyç-el-es, yaxud haş-el-es",
+  "expansion": "hue-lightness-saturation",
+  "body": "<i>Bax</i>: <sc>HSB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HSB",
+    "id": "hsb"
+   }
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "HLS <eyç-el-es>, yaxud <haş-el-es> (hue-lightness-saturation)"
+ },
+ {
+  "id": "hma",
+  "term": "HMA",
+  "body": "<i>Bax</i>: <sc>HIGH MEMORYAREA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH MEMORYAREA",
+    "match": "fuzzy",
+    "id": "high-memory-area"
+   }
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "HMA"
+ },
+ {
+  "id": "hole",
+  "term": "hole",
+  "body": "<b>1. Отверстие</b>, <b>пробивка</b> ~ <b>delik</b> ~ <b>dəlik</b> – perfokart, yaxud perfolentdə deşik; deşiyin olması ikilik 1 rəqəminə, olmaması isə ikilik 0 rəqəminə uyğundur. <i>Bax</i>: <sc>PAPER TAPE, PUNCHCARD</sc>. <b>2. Дыра</b> ~ <b>boşluk</b> ~ <b>boşluq</b> – aktual verilənlərin, yaxud kodun olmadığı operativ yaddaş sahəsi. <i>Bax</i>: <sc>GARBAGE COLLECTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAPER TAPE"
+   },
+   {
+    "type": "see",
+    "text": "PUNCHCARD",
+    "id": "punched-card"
+   },
+   {
+    "type": "see",
+    "text": "GARBAGE COLLECTION",
+    "id": "garbage-collection"
+   }
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "hole"
+ },
+ {
+  "id": "hollerith-tabulating-machine",
+  "term": "Hollerith tabulating machine",
+  "ru": "табулятор Холлерита",
+  "tr": "Hollerith'in hesaplama makinesi",
+  "az": "Holleritin tabulyasiya maşını, Hollerit tabulyatoru",
+  "body": "XIX yüzilin sonunda amerikalı Herman Hollerit (Herman Hollerith) tərəfindən ABŞ-da 1890-cı ildə əhalinin siyahıya alınmasının statistik verilənlərinin qeydiyyatı və emalı üçün ixtira olunmuş elektromexaniki maşın. Bu maşın perfokartlardakı verilənləri emal edən ilk qurğu idi; o, pefokartlarda olan dəliklərdən elektrik dövrəsini qapamaqla statistikanı hesablayırdı. Bəzi qiymətləndirmələrə görə, bu maşının sayəsində siyahıyaılmanın aparılması müddətini 2/3 dəfə qısaltmaq mümkün olub. 1900-cü illərin başlanğıcında Holleritin qurduğu Tabulating Machine Company şirkəti bu ixtiranın kütləvi buraxılışına başladı; bir sıra birləşmələrdən sonra bu şirkət International Business Machines Corporation (IBM) firmasına çevrildi.",
+  "figures": [
+   "H-20a"
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "Hollerith tabulating machine ~ табулятор Холлерита ~ Hollerith'in hesaplama makinesi ~ Holleritin tabulyasiya maşını, Hollerit tabulyatoru"
+ },
+ {
+  "id": "hologram",
+  "term": "hologram",
+  "ru": "голограмма",
+  "tr": "hologram",
+  "az": "holoqram",
+  "body": "holoqrafiya üsulları ilə hazırlanmış üçölçülü “fotoqrafiya”. <i>Holoqram</i> hər hansı bir daşıyıcıya, məsələn, fotoplyonka parçasına yazılmış interferensiya şəklindən ibarətdir. <i>Holoqram</i> ilkin obyektin üçölçülü görüntüsünü verir; məsələn, insan başının <i>holoqramı</i> müşahidəçi yerini dəyişdikcə öz şəklini dəyişəcək: başın sağ tərəfi bir nöqtədən, sifəti digər nöqtədən, sol tərəfi isə üçüncü bir nöqtədən görünəcək.",
+  "figures": [
+   "H-21"
+  ],
+  "page": 368,
+  "pdf_page": 369,
+  "head": "hologram ~ голограмма ~ hologram ~ holoqram"
+ },
+ {
+  "id": "holography",
+  "term": "holography",
+  "ru": "голография",
+  "tr": "holografi",
+  "az": "holoqrafiya",
+  "body": "işıq interferensiya görüntülərinin daşıyıcılara, məsələn, “plyonka”ya yazılması yolu ilə üçölçülü vizual görüntülərin əks etdirilməsi üsulu. <i>Holoqrafiya</i> üsulu ilə yazılan görüntülər holoqram (<sc>HOLOGRAM</sc>) adlanır.",
+  "page": 369,
+  "pdf_page": 370,
+  "head": "holography ~ голография ~ holografi ~ holoqrafiya"
+ },
+ {
+  "id": "home",
+  "term": "/home",
+  "body": "UNIX əməliyyat sistemində: fərdi istifadəçilərin başlanğıc kataloqlarını (<sc>HOME DIRECTORY</sc>) özündə saxlayan kataloq.",
+  "page": 369,
+  "pdf_page": 370,
+  "head": "/home"
+ },
+ {
+  "id": "home-2",
+  "term": "home",
+  "ru": "начало",
+  "tr": "başlangıç",
+  "az": "başlanğıc",
+  "body": "kompüterlərin mətn displeylərində: simvolun ekranının sol yuxarı küncündə mövqeyi. Hansısa tətbiqi proqramda bu termin başqa mövqeni də, məsələn, sətrin başlanğıcını və ya siyahının birinci elementini göstərə bilər. Klaviaturada Home klavişi kursoru “başlanğıca” hərəkət etdirir, başqa bir klavişlər kombinasiyası isə (məsələn, Control ilə) kursoru başqa növ “başlanğıca”, məsələn, sənədin <i>başlanğıcına</i> apara bilər.",
+  "page": 369,
+  "pdf_page": 370,
+  "head": "home ~ начало ~ başlangıç ~ başlanğıc"
+ },
+ {
+  "id": "homebrew",
+  "term": "homebrew",
+  "ru": "доморощенный",
+  "tr": "evde yapılmış",
+  "az": "evdə hazırlanmış",
+  "body": "(<i>slenq</i>) hesablama texnikasının entuziastları tərəfindən, adətən, qarajlarda və zirzəmilərdə düzəldilmiş aparat təminatı haqqında işlədilən termin. Bu termin xüsusən 1970-ci illərdə, mikrokompüterlər ilk dəfə meydana çıxanda çox məşhur idi.",
+  "page": 369,
+  "pdf_page": 370,
+  "head": "homebrew ~ доморощенный ~ evde yapılmış ~ evdə hazırlanmış"
+ },
+ {
+  "id": "home-computer",
+  "term": "home computer",
+  "ru": "домашный компьютер",
+  "tr": "ev bilgisayarı",
+  "az": "ev kompüteri",
+  "body": "ev şəraitində öyrənmə, əyləncə, yaxud ev ofisi məsələlərinin həlli məqsədilə istifadə edilən və uyğun qiymətə malik olan fərdi kompüter. Çox baha olan fərdi kompüter evdə quraşdırılsa belə, <i>ev kompüteri</i> hesab edilə bilməz. Adi kompüterlə müqayisədə <i>ev kompüteri</i> daha geniş multimedia imkanlarına malikdir və korpusunun dizaynı daha gözəl üslubda olur. <i>Bax</i>: <sc>COMPUTER, DESKTOP COMPUTER, SOHO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER",
+    "id": "computer"
+   },
+   {
+    "type": "see",
+    "text": "DESKTOP COMPUTER",
+    "id": "desktop-computer"
+   },
+   {
+    "type": "see",
+    "text": "SOHO",
+    "id": "soho"
+   }
+  ],
+  "figures": [
+   "H-20b"
+  ],
+  "page": 369,
+  "pdf_page": 370,
+  "head": "home computer ~ домашный компьютер ~ ev bilgisayarı ~ ev kompüteri"
+ },
+ {
+  "id": "home-page",
+  "term": "home page",
+  "ru": "начальная страница",
+  "tr": "ana sayfa",
+  "az": "başlanğıc səhifə",
+  "body": "saytın ilk səhifəsinin adı. Brauzerdə sayta baxış bu səhifədən başlayır. <i>Bax</i>: <sc>BROWSER, INTERNET, WEB, WEB SITE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "WEB",
+    "id": "web"
+   },
+   {
+    "type": "see",
+    "text": "WEB SITE",
+    "id": "web-site"
+   }
+  ],
+  "page": 369,
+  "pdf_page": 370,
+  "head": "home page ~ начальная страница ~ ana sayfa ~ başlanğıc səhifə"
+ },
+ {
+  "id": "homegrown-software",
+  "term": "homegrown software",
+  "ru": "программное обеспечение домашнего изготовления",
+  "tr": "kullanıcı yazılımı",
+  "az": "evdə hazırlanmış proqram təminatı",
+  "body": "professional mühitdə deyil, evdə işlənib hazırlanmış proqram vasitəsi. Bir sıra geniş yayılmış kompüterlər üçün proqramların mənşəyi belədir və ümumi istifadəli və şərti-havayı (<sc>SHAREWARE</sc>) proqramların əksəriyyəti bu yolla yaradılır.",
+  "figures": [
+   "p371-1"
+  ],
+  "page": 369,
+  "pdf_page": 370,
+  "head": "homegrown software ~ программное обеспечение домашнего изготовления ~ kullanıcı yazılımı ~ evdə hazırlanmış proqram təminatı"
+ },
+ {
+  "id": "home-key",
+  "term": "Home key",
+  "ru": "клавиша Ноme",
+  "tr": "Home tuşu",
+  "az": "Home klavişi",
+  "body": "IBM klaviaturalarının rəqəm panelində (“7” klavişi ilə bir yerdə) klaviş. Təkmilləşdirilmiş IBM klaviaturasında, IBM uyumlu kompüterlərin genişləndirilmiş klaviaturasında və Apple kompüterlərinin Extended keyboard klaviaturasında əsas klaviatura ilə rəqəm paneli arasında (redaktə klavişləri qrupunda) daha bir <i>Home klavişi</i> vardır. Bu klaviş ayrı-ayrı tətbiqi proqramlarda çeşidli funksiyaları yerinə yetirir; adətən, <i>Home klavişi</i> kursoru cari sətrin başlanğıcına, ekranın sol yuxarı küncünə və ya sənədin başlanğıcına keçirir.",
+  "page": 370,
+  "pdf_page": 371,
+  "head": "Home key ~ клавиша Ноme ~ Home tuşu ~ Home klavişi"
+ },
+ {
+  "id": "home-record",
+  "term": "home record",
+  "ru": "начальная запись",
+  "tr": "ana kayıt",
+  "az": "başlanğıc yazı",
+  "body": "<i>Bax</i>: <sc>HEADER RECORD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEADER RECORD",
+    "id": "header-record"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "home record ~ начальная запись ~ ana kayıt ~ başlanğıc yazı"
+ },
+ {
+  "id": "honeypot",
+  "term": "honeypot",
+  "ru": "“ловушка”",
+  "tr": "cazip şey",
+  "az": "“tələ”",
+  "body": "(<i>ing</i>. “bal küpü”) pisniyyətliləri aşkarlamaq üçün resurs. “<i>Honeypot</i>”un məqsədi hücuma, yaxud icazəsiz araşdırmaya məruz qalmaqdır; belə hücumların sonradan təhlili pisniyyətlilərin strategiyasını öyrənməyə və onların real mövcud olan obyektlərə endirə biləcəkləri zərbələr üçün istifadə edəcəkləri vasitələri müəyyənləşdirməyə imkan verir. Sistemyaranların (<sc>CRACKER</sc>) diqqətini özünə cəlb etmək üçün “<i>honeypot</i>” xüsusi ayrılmış server, yaxud bir şəbəkə xidməti kimi gerçəkləşdirilə bilər. <i>Bax</i>: <sc>COMPUTER SECURITY, CRACKER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPUTER SECURITY",
+    "id": "computer-security"
+   },
+   {
+    "type": "see",
+    "text": "CRACKER",
+    "id": "cracker"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "honeypot ~ “ловушка” ~ cazip şey ~ “tələ”"
+ },
+ {
+  "id": "hook",
+  "term": "hook",
+  "ru": "ловушка",
+  "tr": "tuzak, çengel",
+  "az": "tələ, qarmaq",
+  "body": "proqramı sazlama və ya funksional imkanlarını genişləndirmə məqsədilə proqramçının başqa proqramları “bağlaya”, yaxud bilavasitə qoya bildiyi yer. <i>Bax</i>: <sc>BREAKPOINT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BREAKPOINT",
+    "id": "breakpoint"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "hook ~ ловушка ~ tuzak, çengel ~ tələ, qarmaq"
+ },
+ {
+  "id": "horizontal-blanking-interval",
+  "term": "horizontal blanking interval",
+  "ru": "интервал горизонтального запирания",
+  "tr": "yatay karartma aralığı",
+  "az": "üfüqi qaraltma intervalı",
+  "body": "<i>Bax</i>: <sc>BLANKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLANKING",
+    "id": "blanking"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "horizontal blanking interval ~ интервал горизонтального запирания ~ yatay karartma aralığı ~ üfüqi qaraltma intervalı"
+ },
+ {
+  "id": "horizontal-flyback",
+  "term": "horizontal flyback",
+  "body": "<i>Bax</i>: <sc>HORIZONTAL RETRACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HORIZONTAL RETRACE",
+    "id": "horizontal-retrace"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "horizontal flyback"
+ },
+ {
+  "id": "horizontal-retrace",
+  "term": "horizontal retrace",
+  "ru": "горизонтальный обратный ход",
+  "tr": "yatay dönüş",
+  "az": "üfüqi qayıdış",
+  "body": "rastr darama displeylərində: elektron şüasının darama sətrinin sağ ucunda növbəti sətrin sol ucuna keçməsi. Şüanın belə yerdəyişməyə sərf etdiyi vaxt “üfüqi qaraltma intervalı” (<sc>HORIZONTAL BLANKING INTERVAL</sc>) adlanır, çünki bu müddətdə elektron şüası sönür. <i>Tut</i>: <sc>VERTICAL RETRACE</sc>; <i>Bax</i>: <sc>BLANKING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VERTICAL RETRACE",
+    "id": "vertical-retrace"
+   },
+   {
+    "type": "see",
+    "text": "BLANKING",
+    "id": "blanking"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "horizontal retrace ~ горизонтальный обратный ход ~ yatay dönüş ~ üfüqi qayıdış"
+ },
+ {
+  "id": "horizontal-scrolling",
+  "term": "horizontal scrolling",
+  "ru": "горизонтальная прокрутка",
+  "tr": "yatay kaydırma",
+  "az": "üfüqi fırlatma",
+  "body": "mətn prosessorları və elektron cədvəllər kimi proqramlarda: ekranın (və ya qrafik istifadəçi interfeysində pəncərənin) üfüqi sərhədlərindən qıraqda qalan informasiyanı displeyə vermək üçün verilənləri sola-sağa fırlatmaq imkanı.",
+  "page": 370,
+  "pdf_page": 371,
+  "head": "horizontal scrolling ~ горизонтальная прокрутка ~ yatay kaydırma ~ üfüqi fırlatma"
+ },
+ {
+  "id": "horizontal-synchronization",
+  "term": "horizontal synchronization",
+  "ru": "горизонтальная синхронизация",
+  "tr": "yatay eşzamanlama",
+  "az": "üfüqi sinxronlaşdırma",
+  "body": "rastr displeylərində: ekranda sətirlər boyunca ekranın aşağı hissəsi istiqamətində soldan sağa (və əksinə) qaçan və görüntünü formalaşdıran pikselləri işıqlandıran elektron şüanın hərəkətinə nəzarət edən sinxronlaşdırma. <i>Bax</i>: <sc>CRT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRT",
+    "id": "crt"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "horizontal synchronization ~ горизонтальная синхронизация ~ yatay eşzamanlama ~ üfüqi sinxronlaşdırma"
+ },
+ {
+  "id": "host-computer",
+  "term": "host computer",
+  "ru": "хост-компьютер",
+  "tr": "anabilgisayar",
+  "az": "host-kompüter, baş kompüter",
+  "body": "bir neçə kompüterdən və ya terminaldan ibarət olan və rabitə kanalları ilə bir-biriylə birləşdirilmiş sistemdə əsas kompüter.",
+  "page": 370,
+  "pdf_page": 371,
+  "head": "host computer ~ хост-компьютер ~ anabilgisayar ~ host-kompüter, baş kompüter"
+ },
+ {
+  "id": "hosting-service",
+  "term": "hosting service",
+  "ru": "хостинг",
+  "tr": "barındırma hizmeti",
+  "az": "hostinq xidməti",
+  "body": "informasiyanı həmişə şəbəkədə (adətən, İnternetdə) olan serverdə yerləşdirmək üçün hesablama güclərinin təqdim olunması xidməti. Müştərinin avadanlıqlarının yüksək buraxılış imkanına malik rabitə kanallarına qoşulması üçün onların provayderin ərazisində yerləşdirilməsi xidmətinə də <i>hostinq</i> deyilir. Adətən, <i>hostinq</i> sayta xidmət paketinə daxil olur və ən azından, saytın fayllarının, bu fayllara sorğuların emal edilməsi üçün zəruri olan proqram təminatının başladıldığı serverdə yerləşdirilməsini nəzərdə tutur. Verilənlər bazasının <i>hostinqi</i> faylların yerləşdirilməsi, elektron poçtun <i>hostinqi</i>, DNS xidmətləri müstəqil xidmətlər kimi ayrıca da təqdim oluna bilər, xidmətlər kompleksinə də daxil edilə bilər. <i>Bax</i>: <sc>ISP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISP",
+    "id": "internet-service-provider"
+   }
+  ],
+  "page": 370,
+  "pdf_page": 371,
+  "head": "hosting service ~ хостинг ~ barındırma hizmeti ~ hostinq xidməti"
+ },
+ {
+  "id": "host-language",
+  "term": "host language",
+  "ru": "базовый язык",
+  "tr": "ana program dili",
+  "az": "aparıcı dil",
+  "body": "yardımçı proqram təminatının iştirakı olmadan konkret kompüter sisteminin (host-sistemin) dəstəklədiyi dil. Daha dəqiqi, bu dil mərkəzi prosessorun maşın dili olmalıdır, ancaq bəzən bu termin xüsusi olaraq əməliyyat sistemi, instrumental proqram vasitələri və özəl gəlişdirmə sistemləri tərəfindən dəstəklənən yüksək səviyyəli proqramlaşdırma dilinə aid işlədilir.",
+  "page": 371,
+  "pdf_page": 372,
+  "head": "host language ~ базовый язык ~ ana program dili ~ aparıcı dil"
+ },
+ {
+  "id": "hot-carrier-diode",
+  "term": "hot carrier diode",
+  "body": "<i>Bax</i>: <sc>SCHOOTTKY DIODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCHOOTTKY DIODE"
+   }
+  ],
+  "page": 371,
+  "pdf_page": 372,
+  "head": "hot carrier diode"
+ },
+ {
+  "id": "hotfix",
+  "term": "hotfix",
+  "ru": "заплата",
+  "tr": "yama",
+  "az": "yamaq",
+  "body": "adətən, İnternetdə olan proqram təminatında yaxınlarda aşkarlanmış və daha xoşagəlməz xətaları (xüsusən də mühafizə ilə bağlı) tez bir zamanda aşkarlamağa imkan verən kod. <i>Bax</i>: <sc>PATCH, SERVICE PACK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PATCH",
+    "id": "patch"
+   },
+   {
+    "type": "see",
+    "text": "SERVICE PACK",
+    "id": "service-pack"
+   }
+  ],
+  "page": 371,
+  "pdf_page": 372,
+  "head": "hotfix ~ заплата ~ yama ~ yamaq"
+ },
+ {
+  "id": "hot-key",
+  "term": "hot key",
+  "ru": "“горячая” клавиша",
+  "tr": "geçiş tuşu",
+  "az": "“qaynar” klaviş",
+  "body": "bir-iki klavişin basılması ilə gerçəkləşən və istifadəçi tərəfindən, adətən, yaddaşda rezident olan başqa bir proqrama (kalkulyator, bloknot, nömrəyığan, terminal emulyatoru) keçid üçün istifadə olunan komanda. Rezident proqram, yaxud TSR-proqram (<sc>TERMINATE-AND-STAYRESIDENT PROGRAM</sc>) yaddaşa yüklənir və çağırılanadək orada passiv rejimdə qalır. İstifadəçiyə belə proqram lazım olduqda o, “<i>qaynar</i>” <i>klavişi</i> basmaqla komanda verir: adətən, bu kombinasiya &lt;Alt&gt; və ya &lt;Control&gt; klavişlərinin iştirakı ilə olur, ancaq bu məqsədlə klaviaturada olan istənilən klaviş istifadə oluna bilər. <i>“Qaynar”</i> sözü onu göstərir ki, keçidin baş verdiyi proqram istifadə üçün tam hazırdır və öz növbəsini gözləyir, başqa sözlə, tam “qızıbdır”. MS-DOS mühitində bəzi proqramlarda əməliyyat sisteminə çıxış üçün də <i>“qaynar” klavişlər</i> nəzərdə tutulur. Başqa tətbiqi proqramlarda istifadəçilər özləri bir klaviş basmaqla başqa proqramları başladan (məsələn, verilənlərin ötürülməsi proqramından mətn prosessorunu başladan) <i>“qaynar” klavişlər</i> təyin edə bilərlər. <i>Bax</i>: <sc>FUNCTION KEYS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION KEYS",
+    "id": "function-keys"
+   }
+  ],
+  "page": 371,
+  "pdf_page": 372,
+  "head": "hot key ~ “горячая” клавиша ~ geçiş tuşu ~ “qaynar” klaviş"
+ },
+ {
+  "id": "hot-spot",
+  "term": "hot spot",
+  "ru": "Горячая точка",
+  "tr": "kızgın nokta",
+  "az": "qaynar nöqtə",
+  "head_sense": 1,
+  "body": "siçanın iştirakı ilə baş verən əməliyyatın ekranın hansı elementinə aid olduğunu göstərmək üçün göstəricinin ekranda dəqiq yerini müəyyən edən nöqtəsi. Siçan göstəricisinin formasından asılı olmayaraq, <i>qaynar nöqtənin</i> ölçüsü bir pikseldir və göstəricinin qrafik görüntüsündə çox kiçik sahədir: o, oxşəkilli göstəricidə oxun ucunda, əlşəkilli göstəricidə şəhadət barmağının ucunda və s. yerləşir. <b>2.</b> Hipermətn sənədində istifadəçinin çıqqıldatmaqla əlavə informasiyanı çağıra biləcəyi yer. <i>Qaynar nöqtələr</i>, adətən, seçdirilmiş sözlər, yaxud kiçik şəkillər olur. Bəzi böyük qrafik obyektlərin bir neçə <i>qaynar nöqtəsi</i> ola bilər. <i>Bax</i>: <sc>ANCHOR, HYPERLINK, IMAGE MAP</sc>. <b>3. Хот-спот</b> ~ <b>hotspot</b> ~ <b>hot-spot</b> – simsiz rabitə (<sc>WIRELESS ACCESS POINT</sc>) vasitəsilə İnternetə çıxış imkanının olduğu qələbəlik yer. Hava limanları, hotellər, ticarət mərkəzləri, restoranlar və başqa yerlər belə imkana malik olur. <i>Bax</i>: <sc>WI-FI, WIMAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANCHOR",
+    "id": "anchor"
+   },
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   },
+   {
+    "type": "see",
+    "text": "IMAGE MAP",
+    "id": "image-map"
+   },
+   {
+    "type": "see",
+    "text": "WI-FI",
+    "id": "wi-fi"
+   },
+   {
+    "type": "see",
+    "text": "WIMAX",
+    "id": "wimax"
+   }
+  ],
+  "figures": [
+   "H-22"
+  ],
+  "page": 371,
+  "pdf_page": 372,
+  "head": "hot spot ~ 1. Горячая точка ~ kızgın nokta ~ qaynar nöqtə"
+ },
+ {
+  "id": "hot-zone",
+  "term": "hot zone",
+  "ru": "горячая зона",
+  "tr": "sıcak tireleme bölgesi",
+  "az": "qaynar zona",
+  "body": "bilavasitə mətn səhifəsinin sağ qırağına “yapışan” sətirlərin hissəsi. Əgər söz <i>qaynar zonayadək</i> uzanırsa, onda sətrə yerləşməsi üçün o, defislənəcək (hecalara bölünəcək). <i>Bax</i>: <sc>HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "hot zone ~ горячая зона ~ sıcak tireleme bölgesi ~ qaynar zona"
+ },
+ {
+  "id": "hourglass-cursor",
+  "term": "hourglass cursor",
+  "ru": "курсор в форме песочных часов",
+  "tr": "kum saati imleci",
+  "az": "qum saatı kursoru",
+  "body": "proqram hansısa tapşırığı icra edən zaman istifadəçinin gözlədiyini bildirmək üçün ekrana çıxan kursor şəkli. <i>Bax</i>: <sc>CURSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CURSOR",
+    "id": "cursor"
+   }
+  ],
+  "figures": [
+   "H-23"
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "hourglass cursor ~ курсор в форме песочных часов ~ kum saati imleci ~ qum saatı kursoru"
+ },
+ {
+  "id": "housekeeping",
+  "term": "housekeeping",
+  "ru": "служебные операции",
+  "tr": "toparlama",
+  "az": "yığışdırma",
+  "body": "yıryığışetmə; sistemdə, proqramın çalışdığı mühitdə və ya proqram daxilindəki verilənlər strukturunda iş nizamını saxlamaq üçün yerinə yetirilən hərəkətlər. Belə hərəkətlər sırasına sistem saatlarının periodik yenilənməsi, “qalağın” (<sc>HEAP</sc>) sıxlaşdırılması, istifadəsiz yaddaşın boşaldılması aiddir.",
+  "page": 372,
+  "pdf_page": 373,
+  "head": "housekeeping ~ служебные операции ~ toparlama ~ yığışdırma"
+ },
+ {
+  "id": "hover",
+  "term": "hover",
+  "ru": "зависать",
+  "tr": "duraksamak",
+  "az": "asılı qalmaq",
+  "body": "siçanın düyməsini çıqqıldatmadan onun göstəricisinin bəlli bir yerdə azacıq saxlanması. <i>Bax</i>: <sc>ROLLOVER (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROLLOVER (2)"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "hover ~ зависать ~ duraksamak ~ asılı qalmaq"
+ },
+ {
+  "id": "hp",
+  "term": "HP",
+  "body": "<i>Bax</i>: <sc>HEWLETT-PACKARD</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HEWLETT-PACKARD",
+    "id": "hewlett-packard"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "HP"
+ },
+ {
+  "id": "hpfs",
+  "term": "HPFS",
+  "expansion": "High Performance File System",
+  "body": "OS/2 əməliyyat sisteminin 1.2 və daha sonrakı versiyalarının tərkibinə daxil edilmiş fayl sistemi. <i>HPFS</i> böyük (baş) və kiçik (adi) hərflərdən ibarət uzun adlarla (8 simvoldan artıq) işləyir, mürəkkəb verilənlər strukturlarının və bir neçə səviyyəli doğramanın (<sc>HASHING</sc>) məhsuldarlığını artırır; fayllara və kataloqlara sərbəst formatlı və genişləndirilmiş atributlar (Extended Atributes, EA) uyğun qoymaq olar. <i>Bax</i>: <sc>FAT FILE SYSTEM, NTFS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FAT FILE SYSTEM",
+    "id": "fat-file-system"
+   },
+   {
+    "type": "see",
+    "text": "NTFS",
+    "id": "ntfs"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "HPFS (High Performance File System)"
+ },
+ {
+  "id": "hpgl",
+  "term": "HPGL",
+  "aliases": [
+   "HP-GL",
+   "Hewlett-Packard Graphics Language"
+  ],
+  "body": "qrafik görüntülərin emalı və saxlanması üçün Hewlett-Packard şirkətində işlənib hazırlanmış dil. Bu dil ilkin olaraq plotterdə çıxarılan görüntülər üçün nəzərdə tutulmuşdu; <i>HPGL</i> qrafikanı göstərişlərdən ibarət iki metafayla çevirir ki, bunların da əsasında proqram ilkin görüntünü qura bilir. Hazırda, demək olar ki, bütün plotterlər üçün standartdır. Hewlett-Packard printerləri PCL ilə yanaşı, <i>HPGL</i> dilini də dəstəkləyir. Dilin komandaları iki hərfdən və ondan sonra gələn əlavə parametrlərdən ibarətdir; məsələn, qövs (<sc>ARC</sc>) çəkmək üçün aşağıdakı komandadan istifadə etmək olar: <code>AA100,100,50;</code> burada <code>AA</code> – “Arc Absolute” sözlərinin qısaltması, <code>100,100</code> – qövsün mərkəzi nöqtəsinin koordinatları, <code>50</code> isə saat əqrəbinin əksinə ölçülən başlanğıc bucaqdır. Adətən, <i>HPGL</i> faylları parametrlərin quraşdırılmasından ibarət bir neçə komanda ilə başlayır və qrafik komandaların uzun siyahısı ilə davam edir.",
+  "figures": [
+   "H-24"
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "HPGL (= HP-GL, Hewlett-Packard Graphics Language)"
+ },
+ {
+  "id": "hpib",
+  "term": "HPIB",
+  "expansion": "Hewlett-Packard Interface Bus",
+  "body": "<i>Bax</i>: <sc>GENERAL-PURPOSE INTERFACE BUS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GENERAL-PURPOSE INTERFACE BUS",
+    "id": "general-purpose-interface-bus"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "HPIB (Hewlett-Packard Interface Bus)"
+ },
+ {
+  "id": "hsb",
+  "term": "HSB",
+  "pron": "eyç-es-bi, yaxud haş-es-bi",
+  "expansion": "hue-saturation-brightness",
+  "ru": "тон-насыщенность-яркость",
+  "tr": "renk özü-doyma-parlaklık",
+  "az": "rəng özü-doyma-parlaqlıq",
+  "body": "kompüter qrafikasında rəngləri təsvir etmək üçün istifadə olunan rəng modeli. <i>Rəng özü</i> (<sc>HUE</sc>), əslində, rəngin özüdür və rəng dairəsindəki yeri ilə təyin olunur: 0° – qırmızı, 60° – sarı, 120° – yaşıl, 180° – mavi, 240° – göy, 300° – bənövşəyi. <i>Doyma</i> (<sc>SATURATION</sc>) verilmiş çalarlı rəngin qatılığıdır və çox zaman 0–100 aralığında faizlə ifadə olunur; məsələn, yangınsöndürən maşının qırmızı rəngi yüksək doymuş rəngdir, çəhrayı rəng isə zəif doyub. <i>Parlaqlıq</i> (<sc>BRIGHTNESS</sc>) verilmiş rəngdə ağ rəngin miqdarıdır: 0 – qara rəngə, 100 isə ag rəngə uyğundur. <i>HSB</i> modelinə <sc>HLS</sc> (huelightness-saturation) modeli və ya <sc>HSV</sc> (hue-saturation-value) modeli də deyilir. <i>Tut</i>: <sc>CMY, RGB</sc>; <i>Bax</i>: <sc>COLOR MODEL, HUE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CMY",
+    "id": "cmy"
+   },
+   {
+    "type": "compare",
+    "text": "RGB",
+    "id": "red-green-blue"
+   },
+   {
+    "type": "see",
+    "text": "COLOR MODEL",
+    "id": "color-model"
+   },
+   {
+    "type": "see",
+    "text": "HUE",
+    "id": "hue"
+   }
+  ],
+  "page": 372,
+  "pdf_page": 373,
+  "head": "HSB <eyç-es-bi>, yaxud <haş-es-bi> (hue-saturation-brightness ~ тон-насыщенность-яркость ~ renk özü-doyma-parlaklık ~ rəng özü-doyma-parlaqlıq)"
+ },
+ {
+  "id": "hsv",
+  "term": "HSV",
+  "expansion": "hue-saturation-value",
+  "body": "<i>Bax</i>: <sc>HSB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HSB",
+    "id": "hsb"
+   }
+  ],
+  "page": 373,
+  "pdf_page": 374,
+  "head": "HSV (hue-saturation-value)"
+ },
+ {
+  "id": "ht",
+  "term": "HT",
+  "body": "<i>Bax</i>: <sc>HYPER-THREADING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPER-THREADING",
+    "id": "hyper-threading"
+   }
+  ],
+  "page": 373,
+  "pdf_page": 374,
+  "head": "HT"
+ },
+ {
+  "id": "hth",
+  "term": "HTH",
+  "body": "“<b>H</b>ope <b>t</b>hat <b>h</b>elps!” (“Ümidvaram, bu, kömək edəcək!”); elektron poçtda və gap-forumlarda qəbul olunmuş qısaltma. Çox zaman istehzalı çalarla işlədilir. <i>Bax</i>: <sc>DIGISPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   }
+  ],
+  "page": 373,
+  "pdf_page": 374,
+  "head": "HTH"
+ },
+ {
+  "id": "html",
+  "term": "HTML",
+  "pron": "eyç-ti-em-el, yaxud haş-ti-em-el",
+  "expansion": "Hypertext Mark-up Language",
+  "ru": "язык гипертекстовой разметки",
+  "tr": "üst metin işaret dili",
+  "az": "hipermətn nişanlama dili",
+  "body": "WWW-də sənədlərin təsviri dili. <i>HTML</i> dili proqramlaşdırma dili deyil, ona görə də bu dildə işləyən şəxsi proqramçı (<sc>PROGRAMMER</sc>) deyil, dizayner (<sc>DESIGNER</sc>), yaxud gəlişdirici (<sc>DEVELOPER</sc>) adlandırmaq daha doğru olardı. Brauzerə, yaxud başqa proqrama informasiyanı ekranı necə çıxartmağı göstərmək üçün <i>HTML</i> dilində teqlər toplusundan istifadə olunur. Teqlərin köməyi ilə sənəddə bölümlər, abzaslar, siyahılar, rəsmlər, cədvəllər, kolontitullar və başqa elementlər təyin (qeyd) oluna bilər. Hər bir blokun daxilində şrifti, simvolların ölçüsünü, mətnin rəngini dəyişmək, mətni kursivlə seçdirmək, yaxud onu qalın etmək olar. <i>HTML</i>-sənədə brauzer proqramlarının köməyi ilə baxılır. <i>HTML-</i>in yaradıcısı Tim Berners-Li (Tim Berners-Lee) hesab olunur. <i>Bax</i>: <sc>DYNAMIC HTML, HDML, HTTP, HYPERLINK, TAG, XHTML, XML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DYNAMIC HTML",
+    "id": "dynamic-html"
+   },
+   {
+    "type": "see",
+    "text": "HDML",
+    "id": "hdml"
+   },
+   {
+    "type": "see",
+    "text": "HTTP",
+    "id": "http"
+   },
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   },
+   {
+    "type": "see",
+    "text": "TAG",
+    "id": "tag"
+   },
+   {
+    "type": "see",
+    "text": "XHTML",
+    "id": "xhtml"
+   },
+   {
+    "type": "see",
+    "text": "XML",
+    "id": "xml"
+   }
+  ],
+  "figures": [
+   "p374-2",
+   "p374-3"
+  ],
+  "page": 373,
+  "pdf_page": 374,
+  "head": "HTML <eyç-ti-em-el, yaxud haş-ti-em-el> (Hypertext Mark-up Language ~ язык гипертекстовой разметки ~ üst metin işaret dili ~ hipermətn nişanlama dili)"
+ },
+ {
+  "id": "http",
+  "term": "HTTP",
+  "pron": "eyç-ti-ti-pi",
+  "expansion": "Hypertext Transfer Protocol",
+  "ru": "протокол передачи гипертекста",
+  "tr": "hiper metin transfer protokolü",
+  "az": "hipermətnin ötürülməsi protokolu",
+  "body": "veb-server tərəfindən sənədin veb-brauzerə “çatdırılması” üçün istifadə olunan protokol. <i>Bax</i>: <sc>BROWSER, HTML, INTERNET, URL, WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "INTERNET",
+    "id": "internet"
+   },
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   },
+   {
+    "type": "see",
+    "text": "WEB",
+    "id": "web"
+   }
+  ],
+  "page": 373,
+  "pdf_page": 374,
+  "head": "HTTP <eyç-ti-ti-pi> (Hypertext Transfer Protocol ~ протокол передачи гипертекста ~ hiper metin transfer protokolü ~ hipermətnin ötürülməsi protokolu)"
+ },
+ {
+  "id": "https",
+  "term": "HTTPS",
+  "pron": "eyç-ti-ti-pi-es",
+  "expansion": "HyperText Transfer Protocol Secure",
+  "body": "HTTP protokolunun şifrləməni dəstəkləyən genişlənməsi. <i>HTTPS</i> protokolu ilə ötürülən verilənlər SSL, yaxud TLS kriptoqrafik protokoluna “qablaşdırılır”, bununla da həmin verilənlərinin qorunması təmin olunur. Sistem tanımanı və ya kimlik yoxlamasını (<sc>AUTHENTICATION</sc>) və qorunmuş bağlantını həyata keçirmək üçün Netscape Communications şirkəti tərəfindən işlənib hazırlanıb. <i>HTTPS</i> protokolu veb-də təhlükəsiz bağlantının vacib olduğu tətbiqi proqramlarda, məsələn, ödəniş sistemlərində geniş tətbiq edilir. Bütün populyar brauzerlər bu protokolu dəstəkləyir.",
+  "figures": [
+   "p375-1"
+  ],
+  "page": 374,
+  "pdf_page": 375,
+  "head": "HTTPS <eyç-ti-ti-pi-es> (HyperText Transfer Protocol Secure)"
+ },
+ {
+  "id": "hub",
+  "term": "hub",
+  "ru": "концентратор, хаб",
+  "tr": "göbek",
+  "az": "qovşaq, hab",
+  "body": "“ulduzşəkilli” topologiyada şəbəkənin bəndlərini birləşdirmək üçün toparlayıcı; aktiv <i>qovşaqlar</i> siqnalları bərpa və retranslyasiya edə bilər; passiv <i>qovşaqlar</i> isə, sadəcə, kommutasiyanı həyata keçirir. <i>Bax</i>: <sc>LAN, NETWORK, STAR NETWORK</sc>; <i>Tut</i>: <sc>BRIDGE, GATEWAY, ROUTER, SWITCH (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "STAR NETWORK",
+    "id": "star-network"
+   },
+   {
+    "type": "compare",
+    "text": "BRIDGE",
+    "id": "bridge"
+   },
+   {
+    "type": "compare",
+    "text": "GATEWAY",
+    "id": "gateway"
+   },
+   {
+    "type": "compare",
+    "text": "ROUTER",
+    "id": "router"
+   },
+   {
+    "type": "compare",
+    "text": "SWITCH (2)",
+    "id": "switch"
+   }
+  ],
+  "figures": [
+   "H-25a"
+  ],
+  "page": 374,
+  "pdf_page": 375,
+  "head": "hub ~ концентратор, хаб ~ göbek ~ qovşaq, hab"
+ },
+ {
+  "id": "hue",
+  "term": "hue",
+  "ru": "цветовой тон",
+  "tr": "renk özü",
+  "az": "rəng özü",
+  "body": "HSB rəng modelində: rəngi təsvir etmək üçün istifadə olunan üç xarakteristikadan biri (qalan ikisi – doyma və parlaqlıqdır); bir rəngi başqalarının içərisində daha aydın fərqləndirməyə imkan verən atribut. İşıq dalğasının görünən spektrinin tezliyi ilə müəyyən olunur. Məhz <i>rəng özü</i> rəngin adını müəyyən edir, məsələn: “göy”, “qırmızı”, “yaşıl”. <i>Tut</i>: <sc>BRIGHTNESS, SATURATION, SHADE, TINT, TONE</sc>; <i>Bax</i>: <sc>COLOR MODEL, HSB</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BRIGHTNESS",
+    "id": "brightness"
+   },
+   {
+    "type": "compare",
+    "text": "SATURATION",
+    "id": "saturation"
+   },
+   {
+    "type": "compare",
+    "text": "SHADE",
+    "id": "shade"
+   },
+   {
+    "type": "compare",
+    "text": "TINT",
+    "id": "tint"
+   },
+   {
+    "type": "compare",
+    "text": "TONE",
+    "id": "tone"
+   },
+   {
+    "type": "see",
+    "text": "COLOR MODEL",
+    "id": "color-model"
+   },
+   {
+    "type": "see",
+    "text": "HSB",
+    "id": "hsb"
+   }
+  ],
+  "figures": [
+   "H-25b",
+   "H-26"
+  ],
+  "page": 374,
+  "pdf_page": 375,
+  "head": "hue ~ цветовой тон ~ renk özü ~ rəng özü"
+ },
+ {
+  "id": "huffman-coding",
+  "term": "Huffman coding",
+  "ru": "кодирование методом Хаффмана",
+  "tr": "Huffman kodlaması",
+  "az": "Haffman kodlaşdırması",
+  "body": "verilənlər yığınının ayrı-ayrı elementlərinin nisbi aşkarlanma tezliyinə əsaslanan sıxlaşdırılması üsulu: verilmiş element nə qədər tez-tez rast gəlinərsə, ona uyğun olan kod da bir o qədər qısa (bitlə) olacaq. Adətən, bu üsul mətnlərə tətbiq olunur və kodlaşdırma hərflərin işlənmə tezliyinə əsaslanır. <i>Haffman kodlaşdırması</i> verilənlərin sıxlaşdırılmasının ilk alqoritmlərindən biridir, o, indi də bəzi dəyişikliklərə uğrayaraq ən geniş yayılmış kodlaşdırmalar sırasındadır. <i>Haffman kodlaşdırmasının</i> tətbiqi nəticəsində təmin edilən qənaət (verilənlər bitlərinin sayının azaldılması) bir çox hallarda (məsələn, modemin köməyi ilə telefon xəttiylə faylın ötürülməsində) çox əhəmiyyətli ola bilər.",
+  "page": 374,
+  "pdf_page": 375,
+  "head": "Huffman coding ~ кодирование методом Хаффмана ~ Huffman kodlaması ~ Haffman kodlaşdırması"
+ },
+ {
+  "id": "huge-model",
+  "term": "huge model",
+  "ru": "гигантская модель",
+  "tr": "çok büyük model",
+  "az": "nəhəng model",
+  "body": "Intel şirkətinin 80×86 ailəsindən olan prosessorların yaddaş modeli. Bu modeldə həm kod, həm də verilənlər 64 Kbayt-dan artıq ola bilər, ancaq onların cəmi 1 Mbayt-ı aşmamalıdır. Ayrı-ayrı verilənlər strukturunun ölçüsü 64 Kbayt-ı aşa bilər. <i>Bax</i>: <sc>MEMORY MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MEMORY MODEL",
+    "id": "memory-model"
+   }
+  ],
+  "page": 374,
+  "pdf_page": 375,
+  "head": "huge model ~ гигантская модель ~ çok büyük model ~ nəhəng model"
+ },
+ {
+  "id": "human-engineering",
+  "term": "human engineering",
+  "ru": "инженерная психология",
+  "tr": "işbilim",
+  "az": "insan mühəndisliyi",
+  "body": "insan sağlamlığının qorunması və işdə rahatlığın təmin olunması nəzərə alınaraq maşınların və onlarla əlaqədar məhsulların layihələndirilməsi. <i>Sin</i>: <sc>ENGINEERING PSYCHOLOGY, ERGONOMICS</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "ENGINEERING PSYCHOLOGY",
+    "id": "engineering-psychology"
+   },
+   {
+    "type": "synonym",
+    "text": "ERGONOMICS",
+    "id": "ergonomics"
+   }
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "human engineering ~ инженерная психология ~ işbilim ~ insan mühəndisliyi"
+ },
+ {
+  "id": "human-machine-interface",
+  "term": "human-machine interface",
+  "ru": "человеко-машинный интерфейс",
+  "tr": "insan-makine arayüzü",
+  "az": "insan-maşın interfeysi",
+  "body": "insanların maşınlarla əlaqəyə girdiyi və onlardan istifadə etdiyi “sərhəd”; söhbət proqramlardan və əməliyyat sistemlərindən gedəndə çox zaman “istifadəçi interfeysi” (<sc>USER INTERFACE</sc>) termini işlədilir.",
+  "page": 375,
+  "pdf_page": 376,
+  "head": "human-machine interface ~ человеко-машинный интерфейс ~ insan-makine arayüzü ~ insan-maşın interfeysi"
+ },
+ {
+  "id": "hungarian-notation",
+  "term": "Hungarian notation",
+  "ru": "венгерская нотация",
+  "tr": "Macar gösterimi",
+  "az": "macar yazılışı",
+  "body": "proqramlaşdırmada: dəyişənlərin adlarında standart önşəkilçilərdən istifadə olunması; məsələn, “p” prefiksi göstəricini, “i” prefikisi tam ədədi dəyişəni bildirir. <i>Macar yazılışı</i> proqramlarda səhvlərin sayını azaltmağa imkan verir. MS-DOS əməliyyat sisteminin ilk versiyalarının işlənib hazırlanması zamanı Microsoft şirkətinin proqramçısı, macar əsilli Çarlz Simoni (Charles Simonyi) tərəfindən təklif olunub. (Ç.Simoni iki dəfə – 2007 və 2009-cu illərdə turist kimi kosmosda olub.) <i>Bax</i>: <sc>CAMELCASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CAMELCASE",
+    "id": "camelcase"
+   }
+  ],
+  "figures": [
+   "p376-2"
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "Hungarian notation ~ венгерская нотация ~ Macar gösterimi ~ macar yazılışı"
+ },
+ {
+  "id": "hunt-and-peck",
+  "term": "hunt and peck",
+  "body": "<b>“tapmaq və dimdikləmək”</b>; yazı makinasında və ya klaviaturada bir, yaxud iki barmaqla işləmək.",
+  "figures": [
+   "H-27"
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "hunt and peck"
+ },
+ {
+  "id": "hybrid-circuit",
+  "term": "hybrid circuit",
+  "ru": "гибридная схема",
+  "tr": "karma devre",
+  "az": "hibrid sxem",
+  "body": "fundamental fərqli komponentlərdən ibarət olan və analoji funksiyaları yerinə yetirmək üçün istifadə edilən elektron sxem; məsələn, elektron lampalar və tranzistorlardan ibarət stereo-gücləndirici <i>hibrit sxemdir</i>.",
+  "page": 375,
+  "pdf_page": 376,
+  "head": "hybrid circuit ~ гибридная схема ~ karma devre ~ hibrid sxem"
+ },
+ {
+  "id": "hybrid-computer",
+  "term": "hybrid computer",
+  "ru": "гибридный компьютер",
+  "tr": "karma bilgisayar",
+  "az": "hibrid kompüter",
+  "body": "həm rəqəmsal, həm də analoq sxemləri olan kompüter. Rəqəmsal sxemlər ikilik ədədlərin sıfırlarını və birlərini “qoşmaq-ayırmaq” tipli diskret siqnallar şəklində göstərir; onlar praktik olaraq bütün kompüterlərdə, o cümlədən fərdi kompüterlərdə tətbiq olunur. Analoq sxemlər kəsilməz dəyişən fiziki kəmiyyətlərin (məsələn, gərginlik və cərəyan şiddətinin) qiymətlərini göstərmək üçün istifadə olunur; onlara texniki quraşdırma və başqa sahələrdə (çox zaman sənayedə) tətbiq olunan bəzi xüsusi kompüterlərdə rast gəlmək olar. <i>Bax</i>: <sc>ANALOG COMPUTER, COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANALOG COMPUTER",
+    "id": "analog-computer"
+   },
+   {
+    "type": "see",
+    "text": "COMPUTER",
+    "id": "computer"
+   }
+  ],
+  "figures": [
+   "H-28"
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "hybrid computer ~ гибридный компьютер ~ karma bilgisayar ~ hibrid kompüter"
+ },
+ {
+  "id": "hyperdocument",
+  "term": "hyperdocument",
+  "ru": "гипердокумент",
+  "tr": "üstbelge",
+  "az": "hipersənəd",
+  "body": "hiperistinadların olduğu sənəd (məsələn, veb-səhifə). <i>Bax</i>: <sc>HYPERLINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   }
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "hyperdocument ~ гипердокумент ~ üstbelge ~ hipersənəd"
+ },
+ {
+  "id": "hyperlink",
+  "term": "hyperlink",
+  "ru": "гиперссылка, гиперсвязь",
+  "tr": "üstbağ",
+  "az": "hiperistinad",
+  "body": "veb-səhifədə (hipermətn sənədində) rəng, yaxud altcizgi vasitəsilə seçdirilmiş mətn, görüntü, yaxud düymə. <i>Hiperistinadı</i> çıqqıldatdıqda, yəni aktivləşdirdikdə başqa sayta, başqa səhifəyə, yaxud cari sənədin başqa hissəsinə keçilir. <i>Bax</i>: <sc>BACK LINK, BROWSER, DEEP LINK, HTML, HYPERTEXT, LINK CHECKER, STALE LINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BACK LINK"
+   },
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "DEEP LINK",
+    "id": "deep-link"
+   },
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "HYPERTEXT",
+    "id": "hypertext"
+   },
+   {
+    "type": "see",
+    "text": "LINK CHECKER",
+    "id": "link-checker"
+   },
+   {
+    "type": "see",
+    "text": "STALE LINK",
+    "id": "stale-link"
+   }
+  ],
+  "page": 375,
+  "pdf_page": 376,
+  "head": "hyperlink ~ гиперссылка, гиперсвязь ~ üstbağ ~ hiperistinad"
+ },
+ {
+  "id": "hypermedia",
+  "term": "hypermedia",
+  "aliases": [
+   "H-media"
+  ],
+  "ru": "гипермедиа",
+  "tr": "üst ortam",
+  "az": "hipermedia",
+  "body": "qrafikanın, səsin və videonun informasiyanın (adətən, assosiativ tipli) saxlanması və axtarışı sisteminə birləşdirilməsi. <i>Hipermedia</i> konsepsiyası (xüsusən də seçmə istifadəçinin nəzarət etdiyi interaktiv formatda) belə bir ideya üzərində qurulur ki, istifadəçiyə insan fikrinin işini paralelləşdirən işçi və təlim mühiti, yəni istifadəçinin bir mövzudan digərinə, sadəcə, ardıcıl (məsələn, əlifba sırası ilə) keçdiyi yox, istifadəçiyə mövzular arasında assosiasiya qurmağa imkan verən mühit təklif etsin. <i>Hipermedia</i> mövzuları elə əlaqələniblər ki, istifadəçi lazımi informasiyanı axtararkən bir mövzudan onunla əlaqəli olan digər mövzuya keçə bilər; məsələn, naviqasiya sahəsində <i>hipermedia</i>-təqdimat astronomiya, quşların miqrasiyası (köçü), coğrafiya, peyklər və radarlar kimi mövzularla əlaqəli ola bilər. Əgər informasiya, əsasən, mətn şəklindədirsə, onda verilmiş məhsul hipermətndir; əgər videodan, musiqidən, animasiyadan və ya başqa elementlərdən istifadə olunursa, məhsul <i>hipermediadır</i>. <i>Bax</i>: <sc>HYPERTEXT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPERTEXT",
+    "id": "hypertext"
+   }
+  ],
+  "page": 376,
+  "pdf_page": 377,
+  "head": "hypermedia (= H-media) ~ гипермедиа ~ üst ortam ~ hipermedia"
+ },
+ {
+  "id": "hypertext",
+  "term": "hypertext",
+  "ru": "гипертекст",
+  "tr": "üst metin",
+  "az": "hipermətn",
+  "body": "verilmiş mövzuların mətn massivlərində axtarışını təmin edən texnologiya. Axtarış mətnə <i>hipermətn</i> istinadları (<sc>HYPERLINK, LINKS</sc>) adlanan xüsusi göstəricilərin daxil edilməsi yoluyla təmin olunur. İstinad sənəddə seçdirilmiş elə söz və ya cümlədir ki, o, həmin sənədin başqa bir hissəsinə, yaxud başqa bir sənədə keçid yaradır və onu ekrana çıxardır. İstinadlar həm <i>hipermətn</i> sənədinin müəllifi, həm də istifadəçi tərəfindən qurula bilər və onlar ekranda, adətən, altcizgi, yaxud rənglə seçdirilir. <i>Hipermətn</i> termini 1965-ci ildə Amerika sosioloqu və filosofu Ted Nelson tərəfindən daxil edilib. Sonradan yaranan “hipermedia” termini ona mənaca yaxındır, lakin o, <i>hipermətndə</i> animasiya, səs və video kimi mətn olmayan komponentlərin də olduğunu bildirir. <i>Bax</i>: <sc>BROWSER, HYPERMEDIA, NONLINEAR TEXT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "HYPERMEDIA",
+    "id": "hypermedia"
+   },
+   {
+    "type": "see",
+    "text": "NONLINEAR TEXT"
+   }
+  ],
+  "figures": [
+   "p377-1",
+   "H-29"
+  ],
+  "page": 376,
+  "pdf_page": 377,
+  "head": "hypertext ~ гипертекст ~ üst metin ~ hipermətn"
+ },
+ {
+  "id": "hyper-threading",
+  "term": "Hyper-Threading",
+  "expansion": "HT",
+  "body": "Pentium 4 prosessorunda reallaşdırılmış yeni texnologiyanın adı. Bu texnologiya prosessorun istifadə olunmayan registr və bloklarının imkanlarından istifadə edərək onun məhsuldarlığını 30%-dək artırır. Nəticədə masaüstü kompüter iki fərqli proqramı eyni zamanda, yaxud bir proqramı təkprosessorlu sistemlə müqayisədə daha tez yerinə yetirə bilər. Əməliyyat sistemləri üçün bu prosessor paralel işləyən iki prosessor kimi görünür.",
+  "page": 376,
+  "pdf_page": 377,
+  "head": "Hyper-Threading (HT)"
+ },
+ {
+  "id": "hyphen",
+  "term": "hyphen",
+  "ru": "дефис",
+  "tr": "kısa çizgi",
+  "az": "defis",
+  "body": "sətrin sonunda sözü hecalara bölmək üçün və ya tabesizlik əlaqəsi üzrə düzələn mürəkkəb sözlərin və təkrarlanan komponentlərin arasında işlədilən durğu işarəsi. Geniş imkanlara malik mətn emalı proqramları üç növ <i>defis</i> tanıyır: adi, vacib olmayan və qırılmaz. <i>Adi defislər</i> (vacib və ya sərt də adlanır) sözün yazılışının bir hissəsidir (məsələn, “fizika-riyaziyyat” kimi); onlar sətrin hansı yerinə düşmələrindən asılı olmayaraq həmişə çap olunur. <i>Vacib olmayan defislər</i> (ixtiyari və ya yumşaq da adlandırılır) çapda yalnız o zaman qoyulur ki, bitişik yazılan sözü (“defis”) sətirdən-sətirə keçirmək üçün ayırmaq lazım gəlir (de-fis); mətn emalı və səhifələmə proqramları belə <i>defisləri</i> qəbul olunmuş qaydalara uyğun olaraq avtomatik qoyur. Vacib olmayan <i>defislərin</i> üstünlüyü ondadır ki, əgər mətn redaktə olunduqdan sonra sətirdən-sətrə keçirilən söz sətrin sonundan sürüşürsə, onda keçirmə <i>defis</i> istifadəçinin müdaxiləsi olmadan özü yox olur. <i>Qırılmaz defislər</i> isə adi defislər kimidir: həmişə görünən olur; onlardan o zaman istifadə olunur ki, mürəkkəb sözü (məsələn: Nyu-York) sətrin sonunda bölmək olmaz, tam şəkildə keçirmək lazımdır. <i>Bax</i>: <sc>DASH, HARD HYPHEN, SOFT HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DASH",
+    "id": "dash"
+   },
+   {
+    "type": "see",
+    "text": "HARD HYPHEN",
+    "id": "hard-hyphen"
+   },
+   {
+    "type": "see",
+    "text": "SOFT HYPHEN",
+    "id": "soft-hyphen"
+   }
+  ],
+  "page": 376,
+  "pdf_page": 377,
+  "head": "hyphen ~ дефис ~ kısa çizgi ~ defis"
+ },
+ {
+  "id": "hyphenation-program",
+  "term": "hyphenation program",
+  "ru": "программа расстановки переносов",
+  "tr": "sözcük bölmek programı",
+  "az": "defisləmə proqramı",
+  "body": "mətn emalı proqramının tərkibində olan və çoxhecalı sözləri sətirdən-sətrə keçirmək üçün ayıran proqram. Yaxşı düzəldilmiş <i>defisləmə proqramları</i> ardıcıl üçdən artıq sətrin defislə bitməməsinə çalışır, şübhəli yerlərdə isə nişan qoyaraq onun təsdiqini istəyir, məsələn, necə ayırmaq düzgündür: proqram, yoxsa proq-ram? <i>Bax</i>: <sc>HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 377,
+  "pdf_page": 378,
+  "head": "hyphenation program ~ программа расстановки переносов ~ sözcük bölmek programı ~ defisləmə proqramı"
+ },
+ {
+  "id": "hysteresis",
+  "term": "hysteresis",
+  "ru": "гистерезис",
+  "tr": "histerez",
+  "az": "histerezis",
+  "body": "sistemin (fiziki, bioloji və s.), qurğunun və ya sxemin “özünü aparmasının” giriş parametrinin dəyişmə istiqamətindən asılı olması xassəsi. <i>Histerezis</i> hadisəsini ev istilik tənzimləyicisi misalında nümayiş etdirmək olar: tənzimləyicini elə kökləmək olar ki, o, temperatur 20 dərəcədən aşağı düşdükdə işə düşür, 22 dərəcəni aşdıqda isə sönür. <i>Histerezis</i> olmasa idi, istilik tənzimləyicisi eyni bir temperaturda yanıb-sönərdi ki, bu da sürətli rəqs prosesinin yaranmasına səbəb olardı. <i>Histerezis</i> prinsipi elektron sxemlərin əksəriyyətində, xüsusən də maqnit sahələrinin istifadə olunduğu yerlərdə – transformatorlarda və maqnityazma başcıqlarında çox tez-tez tətbiq edilir.",
+  "page": 377,
+  "pdf_page": 378,
+  "head": "hysteresis ~ гистерезис ~ histerez ~ histerezis"
+ },
+ {
+  "id": "hz",
+  "term": "Hz",
+  "body": "<i>Bax</i>: <sc>HERTZ</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HERTZ",
+    "id": "hertz"
+   }
+  ],
+  "page": 377,
+  "pdf_page": 378,
+  "head": "Hz"
+ }
+]

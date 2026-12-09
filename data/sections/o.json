@@ -1,0 +1,2830 @@
+[
+ {
+  "id": "o2",
+  "term": "O2",
+  "aliases": [
+   "OO"
+  ],
+  "body": "<i>Bax</i>: <sc>OBJECT-ORIENTED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED",
+    "id": "object-oriented"
+   }
+  ],
+  "figures": [
+   "p537-1"
+  ],
+  "page": 536,
+  "pdf_page": 537,
+  "head": "O2 (= OO)"
+ },
+ {
+  "id": "oasis",
+  "term": "OASIS",
+  "expansion": "Organization for the Advancement of Structured Information Standards",
+  "body": "elektron ticarət sahəsində standartları hazırlayan beynəlxalq qurum. 1993-cü ildə qurulmuş <i>OASIS</i>-in dünyanın 100 ölkəsindən 600-dən artıq təşkilatı təmsil edən 5000-dən çox üzvü var. İnformasiya texnologiyaları sahəsində dünyanın aparıcı şirkətlərindən olan IBM, Novell, Oracle, Microsoft və Sun tərəfindən maliyyələşir. Veb ünvanı: <i>www.oasis-open.org/</i>.",
+  "figures": [
+   "p537-2"
+  ],
+  "page": 536,
+  "pdf_page": 537,
+  "head": "OASIS (Organization for the Advancement of Structured Information Standards)"
+ },
+ {
+  "id": "ob",
+  "term": "Ob-",
+  "body": "(<i>slenq</i>) məktublarda məcburi hissə (“obligatory” – “məcburi”). Adətən, elektron məktubun müvafiq hissəsi məlumatın sonunda olduqda və bu, məktubda uyğun xəbərlər qrupu ilə hər hansı əlaqəsi olan yeganə yer olduqda istifadə edilir. <i>Bax</i>: <sc>NEWSGROUP, TOPIC DRIFT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "NEWSGROUP",
+    "id": "newsgroup"
+   },
+   {
+    "type": "see",
+    "text": "TOPIC DRIFT"
+   }
+  ],
+  "page": 536,
+  "pdf_page": 537,
+  "head": "Ob-"
+ },
+ {
+  "id": "obelisk",
+  "term": "obelisk",
+  "body": "poliqrafiyada: <b>1.</b> † simvolu. Bəzən haşiyəni (səhifənin aşağısında – xətt altında yazılan mətni, qeydi, izahatı) göstərmək üçün istifadə olunur. <i>Bax</i>: <sc>DAGGER, FOOTNOTE, LONG CROSS.</sc> <b>2.</b> (–) və ya (÷) işarəsi. Əlyazılarında şübhəli sözün qarşısında qoyulur.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DAGGER",
+    "id": "dagger"
+   },
+   {
+    "type": "see",
+    "text": "FOOTNOTE",
+    "id": "footnote"
+   },
+   {
+    "type": "see",
+    "text": "LONG CROSS",
+    "id": "long-cross"
+   }
+  ],
+  "page": 536,
+  "pdf_page": 537,
+  "head": "obelisk"
+ },
+ {
+  "id": "oberon",
+  "term": "Oberon",
+  "body": "ümumi təyinatlı, obyekt-yönlü proqramlaşdırma dili. 1986-cı ildə N.Virt (Niklaus Wirth) tərəfindən işlənib hazırlanıb. <i>Oberon</i> dili ALGOL-bənzər dillərin Virt ailəsinin (Wirthian family) ən son üzvüdür (<sc>EULER, ALGOL-W, PASCAL, MODULA</sc> və <sc>MODULA-2</sc>). Bu dildə Моdula-2 dilində olan konstruksiyaların bir hissəsi yoxdur. İşlənib hazırlanmasının başlıca məqsədi eyni zamanda bir neçə üsulla reallaşdırılmış mənaca yaxın vəziyyətləri uzaqlaşdırmaqla dilin sadələşdirilməsi olub. <i>Oberon</i> dilinin inkişafı nəticəsində Oberon-2 dili yaranıb. Proqramlaşdırma dili ilə yanaşı, Oberon adlı əməliyyat sistemi də vardır. <i>Bax</i>: <sc>GO, MODULA-2, OBJECT-ORIENTED PROGRAMMING.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GO",
+    "id": "go"
+   },
+   {
+    "type": "see",
+    "text": "MODULA-2",
+    "id": "modula-2"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "figures": [
+   "p537-3",
+   "O-01"
+  ],
+  "page": 536,
+  "pdf_page": 537,
+  "head": "Oberon"
+ },
+ {
+  "id": "object",
+  "term": "object",
+  "ru": "объект",
+  "tr": "nesne",
+  "az": "obyekt",
+  "body": "<b>1.</b> Obyekt (maşın) kodunun qısaldılmış adı. <i>Bax</i>: <sc>OBJECT CODE</sc>. <b>2.</b> Obyekt-yönlü proqramlaşdırmanın əsas anlayışlarından biri. Varislik, inkapsulyasiya və polimorfizm xassələrinə malik mürəkkəb verilənlər strukturu. Verilənləri və onlar üzərində əməlləri (metodları) özündə birləşdirir. <i>Obyektin</i> verilənlər strukturu və metodlarının reallaşdırılması sistemdəki başqa <i>obyektlər</i> üçün görünməz olur. <i>Obyektlər</i> öz aralarında qarşılıqlı əlaqədə olur. Bunun üçün bir <i>obyekt</i> o biri <i>obyektin</i> metodunu çağırmaqla ona məlumat göndərir. <i>Obyektlər</i> proqram sisteminin qurulmasında əsas vahiddir. Ortaq xassələri və metodları olan <i>obyektlər</i> bir sinifdə birləşir. Çox zaman “<i>obyekt</i>” termini “nüsxə” sözünün sinonimi kimi yozulur, ancaq bəzən sinfi göstərmək üçün də istifadə oluna bilər. <i>Bax</i>: <sc>CLASS, COLLECTION, ENCAPSULATION, INHERITANCE, INSTANCE, OBJECT CONVERSION, OBJECT INTERFACE, OBJECT MODEL, OBJECT-ORIENTED PROGRAMMING, ODL, POLYMORPHISM</sc>. <b>3.</b> Kompüter qrafikasında: görüntünün ayrıca elementi.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT CODE",
+    "id": "object-code"
+   },
+   {
+    "type": "see",
+    "text": "CLASS",
+    "id": "class"
+   },
+   {
+    "type": "see",
+    "text": "COLLECTION"
+   },
+   {
+    "type": "see",
+    "text": "ENCAPSULATION",
+    "id": "encapsulation"
+   },
+   {
+    "type": "see",
+    "text": "INHERITANCE",
+    "id": "inheritance"
+   },
+   {
+    "type": "see",
+    "text": "INSTANCE",
+    "id": "instance"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT CONVERSION"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT INTERFACE"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT MODEL"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   },
+   {
+    "type": "see",
+    "text": "ODL"
+   },
+   {
+    "type": "see",
+    "text": "POLYMORPHISM",
+    "id": "polymorphism"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object ~ объект ~ nesne ~ obyekt"
+ },
+ {
+  "id": "object-code",
+  "term": "object code",
+  "ru": "объектный код",
+  "tr": "amaç program",
+  "az": "obyekt kodu",
+  "body": "translyator və ya assembler tərəfindən proqramın ilkin mətninin translyasiyası zamanı generasiya olunan kod. Termin ilk növbədə mərkəzi prosessorda bilavasitə yerinə yetirilən maşın koduna aiddir. Adətən, icra proqramını almaq üçün <i>obyekt kodlarını</i> kompilyatorun kitabxanalarındakı altproqramlarla bir yerə yığmaq lazım gəlir. <i>Tut</i>: <sc>SOURCE CODE</sc>; <i>Bax</i>: <sc>ASSEMBLY LANGUAGE, COMPILE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   },
+   {
+    "type": "see",
+    "text": "ASSEMBLY LANGUAGE",
+    "id": "assembly-language"
+   },
+   {
+    "type": "see",
+    "text": "COMPILE",
+    "id": "compile"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object code ~ объектный код ~ amaç program ~ obyekt kodu"
+ },
+ {
+  "id": "object-file",
+  "term": "object file",
+  "ru": "объектный файл",
+  "tr": "amaç dosya",
+  "az": "obyekt fayl",
+  "body": "adətən, translyator və ya assembler üçün çıxış, bağlayıcı (<sc>LINKER</sc>) üçünsə giriş faylı olan obyekt kodunu özündə saxlayan fayl. <i>Bax</i>: <sc>OBJECT CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT CODE",
+    "id": "object-code"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object file ~ объектный файл ~ amaç dosya ~ obyekt fayl"
+ },
+ {
+  "id": "objective-c",
+  "term": "Objective C",
+  "body": "C dilinin obyekt-yönlü versiyası; 1984-cü ildə Bred Koks (Brad Cox) tərəfindən işlənib hazırlanıb. Əsasən, Next sistemi üçün dil standartı kimi tanınıb. <i>Bax</i>: <sc>OBJECT-ORIENTED PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "figures": [
+   "p538-1"
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "Objective C"
+ },
+ {
+  "id": "object-linking-and-embedding",
+  "term": "object linking and embedding",
+  "body": "<i>Bax</i>: <sc>OLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OLE",
+    "id": "ole"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object linking and embedding"
+ },
+ {
+  "id": "object-module",
+  "term": "object module",
+  "ru": "объектный модуль",
+  "tr": "amaç modülü",
+  "az": "obyekt modulu",
+  "body": "proqramın ilkin mətnin translyasiyasından sonra alınan obyekt kod faylı. Obyekt modullarını kitabxanalardakı prosedurlarla bağlama mərhələsindən sonra icra proqramı alınır. <i>Bax</i>: <sc>LINKER, OBJECT CODE, SOURCE CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINKER",
+    "id": "linker"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT CODE",
+    "id": "object-code"
+   },
+   {
+    "type": "see",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object module ~ объектный модуль ~ amaç modülü ~ obyekt modulu"
+ },
+ {
+  "id": "object-oriented",
+  "term": "object-oriented",
+  "aliases": [
+   "OO",
+   "O2"
+  ],
+  "ru": "объектно-ориентированный",
+  "tr": "nesne yönelimli",
+  "az": "obyekt-yönlü",
+  "body": "obyektlərdən istifadə etməni dəstəkləyən əməliyyat sistemi, proqramlaşdırma dili, gəlişdirmə mühiti, VBİS, yaxud tətbiqi proqram. <i>Bax</i>: <sc>OBJECT, OOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT",
+    "id": "object"
+   },
+   {
+    "type": "see",
+    "text": "OOP",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object-oriented (= OO, = O2) ~ объектно-ориентированный ~ nesne yönelimli ~ obyekt-yönlü"
+ },
+ {
+  "id": "object-oriented-graphics",
+  "term": "object-oriented graphics",
+  "ru": "объектноориентированная графика",
+  "tr": "nesne yönelimli çizgeleme",
+  "az": "obyekt-yönlü qrafika",
+  "body": "kompüterdə işlənmiş və qrafik primitivlərə (məsələn: xətlərə, əyrilərə, dairələrə, kvadratlara) əsaslanan görüntü. Tətbiqi proqramlarda, məsələn, avtomatlaşdırılmış layihələndirmə, rəsmxət və rəsm proqramlarında (<sc>CAD</sc>) istifadə olunan <i>obyekt-yönlü qrafika</i> görüntünü riyazi olaraq ondakı obyektləri yaratmaq üçün göstərişlər (<sc>INSTRUCTION</sc>) toplusu kimi təsvir edir. Bu yanaşma görüntülərin yaradılmasının başqa bir geniş yayılmış üsuluna – rastr qrafikasına qarşı qoyulur. (Rastr qrafikasında qrafik simvol müəyyən qaydada yerləşmiş qara və ağ, yaxud rəngli nöqtələrdən ibarət qruplar şəklində təqdim olunur.) <i>Obyekt-yönlü qrafika</i> obyektləri ayrıca vahidlər kimi idarə etməyə imkan verir: məsələn, xəttin uzunluğunu dəyişmək və ya dairəni böyütmək; rastr qrafikasında isə bunun üçün xəttə və ya dairəyə təkrar fərdi nöqtələr yerləşdirmək lazımdır. Obyektlər riyazi təsvir olunduğundan <i>obyekt-yönlü qrafikada</i> görüntünün varisliyi, fırlanması və miqyaslanması (böyüdülüb-kiçildilməsi) nisbətən asan təmin edilə bilir. <i>Tut</i>: <sc>BIT-MAPPED GRAPHICS, PAINT PROGRAM</sc>; <i>Bax</i>: <sc>GRAPHICS PRIMITIVE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BIT-MAPPED GRAPHICS",
+    "id": "bitmapped-graphics"
+   },
+   {
+    "type": "compare",
+    "text": "PAINT PROGRAM",
+    "id": "paint-program"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICS PRIMITIVE",
+    "id": "graphics-primitive"
+   }
+  ],
+  "page": 537,
+  "pdf_page": 538,
+  "head": "object-oriented graphics ~ объектноориентированная графика ~ nesne yönelimli çizgeleme ~ obyekt-yönlü qrafika"
+ },
+ {
+  "id": "object-oriented-interface",
+  "term": "object-oriented interface",
+  "ru": "объектноориентированный интерфейс",
+  "tr": "nesne yönelimli arayüz",
+  "az": "obyekt-yönlü interfeys",
+  "body": "sistemin elementlərini idarə etmək üçün onun elementlərinin ekran obyektləri, məsələn, simgələr vasitəsilə göstərilməsindən ibarət olan istifadəçi interfeysi. <i>Obyekt-yönlü interfeys</i> heç də obyekt-yönlü proqramlaşdırma ilə qarşılıqlı əlaqəni nəzərdə tutmur. <i>Bax</i>: <sc>OBJECT-ORIENTED GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED GRAPHICS",
+    "id": "object-oriented-graphics"
+   }
+  ],
+  "page": 538,
+  "pdf_page": 539,
+  "head": "object-oriented interface ~ объектноориентированный интерфейс ~ nesne yönelimli arayüz ~ obyekt-yönlü interfeys"
+ },
+ {
+  "id": "object-oriented-programming",
+  "term": "object-oriented programming",
+  "expansion": "OOP",
+  "ru": "объектно-ориентированное программирование, ООП",
+  "tr": "nesne yönelimli programlama",
+  "az": "obyekt-yönlü proqramlaşdırma",
+  "body": "verilənlərin müəyyən xassələrə malik olan və həm verilənlər strukturlarını, həm də onlarla işləmək üçün prosedurları öz daxilində saxlayan obyektlər şəklində təqdim olunmasına əsaslanan populyar proqramlaşdırma istiqaməti. İlk <i>obyekt-yönlü proqramlaşdırma</i> dili C++ olub. Sonra Pascal dilinin də obyekt-yönlü versiyası – Object Pascal meydana çıxıb. Hazırda dünyada çoxlu sayda belə proqramlaşdırma dilləri vardır. “Obyekt” anlayışı proqramlaşdırmada mühüm rol oynayır. Proqram obyektləri real həyatdakı obyektlərə çox bənzəyir – onlar da öz daxili quruluşları, hərəkətləri, xassələri ilə bir-birindən fərqlənir. Kompüterin ekranındakı hər bir şeyə obyekt kimi baxmaq olar: ekranda istənilən pəncərə obyektdir; hər bir düymə, simgə obyektdir; istənilən menyu obyektdir. <i>Obyekt-yönlü proqramlaşdırmanın</i> mahiyyətini başa düşmək üçün tarixə qısa səyahət etmək faydalı olardı. XX əsrin 50-70-ci illərində kompüterlər ağlagəlməz dərəcədə baha idi. Onların qiymətləri ilə müqayisədə proqramçıların əmək haqqı çox cüzi idi. Bu münasibət proqramlaşdırmaya da təsir göstərirdi. O illər proqramların yazılmasına və sazlanmasına proqramçının nə qədər vaxt sərf etməsi o qədər də önəmli deyildi. Əsas məsələ kompüteri çox yükləməmək idi, çünki kompüterin hər dəqiqəsi böyük məbləğlərlə hesablanırdı. Hər şey 1980-ci illərin ortalarında fərdi kompüterlərin meydana çıxması ilə dəyişdi. Kompüterlərin kütləvi istehsalı onlar üçün çoxlu sayda proqramların olmasını da tələb edirdi. Bu zaman aydın oldu ki, peşəkar proqramçının 1 aylıq işinin dəyəri onun kompüterinin qiymətindən aşağı deyil. Onda insanlar proqramçıların vaxtını hədər yerə sərf etməmək üçün proqramlaşdırma mühitinin özünü təkmilləşdirməyə başladılar. İlk növbədə koddan təkrar istifadə prinsipi yarandı. Bu prinsipə görə, kiminsə bir dəfə yaratmış olduqları toplanıb saxlanmalı və başqa proqramçılar tərəfindən hazır bloklar şəklində istifadə olunmalıdır. Belə proqram bloklarını obyektlər (<sc>OBJECT</sc>) adlandırdılar. Yeni proqram hazırlamaq lazım gəldikdə əvvəlki proqramlardan obyektlər götürülür və onlar, sadəcə, yeni tələblərə uyğun dəyişdirilir. Müxtəlif proqramlarda eyni formalı pəncərələrə, oxşar menyulara, eyni düymələrə rast gəlinir. Proqramların əksəriyyətində eyni şriftlərdən istifadə olunur. Bunların hamısı yeni tələblərə uyğunlaşdırılmış obyektlərdir. <i>Bax</i>: <sc>C++, CLASS, CONSTRUCTOR, DESTRUCTOR, ENCAPSULATION, INHERITANCE, OBERON, OBJECT, OBJECTIVE-C, POLYMORPHISM, PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "C++",
+    "id": "c++"
+   },
+   {
+    "type": "see",
+    "text": "CLASS",
+    "id": "class"
+   },
+   {
+    "type": "see",
+    "text": "CONSTRUCTOR",
+    "id": "constructor"
+   },
+   {
+    "type": "see",
+    "text": "DESTRUCTOR",
+    "id": "destructor"
+   },
+   {
+    "type": "see",
+    "text": "ENCAPSULATION",
+    "id": "encapsulation"
+   },
+   {
+    "type": "see",
+    "text": "INHERITANCE",
+    "id": "inheritance"
+   },
+   {
+    "type": "see",
+    "text": "OBERON",
+    "id": "oberon"
+   },
+   {
+    "type": "see",
+    "text": "OBJECT",
+    "id": "object"
+   },
+   {
+    "type": "see",
+    "text": "OBJECTIVE-C",
+    "id": "objective-c"
+   },
+   {
+    "type": "see",
+    "text": "POLYMORPHISM",
+    "id": "polymorphism"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMING",
+    "id": "programming"
+   }
+  ],
+  "page": 538,
+  "pdf_page": 539,
+  "head": "object-oriented programming (OOP) ~ объектно-ориентированное программирование, ООП ~ nesne yönelimli programlama ~ obyekt-yönlü proqramlaşdırma"
+ },
+ {
+  "id": "object-program",
+  "term": "object program",
+  "ru": "объектная программа",
+  "tr": "amaç program",
+  "az": "obyekt proqram",
+  "body": "<i>Bax</i>: <sc>OBJECT CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT CODE",
+    "id": "object-code"
+   }
+  ],
+  "page": 538,
+  "pdf_page": 539,
+  "head": "object program ~ объектная программа ~ amaç program ~ obyekt proqram"
+ },
+ {
+  "id": "obo",
+  "term": "OBO",
+  "body": "“<b>o</b>r <b>b</b>est <b>o</b>ffer” (“yaxud ən yaxşı təklif”) ifadəsinin abreviaturası. Çox zaman İnternetdə satılan malların reklamında istifadə olunur.",
+  "figures": [
+   "p540-1"
+  ],
+  "page": 539,
+  "pdf_page": 540,
+  "head": "OBO"
+ },
+ {
+  "id": "oboe",
+  "term": "OBOE",
+  "body": "<i>Bax</i>: <sc>OFF-BY-ONE ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OFF-BY-ONE ERROR",
+    "id": "off-by-one-error"
+   }
+  ],
+  "page": 539,
+  "pdf_page": 540,
+  "head": "OBOE"
+ },
+ {
+  "id": "oblique",
+  "term": "oblique",
+  "ru": "наклонный",
+  "tr": "eğik",
+  "az": "əyik",
+  "body": "həqiqi kursiv şəkli olmadıqda onu imitasiya etmək üçün simvolları yana əyməklə yaradılan şrift şəkli. <i>Bax</i>: <sc>ITALIC, ROMAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ITALIC",
+    "id": "italic"
+   },
+   {
+    "type": "see",
+    "text": "ROMAN",
+    "id": "roman"
+   }
+  ],
+  "figures": [
+   "p540-2"
+  ],
+  "page": 539,
+  "pdf_page": 540,
+  "head": "oblique ~ наклонный ~ eğik ~ əyik"
+ },
+ {
+  "id": "obscenity",
+  "term": "obscenity",
+  "ru": "непристойность",
+  "tr": "açık saçıklık",
+  "az": "açıq-saçıqlıq",
+  "body": "ABŞ-da ştatların əksəriyyətində ictimai əxlaqı <i>açıq-saçıqlıqlardan</i> və pornoqrafiyadan qorumaq üçün qanunlar mövcuddur; məsələn, pornoqrafik məhsulların satışına bir sıra məhdudiyyətlər qoyulur: jurnalları almadan onlara baxmağa icazə verilmir, yeniyetmələrin belə jurnallara çıxışı məhdudlaşdırılır. 1970-ci ildə ABŞ konqresi (Congress, U.S.) <i>Açıq-saçıqlıq və pornoqrafiya problemləri üzrə komissiya</i> (Commission on Obscenity and Pornography) yaradıb, ancaq bu problemlərin məhkəmə həlli çətindir. Çünki <i>açıq-saçıqlığın</i> hamı tərəfindən qəbul edilmiş tərifi, eləcə də söz və mətbuatla bağlı “Birinci düzəliş”in (First Amendment) birmənalı yozumu yoxdur. <i>Sin</i>: <sc>INDECENCY, PORNOGRAPHY</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INDECENCY",
+    "id": "indecency"
+   },
+   {
+    "type": "synonym",
+    "text": "PORNOGRAPHY"
+   }
+  ],
+  "page": 539,
+  "pdf_page": 540,
+  "head": "obscenity ~ непристойность ~ açık saçıklık ~ açıq-saçıqlıq"
+ },
+ {
+  "id": "ocaml",
+  "term": "OCaml",
+  "body": "<b>Objective Caml.</b> Ümumi təyinatlı, obyekt-yönlü, funksional proqramlaşdırma dili. ML dilinin ən geniş yayılmış dialektidir. İnformatika sahəsində araşdırmalar aparan INRIA institutunda (Fransa) 1985-ci ildə işlənib hazırlanıb. Yüksək dərəcədə ifadəli (səlis) olduğundan <i>OCaml</i> dilini öyrənmək və istifadə etmək çox asandır.",
+  "page": 539,
+  "pdf_page": 540,
+  "head": "OCaml"
+ },
+ {
+  "id": "occam",
+  "term": "Occam",
+  "body": "paralel proqramlaşdırma üçün yüksək səviyyəli, prosedurlu dil. 1980-ci illərin başlanğıcında işlənib hazırlanıb. XIV əsr ingilis filosofu Okkamlı Uilyamın şərəfinə adlandırılıb. <i>Occam</i> dilinin təməl anlayışı hesablama prosesidir; prosesin əsas xarakteristikası ondan ibarətdir ki, o başladıla və sona çatdırıla bilər. Bu dildə bir neçə sadə proses təyin olunub: mənimsətmə prosesi, kanal vasitəsilə giriş və çıxış prosesləri (<code>?</code> və <code>!</code> simvolları ilə göstərilir), <code>SKIP</code> və <code>STOP</code> formal prosesləri (birinci dərhal sona çatır, ikinci isə heç vaxt), taymerin və taymer ləngiməsinin oxunması prosesləri. Qalan bütün proseslər isə öncə təyin olunmuş proseslərdən iyerarxik qurma vasitəsilə alına bilər. Bu məqsədlə <i>Occam</i> dilində bir sıra proses konstruktorları vardır: <code>SEQ</code> (proseslərin ardıcıl yerinə yetirilməsi prosesini təyin edir), <code>PAR</code> (proseslərin paralel yerinə yetirilməsi prosesini təyin edir), eləcə də <code>IF</code> şərti proses, <code>WHILE</code> dövri proses, <code>ALT</code> proseslərin seçilməsi prosesinin konstruktoru. Mövcud qaydalara görə, <code>SEQ</code> və ya <code>PAR</code> tipli mürəkkəb proses o zaman sona çatmış hesab olunur ki, onu təşkil edən bütün proseslər sona çatmış olsun. Proseslərə adlar verilə bilər və parametrlər verilməklə adına görə çağırıla bilər.",
+  "figures": [
+   "O-02"
+  ],
+  "page": 539,
+  "pdf_page": 540,
+  "head": "Occam"
+ },
+ {
+  "id": "ocr",
+  "term": "OCR",
+  "body": "<i>Bax</i>: <sc>OPTICAL CHARACTER RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPTICAL CHARACTER RECOGNITION",
+    "id": "optical-character-recognition"
+   }
+  ],
+  "page": 540,
+  "pdf_page": 541,
+  "head": "OCR"
+ },
+ {
+  "id": "octal",
+  "term": "octal",
+  "ru": "восьмеричный",
+  "tr": "sekizli",
+  "az": "səkkizlik",
+  "body": "latınca “okto” (“səkkiz”) sözündən alınıb; <i>səkkizlik</i> say sistemi 0-dan 7-dək rəqəmlərdən ibarətdir və ikilik ədədləri yığcam göstərmək vasitəsi kimi ondan proqramlaşdırmada istifadə olunur. Üç bitin səkkiz müxtəlif kombinasiyası olduğundan ikilik ədədləri <i>səkkizlik</i> ədədlərə çevirmək çox asandır; adətən, ikilik ədəd 3 bitdən ibarət qruplara ayrılır və hər qrup aşağıdakı cədvələ uyğun olaraq səkkizlik ədədlə əvəz olunur: Nümunə: 01010011 ikilik ədədi sağdan başlayaraq 3 bitdən ibarət qruplara ayrıla bilər (sola bir 0 artırmaqla). Yuxarıdakı cədvələ əsasən, 001 010 011 ikilik ədədinin <i>səkkizlik</i> təsviri 123 olacaq. Bu misaldan göründüyü kimi, <i>səkkizlik</i> ədədlər onluq ədədlər kimi görünsə də, ədəddəki mövqelərin qiymətləri müxtəlif olduğundan onların qiymətləri də müxtəlifdir; məsələn, 123 ədədi onluq yazılışda 1×10<sup>2</sup> + 2×10 + 3, <i>səkkizlik</i> yazılışda isə 1×8<sup>2</sup> + 2×8 + 3 olur ki, bu da onluq 83 ədədinə uyğundur. <i>Səkkizlik</i> say sistemi 3 bitin misilləri olan ədədlərlə, kompüterlər isə, adətən, 4, 8, 16, 32 bitdən ibarət bloklarla işlədiyindən mikrokompüterlərdə və meynfreymlərdə, əsasən, <i>səkkizlik</i> say sistemindən istifadə olunur (fərdi kompüterlərdə onaltılıq say sistemi daha geniş yayılıb). <i>Tut</i>: <sc>BINARY, HEXADECIMAL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BINARY",
+    "id": "binary"
+   },
+   {
+    "type": "compare",
+    "text": "HEXADECIMAL",
+    "id": "hexadecimal"
+   }
+  ],
+  "figures": [
+   "p541-1"
+  ],
+  "page": 540,
+  "pdf_page": 541,
+  "head": "octal ~ восьмеричный ~ sekizli ~ səkkizlik"
+ },
+ {
+  "id": "octet",
+  "term": "octet",
+  "ru": "октет",
+  "tr": "sekizli",
+  "az": "səkkizli",
+  "body": "səkkiz ardıcıl mərtəbədən (bitdən) ibarət qrup; “byte” sözünün sinonimi (əlbəttə, söhbət 8-mərtəbəli baytdan gedirsə, çünki bəzi maşınlarda bayt 9- və ya 12-mərtəbəli ola bilər). <i>Bax</i>: <sc>BIT, BYTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BIT",
+    "id": "bit"
+   },
+   {
+    "type": "see",
+    "text": "BYTE",
+    "id": "byte"
+   }
+  ],
+  "page": 540,
+  "pdf_page": 541,
+  "head": "octet ~ октет ~ sekizli ~ səkkizli"
+ },
+ {
+  "id": "octothorpe",
+  "term": "octothorpe",
+  "body": "<b>“#” simvolu</b>, <b>diyez işarəsi</b>, <b>ədəd işarəsi</b>; kompüter klaviaturasında olan bu simvoldan müxtəlif məqsədlər üçün istifadə olunur: • UNIX-mühitdə: komanda sətrinin çağırışında (<sc>PROMPT</sc>) supervizor (<sc>ROOT</sc> (2)) səlahiyyətinin olmasını göstərir; • UNIX-proqramlarının bir çoxunun konfiqurasiya fayllarında, Windows sisteminin konfiqurasiya fayllarının bir hissəsində, bir sıra proqramlaşdırma dillərində (Perl, Python), Unix əməliyyat sisteminin komanda örtüklərində birsətirli şərh işarəsi kimi istifadə olunur; • HTML-fayllarda, istinadlarda faylın daxilindəki hər hansı bölümün, hissənin adından qabaqda qoyulur; • simmetrik olduğundan birenli şriftlərdə (<sc>MONOSPACED FONT</sc>) psevdoqrafik görüntülərin yaradılması üçün istifadə olunur; • C, C++ dillərində kompilyatorun preprosessorunun direktivini göstərir; • Pascal dilində simvolların ASCII kodlarını göstərmək üçün istifadə olunur; • <code>printf</code> funksiyalar ailəsində qiymətlərin alternativ formada çıxışa verilməsini göstərmək üçün idarəedici ardıcıllığın daxilində istifadə olunur; • Basic dilində dəyişənin adından sonra qoyulmuşsa, verilənlər tipinin “ikiqat dəqiqlikli sürüşkən nöqtəli” olmasını göstərir; • Visual Basic proqramlaşdırma dilində “tarix” verilənlər tipini göstərmək üçün (məsələn: #2/27/06#) istifadə olunur. <i>Sin</i>: <sc>POUND SIGN</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "POUND SIGN",
+    "id": "pound-sign"
+   }
+  ],
+  "page": 540,
+  "pdf_page": 541,
+  "head": "octothorpe"
+ },
+ {
+  "id": "odd-parity",
+  "term": "odd parity",
+  "ru": "проверка на нечётность",
+  "tr": "tek eşlik",
+  "az": "təklik yoxlaması",
+  "body": "verilənlərin sinxron ötürülməsi zamanı yanlışlıqlara nəzarət üçün tətbiq olunan üsul. <i>Bax</i>: <sc>PARITY;</sc> <i>Tut</i>: <sc>EVEN PARITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PARITY",
+    "id": "parity"
+   },
+   {
+    "type": "compare",
+    "text": "EVEN PARITY",
+    "id": "even-parity"
+   }
+  ],
+  "page": 541,
+  "pdf_page": 542,
+  "head": "odd parity ~ проверка на нечётность ~ tek eşlik ~ təklik yoxlaması"
+ },
+ {
+  "id": "oem",
+  "term": "OEM",
+  "body": "<i>Bax</i>: <sc>ORIGINAL EQUIPMENT MANUFACTURER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ORIGINAL EQUIPMENT MANUFACTURER",
+    "id": "original-equipment-manufacturer"
+   }
+  ],
+  "figures": [
+   "O-03"
+  ],
+  "page": 541,
+  "pdf_page": 542,
+  "head": "OEM"
+ },
+ {
+  "id": "oem-character-set",
+  "term": "OEM character set",
+  "body": "OEM simvollar yığını; MS-DOS əməliyyat sistemində istifadə olunan göstəriləbilən simvolların yığını; kodları 32-dən 127-dək olan simvollar <i>OEM</i>-də, ASCII-də və Windows-da, adətən, üst-üstə düşür. <i>Bax</i>: <sc>ASCII CHARACTER SET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASCII CHARACTER SET",
+    "id": "ascii-character-set"
+   }
+  ],
+  "page": 541,
+  "pdf_page": 542,
+  "head": "OEM character set"
+ },
+ {
+  "id": "off",
+  "term": "off",
+  "ru": "выключено",
+  "tr": "kapalı",
+  "az": "qapalı",
+  "body": "hər hansı hərəkətin durdurulması, ləğv olunması, fasilə verilməsi; nəyinsə olmaması; cihazın və ya mexanizmin söndürülməsi, qapadılması. <i>Tut</i>: <sc>ON</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ON",
+    "id": "on"
+   }
+  ],
+  "page": 541,
+  "pdf_page": 542,
+  "head": "off ~ выключено ~ kapalı ~ qapalı"
+ },
+ {
+  "id": "off-by-one-error",
+  "term": "off-by-one error",
+  "expansion": "OBOE",
+  "body": "<b>“bir vahid” xətası</b>; proqramlaşdırmada: hər hansı əməlin yerinə yetirilmələrinin sayını bir vahid azaltdıqda, yaxud artırdıqda meydana çıxan xəta. Tutaq ki, verilmiş massivin <i>m</i>-dən <i>n</i>-dək (daxil olmaqla) elementləri emal olunmalıdır. Burada cəmi neçə element var? İntuitiv cavab <i>n−m</i> ola bilər, ancaq bu, <i>“bir vahid”i</i> nümayiş etdirən “çəpər dirəyi” xətasıdır (<sc>FENCEPOST ERROR</sc>); düzgün cavab <i>n−m+1</i> olacaq. Ona görə də hesablama aralıqlarını çox zaman yarım-açıq intervallar vasitəsilə göstərirlər; <i>“bir vahid” xətalarından</i> qaçmaq üçün <i>m</i>-dən <i>n</i>-dək (daxil olmaqla) aralıq <i>m</i>-dən (daxil olmaqla) <i>n</i>+1-dək aralıq kimi göstərilir; məsələn, beş dəfə təkrarlanan dövrü 0-dan 5-dək yarım-açıq interval kimi yazmaq olar: <code>for (i = 0; i &lt; 5; i++) {</code>\n<code>/* Body of the loop */</code>\n<code>}</code>\nDövrün gövdəsi öncə <code>i</code>-nin 0 qiyməti üçün yerinə yetirilir; sonra <code>i</code> ardıcıl iterasiyalarla 1, 2, 3 və sonda 4 olur. Bu nöqtədə <code>i</code>-nin qiyməti 5 olur və bu halda <code>i &lt; 5</code> yalan olduğundan dövr sona çatır. Ancaq müqayisə üçün <code>&lt;=</code> (kiçik, yaxud bərabərdir) operatorundan istifadə olunsaydı, onda dövr 6 dəfə yerinə yetirilərdi: bu halda <code>i</code> dəyişəni 0, 1, 2, 3, 4 və 5 qiymətlərini alır. Eyni zamanda əgər <code>i</code> dəyişəninə başlanğıc qiymət olaraq 0 deyil, 1 mənimsədilsəydi, onda iterasiyaların sayı 4 olardı: bu halda <code>i</code> dəyişəni 1, 2, 3 və 4 qiymətlərini alır. Bu iki halın hər biri <i>“bir vahid” xətasına</i> səbəb ola bilər. Proqramlaşdırma dilləri arasındakı fərqlər massivlə bağlı dolaşıqlıqlar yarada bilər. Belə ki, əksər dillərdə massivin elementlərinin nömrələnməsi 0-dan başlanır, ancaq bəzi dillərdə ilk elementin nömrəsi 1 götürülür. Pascal dilində isə ilk elementin nömrəsini istifadəçi özü müəyyən edə bilir. <i>Bax</i>: <sc>FENCEPOST ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FENCEPOST ERROR",
+    "id": "fencepost-error"
+   }
+  ],
+  "figures": [
+   "p542-2"
+  ],
+  "page": 541,
+  "pdf_page": 542,
+  "head": "off-by-one error (OBOE)"
+ },
+ {
+  "id": "office-microsoft",
+  "term": "Office, Microsoft",
+  "body": "Microsoft şirkətinin mətn prosessoru (Microsoft Word), VBİS (Microsoft Access), elektron cədvəl (Microsoft Excel), elektron poçt (Microsoft Outlook) və bu kimi proqramlarının toplusundan ibarət proqram məhsulları paketi. <i>Microsoft Office</i> bir neçə redaksiyada yayılır. Redaksiyalar arasındakı fərq paketin tərkibində və qiymətdədir. Ən tam redaksiyaya aşağıdakı proqramlar daxil edilir: • Microsoft Office Word – mətn prosessoru. Windows və Apple Mac OS X əməliyyat sistemlərində işləyir. Müxtəlif mürəkkəbli sənədlərin hazırlamasına imkan verir. • Microsoft Office Excel – cədvəl prosessoru. İstənilən mürəkkəblik dərəcəsinə malik olan elektron cədvəlləri yaratmaq üçün bütün zəruri funksiyaları dəstəkləyir. • Microsoft Office Outlook (Outlook Express ilə qarışdırmamalı) – fərdi kommunikator. Tərkibinə təqvim, tapşırıqlar cədvəli tərtibçisi, qeydlər, elektron poçt meneceri, ünvan kitabı daxildir. • Microsoft Office PowerPoint – Microsoft Windows və Apple Mac OS X sistemlərində işləyən təqdimatlar hazırlamaq üçün proqram. • Microsoft Office Access – verilənlər bazalarının idarə olunması üçün proqram. • Microsoft Office InfoPath – verilənlərin toplanması və onların idarə- olunması üçün proqram. • Microsoft Office Communicator – insanlar arasında hərtərəfli ünsiyyət qurmaq üçün proqram. Ani məlumat mübadiləsi, səsli və video söhbətlər aparmaq imkanlarına malikdir. • Microsoft Office Publisher – elektron nəşrlər (bukletlər, broşürlər, divar qəzetləri və s.) hazırlamaq üçün proqram. • Microsoft Office Visio – biznes-diaqramlar və texniki diaqramlarla işləmək üçün proqram. Konsepsiyaları və adi biznes-verilənləri diaqramlara çevirməyə imkan verir. • Microsoft Office Project – layihələrin idarəolunması üçün proqram. • Microsoft Query – verilənlər bazasında informasiyanın gözdən keçirilməsi və seçilməsi üçün proqram. • Microsoft Office OneNote – qeydlər yazmaq və onlarla işləmək üçün proqram. • Microsoft Office Groove 2007 – birgə işləri dəstəkləmək üçün proqram. • Microsoft Office SharePoint Designer – Microsoft SharePoint platformasında proqramlar qurmaq üçün alət. • Microsoft Office Picture Manager – rəsmlərlə işləmək üçün proqram. • Microsoft Office Document Image Writer – Microsoft Document Imaging Format formatına çap edən virtual printer. • Microsoft Office Diagnostics – Microsoft Office proqramlarının diaqnostikası və zədələnmiş proqramların bərpası üçün alət. Qabaqlar <i>Microsoft Office</i> paketinə Microsoft FrontPage proqramı da daxil idi. Saytların yaradılması üçün nəzərdə tutulmuş bu proqram sonralar paketdən çıxarıldı və onun inkişaf etdirilməsi dayandırıldı. Microsoft Office 2007 paketində FrontPage proqramı Microsoft SharePoint Designer ilə əvəz edildi.",
+  "page": 541,
+  "pdf_page": 542,
+  "head": "Office, Microsoft"
+ },
+ {
+  "id": "offline",
+  "term": "offline",
+  "aliases": [
+   "off-line"
+  ],
+  "ru": "автономный",
+  "tr": "çevrim dışı",
+  "az": "xətdən ayrılmış, avtonom",
+  "body": "qurğunun kompüterlə əlaqə yarada bilməməsi halı. Qurğu açıldıqda və ya qapadıldıqda (söndürüldükdə) <i>xətdən ayrılsa</i> da, termin heç də mütl<i>ə</i>q fiziki ayrılmanı nəzərdə tutmur; məsələn, printer açılmış (yandırılmış) və kabel vasitəsilə kompüterlə birləşmiş ola-ola <i>avtonom</i> (müvəqqəti boş) ola bilər. <i>Tut</i>: <sc>ONLINE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ONLINE",
+    "id": "online"
+   }
+  ],
+  "page": 542,
+  "pdf_page": 543,
+  "head": "offline (= off-line) ~ автономный ~ çevrim dışı ~ xətdən ayrılmış, avtonom"
+ },
+ {
+  "id": "offset",
+  "term": "offset",
+  "ru": "смещение",
+  "tr": "kayma",
+  "az": "sürüşmə",
+  "body": "nisbi ünvanlama üsulunda: konkret verilən elementinin başlanğıc nişandan nə qədər uzaqlıqda yerləşdiyini bildirən nömrə; məsələn, məlum yaddaş hissəsinin (seqmentinin) içərisində saxlanılan spesifik verilən elementinin axtarışı zamanı vahidin seqmentin başlanğıcından neçə bayt sonra yerləşməsini mikroprosessora bildirmək üçün <i>sürüşmədən</i> istifadə olunur. <i>Bax</i>: <sc>ABSOLUTE ADDRESS, BASE ADDRESS, RELATIVE ADDRESS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ABSOLUTE ADDRESS",
+    "id": "absolute-address"
+   },
+   {
+    "type": "see",
+    "text": "BASE ADDRESS",
+    "id": "base-address"
+   },
+   {
+    "type": "see",
+    "text": "RELATIVE ADDRESS",
+    "id": "relative-address"
+   }
+  ],
+  "page": 542,
+  "pdf_page": 543,
+  "head": "offset ~ смещение ~ kayma ~ sürüşmə"
+ },
+ {
+  "id": "offset-printing",
+  "term": "offset printing",
+  "ru": "офсетная печать",
+  "tr": "offset baskı",
+  "az": "ofset çapı",
+  "body": "poliqrafiyada: boyanın çap formasından çap olunan materiala (kağıza) birbaşa deyil, aralıq ofset silindri vasitəsilə köçürülməsini nəzərdə tutan çap texnologiyası. Ona görə də başqa çap metodlarından fərqli olaraq, çap formasında görüntü əksinə (güzgü) deyil, düzünə hazırlanır.",
+  "page": 543,
+  "pdf_page": 544,
+  "head": "offset printing ~ офсетная печать ~ offset baskı ~ ofset çapı"
+ },
+ {
+  "id": "off-the-shelf",
+  "term": "off-the-shelf",
+  "ru": "имеющийся в готовом виде, имеющийся в наличии",
+  "tr": "kullanıma hazır",
+  "az": "istifadəyə hazır, satışda olan",
+  "body": "(hərfən: “rəfdə olan”) satışda olan, yaxud yayılmağa hazır olan proqram və ya aparat təminatı. Bu termin konkret şirkətin, yaxud sahənin sifarişi ilə deyil, ümumi satış üçün hazırlanan məhsul haqqında işlədilir. <i>Bax</i>: <sc>CANNED SOFTWARE, CUSTOM SOFTWARE, PACKAGED SOFTWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CANNED SOFTWARE",
+    "id": "canned-software"
+   },
+   {
+    "type": "see",
+    "text": "CUSTOM SOFTWARE",
+    "id": "custom-software"
+   },
+   {
+    "type": "see",
+    "text": "PACKAGED SOFTWARE",
+    "id": "packaged-software"
+   }
+  ],
+  "page": 543,
+  "pdf_page": 544,
+  "head": "off-the-shelf ~ имеющийся в готовом виде, имеющийся в наличии ~ kullanıma hazır ~ istifadəyə hazır, satışda olan"
+ },
+ {
+  "id": "off-topic",
+  "term": "off-topic",
+  "ru": "оффтопик",
+  "tr": "konu dışı",
+  "az": "oftopik",
+  "body": "şəbəkə ünsiyyəti zamanı qabaqcadan qoyulmuş mövzudan kənara çıxan fikir; məsələn, veb-forumda ya həmin forumun ümumi məsləkinə, ya da müzakirəsi dayandırılmış mövzuya uyğun gəlməyən yazı. Bəzən şəbəkə ünsiyyətində qabaqcadan müəyyən olunmuş mövzuya uyğunluğu bildirmək üçün <i>oftopik</i> anlayışının antonimindən – “ontopik” və ya “ontop” sözündən istifadə olunur. <i>Oftopikə</i> şəbəkə etikasının pozulması kimi baxılır. Forumlarda və bənzər şəbəkə cəmiyyətlərində şəbəkə etikasına riayət olunmasına moderatorlar (<sc>MODERATOR</sc>) nəzarət edir. <i>Oftopikin</i> ən çox bəyənilməyən forması reklam məlumatlarıdır. <i>Bax</i>: <sc>FLOOD, SPAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLOOD",
+    "id": "flood"
+   },
+   {
+    "type": "see",
+    "text": "SPAM",
+    "id": "spam"
+   }
+  ],
+  "figures": [
+   "p544-2"
+  ],
+  "page": 543,
+  "pdf_page": 544,
+  "head": "off-topic ~ оффтопик ~ konu dışı ~ oftopik"
+ },
+ {
+  "id": "ogg-vorbis",
+  "term": "Ogg Vorbis",
+  "body": "audiosıxlaşdırmanın açıq formatı. Rəsmi olaraq 2002-ci ildə çıxmış <i>Ogg Vorbis</i> audio faylları sıxmaq üçün yeni universial formatlardandır. Bu format МР3, AAC, VQF və WMA formatları növünə aiddir, yəni bu sıxmada da müəyyən itkilər olur. <i>Ogg Vorbis</i>-da istifadə olunan psixoakustik modelin iş prinsipi MP3-ə yaxındır, ancaq bu modelin riyazi emalı və praktik reallaşdırması tamam fərqlidir. <i>Bax</i>: <sc>MP3</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MP3",
+    "id": "mp3"
+   }
+  ],
+  "page": 543,
+  "pdf_page": 544,
+  "head": "Ogg Vorbis"
+ },
+ {
+  "id": "ohm",
+  "term": "ohm",
+  "ru": "Ом",
+  "tr": "ohm",
+  "az": "om",
+  "body": "elektrik müqavimətinin ölçü vahidi. 1 <i>om</i> müqavimət 1 volt gərginlik verildikdə 1 amper cərəyan buraxacaq. 100-vattlıq lampanın bərk közərmiş spiralının müqaviməti təxminən 130 <i>om</i> olur.",
+  "page": 543,
+  "pdf_page": 544,
+  "head": "ohm ~ Ом ~ ohm ~ om"
+ },
+ {
+  "id": "ohms-law",
+  "term": "Ohm's law",
+  "ru": "закон Ома",
+  "tr": "Ohm kanunu",
+  "az": "Om qanunu",
+  "body": "elektrik dövrəsindəki naqildə gərginlik, cərəyan şiddəti və müqavimət arasında münasibəti müəyyən edən fiziki qanun. 1826-cı ildə alman fiziki Georq Om (Georg Simon Ohm) tərəfindən eksperiment yolu ilə müəyyən olunub və onun şərəfinə adlandırılıb. <i>Om qanunu</i> belədir: Elektrik dövrəsindəki cərəyan şiddəti həmin hissədəki gərginliklə düz, müqavimətlə tərs mütənasibdir<i>.</i> Başqa sözlə,\n<i>U I = — R</i>\nburada: <i>I</i> – cərəyan şiddəti, <i>U</i> – gərginlik, <i>R</i> – müqavimətdir.",
+  "figures": [
+   "p544-1"
+  ],
+  "page": 543,
+  "pdf_page": 544,
+  "head": "Ohm's law ~ закон Ома ~ Ohm kanunu ~ Om qanunu"
+ },
+ {
+  "id": "olap",
+  "term": "OLAP",
+  "expansion": "Online Analytical Processing",
+  "ru": "онлайновая аналитическая обработка",
+  "tr": "çevrimiçi analitik işleme",
+  "az": "onlayn analitik emal",
+  "body": "vacib qərarların qəbulunu dəstəkləmək üçün verilənlərin operativ təhlil edilməsi. Təhlil üçün giriş verilənləri çoxölçülü kub şəklində təqdim olunur ki, ondan da lazım olan kəsiklər – hesabatlar almaq olar. Verilənlər üzərində əməliyyatlar <i>OLAP</i>-maşın tərəfindən həyata keçirilir. Verilənlər müxtəlif üsullarla saxlanılır: MOLAP, ROLAP və HOLAP. <i>OLAP</i>-maşının yerləşmə yerindən asılı olaraq, OLAP-müştərilərə və OLAP-serverlərə bölünür. OLAP-müştəri çoxölçülü kubun qurulmasını və müştəri kompüterində hesablamaları yerinə yetirir, OLAP-server isə sorğunu qəbul edir, aqreqat verilənləri hesablayır, serverdə saxlayır və yalnız nəticələri çıxışa verir. <i>OLAP</i> termini 1993-cü ildə ingilis alim Edqar Kodd (Edgar Frank Codd) tərəfindən təklif olunub. <i>Bax</i>: <sc>ANALYTICAL PROCESSING, DSS</sc> .",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ANALYTICAL PROCESSING"
+   },
+   {
+    "type": "see",
+    "text": "DSS",
+    "id": "decision-support-system"
+   }
+  ],
+  "figures": [
+   "p545-1"
+  ],
+  "page": 543,
+  "pdf_page": 544,
+  "head": "OLAP (Online Analytical Processing ~ онлайновая аналитическая обработка ~ çevrimiçi analitik işleme ~ onlayn analitik emal)"
+ },
+ {
+  "id": "oldbie",
+  "term": "oldbie",
+  "body": "(“old boy” – “köhnə oğlan”) (<i>slenq</i>) İnternetdə çoxdankı istifadəçi. <i>Tut</i>: <sc>NEWBIE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "NEWBIE",
+    "id": "newbie"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "oldbie"
+ },
+ {
+  "id": "old-media",
+  "term": "old media",
+  "ru": "старые медиа",
+  "tr": "eski medya",
+  "az": "əski media",
+  "body": "İnternetdən qabaq mövcud olmuş media, məsələn: qəzetlər, kitablar, televiziya, kino. <i>Tut</i>: <sc>NEW MEDIA.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "NEW MEDIA",
+    "id": "new-media"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "old media ~ старые медиа ~ eski medya ~ əski media"
+ },
+ {
+  "id": "ole",
+  "term": "OLE",
+  "pron": "o-ley",
+  "expansion": "object linking and embedding",
+  "ru": "связывание и встраивание объектов",
+  "tr": "nesne bağlama ve katma",
+  "az": "obyektin qoşulması və yerləşdirilməsi",
+  "body": "tətbiqi proqramlar tərəfindən informasiyanın ötürülməsi və birgə istifadəsi texnologiyası. Obyekt (məsələn, rəsm proqramında yaradılmış görüntü faylı) <i>OLE</i> texnologiyası ilə mürəkkəb sənədlə (məsələn, elektron cədvəllə və ya mətn prosessorunun sənədi ilə) bağlı olduqda sonuncuda yalnız həmin obyektə istinad olunur; bağlı (əlaqəli) obyektdə edilən hər hansı dəyişiklik mürəkkəb sənəddə əks olunmayacaq. <i>Bax</i>: <sc>COM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COM",
+    "id": "com"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "OLE <o-ley> (object linking and embedding ~ связывание и встраивание объектов ~ nesne bağlama ve katma ~ obyektin qoşulması və yerləşdirilməsi)"
+ },
+ {
+  "id": "oltp",
+  "term": "OLTP",
+  "expansion": "Online Transaction Processing",
+  "body": "UNIX əməliyyat sistemində verilənlər bazalarının idarəolunmasının bir üsulu; tranzaksiyaların real zaman rejimində yerinə yetirilməsi ilə bağlıdır. <i>Bax</i>: <sc>TRANSACTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TRANSACTION",
+    "id": "transaction"
+   }
+  ],
+  "figures": [
+   "p545-2"
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "OLTP (Online Transaction Processing)"
+ },
+ {
+  "id": "omg",
+  "term": "OMG",
+  "pron": "o-em-ci",
+  "expansion": "Object Management Group",
+  "body": "obyekt-yönlü texnologiyaların və standartların işlənib hazırlanması və irəli çəkilməsi ilə məşğul olan konsorsium (işçi qrup). Bu qeyri-kommersiya birliyi müəssisə səviyyəsində platformadan asılı olmayan (interoperabel) tətbiqi proqramları yaratmaq üçün standartları hazırlayır. Dünyada proqram təminatının istehsalı ilə məşğul olan təxminən 800 iri şirkət <i>OMG</i> ilə əməkdaşlıq edir. <i>OMG</i> 1989-cu ildə bir sıra şirkətlər (o cümlədən Hewlett Packard, Sun Microsystems, Canon) tərəfindən yaradılıb. İlk üzvlərinin sayı 13 idi. (OMG üzvləri təkcə proqram təminatının istesalçıları deyil, həm də onun istehlakçılarıdır; məsələn, American Airlines bu konsorsiumun əsasını qoyanlardandır.) Bir müddət Microsoft şirkəti də bu konsorsiumda iştirak edib. Uzun müddət <i>OMG</i>-nin irəli sürdüyü standartlar (ilk növbədə CORBA) bəzi dairələrdə şübhə ilə qarşılanırdı. Veb-ünvanı: <i>http://www.omg.org</i>. <i>Bax</i>: <sc>CORBA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CORBA",
+    "id": "corba"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "OMG <o-em-ci> (Object Management Group)"
+ },
+ {
+  "id": "on",
+  "term": "on",
+  "ru": "включено",
+  "tr": "açık",
+  "az": "açıq",
+  "body": "avadanlığın və ya mexanizmin yanılı, işlək vəziyyətdə olması. <i>Tut</i>: <sc>OFF</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OFF",
+    "id": "off"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "on ~ включено ~ açık ~ açıq"
+ },
+ {
+  "id": "on-board",
+  "term": "on-board",
+  "ru": "Встроенный",
+  "tr": "yerleşik",
+  "az": "yerləşik",
+  "head_sense": 1,
+  "body": "“on a circuit board” (“dövrə lövhəsində”) termininin qısaldılmış forması. Lövhədə, yaxud inteqral sxem kristalında yerləşdirilmiş; məsələn, onboard memory – sistem lövhəsində yerləşdirilmiş yaddaş. <i>Bax</i>: <sc>EXPANSION BOARD, MOTHERBOARD, PCB</sc>. <b>2. Бортовой</b> ~ <b>yerleşik</b> ~ <b>bortda</b> – nəqliyyat vasitəsinə quraşdırılmış. <i>Bax</i>: <sc>ON-BOARD COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPANSION BOARD",
+    "id": "expansion-board"
+   },
+   {
+    "type": "see",
+    "text": "MOTHERBOARD",
+    "id": "motherboard"
+   },
+   {
+    "type": "see",
+    "text": "PCB"
+   },
+   {
+    "type": "see",
+    "text": "ON-BOARD COMPUTER",
+    "id": "on-board-computer"
+   }
+  ],
+  "page": 544,
+  "pdf_page": 545,
+  "head": "on-board ~ 1. Встроенный ~ yerleşik ~ yerləşik"
+ },
+ {
+  "id": "on-board-computer",
+  "term": "on-board computer",
+  "ru": "бортовой компьютер",
+  "tr": "yerleşik bilgisayar",
+  "az": "yerləşik kompüter, bort kompüteri",
+  "body": "başqa bir qurğunun içərisində qurulmuş kompüter.",
+  "page": 544,
+  "pdf_page": 545,
+  "head": "on-board computer ~ бортовой компьютер ~ yerleşik bilgisayar ~ yerləşik kompüter, bort kompüteri"
+ },
+ {
+  "id": "one-pass-compiler",
+  "term": "one-pass compiler",
+  "ru": "однопроходной компилятор",
+  "tr": "tek geçişli derleyici",
+  "az": "birkeçidli kompilyator",
+  "body": "obyekt kodunu yaratmaq üçün ilkin faylı yalnız bir dəfə keçən kompilyator. Bəzi proqramlaşdırma dillərinin sintaksisi elədir ki, onlar üçün <i>birkeçidli kompilyator</i> yaratmaq mümkün deyil.",
+  "page": 544,
+  "pdf_page": 545,
+  "head": "one-pass compiler ~ однопроходной компилятор ~ tek geçişli derleyici ~ birkeçidli kompilyator"
+ },
+ {
+  "id": "ones-complement",
+  "term": "one's complement",
+  "ru": "дополнение до единицы",
+  "tr": "bire tamamlayıcı",
+  "az": "birə tamamlayıcı",
+  "body": "ikilik say sistemində: başqa ədədin riyazi tamamlayıcısı olan ədəd. İkilik ədədlər təkcə iki rəqəmə əsaslandığından onların <i>birə tamamlayıcısını</i> almaq asandır. Ədəddəki hər bir rəqəm, sadəcə, çevrilir; məsələn, 0101 ədədindəki rəqəmlərin çevrilməsi 1010 tamamlayıcısını verir. Terminin “<i>birə tamamlayıcı</i>” adlanması onunla bağlıdır ki, “əsas minus 1” (<sc>RADIX-MINUS-1</sc>) kimi tanınan bu növ tamamlamada ədədin hər bir rəqəmindən əsasdan bir əskik kəmiyyət çıxılır. İkilik say sisteminin əsası 2 olduğundan 2-nin 1 əskiyi 1-dir. <i>Bax</i>: <sc>COMPLEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPLEMENT",
+    "id": "complement"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "one's complement ~ дополнение до единицы ~ bire tamamlayıcı ~ birə tamamlayıcı"
+ },
+ {
+  "id": "one-way-function",
+  "term": "one-way function",
+  "ru": "односторонняя функция",
+  "tr": "tek yönlü fonksiyon",
+  "az": "tək yönlü funksiya, biristiqamətli funksiya",
+  "body": "tərs qiymətinin hesablanması çox çətin olan funksiya. Açıq açarla şifrləmə sxemlərində geniş istifadə olunur. Belə funksiyanı istənilən giriş qiymətləri üçün hesablamaq çox asandır, ancaq funksiyanın verilmiş qiymətinə görə onun arqumentini tapmaq çox çətindir. <i>Biristiqamətli funksiyaların</i> varlığı indiyədək isbat olunmayıb. Onların mövcud olması P və NP mürəkkəblik siniflərinin bərabər olmamasını sübut edəcək və eyni zamanda nəzəri informatikanın bir sıra məsələləri öz həllini tapacaq. Buna baxmayaraq çağdaş asimmetrik kriptoqrafiya <i>biristiqamətli funksiyaların</i> mövcud olması fərziyyəsinə əsaslanır. <i>Bax</i>: <sc>FUNCTION, PKI, PUBLIC KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION",
+    "id": "function"
+   },
+   {
+    "type": "see",
+    "text": "PKI",
+    "id": "pki"
+   },
+   {
+    "type": "see",
+    "text": "PUBLIC KEY",
+    "id": "public-key"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "one-way function ~ односторонняя функция ~ tek yönlü fonksiyon ~ tək yönlü funksiya, biristiqamətli funksiya"
+ },
+ {
+  "id": "onionskin",
+  "term": "onionskin",
+  "expansion": "onion skin",
+  "ru": "“восковка”",
+  "tr": "pelür",
+  "az": "mumlu kağız",
+  "body": "(“soğan qabığı”) cizgi filmlərinin yaradılması və filmlərin redaktəsində: bir neçə kadrı eyni zamanda görmək üçün istifadə olunan texnika. Animator, yaxud redaktor bu yolla ardıcıllıqda olan görüntünün əsasında yeni görüntünü necə yaratmaq və ya dəyişdirmək haqqında qərar qəbul edə bilər. Ənənəvi animasiyalarda filmin ayrıca kadrı ilkin olaraq işıq mənbəyinin üzərində yerləşdirilmiş <i>mumlu kağızın</i> üzərinə çəkilirdi. Animatorlar üzərində işlənilən rəsmin altına öncəki və sonrakı rəsmləri elə dəqiqliklə qoyurdular ki, hamar hərəkəti almaq üçün aralıq rəsmi çəkə bilsinlər. Kompüter proqramlarında isə yarımşəffaf kadrlar hazırlayıb və sonra onları bir-birinin üzərinə proyeksiya etməklə bu effektə nail olunur. <i>Bax</i>: <sc>BLUE FRAME, GHOSTING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLUE FRAME"
+   },
+   {
+    "type": "see",
+    "text": "GHOSTING"
+   }
+  ],
+  "figures": [
+   "O-04"
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "onionskin (onion skin) ~ “восковка” ~ pelür ~ mumlu kağız"
+ },
+ {
+  "id": "online",
+  "term": "online",
+  "ru": "онлайн",
+  "tr": "çevrim içi",
+  "az": "onlayn",
+  "body": "hərfi tərcüməsi: “xətdə”, xətdə olmaq; aktivləşdirilmiş və işə hazır olan, əlaqə və ya idarəetmə imkanında olan; məsələn, <i>onlayn</i> printer sənədlərin çapını yerinə yetirməyə hazır olan printerdir. <i>Tut</i>: <sc>OFFLINE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OFFLINE",
+    "id": "offline"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "online ~ онлайн ~ çevrim içi ~ onlayn"
+ },
+ {
+  "id": "online-banking",
+  "term": "online banking",
+  "body": "İnternet vasitəsilə şəxsi maliyyənin idarəedilməsi. Maliyyə qurumlarının (məsələn, bankların) əksəriyyəti öz xidmətlərini İnternet vasitəsilə təklif edir; məsələn, İnternet vasitəsilə çek ödənişləri etmək, bank hesablarını yoxlamaq olar. <i>Sin</i>: <sc>INTERNET BANKING, E-BANKING</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "INTERNET BANKING",
+    "id": "internet-banking"
+   },
+   {
+    "type": "synonym",
+    "text": "E-BANKING",
+    "id": "e-banking"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "online banking"
+ },
+ {
+  "id": "online-casino",
+  "term": "online casino",
+  "body": "<i>Bax</i>: <sc>INTERNET CASINO</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERNET CASINO",
+    "id": "internet-casino"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "online casino"
+ },
+ {
+  "id": "online-help",
+  "term": "online help",
+  "body": "<i>Bax</i>: <sc>HELP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HELP",
+    "id": "help"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "online help"
+ },
+ {
+  "id": "online-state",
+  "term": "online state",
+  "ru": "онлайновое состояние",
+  "tr": "çevrim içi durumu",
+  "az": "onlayn vəziyyəti",
+  "body": "modemin başqa bir modemlə məlumat mübadiləsində (əlaqədə) olduğu vəziyyəti. <i>Tut</i>: <sc>COMMAND STATE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMMAND STATE",
+    "id": "command-state"
+   }
+  ],
+  "page": 545,
+  "pdf_page": 546,
+  "head": "online state ~ онлайновое состояние ~ çevrim içi durumu ~ onlayn vəziyyəti"
+ },
+ {
+  "id": "online-trading",
+  "term": "online trading",
+  "body": "onlayn ticarət; <i>Bax</i>: <sc>ELECTRONIC TRADING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ELECTRONIC TRADING",
+    "id": "electronic-trading"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "online trading"
+ },
+ {
+  "id": "ontology",
+  "term": "ontology",
+  "ru": "онтология",
+  "tr": "ontoloji",
+  "az": "ontologiya",
+  "body": "informatikada: konseptual sxem vasitəsilə müəyyən bilik sahəsinin hərtərəfli və detallı formallaşdırılmasına cəhd. Adətən, belə sxem obyektlərin bütün relevant siniflərini, onların əlaqələrini və bu sahədə qəbul olunmuş qaydaları (teoremləri, məhdudiyyətləri) özündə birləşdirən verilənlər strukturundan ibarət olur. İnformatikada bu termin qədim fəlsəfi anlayışdan yaranıb. Proqramlaşdırma prosesində <i>ontologiyalardan</i> gerçək aləmin və onun hissələrinin təqdim edilməsi forması kimi istifadə olunur. Əsas tətbiq sahələri biznes-proseslərin modelləşdirilməsi, semantik hörümçək toru, süni intellekdir. <i>Bax</i>: <sc>ARTIFICIAL INTELLIGENCE, SEMANTIC WEB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICIAL INTELLIGENCE",
+    "id": "artificial-intelligence"
+   },
+   {
+    "type": "see",
+    "text": "SEMANTIC WEB",
+    "id": "semantic-web"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "ontology ~ онтология ~ ontoloji ~ ontologiya"
+ },
+ {
+  "id": "oo",
+  "term": "OO",
+  "aliases": [
+   "O2"
+  ],
+  "body": "<i>Bax</i>: <sc>OBJECT-ORIENTED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED",
+    "id": "object-oriented"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "OO (= O2)"
+ },
+ {
+  "id": "oop",
+  "term": "OOP",
+  "body": "<i>Bax</i>: <sc>OBJECT-ORIENTED PROGRAMMING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OBJECT-ORIENTED PROGRAMMING",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "OOP"
+ },
+ {
+  "id": "opcode",
+  "term": "opcode",
+  "body": "<i>Bax</i>: <sc>OPERATION CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATION CODE",
+    "id": "operation-code"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "opcode"
+ },
+ {
+  "id": "opacity",
+  "term": "opacity",
+  "ru": "непрозрачность",
+  "tr": "donukluk",
+  "az": "tutqunluq",
+  "body": "proqramlaşdırmada və kompüter qrafikasında: obyektin qeyri-şəffaflığının dərəcəsini göstərən və 0 ilə 1 aralığında dəyişən kəmiyyət; şəffaflığın əksi. 1 qiyməti tam <i>tutqunluğa</i>, 0 qiyməti isə tam şəffaflığa uyğundur. Müxtəlif <i>tutqunluqlu</i> yeni görüntülər yaradıb onları mövcud görüntünün üzərinə yerləşdirməklə çoxlu xüsusi effektlər almaq olur. <i>Bax</i>: <sc>ALPHA CHANNEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALPHA CHANNEL",
+    "id": "alpha-channel"
+   }
+  ],
+  "figures": [
+   "O-05"
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "opacity ~ непрозрачность ~ donukluk ~ tutqunluq"
+ },
+ {
+  "id": "open",
+  "term": "open",
+  "ru": "открытый, открыть",
+  "tr": "açık, açmak",
+  "az": "açıq, açmaq",
+  "body": "geniş anlamda: əlçatan, erişiləbilən. “<i>Open</i>” həm sifət (<i>açıq</i>), həm də feil (<i>açmaq</i>) kimi istifadə olunur; məsələn, <i>açıq</i> fayl istifadə oluna bilən fayldır, çünki proqram əməliyyat sisteminə “faylı açmaq” komandası verib. <i>Açıq</i> sözünün ümumi “əlçatan” və ya “qapalı olmayan” anlamında işlədilməsi sistemi funksional imkanları genişləndirən qurğularla tamamlamağa, səmərəliliyi artırmağa imkan verən <i>açıq</i> arxitekturanı (<sc>OPEN ARCHITECTURE</sc>) və ya <i>açıq</i> sistemi (<sc>OPEN SYSTEM</sc>) nəzərdə tutur. <i>Tut</i>: <sc>CLOSE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CLOSE",
+    "id": "close"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "open ~ открытый, открыть ~ açık, açmak ~ açıq, açmaq"
+ },
+ {
+  "id": "open-architecture",
+  "term": "open architecture",
+  "aliases": [
+   "OA"
+  ],
+  "ru": "открытая архитектура",
+  "tr": "açık mimari",
+  "az": "açıq arxitektura",
+  "body": "çap olunmuş, sərbəst yayılan spesifikasiyası olan hər hansı kompüter və ya periferiya qurğusu haqqında işlədilən termin; bu, üçüncü tərəfə onların imkanlarını genişləndirən aparat vasitələri işləyib hazırlamağa imkan verir. IBM öz fərdi kompüterlərində, Sun Microsystems isə öz işçi stansiyalarında <i>açıq arxitektura</i> prinsipindən istifadə edir. Apple Computer bu ideyanın tərəfdarı olmasa da, Macintosh yavaş-yavaş “açıq” kompüterə çevrildi. <i>Tut</i>: <sc>CLOSED ARCHITECTURE</sc>; <i>Bax</i>: <sc>CLONE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CLOSED ARCHITECTURE",
+    "id": "closed-architecture"
+   },
+   {
+    "type": "see",
+    "text": "CLONE",
+    "id": "clone"
+   }
+  ],
+  "page": 546,
+  "pdf_page": 547,
+  "head": "open architecture (= OA) ~ открытая архитектура ~ açık mimari ~ açıq arxitektura"
+ },
+ {
+  "id": "open-file",
+  "term": "open file",
+  "ru": "открытый файл",
+  "tr": "açık dosya",
+  "az": "açıq fayl",
+  "body": "oxuna və ya yenidən yazıla bilən (yaxud həm oxuna, həm də yenidən yazıla bilən) fayl. Fayldakı verilənlərdən istifadə etmək üçün proqram öncə onu açmalı (<sc>OPEN</sc>), işin sonunda isə qapamalıdır (<sc>CLOSE</sc>).",
+  "page": 546,
+  "pdf_page": 547,
+  "head": "open file ~ открытый файл ~ açık dosya ~ açıq fayl"
+ },
+ {
+  "id": "open-shop",
+  "term": "open shop",
+  "ru": "“открытый цех”",
+  "tr": "sendikasız işyeri",
+  "az": "açıq müəssisə",
+  "body": "təkcə xidmət heyəti və proqramçılar üçün deyil, həm də istifadəçilər üçün əlçatan olan hesablama vasitələri kompleksi. Başqa sözlə, burada insanlar kompüterlə bağlı problemləri (məsələləri) mütəxəssisə həvalə etmədən özləri həll etməyə çalışırlar.",
+  "figures": [
+   "p548-1"
+  ],
+  "page": 547,
+  "pdf_page": 548,
+  "head": "open shop ~ “открытый цех” ~ sendikasız işyeri ~ açıq müəssisə"
+ },
+ {
+  "id": "opensolaris",
+  "term": "OpenSolaris",
+  "body": "Sun Microsystems şirkəti tərəfindən Solaris əməliyyat sisteminin bazasında yaradılmış və ilkin kodu açıq olan əməliyyat sistemi. <i>OpenSolaris</i> sisteminin işlənib hazırlanması prosesi könüllülük və ödənişsiz əsasda aparılır, ancaq bütün işlər Sun şirkətinin mütəxəssislərinin iştirakı ilə yönləndirilir və uzlaşdırılır. Bu məqsədlə gəlişdirmənin təşkili üçün dəqiq protokol – <i>OpenSolaris Community Process</i> müəyyən olunub. Gələcəkdə Solaris sisteminin yeni versiyalarının işlənib hazırlanmasının başlıca olaraq <i>OpenSolaris</i> layihəsində entuziast-gəlişdiricilər cəmiyyətinin gücü ilə aparılması planlaşdırılır. Könüllülərin işləyib hazırladıqları kod hissələri, yeni utilitlər və müxtəlif təkmilləşmələr sınaqdan keçirildikdən və Sun-ın standartlarına uyğunluq yoxlanıldıqdan sonra Solaris sisteminin kommersiya versiyasına əlavə olunacaq. Bununla belə, Sun şirkəti <i>OpenSolaris</i> sisteminin Solaris-in kommersiya versiyasına tam uyğun olacağına söz vermir. Sun şirkəti Solaris'in kommersiya versiyasına <i>OpenSolaris</i> sistemində olan bəzi yeni imkanları, funksiyaları və utilitləri daxil etməmək hüququnu özündə saxlayır. Eləcə də kommersiya versiyasına <i>OpenSolaris-</i>də olmayan proqramların daxil edilməsi və onların kodunun açılmaması planlaşdırılır. <i>Bax</i>: <sc>SOLARIS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SOLARIS",
+    "id": "solaris"
+   }
+  ],
+  "figures": [
+   "p548-2",
+   "O-06"
+  ],
+  "page": 547,
+  "pdf_page": 548,
+  "head": "OpenSolaris"
+ },
+ {
+  "id": "open-source-initiative",
+  "term": "Open Source Initiative",
+  "expansion": "OSI",
+  "body": "açıq mənbəli proqram təminatının inkişaf etdirilməsi ilə məşğul olan qurum; <i>OSI</i> belə proqramlara texniki dəstək verir. 1998-ci ildə Netscape Communications Corporation tərəfindən əsası qoyulub. Buna səbəb Microsoft Internet Explorer ilə rəqabətdə gəliri azaldığından Netscape Communicator proqramının açıq mənbəli proqram təminatı kimi ilkin mətninin dərc edilməsi olub.",
+  "page": 547,
+  "pdf_page": 548,
+  "head": "Open Source Initiative (OSI)"
+ },
+ {
+  "id": "open-source-software",
+  "term": "open source software",
+  "ru": "открытые программные средства",
+  "tr": "açık kaynaklı yazılım",
+  "az": "açıq mənbəli proqram təminatı",
+  "body": "ilkin mətnləri ilə yayılan lisenziyalı proqramlar; belə proqramların sonradan dəyişdirilməsinə və bu dəyişikliklər və ilkin müəlliflik haqqında informasiyanı saxlamaqla yayılmasına heç bir məhdudiyyət qoyulmur. <i>Bax</i>: <sc>APACHE, GNU, LINUX, SOURCE CODE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APACHE",
+    "id": "apache"
+   },
+   {
+    "type": "see",
+    "text": "GNU",
+    "id": "gnu"
+   },
+   {
+    "type": "see",
+    "text": "LINUX",
+    "id": "linux"
+   },
+   {
+    "type": "see",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "open source software ~ открытые программные средства ~ açık kaynaklı yazılım ~ açıq mənbəli proqram təminatı"
+ },
+ {
+  "id": "open-system",
+  "term": "open system",
+  "ru": "открытая система",
+  "tr": "açık sistem",
+  "az": "açıq sistem",
+  "body": "rabitədə, xüsusən də ISO/OSI modelində: istifadəçisindən və ya realizasiyasından asılı olmayaraq eyni bir rabitə vasitələrindən və protokollarından istifadə edən qurğuların daxil olduğu kompüter şəbəkəsi. Fərdi aparat vasitələrinə və ya proqram təminatına aid işlədildikdə: üçüncü tərəfin istehsal etdiyi elementləri özünə artırmağa imkan verən sistem. <i>Bax</i>: <sc>OPEN ARCHITECTURE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPEN ARCHITECTURE",
+    "id": "open-architecture"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "open system ~ открытая система ~ açık sistem ~ açıq sistem"
+ },
+ {
+  "id": "open-systems-interconnection-model",
+  "term": "Open Systems Interconnection model",
+  "body": "<i>Bax</i>: <sc>ISO/OSI MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISO/OSI MODEL"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "Open Systems Interconnection model"
+ },
+ {
+  "id": "opentype",
+  "term": "OpenType",
+  "body": "müxtəlif əməliyyat sistemlərinə tətbiq edilmək üçün Microsoft və Adobe şirkətlərinin birgə işləyib hazırladığı, Unicode-kodlaşmasını dəstəkləyən şrift faylı formatı. TrueType ilə müqayisədə <i>OpenType</i> daha çox çapöncəsi hazırlıq imkanlarına malikdir və kiçik fayl ölçüsündə daha çox simvollar yığınını dəstəkləyir. Şrift fayllarının uzantısı <code>.ttf (</code>TrueType əsasındakı şriftlərdə<code>)</code> və ya <code>.otf</code> (PostScript əsasındakı şriftlərdə) olur. Anonsu 1996-cı ildə verilsə də, bitkin versiyası 2002-ci ilin sonunda təqdim olunub. 2005-ci ildə <code>.otf</code> şriftlərinin sayı 10 minə çatıb. Bax: <sc>FONT, TRUETYPE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   },
+   {
+    "type": "see",
+    "text": "TRUETYPE"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "OpenType"
+ },
+ {
+  "id": "openvms",
+  "term": "OpenVMS",
+  "body": "Digital Equipment Corporation şirkəti tərəfindən 1970-ci illərin ikinci yarısında VAX kompüterləri seriyası üçün işlənib hazırlanmış əməliyyat sistemi. İlkin adı VMS olub. Sonradan DEC Alpha və Intel Itanium platformalarına keçirilib. Hazırda Hewlett-Packard şirkətinə məxsusdur. <i>Bax</i>: <sc>OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "figures": [
+   "p549-1"
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "OpenVMS"
+ },
+ {
+  "id": "opera",
+  "term": "Opera",
+  "body": "İnternetdə işləmək üçün veb-brauzer və proqram paketi. 1994-cü ildə Norveçin Telenor şirkətində işlənib hazırlanıb. 1995-ci ildən Opera Software şirkətinə məxsusdur. Yüksək işləmə sürətinə malik <i>Opera</i> brauzeri C++ dilində yazılıb və başlıca vebtexnolo-giyalarla uyuşur. Uzun müddət başqa brauzerlərdən çoxsəhifəli interfeysi və əks olunan sənədlərin böyüdülüb-kiçildilə bilməsi ilə fərqlənirdi; sonradan başqa brauzerlər də bu funksiyalara malik oldu. <i>Bax</i>: <sc>BROWSER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "Opera"
+ },
+ {
+  "id": "operand",
+  "term": "operand",
+  "ru": "операнд",
+  "tr": "işlenen",
+  "az": "operand",
+  "body": "riyazi əməlin və ya kompüter deyiminin obyekti. <i>Operand</i> ya verilənlərdən ibarət ola bilər, ya da diskdə verilənlərin saxlandığı yaddaş sahəsi ola bilər; məsələn, 2+3 hesab əməlində 2 və 3 ədədləri toplama əməlinin <i>operandları</i> olan verilənlərdir. Ancaq assemblerin “MOVE (to) A, (from) B” komandasında A və B <i>operandları</i> yaddaşın iki sahəsini göstərə bilər. <i>Bax</i>: <sc>STATEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "STATEMENT",
+    "id": "statement"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "operand ~ операнд ~ işlenen ~ operand"
+ },
+ {
+  "id": "operating-system",
+  "term": "operating system",
+  "expansion": "OS",
+  "ru": "операционная система, ОС",
+  "tr": "işletim sistemi",
+  "az": "əməliyyat sistemi",
+  "body": "aparat vasitələrinin resurslarının (məsələn, yaddaşın, mərkəzi prosessorun vaxtının, diskdə yerlərin və periferiya qurğularının) paylaşdırılmasına və istifadəsinə cavabdeh olan proqram təminatı; bəzən icra sistemi də adlandırılır. <i>Əməliyyat sistemi</i> tətbiqi proqramların (məsələn, mətn redaktorlarının, elektron cədvəllərin və s.) işini təmin edən əsasdır. Populyar <i>əməliyyat sistemləri</i> bunlardır: MS-DOS, MacOS, OS/2, Windows, Windows NT və UNIX. Əməliyyat sistemləri müxtəlif cür təsnif olunur: biristifadəçili və çoxistifadəçili; birtapşırıqlı və çoxtapşırıqlı; gerçək zamanlı və zaman paylaşımlı; şəbəkə və paylanmış; ümumi təyinatlı və xüsusi. <i>Bax</i>: <sc>APPLICATION, BEOS, CONFIGURATION, DUAL BOOT, GPOS, GUI, KERNEL, LINUX, OS/2, OS-9, REAL-TIME SYSTEM, RESOURCE, RTOS, SCHEDULING, SOFTWARE, SYSTEM CALL, SYSTEM DISK, SYSTEM SOFTWARE, TASK SWITCHING, TIME SHARING, UNIX, WINDOWS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION",
+    "id": "application"
+   },
+   {
+    "type": "see",
+    "text": "BEOS",
+    "id": "beos"
+   },
+   {
+    "type": "see",
+    "text": "CONFIGURATION",
+    "id": "configuration"
+   },
+   {
+    "type": "see",
+    "text": "DUAL BOOT",
+    "id": "dual-boot"
+   },
+   {
+    "type": "see",
+    "text": "GPOS",
+    "id": "gpos"
+   },
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   },
+   {
+    "type": "see",
+    "text": "KERNEL",
+    "id": "kernel"
+   },
+   {
+    "type": "see",
+    "text": "LINUX",
+    "id": "linux"
+   },
+   {
+    "type": "see",
+    "text": "OS/2",
+    "id": "os2"
+   },
+   {
+    "type": "see",
+    "text": "OS-9",
+    "id": "os-9"
+   },
+   {
+    "type": "see",
+    "text": "REAL-TIME SYSTEM",
+    "id": "real-time-system"
+   },
+   {
+    "type": "see",
+    "text": "RESOURCE",
+    "id": "resource"
+   },
+   {
+    "type": "see",
+    "text": "RTOS",
+    "id": "real-time-operating-system"
+   },
+   {
+    "type": "see",
+    "text": "SCHEDULING"
+   },
+   {
+    "type": "see",
+    "text": "SOFTWARE",
+    "id": "software"
+   },
+   {
+    "type": "see",
+    "text": "SYSTEM CALL"
+   },
+   {
+    "type": "see",
+    "text": "SYSTEM DISK",
+    "id": "system-disk"
+   },
+   {
+    "type": "see",
+    "text": "SYSTEM SOFTWARE",
+    "id": "system-software"
+   },
+   {
+    "type": "see",
+    "text": "TASK SWITCHING"
+   },
+   {
+    "type": "see",
+    "text": "TIME SHARING",
+    "id": "time-sharing"
+   },
+   {
+    "type": "see",
+    "text": "UNIX",
+    "id": "unix"
+   },
+   {
+    "type": "see",
+    "text": "WINDOWS",
+    "id": "windows"
+   }
+  ],
+  "page": 548,
+  "pdf_page": 549,
+  "head": "operating system (OS) ~ операционная система, ОС ~ işletim sistemi ~ əməliyyat sistemi"
+ },
+ {
+  "id": "operation-code",
+  "term": "operation code",
+  "expansion": "opcode",
+  "ru": "код операции",
+  "tr": "işlem kodu",
+  "az": "əməliyyat kodu",
+  "body": "maşın dili və ya assembler komandasının, əməliyyat apardığı komandanın tipini (yəni yerinə yetirilən əmliyyat növünü) və verilənlər strukturunu müəyyən edən hissəsi. <i>Bax</i>: <sc>ASSEMBLY LANGUAGE, MACHINE CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSEMBLY LANGUAGE",
+    "id": "assembly-language"
+   },
+   {
+    "type": "see",
+    "text": "MACHINE CODE",
+    "id": "machine-code"
+   }
+  ],
+  "page": 549,
+  "pdf_page": 550,
+  "head": "operation code (opcode) ~ код операции ~ işlem kodu ~ əməliyyat kodu"
+ },
+ {
+  "id": "operations-research",
+  "term": "operations research",
+  "ru": "исследование операций",
+  "tr": "yöneylem araştırması",
+  "az": "əməliyyatların tətqiqi",
+  "body": "biznesdə, idarəetmədə, rəhbərlikdə və başqa sahələrdə analiz və səmərəliliyi yüksəltmək üçün riyazi və elmi yanaşmalardan istifadə olunması. II Dünya müharibəsinin başlanğıcında işlənib hazırlanmış <i>əməliyyatların tətqiqi</i> nəzəriyyəsi ilkin olaraq hərbi əməliyyatların səmərəliliyini artırmaq üçün istifadə olunurdu; sonra bu təcrübə biznes və sənaye sahələrinə də yayıldı. <i>Əməliyyatların tətqiqində</i> kritik yol, statistika, ehtimal nəzəriyyəsi və informasiya nəzəriyyəsinin metodlarından istifadə edilir.",
+  "page": 549,
+  "pdf_page": 550,
+  "head": "operations research ~ исследование операций ~ yöneylem araştırması ~ əməliyyatların tətqiqi"
+ },
+ {
+  "id": "operator",
+  "term": "operator",
+  "ru": "оператор",
+  "tr": "işleç",
+  "az": "operator",
+  "body": "proqramlaşdırmada və tətbiqi proqramlarda: bir və ya daha artıq element üzərində yerinə yetirilən əməliyyatı göstərən işarə və ya başqa simvol; məsələn, hamıya məlum olan toplama və çıxma işarələri (+ və –) riyazi <i>operatorlardır</i>; məntiqi <i>operatorlar</i>, yəni VƏ (AND), VƏYA (OR), DEYİL (NOT) və başqaları proqramlara doğru və ya yalan nəticələr verən ifadələri qiymətlən dir məyə imkan verir, konkatenasiya (ardarda bağlama) <i>operatorları</i> mətnin sətirlərini, faylları və başqa belə elementləri birləşdirir; məsələn, çox zaman konkatenasiya (<sc>CONCATENATE</sc>) <i>operatoru</i> olaraq ampersand (&amp;) işarəsindən istifadə olunur:\n<code>“Bütöv” &amp; “Azərbaycan”</code>\nifadəsi\n<code>“Bütöv Azərbaycan”</code>\nsətrini verəcək. <i>Bax</i>: <sc>BINARY, UNARY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY",
+    "id": "binary"
+   },
+   {
+    "type": "see",
+    "text": "UNARY",
+    "id": "unary"
+   }
+  ],
+  "page": 549,
+  "pdf_page": 550,
+  "head": "operator ~ оператор ~ işleç ~ operator"
+ },
+ {
+  "id": "operator-associativity",
+  "term": "operator associativity",
+  "ru": "ассоциативность оператора",
+  "tr": "işleç birleşimi",
+  "az": "operatorun assosiativliyi",
+  "body": "proqramlaşdırmada: ifadədə qonşu operatorlar eyni öncəliyə (prioritetə) malik olduqda ifadənin hesablama ardıcıllığını müəyyənləşdirən xarakteristika. İki hal mövcuddur: soldan sağa və sağdan sola. Əksər <i>operatorun assosiativliyi</i> soldan sağadır. Toplama və çıxma üçün <i>assosiativliyi</i> soldan sağa olan proqramlaşdırma dilində “<code>7–4+1</code>” ifadəsi “<code>(7-4)+1</code>” deməkdir ki, nəticə 4-ə bərabərdir. Toplama və çıxma üçün <i>assosiativliyi</i> sağdan sola olan proqramlaşdırma dilində həmin ifadə “<code>7–(4+1</code>”i bildirir ki, bunun da nəticəsi 2 olur. <i>Bax</i>: <sc>EXPRESSION, OPERATOR PRECEDENCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPRESSION",
+    "id": "expression"
+   },
+   {
+    "type": "see",
+    "text": "OPERATOR PRECEDENCE",
+    "id": "operator-precedence"
+   }
+  ],
+  "page": 549,
+  "pdf_page": 550,
+  "head": "operator associativity ~ ассоциативность оператора ~ işleç birleşimi ~ operatorun assosiativliyi"
+ },
+ {
+  "id": "operator-overloading",
+  "term": "operator overloading",
+  "ru": "перегрузка оператора",
+  "tr": "işleçin aşırı yüklenmesi",
+  "az": "operatorun aşırı yüklənməsi",
+  "body": "icra olunan əməliyyatın verilənlərin (operandların) tipindən asılı olaraq dəyişilə bilməsi üçün bir operatora birdən artıq funksiyanın təyin olunması; məsələn, * operatoru tam ədədlər və sürüşkən nöqtəli qiymətlər üçün vurmanı təyin edə bilər, ancaq vektorlar üçün o, vektor hasilini, ədəd-vektor kombinasiyası üçünsə skalyar hasili təyin edə bilər. Bəzi dillər (məsələn, Ada və C++ dilləri) <i>operatorun aşırı yüklənməsi</i> imkanına malikdir. <i>Bax</i>: <sc>FUNCTION OVERLOADING, OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION OVERLOADING",
+    "id": "function-overloading"
+   },
+   {
+    "type": "see",
+    "text": "OPERATOR",
+    "id": "operator"
+   }
+  ],
+  "page": 549,
+  "pdf_page": 550,
+  "head": "operator overloading ~ перегрузка оператора ~ işleçin aşırı yüklenmesi ~ operatorun aşırı yüklənməsi"
+ },
+ {
+  "id": "operator-precedence",
+  "term": "operator precedence",
+  "ru": "приоритет оператора",
+  "tr": "işleç önceliği",
+  "az": "operatorun öncəliyi",
+  "body": "ifadənin yerinə yetirilməsi (hesablanması) zamanı operatorların birinciliyi. Mötərizələr olmadıqda öncə daha yüksək <i>öncəliyi</i> olan operatorlar yerinə yetirilir. <i>Operatorların öncəliyi</i>, adətən, elə qoyulur ki, ifadə intuitiv oxunur; məsələn, proqramlaşdırma dillərinin çoxunda vurma <i>operatorunun öncəliyi</i> toplama operatorundan daha yüksək olur. Bu hal zəmanət verir ki, “<code>3+2*4</code>” tipli ifadənin nəticəsi 11 olsun. (Əgər toplama vurmaya nisbətən daha yüksək <i>öncəlikli</i> olsaydı, həmin ifadənin nəticəsi 20 olardı.) Bəzi proqramlaşdırma dilləri, məsələn, Prolog <i>operatorların öncəliyini</i> istənilən qaydada korrektə etməyə imkan verir. <i>Bax</i>: <sc>EXPRESSION, OPERATOR, OPERATOR ASSOCIATIVITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXPRESSION",
+    "id": "expression"
+   },
+   {
+    "type": "see",
+    "text": "OPERATOR",
+    "id": "operator"
+   },
+   {
+    "type": "see",
+    "text": "OPERATOR ASSOCIATIVITY",
+    "id": "operator-associativity"
+   }
+  ],
+  "page": 550,
+  "pdf_page": 551,
+  "head": "operator precedence ~ приоритет оператора ~ işleç önceliği ~ operatorun öncəliyi"
+ },
+ {
+  "id": "optical-character-recognition",
+  "term": "optical character recognition",
+  "expansion": "OCR",
+  "ru": "оптическое распознавание символов",
+  "tr": "optik karakter tanıma",
+  "az": "simvolların optik tanınması",
+  "body": "çap simvollarının araşdırılması, qiymətinin aydınlaşdırılması və kompüterin başa düşdüyü şəkildə göstərilməsi üçün onun formasının müəyyən olunması prosesi. Skaner və ya oxuyucu qurğu müəyyənləşdirdiyi formanı kompüter mətninə çevirmək üçün həmin formanı simvolların mövcud örnəklər toplusundakı simvollarla tutuşdurur və onu “tanıyır”. <i>OCR</i> xüsusi oxuma qurğuları tərəfindən yerinə yetirilir, ancaq tez-tez adi optik skanerlərdən və xüsusi proqram təminatından da istifadə olunur. <i>Tut</i>: <sc>MAGNETICINK CHARACTER RECOGNITION</sc>; <i>Bax</i>: <sc>CHARACTER RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MAGNETICINK CHARACTER RECOGNITION"
+   },
+   {
+    "type": "see",
+    "text": "CHARACTER RECOGNITION",
+    "id": "character-recognition"
+   }
+  ],
+  "page": 550,
+  "pdf_page": 551,
+  "head": "optical character recognition (OCR) ~ оптическое распознавание символов ~ optik karakter tanıma ~ simvolların optik tanınması"
+ },
+ {
+  "id": "optical-communication",
+  "term": "optical communication",
+  "ru": "оптическая связь",
+  "tr": "optik iletişim",
+  "az": "optik rabitə",
+  "body": "danışığın, verilənlərin, görüntünün və ya səsin verilməsi və alınması üçün işıqdan və onun ötürülməsi texnologiyasından (məsələn, optik fiberdən və lazerdən) istifadə olunması.",
+  "page": 550,
+  "pdf_page": 551,
+  "head": "optical communication ~ оптическая связь ~ optik iletişim ~ optik rabitə"
+ },
+ {
+  "id": "optical-disk",
+  "term": "optical disk",
+  "ru": "оптический диск",
+  "tr": "optik disk",
+  "az": "optik disk",
+  "body": "<i>Bax</i>: <sc>COMPACT DISC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPACT DISC",
+    "id": "compact-disc"
+   }
+  ],
+  "page": 550,
+  "pdf_page": 551,
+  "head": "optical disk ~ оптический диск ~ optik disk ~ optik disk"
+ },
+ {
+  "id": "optical-fiber",
+  "term": "optical fiber",
+  "ru": "оптоволокно",
+  "tr": "optik lif",
+  "az": "optik lif (fiber)",
+  "body": "optik siqnalları ötürmək üçün istifadə olunan şəffaf materiallı nazik tel. <i>Optik liflər</i> xüsusi növ şüşədən və plastik kütlədən hazırlanır; onlar elə düzəldilir ki, bir ucundan buraxılan işıq şüası lifin içərisi ilə hərəkət etdikcə onun daxili səthlərindən əks olunmaqla orada qalacaq. <i>Optik liflər</i> baha deyil, yığcam və yüngüldür, çox zaman bir kabeldə yüzlərlə <i>optik lif</i> qablaşdırılır. <i>Bax</i>: <sc>FIBER OPTICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FIBER OPTICS",
+    "id": "fiber-optics"
+   }
+  ],
+  "figures": [
+   "O-07"
+  ],
+  "page": 550,
+  "pdf_page": 551,
+  "head": "optical fiber ~ оптоволокно ~ optik lif ~ optik lif (fiber)"
+ },
+ {
+  "id": "optical-mouse",
+  "term": "optical mouse",
+  "ru": "оптическая мышь",
+  "tr": "optik fare",
+  "az": "optik siçan",
+  "body": "siçanın yerdəyişməsini göstərmək (indikasiya etmək) üçün bir cüt işıq dioddan və xüsusi əksetdirici torlu səthdən istifadə edən siçan növü. İki indikator fərqli rənglərdə olur, <i>optik siçanın</i> üzərində hərəkət etdiyi xüsusi əksetdirici səth isə bir rəng şaquli və digəri üfüqi xətlər üçün olmaqla həmin rənglərli tora malik olur. Rəngli işıq indikatorlar özü rəngdə olan xəttin üstündən keçəndə işıq diodlarla birləşmiş işıq detektorlar hərəkət istiqamətini göstərməklə buna reaksiya verir. <i>Tut</i>: <sc>MECHANICAL MOUSE, OPTOMECHANICAL MOUSE</sc>; <i>Bax</i>: <sc>MOUSE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MECHANICAL MOUSE",
+    "id": "mechanical-mouse"
+   },
+   {
+    "type": "compare",
+    "text": "OPTOMECHANICAL MOUSE",
+    "id": "optomechanical-mouse"
+   },
+   {
+    "type": "see",
+    "text": "MOUSE",
+    "id": "mouse"
+   }
+  ],
+  "page": 550,
+  "pdf_page": 551,
+  "head": "optical mouse ~ оптическая мышь ~ optik fare ~ optik siçan"
+ },
+ {
+  "id": "optical-reader",
+  "term": "optical reader",
+  "ru": "оптическое считывающее устройство",
+  "tr": "optik okuyucu",
+  "az": "optik oxuyucu",
+  "body": "kağızda çap olunmuş mətni oxuyan və səhifədəki açıq və tünd nöqtələri aşkarlayıb simvolların optik tanınması üsullarını tətbiq edən qurğu. <i>Bax</i>: <sc>OPTICAL CHARACTER RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPTICAL CHARACTER RECOGNITION",
+    "id": "optical-character-recognition"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optical reader ~ оптическое считывающее устройство ~ optik okuyucu ~ optik oxuyucu"
+ },
+ {
+  "id": "optical-recognition",
+  "term": "optical recognition",
+  "body": "<i>Bax</i>: <sc>OPTICAL CHARACTER RECOGNITION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPTICAL CHARACTER RECOGNITION",
+    "id": "optical-character-recognition"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optical recognition"
+ },
+ {
+  "id": "optical-scanner",
+  "term": "optical scanner",
+  "ru": "оптический сканер",
+  "tr": "optik tarayıcı",
+  "az": "optik skaner",
+  "body": "kağızda və ya başqa daşıyıcıda olanları xüsusi proqram təminatının (məsələn, qrafikanın oxunması və ya simvolların optik tanınması) köməyi ilə oxuyaraq açıq və tünd (və ya rəngli) nöqtələr yığınını rəqəmli siqnala çevirən daxiletmə qurğusu. Quruluş özəlliklərinə görə <i>skanerlərin</i> bir neçə növünü fərqləndirirlər: planşet skanerlər (<sc>FLATBED SCANNER</sc>), səhifə skanerləri (<sc>PAGE SCANNER</sc>), slayd skanerləri (<sc>SLIDE SCANNER</sc>), əl skanerləri (<sc>HANDHELD SCANNER</sc>). Ən çox yayılmış növü planşet <i>skanerlərdir</i> ki, orada darayıcı qurğu tərpənməz sənəd boyunca hərəkət edir. <i>Skanerlər</i> adi faksimile aparatlarında olduğu kimi, baxdıqları kağızı tərpənməz baxış mexanizmi üzəri ilə hərəkət etdirə də bilər. Bəzi xüsusi <i>skanerlər</i> videosiqnalı proqram təminatı vasitəsilə emal olunmaq üçün rəqəmli siqnala çevirən standart videokamera ilə də işləyir. Əl <i>skanerləri</i> də çox tanınır; belə adlanmalarına səbəb istifadəçinin onları əllə tutaraq sənədin üzəriylə hərəkət etdirməsidir. Əl <i>skanerləri</i> ucuz olsa da, onların baxış zonasının eni məhdud olur. <i>Bax</i>: <sc>BARCODE SCANNER, OPTICAL CHARACTER RECOGNITION, OPTICAL READER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BARCODE SCANNER",
+    "id": "barcode-scanner"
+   },
+   {
+    "type": "see",
+    "text": "OPTICAL CHARACTER RECOGNITION",
+    "id": "optical-character-recognition"
+   },
+   {
+    "type": "see",
+    "text": "OPTICAL READER",
+    "id": "optical-reader"
+   }
+  ],
+  "figures": [
+   "O-08"
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optical scanner ~ оптический сканер ~ optik tarayıcı ~ optik skaner"
+ },
+ {
+  "id": "optimization",
+  "term": "optimization",
+  "ru": "оптимизация",
+  "tr": "en iyileme",
+  "az": "optimallaşdırma",
+  "body": "proqramlaşdırmada: verilənlər strukturunu, alqoritmi və göstərişlər (komandalar) ardıcıllığını seçmək və qurmaq hesabına proqramın səmərəliliyinin yüksəldilməsi prosesi. Həmçinin səmərəli icra kodunu yaradan kompilyatorun və ya assemblerin iş prosesi. <i>Bax</i>: <sc>OPTIMIZING COMPILER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPTIMIZING COMPILER",
+    "id": "optimizing-compiler"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optimization ~ оптимизация ~ en iyileme ~ optimallaşdırma"
+ },
+ {
+  "id": "optimizing-compiler",
+  "term": "optimizing compiler",
+  "ru": "оптимизирующий компилятор",
+  "tr": "en iyileyen derleyici",
+  "az": "optimallaşdırıcı kompilyator",
+  "body": "daha səmərəli (qısa və/və ya sürətli) göstərişlər ardıcıllığı yaratmaq məqsədilə öz yaratdığı kodu (assembler və ya maşın kodunu) təhlil edən kompilyator. <i>Bax</i>: <sc>OPTIMIZATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPTIMIZATION",
+    "id": "optimization"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optimizing compiler ~ оптимизирующий компилятор ~ en iyileyen derleyici ~ optimallaşdırıcı kompilyator"
+ },
+ {
+  "id": "optional-hyphen",
+  "term": "optional hyphen",
+  "body": "vacib olmayan (“könüllü”) defis. <i>Bax</i>: <sc>HYPHEN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPHEN",
+    "id": "hyphen"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optional hyphen"
+ },
+ {
+  "id": "option-buttons",
+  "term": "option buttons",
+  "ru": "кнопка выбора",
+  "tr": "seçenek düğmeleri",
+  "az": "seçim düymələri",
+  "body": "<i>Bax</i>: <sc>RADIO BUTTON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RADIO BUTTON",
+    "id": "radio-button"
+   }
+  ],
+  "page": 551,
+  "pdf_page": 552,
+  "head": "option buttons ~ кнопка выбора ~ seçenek düğmeleri ~ seçim düymələri"
+ },
+ {
+  "id": "optoelectronics",
+  "term": "optoelectronics",
+  "ru": "оптоэлектроника",
+  "tr": "optoelektronik",
+  "az": "optoelektronika",
+  "body": "elektronikanın işığın xassələrini və hərəkətini (davranışını) öyrənən sahəsi; elektromaqnit şüalanmasını elektromaqnit spektrinin infraqırmızı, görünən və ultrabənövşəyi hissəsinə generasiya edən, oxuyan, ötürən və modulyasiya edən elektron qurğularla məşğul olur.",
+  "page": 551,
+  "pdf_page": 552,
+  "head": "optoelectronics ~ оптоэлектроника ~ optoelektronik ~ optoelektronika"
+ },
+ {
+  "id": "optomechanical-mouse",
+  "term": "optomechanical mouse",
+  "ru": "оптико-механическая мышь",
+  "tr": "optik-mekanik fare",
+  "az": "optik-mexaniki siçan",
+  "body": "optik və mexaniki qurğuların kombinasiyasının köməyi ilə hərəkətinin istiqamət siqnallarına çevrildiyi siçan konstruksiyası. Optik hissədə işıq-diod və verici cütlükləri olur; mexaniki hissə cərəyankəsici dəlikləri olan fırlanan təkərciklərdən ibarət olur. Siçan hərəkət etdikdə təkərcik dönür və işıq-diodlardan gələn işıq ya dəlikdən keçərək işıq vericisinə düşür, ya da təkərciyin şəffaf olmayan hissələri tərəfindən bloklanır (qarşısı alınır). İşığın bu dəyişiklikləri verici cütlüklər tərəfindən aşkarlanır və nisbi hərəkət siqnalları kimi interpretasiya olunur. Vericilər fazaca bir-birinə nəzərən azacıq yerini dəyişdiyindən hərəkətin istiqaməti hansı vericinin ilk olaraq indikatorla kontaktı bərpa etməsinə görə müəyyənləşir. <i>Optik-mexaniki siçanda</i> mexaniki hissələrin əvəzinə optik qurğular istifadə edildiyindən o, çox az-az təmir olunur, ancaq onun işləməsi üçün xüsusi səth (örtük) tələb olunur. <i>Tut</i>: <sc>MECHANICAL MOUSE, OPTICAL MOUSE</sc>; <i>Bax</i>: <sc>MOUSE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MECHANICAL MOUSE",
+    "id": "mechanical-mouse"
+   },
+   {
+    "type": "compare",
+    "text": "OPTICAL MOUSE",
+    "id": "optical-mouse"
+   },
+   {
+    "type": "see",
+    "text": "MOUSE",
+    "id": "mouse"
+   }
+  ],
+  "figures": [
+   "O-09"
+  ],
+  "page": 552,
+  "pdf_page": 553,
+  "head": "optomechanical mouse ~ оптико-механическая мышь ~ optik-mekanik fare ~ optik-mexaniki siçan"
+ },
+ {
+  "id": "or",
+  "term": "OR",
+  "ru": "ИЛИ",
+  "tr": "VEYA",
+  "az": "VƏYA",
+  "body": "iki biti (0, 1) və ya iki Bul qiymətini (yalan, doğru) birləşdirən məntiqi operator; əgər bir, yaxud hər iki qiymət 1-dirsə (doğrudursa), onda nəticə 1 (doğru) olur.",
+  "figures": [
+   "O-10"
+  ],
+  "page": 552,
+  "pdf_page": 553,
+  "head": "OR ~ ИЛИ ~ VEYA ~ VƏYA"
+ },
+ {
+  "id": "oracle-corporation",
+  "term": "Oracle Corporation",
+  "body": "ən güclü verilənlər bazasının idarəolunması sistemlərini işləyib hazırlayan ən iri şirkətlərdən biri. 1977-ci ildə ABŞ-da yaranıb və bütün dünyada 145-dən artıq bölməsi, 100 mindən artıq işçisi var. Proqram təminatı sahəsində əldə etdiyi gəlirə görə Microsoft-dan sonra ikinci şirkətdir. Veb-ünvanı: <i>http://www.oracle.com</i>. <i>Bax</i>: <sc>DBMS, ORACLE DATABASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   },
+   {
+    "type": "see",
+    "text": "ORACLE DATABASE",
+    "id": "oracle-database"
+   }
+  ],
+  "figures": [
+   "p553-3"
+  ],
+  "page": 552,
+  "pdf_page": 553,
+  "head": "Oracle Corporation"
+ },
+ {
+  "id": "oracle-database",
+  "term": "Oracle Database",
+  "aliases": [
+   "Oracle RDBMS"
+  ],
+  "body": "Oracle şirkətinin relyasiyalı verilənlər bazasının idarəolunması sistemi (<sc>RDBMS</sc>). <i>Bax</i>: <sc>DBMS.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DBMS",
+    "id": "database-management-system"
+   }
+  ],
+  "page": 552,
+  "pdf_page": 553,
+  "head": "Oracle Database (= Oracle RDBMS)"
+ },
+ {
+  "id": "orange-book",
+  "term": "Orange Book",
+  "ru": "“Оранжевая книга”",
+  "tr": "Turuncu Kitap",
+  "az": "“Narıncı Kitab”",
+  "body": "“Sarı kitab” formatının genişlənməsi olan və kompakt-diskə çoxseanslı yazma imkanını nəzərdə tutan format. <i>Bax</i>: <sc>GREEN BOOK, RED BOOK, WHITE BOOK, YELLOW BOOK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GREEN BOOK",
+    "id": "green-book"
+   },
+   {
+    "type": "see",
+    "text": "RED BOOK",
+    "id": "red-book"
+   },
+   {
+    "type": "see",
+    "text": "WHITE BOOK"
+   },
+   {
+    "type": "see",
+    "text": "YELLOW BOOK",
+    "id": "yellow-book"
+   }
+  ],
+  "page": 552,
+  "pdf_page": 553,
+  "head": "Orange Book ~ “Оранжевая книга” ~ Turuncu Kitap ~ “Narıncı Kitab”"
+ },
+ {
+  "id": "order",
+  "term": "order",
+  "ru": "Порядок",
+  "tr": "sıra",
+  "az": "sıra",
+  "head_sense": 1,
+  "body": "müəyyən hərfi (əlifba üzrə) və ya ədədi ardıcıllıqla yerləşmə; bu qayda ilə yaradılmış ardıcıllığın tipi də belə adlanır. Hesablamada <i>sıra</i> anlayışının iki əlaqəli, ancaq azca fərqli mənası var. Hesablama yerinə yetirilərkən <i>sıra</i> hesab əməllərinin yerinə yetirilmə ardıcıllığını göstərir, məsələn, vurma və bölmə əməlləri toplama və çıxmadan qabaq yerinə yetirilir. Bu hesablama <i>sırası</i> proqrama, yaxud proqramlaşdırma dillərinə də daxil edilib və mötərizələrin köməyi ilə dəyişdirilə bilər. <b>2. Разряд</b> ~ <b>sıra</b> ~ <b>mərtəbə</b> – ədədlər və ya 2-baytlıq informasiya qruplarında: rəqəmlərin və ya baytların nisbi qiymətlərini göstərmək üçün istifadə olunan termin; yuxarı <i>mərtəbə</i> böyük (adətən, ən sol) rəqəmə və ya bayta, aşağı <i>mərtəbə</i> isə ən kiçik (adətən, ən sağ) rəqəmə və ya bayta aid olur. <b>3. Порядок</b> ~ <b>sıra</b> ~ <b>tərtib</b> – verilənlər bazasında olan sahələrin sayı; məsələn, beşinci <i>tərtib</i> verilənlər bazasında hər bir yazıda verilənləri saxlamaq üçün beş sahə olur.",
+  "page": 553,
+  "pdf_page": 554,
+  "head": "order ~ 1. Порядок ~ sıra ~ sıra"
+ },
+ {
+  "id": "ordinal-number",
+  "term": "ordinal number",
+  "ru": "порядковый номер",
+  "tr": "sıra sayısı",
+  "az": "sıra nömrəsi",
+  "body": "nizamlanmış elementlər ardıcıllığında mövqeyi göstərən ədəd, məsələn, 10-cu və ya 27-ci <i>sıra nömrəsi</i>. <i>Tut</i>: <sc>CARDINAL NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CARDINAL NUMBER",
+    "id": "cardinal-number"
+   }
+  ],
+  "page": 553,
+  "pdf_page": 554,
+  "head": "ordinal number ~ порядковый номер ~ sıra sayısı ~ sıra nömrəsi"
+ },
+ {
+  "id": "org",
+  "term": ".org",
+  "body": "yuxarı səviyyəli ümumi domen. Əvvəlcə başqa domenlərin meyarına uyğun gəlməyən qeyri-kommer-siya qurumları üçün nəzərdə tutulmuş yuxarı səviyyəli ilk domenlərdən biri idi. İndi məhdudiyyətsiz istifadə olunur və İnternetdə geniş yayılıb. ICANN-ın qərarı ilə 1 yanvar 1985-ci ildən istifadədədir.",
+  "page": 553,
+  "pdf_page": 554,
+  "head": ".org"
+ },
+ {
+  "id": "or-gate",
+  "term": "OR gate",
+  "body": "<i>Bax</i>: <sc>OR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OR",
+    "id": "or"
+   }
+  ],
+  "page": 553,
+  "pdf_page": 554,
+  "head": "OR gate"
+ },
+ {
+  "id": "orientation",
+  "term": "orientation",
+  "ru": "ориентация",
+  "tr": "yönelim, yönlendirme",
+  "az": "yön, istiqamət",
+  "body": "<i>Bax</i>: <sc>LANDSCAPE MODE, PORTRAIT MODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LANDSCAPE MODE",
+    "id": "landscape-mode"
+   },
+   {
+    "type": "see",
+    "text": "PORTRAIT MODE",
+    "id": "portrait-mode"
+   }
+  ],
+  "page": 553,
+  "pdf_page": 554,
+  "head": "orientation ~ ориентация ~ yönelim, yönlendirme ~ yön, istiqamət"
+ },
+ {
+  "id": "original-equipment-manufacturer",
+  "term": "original equipment manufacturer",
+  "expansion": "OEM",
+  "ru": "изготовитель комплектного оборудования",
+  "tr": "özgün araç üreticisi (ÖAÜ)",
+  "az": "orijinal avadanlıq istehsalçısı",
+  "body": "aparat təminatının müstəqil istehsalçısı. Kompüterlərin və onlarla bağlı avadanlıqların yaradılması zamanı istehsalçılar, adətən, komponentləri kənar orijinal avadanlıq istehsalçılarından alıb öz avadanlıqlarına inteqrasiya edirlər.",
+  "page": 553,
+  "pdf_page": 554,
+  "head": "original equipment manufacturer (OEM) ~ изготовитель комплектного оборудования ~ özgün araç üreticisi (ÖAÜ) ~ orijinal avadanlıq istehsalçısı"
+ },
+ {
+  "id": "orphan",
+  "term": "orphan",
+  "ru": "висячая строка",
+  "tr": "tek satır",
+  "az": "yalqız sətir, “yetim” sətir",
+  "body": "<b>1.</b> Paraqrafın, səhifənin və ya mətn sütununun aşağısında tək qalan birinci sətri, yaxud səhifənin və ya mətn sütununun yuxarısında tək qalan sonuncu sətri. <i>Yalqız sətirlər</i> çox pis görünür və buna görə də arzuolunmazdır. Çap sənədində belə sətrin olması səhəfələnmənin düzgün aparılmadığını göstərir. <i>Tut</i>: <sc>WIDOW</sc>. <b>2.</b> İstehsalçısı tərəfindən uzun müddət dəstəklənməyən, yaxud istehsalçısı biznesdən uzaqlaşmış məhsul, o cümlədən kompüter məhsulu; məsələn, Amiga indi <i>“yetim”</i> kompüterdir.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "WIDOW",
+    "id": "widow"
+   }
+  ],
+  "figures": [
+   "O-11"
+  ],
+  "page": 553,
+  "pdf_page": 554,
+  "head": "orphan ~ висячая строка ~ tek satır ~ yalqız sətir, “yetim” sətir"
+ },
+ {
+  "id": "orthogonal",
+  "term": "orthogonal",
+  "ru": "ортогональный, прямоугольный",
+  "tr": "ortogonal, dikgen",
+  "az": "ortoqonal, düzbucaqlı",
+  "body": "<b>1.</b> Düz bucaq altında görüşmə; məsələn, üçölçülü fəzada <i>x</i> oxu (<sc>X-AXIS</sc>), <i>y</i> oxu (<sc>Y-AXIS</sc>) və <i>z</i> oxu (<sc>Z-AXIS</sc>) <i>ortoqonaldır</i>. Düzbucaqlı qutunun tilləri <i>ortoqonaldır</i>. <b>2.</b> Bütün kombinasiyalarda istifadə oluna bilən; məsələn, əgər ölçü və rəng obyektin <i>ortoqonal</i> atributlarıdırsa, istənilən rəng ilə istənilən ölçü birləşdirilə (əlaqələndirilə) bilər. <i>Ortoqonallıq</i> ALGOL və bir sıra proqramlaşdırma dillərinin layihələndirilməsində mühüm məqsədlərdən biri olub; məsələn, əgər dildə həm massivlər, həm də göstəricilər varsa, <i>ortoqonallıq</i> naminə massivlər massivinin (<sc>ARRAYS OF ARRAYS</sc>), göstəricilər massivinin (<sc>ARRAYS OF POINTERS</sc>), massivlərə göstəricilərin (<sc>POINTERS TO ARRAYS</sc>) və göstəricilərə göstəricilərin (<sc>POINTERS TO POINTERS</sc>) olması da vacibdir.",
+  "page": 553,
+  "pdf_page": 554,
+  "head": "orthogonal ~ ортогональный, прямоугольный ~ ortogonal, dikgen ~ ortoqonal, düzbucaqlı"
+ },
+ {
+  "id": "os",
+  "term": "OS",
+  "body": "<i>Bax</i>: <sc>OPERATING SYSTEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   }
+  ],
+  "figures": [
+   "p555-1"
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "OS"
+ },
+ {
+  "id": "os2",
+  "term": "OS/2",
+  "body": "Intel 80286, 80386, i486 və Pentium prosessorlarına əsaslanan fərdi kompüterlər üçün çoxtapşırıqlı əməliyyat sistemi; qorunma rejimini, virtual yaddaşı dəstəkləyir. <i>OS/2</i> xüsusi seansda MS-DOS üçün olan tətbiqi proqramların əksəriyyətini yerinə yetirə bilər və bütün MS-DOS disklərini oxuya bilər. <i>OS/2</i>-nin önəmli altsistemi Presentation Manager qrafik istifadəçi interfeysini, LAN Manager isə şəbəkələrlə iş vasitələrini təmin edir. <i>OS/2</i> ilkin olaraq Microsoft və IBM-in birgə layihəsi idi, indi isə IBM-in məhsuludur. <i>Bax</i>: <sc>OPERATING SYSTEM, PROTECTED MODE, VIRTUAL MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "PROTECTED MODE",
+    "id": "protected-mode"
+   },
+   {
+    "type": "see",
+    "text": "VIRTUAL MEMORY",
+    "id": "virtual-memory"
+   }
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "OS/2"
+ },
+ {
+  "id": "os360",
+  "term": "OS/360",
+  "expansion": "IBM System/360 Operating System",
+  "body": "IBM firmasının System/360 meynfreymləri üçün 1964-cü ildən başlayaraq işləyib hazırladığı əməliyyat sistemləri qrupu. Bu maşınlar üçün tətbiq olunan başqa əməliyyat sistemi DOS/360 idi.",
+  "page": 554,
+  "pdf_page": 555,
+  "head": "OS/360 (IBM System/360 Operating System)"
+ },
+ {
+  "id": "os-9",
+  "term": "OS-9",
+  "body": "Microware Corporation şirkəti tərəfindən işlənib hazırlanmış gerçək zamanlı əməliyyat sistemi. <i>Bax</i>: <sc>OPERATING SYSTEM, REAL-TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "REAL-TIME",
+    "id": "real-time"
+   }
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "OS-9"
+ },
+ {
+  "id": "oscillation",
+  "term": "oscillation",
+  "ru": "колебание",
+  "tr": "salınım",
+  "az": "titrəmə, rəqs (etmə)",
+  "body": "ixtiyari dönəmli (periodik) dəyişmə və ya variasiya. Saatın kəfkirinin yellənən hərəkəti, kamertonun vibrasiyası <i>rəqsdir</i>. Elektronikada: periodik dəyişilən elektrik siqnalı; məsələn, Azərbaycanda məişət şəbəkəsində dəyişən elektrik cərəyanı 50 Hs tezliyi ilə (ABŞ-da 60 Hs) <i>rəqs edir</i>.",
+  "page": 554,
+  "pdf_page": 555,
+  "head": "oscillation ~ колебание ~ salınım ~ titrəmə, rəqs (etmə)"
+ },
+ {
+  "id": "oscillator",
+  "term": "oscillator",
+  "ru": "генератор, осциллятор",
+  "tr": "osilatör, salıngaç",
+  "az": "ossilyator, generator",
+  "body": "idarəolunan tezlikli periodik çıxış siqnalı hasil edən elektron sxem. <i>Ossilyatorlar</i> sabit və ya korrektə olunan çıxış siqnalı təmin edən elektron sxemlərin önəmli tipidir. Bəzi <i>generatorlar</i> siqnalın dayanıqlı tezliyini yaratmaq üçün kvars kristalından istifadə edir. Fərdi kompüterlərdə <i>generatorlar</i> sistem saatlarının sabit tezliyini (adətən, 1-50 MHs aralığında) təmin etməyə xidmət edir. <i>Bax</i>: <sc>CLOCK (1).</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLOCK (1)",
+    "id": "clock"
+   }
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "oscillator ~ генератор, осциллятор ~ osilatör, salıngaç ~ ossilyator, generator"
+ },
+ {
+  "id": "oscilloscope",
+  "term": "oscilloscope",
+  "expansion": "cathode-ray oscilloscope, scope",
+  "ru": "осциллограф",
+  "tr": "osiloskop, salınım ölçer",
+  "az": "ossiloskop",
+  "body": "elektrik siqnalını əyani göstərən sınaq və ölçü cihazı. Çox zaman <i>ossiloskoplardan</i> gərginliyin zamandan asılılığını göstərmək üçün istifadə olunur. Elektron-şüa <i>ossiloskopun</i> katod-şüa borusunun ekranının eni boyunca hərəkət edərək ekranda işıq ləkələri yaradır; hərəkət sürəti korrektə oluna da bilər. Ölçülən siqnal şüanın şaquli yerdəyişməsini idarə edir: müsbət gərginlik yuxarıya, mənfi gərginlik isə aşağıya əyilməyə səbəb olur.",
+  "page": 554,
+  "pdf_page": 555,
+  "head": "oscilloscope (cathode-ray oscilloscope, scope) ~ осциллограф ~ osiloskop, salınım ölçer ~ ossiloskop"
+ },
+ {
+  "id": "osi",
+  "term": "OSI",
+  "body": "<b>1.</b> <i>Bax</i>: <sc>ISO/OSI MODEL</sc>. <b>2.</b> <i>Bax</i>: <sc>OPEN SOURCE INITIATIVE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISO/OSI MODEL"
+   },
+   {
+    "type": "see",
+    "text": "OPEN SOURCE INITIATIVE",
+    "id": "open-source-initiative"
+   }
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "OSI"
+ },
+ {
+  "id": "outdent",
+  "term": "outdent",
+  "ru": "выступ",
+  "tr": "çıkıntı",
+  "az": "çıxıntı",
+  "body": "abzasın birinci sətrinin onun qalan mətninə nəzərən sola sürüşməsi. <i>Tut</i>: <sc>INDENT</sc>; <i>Sin</i>: <sc>HANGING INDENT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INDENT",
+    "id": "indent"
+   },
+   {
+    "type": "synonym",
+    "text": "HANGING INDENT",
+    "id": "hanging-indent"
+   }
+  ],
+  "figures": [
+   "O-12"
+  ],
+  "page": 554,
+  "pdf_page": 555,
+  "head": "outdent ~ выступ ~ çıkıntı ~ çıxıntı"
+ },
+ {
+  "id": "outer-join",
+  "term": "outer join",
+  "ru": "внешнее соединение",
+  "tr": "dış birleştirme",
+  "az": "xarici birləşdirmə",
+  "body": "verilənlər bazalarının idarəolunmasında: relyasiya cəbrinin deyimi. <i>Xarici birləşdirmə</i> genişləndirilmiş birləşmə əməlini yerinə yetirir ki, nəticədə bir cədvəlin ikinci cədvəldə dublikatı olmayan sətirləri sıfır qiymətlərlə birləşmiş yekun cədvələ daxil edilir; məsələn, SİFARİŞÇİ və MAL cədvəlləri üçün <i>xarici birləşdirmə</i> nəticədə heç bir mal sifariş etməmiş (mal sütunlarının qiyməti sıfır olan) sifarişçinin adı olan sətirlər və heç bir sifarişçi tərəfindən sifariş olunmamış (sifarişçi sütunlarının qiyməti sıfır olan) malların adı olan sətirləri yaradacaq; təbii ki, hansı sifarişçinin hansı malları sifariş etdiyini göstərən sətirlər (daxili birləşdirmə) istisna olunmaqla. <i>Tut</i>: <sc>INNER JOIN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INNER JOIN",
+    "id": "inner-join"
+   }
+  ],
+  "page": 555,
+  "pdf_page": 556,
+  "head": "outer join ~ внешнее соединение ~ dış birleştirme ~ xarici birləşdirmə"
+ },
+ {
+  "id": "outline",
+  "term": "outline",
+  "ru": "Контур, очертание, эскиз",
+  "tr": "çerçeve, ana çizgiler, dış çizgi",
+  "az": "çevrə, kontur",
+  "head_sense": 1,
+  "body": "obyektin yalnız qıraqlarını göstərən qrafik görüntü. <b>2. Схема</b>, <b>план</b>, <b>конспект</b> ~ <b>özet</b> ~ <b>konspekt</b>, <b>xülasə</b>, <b>icmal</b> – mətndəki bütün xırdalıqlara toxunmadan başlıca məqamların təqdim olunması üsulu. İnsanlar yüz illər ərzidə <i>icmalı</i> kağız üzərində qeyd etmişlər, ancaq kompüter bu prosesi iki yolla asanlaşdıra bilər. Birincisi, mətn prosessorunda öncə sənədin icmalını hazırlayıb, sonra geri qayıdıb bir-bir bölümləri doldurmaqla. İkincisi, proqram təminatları yalnız vacib məqamları göstərib qalan yerləri gizlətmək imkanına malikdir. İstifadəçi bir bölümlə işləyərkən qalan bölümlərin detalları, yazılmış olsalar da, ekrandan uzaqlaşdırıla bilər.",
+  "figures": [
+   "O-13a"
+  ],
+  "page": 555,
+  "pdf_page": 556,
+  "head": "outline ~ 1. Контур, очертание, эскиз ~ çerçeve, ana çizgiler, dış çizgi ~ çevrə, kontur"
+ },
+ {
+  "id": "outline-font",
+  "term": "outline font",
+  "ru": "контурный шрифт",
+  "tr": "dış çizgili yazı tipi",
+  "az": "kontur şrift",
+  "body": "hər bir simvolu üçün böyüyüb-kiçilən kontur şablonların yığını kimi kompüterdə və ya printerdə saxlanılan şrift (çap dizaynı). Belə şriftlərdən çox zaman çap üçün istifadə olunur. <i>Tut</i>: <sc>BITMAPPED FONT, SCREAN FONT, STROKE FONT, VECTOR FONT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BITMAPPED FONT",
+    "id": "bit-mapped-font"
+   },
+   {
+    "type": "compare",
+    "text": "SCREAN FONT",
+    "match": "fuzzy",
+    "id": "screen-font"
+   },
+   {
+    "type": "compare",
+    "text": "STROKE FONT",
+    "id": "stroke-font"
+   },
+   {
+    "type": "compare",
+    "text": "VECTOR FONT",
+    "id": "vector-font"
+   }
+  ],
+  "figures": [
+   "O-13b"
+  ],
+  "page": 555,
+  "pdf_page": 556,
+  "head": "outline font ~ контурный шрифт ~ dış çizgili yazı tipi ~ kontur şrift"
+ },
+ {
+  "id": "outlook",
+  "term": "Outlook",
+  "body": "<i>Bax</i>: <sc>MICROSOFT OUTLOOK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROSOFT OUTLOOK",
+    "id": "microsoft-outlook"
+   }
+  ],
+  "page": 555,
+  "pdf_page": 556,
+  "head": "Outlook"
+ },
+ {
+  "id": "outlook-express",
+  "term": "Outlook Express",
+  "body": "Microsoft şirkətinin istehsalı olan, elektron poçtla və xəbərlər qrupları ilə işləmək üçün proqram. Windows 95 əməliyyat sisteminin OSR 2.5 versiyasından başlayaraq onun standart dəstinə daxil edilib. Bəzən istifadəçilər <i>Outlook Express</i> proqramını Microsoft Outlook ilə qarışdırırlar, əslində isə onların çox az ortaq tərəfi var.",
+  "figures": [
+   "O-14"
+  ],
+  "page": 555,
+  "pdf_page": 556,
+  "head": "Outlook Express"
+ },
+ {
+  "id": "out-of-band-signaling",
+  "term": "out-of-band signaling",
+  "ru": "внеполосная сигнализация",
+  "tr": "bant dışı imleşim",
+  "az": "zolaqdışı siqnallaşma",
+  "body": "bəzi siqnalların (məsələn, idarəedici informasiyanın) rabitə kanalının səs zolağının və ya verilənlərin ötürülməsi zolağının xaricində verilməsi. <i>Zolaqdışı siqnallaşma</i> “qadağan olunmuş” iş deyil, bu, sadəcə, kanalın əsas zolağından, adətən, süzgəc tərəfindən uzaqlaşdırılmış tezliklərin istifadə olunmasıdır.",
+  "page": 556,
+  "pdf_page": 557,
+  "head": "out-of-band signaling ~ внеполосная сигнализация ~ bant dışı imleşim ~ zolaqdışı siqnallaşma"
+ },
+ {
+  "id": "output",
+  "term": "output",
+  "ru": "выход, вывод",
+  "tr": "çıkış",
+  "az": "çıxış",
+  "body": "informasiyanın emalının ekrana, yaxud printerə göndərilən, diskdə fayl kimi saxlanılan və ya şəbəkədə başqa kompüterə göndərilən nəticəsi. “<sc>INPUT</sc>” (“giriş”) termini kimi bu termin də isim, sifət və ya feil (“çıxışa vermək”) kimi istifadə olunur.",
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output ~ выход, вывод ~ çıkış ~ çıxış"
+ },
+ {
+  "id": "output-area",
+  "term": "output area",
+  "body": "<i>Bax</i>: <sc>OUTPUT BUFFER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OUTPUT BUFFER",
+    "id": "output-buffer"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output area"
+ },
+ {
+  "id": "output-bound",
+  "term": "output-bound",
+  "body": "<i>Bax</i>: <sc>INPUT/OUTPUT-BOUND</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INPUT/OUTPUT-BOUND",
+    "id": "inputoutput-bound"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output-bound"
+ },
+ {
+  "id": "output-buffer",
+  "term": "output buffer",
+  "ru": "выходной буфер",
+  "tr": "çıkış arabelleği",
+  "az": "çıxış buferi",
+  "body": "operativ yaddaşı azad etmək məqsədilə informasiyanın müvəqqəti saxlanması üçün ayrılmış yaddaş hissəsi. <i>Bax</i>: <sc>BUFFER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUFFER",
+    "id": "buffer"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output buffer ~ выходной буфер ~ çıkış arabelleği ~ çıxış buferi"
+ },
+ {
+  "id": "output-channel",
+  "term": "output channel",
+  "ru": "выходной канал",
+  "tr": "çıkış kanalı",
+  "az": "çıxış kanalı",
+  "body": "<i>Bax</i>: <sc>CHANNEL, INPUT, OUTPUT CHANNEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CHANNEL",
+    "id": "channel"
+   },
+   {
+    "type": "see",
+    "text": "INPUT",
+    "id": "input"
+   },
+   {
+    "type": "see",
+    "text": "OUTPUT CHANNEL",
+    "id": "output-channel"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output channel ~ выходной канал ~ çıkış kanalı ~ çıxış kanalı"
+ },
+ {
+  "id": "output-device",
+  "term": "output device",
+  "ru": "устройство вывода",
+  "tr": "çıkış aygıtı",
+  "az": "çıxış qurğusu",
+  "body": "kompüter- lə birləşdirilmiş olan və kompüterdən çıxan verilənləri əks etdirmək üçün istifadə olunan elektron, yaxud elektromexaniki qurğu; məsələn, monitor, printer, səsucaldanlar <i>çıxış qurğularıdır</i>. <i>Bax</i>: <sc>OUTPUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OUTPUT",
+    "id": "output"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output device ~ устройство вывода ~ çıkış aygıtı ~ çıxış qurğusu"
+ },
+ {
+  "id": "output-stream",
+  "term": "output stream",
+  "ru": "выходной поток",
+  "tr": "çıkış akımı",
+  "az": "çıxış axını (seli)",
+  "body": "kompüter sistemini tərk edən və müəyyən məsələ ilə bağlı olan, yaxud müəyyən adresat üçün nəzərdə tutulan informasiya seli. Proqramlaşdırmada: kompüterin yaddaşından displeyə və ya fayla göndərilən simvollar sırası. <i>Tut</i>: <sc>INPUT STREAM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "INPUT STREAM",
+    "id": "input-stream"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "output stream ~ выходной поток ~ çıkış akımı ~ çıxış axını (seli)"
+ },
+ {
+  "id": "overflow-error",
+  "term": "overflow error",
+  "ru": "ошибка переполнения",
+  "tr": "taşma hatası",
+  "az": "daşma xətası",
+  "body": "ədəd (hesab əməlinin nəticəsi) onun üçün proqram tərəfindən ayrılmış verilənlər strukturundan həddən artıq böyük olduqda yaranan xəta. <i>Bax</i>: <sc>ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ERROR",
+    "id": "error"
+   }
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "overflow error ~ ошибка переполнения ~ taşma hatası ~ daşma xətası"
+ },
+ {
+  "id": "overlaid-windows",
+  "term": "overlaid windows",
+  "ru": "перекрывающиеся окна",
+  "tr": "üst üste pencereler",
+  "az": "üst-üstə pəncərələr",
+  "body": "qrafik istifadəçi interfeysində: bir-birini örtən iki, yaxud daha artıq pəncərə; ən üstdəki pəncərə tam açıldıqda qalan pəncərələrin qabağını kəsir. <i>Bax</i>: <sc>CASCADING WINDOWS, STAGGERED WINDOWS, TILED WINDOWS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CASCADING WINDOWS",
+    "id": "cascading-windows"
+   },
+   {
+    "type": "see",
+    "text": "STAGGERED WINDOWS"
+   },
+   {
+    "type": "see",
+    "text": "TILED WINDOWS",
+    "id": "tiled-windows"
+   }
+  ],
+  "figures": [
+   "O-15"
+  ],
+  "page": 556,
+  "pdf_page": 557,
+  "head": "overlaid windows ~ перекрывающиеся окна ~ üst üste pencereler ~ üst-üstə pəncərələr"
+ },
+ {
+  "id": "overlay",
+  "term": "overlay",
+  "ru": "оверлей",
+  "tr": "üstyazım",
+  "az": "örtü, overley",
+  "body": "proqramın daimi yaddasaxlama qurğusunda onun üçün ayrılmış yerdə olan və gərəkli olduqca yaddaşa yüklənən bölməsi; onun yerinə isə, adətən, proqramın yaddaşda olan başqa <i>overley</i> hissələri yazılır. <i>Overleydən</i> istifadə olunması irihəcmli proqramlara məhdud tutumlu yaddaşa uyğunlaşmağa imkan verir, ancaq bu, işləmə sürəti hesabına olur.",
+  "page": 557,
+  "pdf_page": 558,
+  "head": "overlay ~ оверлей ~ üstyazım ~ örtü, overley"
+ },
+ {
+  "id": "overprint",
+  "term": "overprint",
+  "ru": "надпечатка",
+  "tr": "üst baskı",
+  "az": "üst-üstə çap",
+  "body": "altdakı rəngi silmədən bir rəng elementinin başqa rəng elementinin üzərinə çap olunması prosesi. <i>Tut</i>: <sc>KNOCKOUT, TRAPPING (2).</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "KNOCKOUT",
+    "id": "knockout"
+   },
+   {
+    "type": "compare",
+    "text": "TRAPPING (2)",
+    "id": "trapping"
+   }
+  ],
+  "figures": [
+   "O-16"
+  ],
+  "page": 557,
+  "pdf_page": 558,
+  "head": "overprint ~ надпечатка ~ üst baskı ~ üst-üstə çap"
+ },
+ {
+  "id": "override",
+  "term": "override",
+  "ru": "отмена",
+  "tr": "geçersiz kılmak",
+  "az": "ləğv etmək",
+  "body": "arzuolunmaz hərəkətlərin qarşısının alınması və ya vəziyyətə özgə, gözlənilməz reaksiyanın gerçəkləşdirilməsi; məsələn, istifadəçi &lt;Escape&gt; klavişini basmaqla verilənlər bazasında uzunsürən çeşidləmə prosedurunu kəsə (ləğv edə) bilər.",
+  "page": 557,
+  "pdf_page": 558,
+  "head": "override ~ отмена ~ geçersiz kılmak ~ ləğv etmək"
+ },
+ {
+  "id": "overrun",
+  "term": "overrun",
+  "ru": "переполнение",
+  "tr": "aşırı işlem",
+  "az": "daşma",
+  "body": "informasiyanın ötürülməsində: verilənləri alan qurğunun onları aldığı sürətlə emal edə bilmədikdə baş verən xəta. <i>Bax</i>: <sc>INPUT/OUTPUT-BOUND</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INPUT/OUTPUT-BOUND",
+    "id": "inputoutput-bound"
+   }
+  ],
+  "page": 557,
+  "pdf_page": 558,
+  "head": "overrun ~ переполнение ~ aşırı işlem ~ daşma"
+ },
+ {
+  "id": "overstrike",
+  "term": "overstrike",
+  "ru": "наложение",
+  "tr": "üstüne basmak",
+  "az": "üst-üstə vurmaq",
+  "body": "bir simvolun başqasının üstünə çap olunması; məsələn, funt-sterlinq simvolunu (₤) almaq üçün L simvolunun üzərinə defisin çap olunması.",
+  "page": 557,
+  "pdf_page": 558,
+  "head": "overstrike ~ наложение ~ üstüne basmak ~ üst-üstə vurmaq"
+ },
+ {
+  "id": "overwrite-mode",
+  "term": "overwrite mode",
+  "ru": "режим перезаписи",
+  "tr": "üstüne yazmak kipi",
+  "az": "üstünə yazmaq rejimi",
+  "body": "mətnin daxil edilməsində: yeni daxil edilən simvolların kursorun olduğu yerdə və ya ondan sağdakı simvolları əvəz etməsi rejimi. Bu rejim mövcud simvolların sağa sürüşdüyü, yeni simvolların isə onların yerinə yerləşdiyi artırma rejiminin (<sc>INSERT MODE</sc>) əksidir. Bu rejimlərin birindən o birinə keçmək üçün istifadə edilən klaviş və ya klavişlər kombinasiyası tətbiqi proqramdan asılı olur, ancaq, adətən, Insert klavişindən istifadə olunur. <i>Sin</i>: <sc>OVERTYPE MODE, TYPEOVER MODE</sc>; <i>Tut</i>: <sc>INSERT MODE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "OVERTYPE MODE"
+   },
+   {
+    "type": "synonym",
+    "text": "TYPEOVER MODE",
+    "id": "typeover-mode"
+   },
+   {
+    "type": "compare",
+    "text": "INSERT MODE",
+    "id": "insert-mode"
+   }
+  ],
+  "page": 557,
+  "pdf_page": 558,
+  "head": "overwrite mode ~ режим перезаписи ~ üstüne yazmak kipi ~ üstünə yazmaq rejimi"
+ }
+]

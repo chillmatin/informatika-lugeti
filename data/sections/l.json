@@ -1,0 +1,4757 @@
+[
+ {
+  "id": "l10n",
+  "term": "l10n",
+  "body": "“<b>l</b>ocalizatio<b>n</b>” (lokallaşdırma) sözünün abreviaturası: “l - on hərf - n”. <i>Bax</i>: <sc>LOCALIZATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOCALIZATION",
+    "id": "localization"
+   }
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "l10n"
+ },
+ {
+  "id": "lk",
+  "term": "L@@K",
+  "body": "onlayn elanlarda (reklamlarda) “<i>look</i>” (yəni “look at this” – “buna bax”) ifadəsinin məzəli yazılışı.",
+  "page": 440,
+  "pdf_page": 441,
+  "head": "L@@K"
+ },
+ {
+  "id": "l1-cache",
+  "term": "L1 cache",
+  "expansion": "Level 1 cache",
+  "body": "birinci səviyyəli keş-yaddaş. Prosessorun kristalında yerləşən keş-yaddaş. Bundan fərqli olaraq, ikinci keş-yaddaş, adətən, prosessor modulunda, yaxud sistem lövhəsində yerləşir. <i>Bax</i>: <sc>L2 CACHE, L3 CACHE, SECONDARY CACHE</sc>; <i>Sin</i>: <sc>PRIMARY CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "L2 CACHE",
+    "id": "l2-cache"
+   },
+   {
+    "type": "see",
+    "text": "L3 CACHE",
+    "id": "l3-cache"
+   },
+   {
+    "type": "see",
+    "text": "SECONDARY CACHE"
+   },
+   {
+    "type": "synonym",
+    "text": "PRIMARY CACHE"
+   }
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "L1 cache (Level 1 cache)"
+ },
+ {
+  "id": "l2-cache",
+  "term": "L2 cache",
+  "aliases": [
+   "level-two cache",
+   "Level 2 cache"
+  ],
+  "body": "ikinci səviyyəli keş-yaddaş. Pentium Pro istisna olmaqla bütün Intel-uyumlu prosessorların bazasında olan fərdi kompüterlər üçün: prosessorun xaricində birinci keş və operativ yaddaş arasında yerləşən əlavə keş-yaddaş. Konstruksiya baxımından o, sistem lövhəsində, prosessorun yanında xüsusi lövhədə, yaxud prosessor modulunun özündə yerləşə bilər. Yerləşmə yerindən asılı olaraq bu keş-yaddaşın işləməsi üçün istifadə edilən takt tezliyi (və uyğun olaraq onun məhsuldarlığı) əhəmiyyətli dərəcədə fərqlənir. Sistem lövhəsində yerləşmə halında <i>ikinci səviyyəli keş-yaddaş</i> mərkəzi prosessorun xarici takt tezliyində, sonuncu variantda isə daha yüksək olan daxili takt tezliyində işləyir. <i>İkinci səviyyəli keş-yaddaş</i> sistemin məhsuldarlığını önəmli dərəcədə artırmağa imkan verir. <i>Bax</i>: <sc>L1 CACHE, L3 CACHE</sc>; <i>Sin</i>: <sc>SECONDARY CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "L1 CACHE",
+    "id": "l1-cache"
+   },
+   {
+    "type": "see",
+    "text": "L3 CACHE",
+    "id": "l3-cache"
+   },
+   {
+    "type": "synonym",
+    "text": "SECONDARY CACHE"
+   }
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "L2 cache (= level-two cache, Level 2 cache)"
+ },
+ {
+  "id": "l3-cache",
+  "term": "L3 cache",
+  "expansion": "Level 3 cache",
+  "body": "üçüncü səviyyəli keş-yaddaş. Sistem lövhəsində ikinci keş-yaddaş və operativ yaddaş arasında yerləşən əlavə keş-yaddaş. İstehsalçılar birinci (L1) və ikinci (L2) keş-yaddaşı prosessorun özünə yerləşdirdikdən sonra keş-yaddaşın bu tipi meydana çıxıb. <i>Bax</i>: <sc>L1 CACHE, L2 CACHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "L1 CACHE",
+    "id": "l1-cache"
+   },
+   {
+    "type": "see",
+    "text": "L2 CACHE",
+    "id": "l2-cache"
+   }
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "L3 cache (Level 3 cache)"
+ },
+ {
+  "id": "l33t",
+  "term": "L33T",
+  "expansion": "L33TSPEAK",
+  "body": "<i>Bax</i>: <sc>LEETSPEAK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEETSPEAK",
+    "id": "leetspeak"
+   }
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "L33T (L33TSPEAK)"
+ },
+ {
+  "id": "l8er",
+  "term": "l8er",
+  "expansion": "l8ter",
+  "body": "gap otaqlarında (interaktiv yazışmalarda) “<i>later</i>” (“daha gec, daha sonra”) sözü üçün istifadə olunan qısaltma.",
+  "page": 440,
+  "pdf_page": 441,
+  "head": "l8er (l8ter)"
+ },
+ {
+  "id": "label",
+  "term": "label",
+  "ru": "Этикетка",
+  "tr": "etiket",
+  "az": "yarlıq",
+  "head_sense": 1,
+  "body": "disketin və ya hər hansı qurğunun üzərində etiket; faylın, verilənlərin saxlandığı qurğunun bölümünü, proqramın və ya sənədin elementini tanıtmaq (identifikasiya etmək) üçün söz, simvol, simvollar qrupu. <b>2. Метка</b> ~ <b>etiket</b> ~ <b>nişan</b> – proqramlaşdırmada: dəyişənin və ya proqramın bir hissəsini identifikasiya edən ad, yaxud simvollar qrupu; məsələn, BASIC dilində GOTO deyimi “<code>GOTO bir</code>” formasında göstəriş verir ki, proqram “<code>bir</code>” kimi <i>nişanlanmış</i> sətri tapsın və ondan sonra gələn komandanı yerinə yetirsin. <b>3. Метка</b> ~ <b>etiket</b> ~ <b>nişan</b> – elektron cədvəllərdə: xanalar qrupunu, adlandırılmış kəmiyyəti və ya düsturu identifikasiya edən təsviri ad (məsələn, “Gəlir” və ya ”Çıxar”). <b>4. Метка</b> ~ <b>etiket</b> ~ <b>nişan</b> – diaqramda: qrafikin oxu üzərindəki nişanı identifikasiya edən söz, ad və ya ədəd. <i>Bax</i>: <sc>IDENTIFIER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IDENTIFIER",
+    "id": "identifier"
+   }
+  ],
+  "figures": [
+   "L-01"
+  ],
+  "page": 440,
+  "pdf_page": 441,
+  "head": "label ~ 1. Этикетка ~ etiket ~ yarlıq"
+ },
+ {
+  "id": "lag",
+  "term": "lag",
+  "ru": "запаздывание",
+  "tr": "gecikme",
+  "az": "gecikmə",
+  "body": "iki hadisə arasındakı zaman fərqi. Elektronikada: giriş və çıxış siqnallarının dəyişmələri arasındakı yubanma. Displeydə: görüntüdəki dəyişmələrdən sonra ekranın fosfor örtüyünün tədricən sönən qalıq parlaqlığı. <i>Bax</i>: <sc>DELAY, PERSISTENCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DELAY",
+    "id": "delay"
+   },
+   {
+    "type": "see",
+    "text": "PERSISTENCE"
+   }
+  ],
+  "page": 441,
+  "pdf_page": 442,
+  "head": "lag ~ запаздывание ~ gecikme ~ gecikmə"
+ },
+ {
+  "id": "lamer",
+  "term": "lamer",
+  "ru": "ламер",
+  "tr": "lamer",
+  "az": "lamer",
+  "body": "(<i>slenq</i>) kompüter texnologiyalarından o qədər də yaxşı baş çıxarmayan istifadəçi (“lame” ingilis dilində “axsaq”, “şikəst” deməkdir). Peşəkar kompüterçi haqqında işlədildiyindən bu termin təhqiredicidir. Tez-tez bu sözdən “haker”, “kompüter qurusu” anlayışlarına qarşılıq kimi istifadə olunur. Rus dilində çox zaman “<i>lamer</i>” sözünün əvəzinə “təcrübəsiz adam” mənasını verən “çaynik” sözü işlədilir. <i>Tut</i>: <sc>GURU</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "GURU",
+    "id": "guru"
+   }
+  ],
+  "page": 441,
+  "pdf_page": 442,
+  "head": "lamer ~ ламер ~ lamer ~ lamer"
+ },
+ {
+  "id": "lan",
+  "term": "LAN",
+  "expansion": "Local Area Network",
+  "ru": "локальная вычислительная сеть, ЛВС",
+  "tr": "yerel alan ağı, YAA",
+  "az": "yerli hesablama şəbəkəsi, lokal hesablama şəbəkəsi",
+  "body": "nisbətən məhdud ərazidə yerləşmiş və rabitə xətləri ilə birləşdirilmiş kompüterlər və başqa qurğular qrupu; belə şəbəkənin hər bir qurğusu istənilən başqa qurğu ilə qarşılıqlı əlaqədə ola bilir. <i>LAN</i>, adətən, kompüterləri və şəbəkənin aparat vasitələrini, məsələn, lazerli printerləri, böyük həcmli sərt diskləri və s.-ni birləşdirir. Müasir <i>LAN</i>-ların çoxusu müxtəlif növ kompüterləri və başqa qurğuları birləşdirə bilər. Hər bir qurğu verilmiş <i>LAN</i> üçün uyğun fiziki protokoldan və rabitə kanalı protokolundan istifadə etməlidir, şəbəkəyə bağlı olan hər bir qurğu eyni bir yuxarı səviyyəli rabitə protokolundan istifadə etməlidir. Ayrıca <i>LAN</i> çox da böyük olmayan sahədə (şöbə, ofis, müəssisə) yerləşsə də, onu başqa şəbəkələrlə birləşdirməklə böyük (yerli) şəbəkə yaratmaq olar. Eynitipli (eyni protokollardan istifadə edən) <i>LAN</i>-lar arasında əlaqə, adətən, körpülər (<sc>BRIDGES</sc>) vasitəsilə gerçəkləşdirilir; müxtəlif tipli <i>LAN</i>-lar bir-biri ilə şəbəkələrarası şlüzlər (keçid yolları – <sc>GATEWAYS</sc>) vasitəsilə bağlanır ki, onlar (şlüzlər) təkcə verilənləri ötürmür, həm də verilənləri əlaqəli şəbəkələrdə istifadə olunan protokollara uyğun olaraq çevirir. <i>LAN</i> qurğuları bəndlər (<sc>NODES</sc>) adlandırılır, onlar verilənləri ötürən kabellər vasitəsilə əlaqələndirilir. Ən geniş yayılmış kabel növləri bunlardır: sarınmış cütlük kabeli (<sc>TWISTED-PAIR CABEL</sc>), koaksial kabel (<sc>COAXIAL CABEL</sc>), fiber-optik kabel (<sc>FIBER-OPTIC CABLE</sc>). Şəbəkənin bəndlərini üç əsas topologiyadan hər hansı biri üzrə birləşdirmək olar: şin (<sc>BUS</sc>), halqa (<sc>RING</sc>), ulduz (<sc>STAR</sc>). Şin şəbəkəsi, bu və ya digər dərəcədə xətti quruluşludur, halqavarı şəbəkə qapalı çevrə əmələ gətirir, ulduz şəbəkəsində isə mərkəzi bənd olur və o hər bir bənd ilə kabellə birləşdirilir. İnformasiya axınını tənzimləmək və veriliş problemlərini aradan qaldırmaq üçün (məsələn, iki bənd eyni anda verilişə cəhd edərkən) <i>LAN</i>-da rəqabətli veriliş üsulları, toqquşmaların aşkarlanması üsulları, estafetli veriliş və s. tətbiq olunur. <i>Bax</i>: <sc>BASEBAND NETWORK, BUS NETWORK, COLLISION DETECTION, COMMUNICATIONS PROTOCOL, CONTENTION, CSMA/ CD, NETWORK, RING NETWORK, STAR NETWORK, TAKEN BUS NETWORK, TAKEN PASSING, TAKEN RING NETWORK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASEBAND NETWORK",
+    "id": "baseband-network"
+   },
+   {
+    "type": "see",
+    "text": "BUS NETWORK",
+    "id": "bus-network"
+   },
+   {
+    "type": "see",
+    "text": "COLLISION DETECTION",
+    "id": "collision-detection"
+   },
+   {
+    "type": "see",
+    "text": "COMMUNICATIONS PROTOCOL",
+    "id": "communications-protocol"
+   },
+   {
+    "type": "see",
+    "text": "CONTENTION",
+    "id": "contention"
+   },
+   {
+    "type": "see",
+    "text": "CSMA/ CD"
+   },
+   {
+    "type": "see",
+    "text": "NETWORK",
+    "id": "network"
+   },
+   {
+    "type": "see",
+    "text": "RING NETWORK",
+    "id": "ring-network"
+   },
+   {
+    "type": "see",
+    "text": "STAR NETWORK",
+    "id": "star-network"
+   },
+   {
+    "type": "see",
+    "text": "TAKEN BUS NETWORK",
+    "match": "fuzzy",
+    "id": "token-bus-network"
+   },
+   {
+    "type": "see",
+    "text": "TAKEN PASSING"
+   },
+   {
+    "type": "see",
+    "text": "TAKEN RING NETWORK"
+   }
+  ],
+  "figures": [
+   "L-02"
+  ],
+  "page": 441,
+  "pdf_page": 442,
+  "head": "LAN (Local Area Network) ~ локальная вычислительная сеть, ЛВС ~ yerel alan ağı, YAA ~ yerli hesablama şəbəkəsi, lokal hesablama şəbəkəsi"
+ },
+ {
+  "id": "landscape-mode",
+  "term": "landscape mode",
+  "ru": "ландшафтный режим, альбомный режим",
+  "tr": "yatay kipi",
+  "az": "landşaft rejimi, mənzərə rejimi",
+  "body": "kağız vərəqinin elə yönümüdür ki, mətn və ya görüntü vərəqin uzun tərəfi boyunca çap olunub, yəni görüntünün və ya səhifənin eni hündürlükdən çox olur. <i>Tut</i>: <sc>PORTRAIT MODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PORTRAIT MODE",
+    "id": "portrait-mode"
+   }
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "landscape mode ~ ландшафтный режим, альбомный режим ~ yatay kipi ~ landşaft rejimi, mənzərə rejimi"
+ },
+ {
+  "id": "landscape-monitor",
+  "term": "landscape monitor",
+  "ru": "горизонтальный монитор",
+  "tr": "yatay monitörü",
+  "az": "landşaft monitor",
+  "body": "eni hündürlüyündən böyük olan monitor. Televiziya ekranında olduğu kimi, <i>landşaft monitorların</i> eni hüdürlüyündən təxminən 33% böyük olur. <i>Tut</i>: <sc>FULL-PAGE DISPLAY, PORTRAIT MONITOR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FULL-PAGE DISPLAY",
+    "id": "full-page-display"
+   },
+   {
+    "type": "compare",
+    "text": "PORTRAIT MONITOR"
+   }
+  ],
+  "figures": [
+   "L-03"
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "landscape monitor ~ горизонтальный монитор ~ yatay monitörü ~ landşaft monitor"
+ },
+ {
+  "id": "language-description-language",
+  "term": "language-description language",
+  "body": "<i>Bax</i>: <sc>METALANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "METALANGUAGE",
+    "id": "metalanguage"
+   }
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "language-description language"
+ },
+ {
+  "id": "language-processor",
+  "term": "language processor",
+  "ru": "языковой процессор",
+  "tr": "dil işlemcisi",
+  "az": "dil prosessoru",
+  "body": "spesifik dildə yazılmış komandaları mənimsəmək və onları maşın koduna çevirmək üçün hazırlanmış qurğu və ya proqram. Əgər komandalar translyasiya olunduqca bir-birinin ardınca yerinə yetirilirsə, onda verilmiş <i>dil prosessoru</i> interpretasiya tiplidir, yox, əgər proqram bütövlükdə translyasiya olunub sonra yerinə yetirilirsə, belə <i>dil prosessoru</i> translyatordur. <i>Bax</i>: <sc>COMPILER, INTERPRETER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILER",
+    "id": "compiler"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETER",
+    "id": "interpreter"
+   }
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "language processor ~ языковой процессор ~ dil işlemcisi ~ dil prosessoru"
+ },
+ {
+  "id": "laptop-computer",
+  "term": "laptop computer",
+  "body": "<i>Bax</i>: <sc>PORTABLE COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTABLE COMPUTER",
+    "id": "portable-computer"
+   }
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "laptop computer"
+ },
+ {
+  "id": "large-model",
+  "term": "large model",
+  "ru": "большой модель",
+  "tr": "büyük model",
+  "az": "böyük model",
+  "body": "Intel 80×86 prosessorları ailəsində qəbul olunmuş yaddaş modeli. <i>Böyük model</i> 64 Kbaytdan artıq ölçüsü olan proqram və verilənlərdən istifadə etməyə imkan verir, ancaq ümumi həcm 1 Mbaytı aşmamalıdır və hər bir verilənlər strukturu 64 Kbayt-dan az olmamalıdır. <i>Bax</i>: <sc>MEMORY MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MEMORY MODEL",
+    "id": "memory-model"
+   }
+  ],
+  "page": 442,
+  "pdf_page": 443,
+  "head": "large model ~ большой модель ~ büyük model ~ böyük model"
+ },
+ {
+  "id": "large-scale-integration",
+  "term": "large-scale integration",
+  "expansion": "LSI",
+  "ru": "интеграция высокого уровня",
+  "tr": "büyük çapta tümleşim",
+  "az": "böyük miqyaslı inteqrasiya",
+  "body": "bir mikrosxemdə 100-dən 5000-dək elementin toplanması. <i>Bax</i>: <sc>INTEGRATED CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTEGRATED CIRCUIT",
+    "id": "integrated-circuit"
+   }
+  ],
+  "page": 443,
+  "pdf_page": 444,
+  "head": "large-scale integration (LSI) ~ интеграция высокого уровня ~ büyük çapta tümleşim ~ böyük miqyaslı inteqrasiya"
+ },
+ {
+  "id": "laser",
+  "term": "laser",
+  "ru": "лазер",
+  "tr": "lazer",
+  "az": "lazer",
+  "body": "(<b>l</b>ight <b>a</b>mplification by <b>s</b>timulated <b>e</b>mission of <b>r</b>adiation) görünən, infraqırmızı və ya ultrabənövşəyi diapazonlarda koherent elektromaqnit şüalanmasını almaq üçün kvant effektlərinin istifadə olunduğu qurğu. Koherent şüanın bütün komponentləri tamamilə eyni tezliyə və fazaya malik olur; normal, koherent olmayan şüalanmada isə bunun tam əksidir, yəni onlar hətta eynirəngli görünsələr də, çoxlu tezliklərdən və fazaların ixtiyari kombinasiyasından ibarətdir. Koherent olmayan işıq küçədə nizamsız yüyürən adamlar yığınını xatırladır, koherent işıq isə daha çox sırayla addımlayan əsgərlərə bənzəyir. Kollimasiya olunmuş (fokusa yığılmış) lazer şüası (adətən, lazer diodunun yox, lazer borusunun köməyi ilə alınır) koherent olmayan işıqdan daha böyük effektivliklə yayılır, çünki o, çox ciddi biristiqamətlidir və deməli, çox cuzi səpələnə bilir. <i>Lazer</i> effektini almaq üçün çox müxtəlif materiallardan – qazlardan, mayelərdən və bərk maddələrdən isitifadə etmək olar. İlk <i>lazerlərdə</i> rubin kristallarından istifadə olunub; müasir kommersiya <i>lazerlərində</i>, adətən, neon və helium qazlarının qatışığından istifadə olunur. Aşağı güclü <i>lazerlər</i> fibet-optik rabitədə, lazerli printerlərdə və məsafənin ölçülməsində istifadə olunur, yüksək güclü <i>lazerlər</i> isə cərrahlıqda, qaynaq işlərində, burğulamada və hərbi texnikada istifadə olunur.",
+  "page": 443,
+  "pdf_page": 444,
+  "head": "laser ~ лазер ~ lazer ~ lazer"
+ },
+ {
+  "id": "laserjet",
+  "term": "LaserJet",
+  "body": "Hewlett-Packard (HP) şirkətinin buraxdığı lazerli printerlərin seriyası. Bu seriyadan olan ilk printer 1984-cü ildə təqdim olunub. Həmin model 300 dpi çözümlülüyü təmin edirdi, dəqiqədə 8 səhifə çap edirdi, qiyməti isə 3495 dollar idi. <i>LaserJet</i> seriyasından olan ilk rəngli lazerli printer 1994-cü ildə meydana çıxdı. 1998-ci ildə isə 4 funksiyanı (printer-üzçıxaran-skaner-faks) özündə cəmləşdirən НР LaserJet 3100 printeri kütləvi bazara buraxıldı. İstifadəçilərin rahatlığı üçün modellərin adlarında qurğunun funksiyalarını əks etdirən hərflərdən istifadə olunur: • D – avtomatik ikiüzlü (dupleks) çap • T – kağız üçün əlavə tabaq • W – simsiz şəbəkə kartı • N – 10/100Base-TX şəbəkə portu • P – fərdi istifadə/kiçik işçi qruplar üçün printerlər • M – Mac ilə uyumlu (PostScript modulunun olması) • X – ikiüzlü çap və əlavə tabağı olan şəbəkə printeri (sonradan DTN ilə əvəz olunub).",
+  "figures": [
+   "L-04a",
+   "L-04b"
+  ],
+  "page": 443,
+  "pdf_page": 444,
+  "head": "LaserJet"
+ },
+ {
+  "id": "laser-printer",
+  "term": "laser printer",
+  "ru": "лазерный принтер",
+  "tr": "lazerli yazıcı",
+  "az": "lazerli printer",
+  "body": "fotokopiya qurğularındakı texnologiyanın tətbiq olunduğu elektroqrafik printer. Fokusa yığılmış lazer şüası fırlanan güzgülü fotohəssas barabanın səthinin sahələrini elektrostatik yükləməklə səhifənin çap olunası görüntüsünü yaradır, baraban kağız vərəqi boyunca diyirlənir və kağızın üzərinə tozşəkilli boyaq maddəsi tökülür ki, onların hissələri kağızın yalnız yüklənmiş hissəsinə yapışır. Sonra tonerli kağız qızdırılır, boyaq maddəsi əriyir və bununla da vərəqin səthində qeyd olunur. Adətən, bundan sonra elektrik yükü barabandan kənarlaşdırılır, artıq toner isə yığılır. Yalnız toneri vurmaq və kağız verməyi təkrarlamaqla printer çoxlu kağız çap edə bilər. <i>Lazerli printerlərin</i> yeganə ciddi çatışmazlığı (matrisli printerlərdəki kimi) kağızla manipulyasiyada az çeviklikdir. <i>Tut</i>: <sc>ION-DEPOSITION PRINTER, LCD PRINTER, LED PRINTER</sc>; <i>Bax</i>: <sc>ELECTROPHOTOGRAPHIC PRINTERS, NONIMPACT PRINTER, PAGE PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ION-DEPOSITION PRINTER",
+    "id": "ion-deposition-printer"
+   },
+   {
+    "type": "compare",
+    "text": "LCD PRINTER",
+    "id": "lcd-printer"
+   },
+   {
+    "type": "compare",
+    "text": "LED PRINTER",
+    "id": "led-printer"
+   },
+   {
+    "type": "see",
+    "text": "ELECTROPHOTOGRAPHIC PRINTERS",
+    "id": "electrophotographic-printers"
+   },
+   {
+    "type": "see",
+    "text": "NONIMPACT PRINTER",
+    "id": "nonimpact-printer"
+   },
+   {
+    "type": "see",
+    "text": "PAGE PRINTER",
+    "id": "page-printer"
+   }
+  ],
+  "figures": [
+   "L-05"
+  ],
+  "page": 444,
+  "pdf_page": 445,
+  "head": "laser printer ~ лазерный принтер ~ lazerli yazıcı ~ lazerli printer"
+ },
+ {
+  "id": "laser-storage",
+  "term": "laser storage",
+  "ru": "лазерное запоминающее устройство",
+  "tr": "lazerli bellek",
+  "az": "lazer yaddaş",
+  "body": "informasiyanı saxlamaq üçün nəzərdə tutulmuş xüsusi diskləri oxumaq-yazmaq üçün lazer-optik texnologiyasından istifadə olunması. <i>Bax</i>: <sc>COMPACT DISC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPACT DISC",
+    "id": "compact-disc"
+   }
+  ],
+  "page": 444,
+  "pdf_page": 445,
+  "head": "laser storage ~ лазерное запоминающее устройство ~ lazerli bellek ~ lazer yaddaş"
+ },
+ {
+  "id": "lasso",
+  "term": "lasso",
+  "body": "(<b>“kəmənd”</b>) rəsm proqramlarında: seçdirmə aləti; o, ucuilməkli ipə – <i>kəməndə</i> bənzəyir və ondan rəsmin üzərində işlənəsi sahəsini müəyyən etmək üçün istifadə olunur. Ən önəmlisi odur ki, seçdiriləsi sahənin düzbucaqlı olması vacib deyil; o, ixtiyari formalı ola bilər. <i>Lasso</i> simgəsi (aləti) seçildikdən sonra siçan tələb olunan sahənin ətrafında sürüklənir (<sc>DRAG</sc>). Sahə təyin olunduqdan sonra onu böyüdüb-kiçiltmək, yerini dəyişmək, fırlatmaq, rəngini dəyişmək, yaxud mümkün olan başqa əməliyyatları yerinə yetirmək olar. <i>Bax</i>: <sc>DRAG, SELECT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DRAG",
+    "id": "drag"
+   },
+   {
+    "type": "see",
+    "text": "SELECT",
+    "id": "select"
+   }
+  ],
+  "figures": [
+   "L-06"
+  ],
+  "page": 444,
+  "pdf_page": 445,
+  "head": "lasso"
+ },
+ {
+  "id": "last-in-first-out",
+  "term": "last in, first out",
+  "pron": "li-fo",
+  "expansion": "LIFO",
+  "ru": "“последним вошел – первым вышел”",
+  "tr": "“son giren ilk çıkar”",
+  "az": "“son girən ilk çıxar”",
+  "body": "növbədən (<sc>QUEUE</sc>) elementlərin girdikləri (daxil edildikləri) ardıcıllıqla deyil, tərs ardıcıllıqla çıxarılmasına (uzaqlaşdırılmasına) əsaslanan emal üsulu; başqa sözlə, növbəyə axırıncı artırılan element oradan birinci çıxarılır. Belə ardıcıllıq stek tipli verilənlər strukturu üçün səciyyəvidir. <i>Tut</i>: <sc>FIRST IN, FIRST OUT</sc>; <i>Bax</i>: <sc>STACK</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FIRST IN, FIRST OUT",
+    "id": "first-in-first-out"
+   },
+   {
+    "type": "see",
+    "text": "STACK",
+    "id": "stack"
+   }
+  ],
+  "page": 444,
+  "pdf_page": 445,
+  "head": "last in, first out (LIFO) <li-fo> ~ “последним вошел – первым вышел” ~ “son giren ilk çıkar” ~ “son girən ilk çıxar”"
+ },
+ {
+  "id": "last-known-good-configuration",
+  "term": "Last Known Good Configuration",
+  "ru": "последняя удачная конфигурация",
+  "tr": "Bilinen Son İyi Yapılandırma",
+  "az": "bilinən son uğurlu konfiqurasiya",
+  "body": "Windows əməliyyat sistemində: sistemin düzgün şəkildə işlədiyi son parametrlərdən istifadə olunduğu başlatma seçənəyi. Kompüteri hər dəfə söndürdükdə və Windows öz işini uğurla sona çatdırdıqda vacib sistem parametrləri reyestrdə saxlanılır. Problem yarandıqda kompüteri yenidən başlatmaq üçün bu parametrlərdən istifadə etmək olar.",
+  "page": 445,
+  "pdf_page": 446,
+  "head": "Last Known Good Configuration ~ последняя удачная конфигурация ~ Bilinen Son İyi Yapılandırma ~ bilinən son uğurlu konfiqurasiya"
+ },
+ {
+  "id": "last-mile",
+  "term": "last mile",
+  "ru": "последняя миля",
+  "tr": "son mil",
+  "az": "son mil",
+  "body": "<b>1.</b> Telefoniyada: yerli telekommunikasiya xidmətinin binası ilə abonent arasında məsafəni bildirən ifadə. Gerçəkdə bu məsafə 4 kilo-metrədək ola bilər. <i>Bax</i>: <sc>LOCAL LOOP, POTS</sc>. <b>2.</b> Fərdi kompüter, yaxud son istifadəçi sistemi ilə İnternet xdiməti təminatçısı (ISP) arasında bağlantı. <i>Bax</i>: <sc>END USER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOCAL LOOP",
+    "id": "local-loop"
+   },
+   {
+    "type": "see",
+    "text": "POTS",
+    "id": "pots"
+   },
+   {
+    "type": "see",
+    "text": "END USER",
+    "id": "end-user"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "last mile ~ последняя миля ~ son mil ~ son mil"
+ },
+ {
+  "id": "latch",
+  "term": "latch",
+  "ru": "защёлка",
+  "tr": "mandal",
+  "az": "siyirmə, cəftə",
+  "body": "iki vəziyyətdən birində – “qoşmaq” və ya “ayırmaq” ola bilən, yəni “doğru” və ya “yalan” məntiqi qiymətlərini alan sxem, yaxud sxem elementi. <i>Siyirmə</i> yalnız müəyyən giriş siqnalına cavab olaraq öz vəziyyətini dəyişir. Adi çevirgəci (releni) də <i>siyirmə</i> hesab etmək olar. <i>Bax</i>: <sc>FLIP-FLOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLIP-FLOP",
+    "id": "flip-flop"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "latch ~ защёлка ~ mandal ~ siyirmə, cəftə"
+ },
+ {
+  "id": "late-binding",
+  "term": "late binding",
+  "ru": "позднее связывание",
+  "tr": "gecikmiş bağlama",
+  "az": "gecikmiş bağlama",
+  "body": "<i>Bax</i>: <sc>DYNAMIC BINDING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DYNAMIC BINDING",
+    "id": "dynamic-binding"
+   }
+  ],
+  "figures": [
+   "p446-1"
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "late binding ~ позднее связывание ~ gecikmiş bağlama ~ gecikmiş bağlama"
+ },
+ {
+  "id": "latex",
+  "term": "LaTeX",
+  "body": "TeX kompüter səhifələmə sistemi üçün ən populyar makrogenişlənmələr toplusu; mürəkkəb sənədlərin yığımını asanlaşdırır. <i>Bax</i>: <sc>TEX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TEX",
+    "id": "tex"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "LaTeX"
+ },
+ {
+  "id": "latin",
+  "term": "Latin",
+  "body": "<b>1. Latın dili</b>; qədim romalıların dili. <b>2</b>. <b>Latın əlifbası</b>. <i>Tut</i>: <sc>CYRILLIC</sc>; <i>Bax</i>: <sc>ALPHABET</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CYRILLIC",
+    "id": "cyrillic"
+   },
+   {
+    "type": "see",
+    "text": "ALPHABET",
+    "id": "alphabet"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "Latin"
+ },
+ {
+  "id": "launch",
+  "term": "launch",
+  "ru": "запуск",
+  "tr": "başlatma",
+  "az": "buraxılma",
+  "body": "<b>1.</b> Yeni məhsulun elanı və buraxılışı. <b>2.</b> Adətən, çoxtapşırıqlı əməliyyat sistemində proqramın başladılması. <i>Bax</i>: <sc>EXECUTE, LOAD, RUN.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXECUTE",
+    "id": "execute"
+   },
+   {
+    "type": "see",
+    "text": "LOAD",
+    "id": "load"
+   },
+   {
+    "type": "see",
+    "text": "RUN",
+    "id": "run"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "launch ~ запуск ~ başlatma ~ buraxılma"
+ },
+ {
+  "id": "layer",
+  "term": "layer",
+  "ru": "уровень",
+  "tr": "katman",
+  "az": "qat, səviyyə",
+  "body": "rabitə və verilənlərin paylanmış emalı sahəsində: spesifik hadisələr siniflərini emal edən strukturlar və altproqramlar toplusu; məsələn, yeddi <i>qatı</i> (<i>səviyyəsi</i>) olan ISO/OSI modelində fiziki <i>səviyyə</i> aparat vasitələrinin birləşmələrinə, verilənlərin ötürülməsi <i>səviyyəsi</i> ötürülən siqnallara aiddir, şəbəkə <i>səviyyəsi</i> isə siqnalların qəbuledicilər üzrə paylanmasına cavabdehdir. <i>Bax</i>: <sc>ISO/OSI MODEL.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ISO/OSI MODEL"
+   }
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "layer ~ уровень ~ katman ~ qat, səviyyə"
+ },
+ {
+  "id": "layering",
+  "term": "layering",
+  "ru": "разбиение на слои",
+  "tr": "kat kat yapma",
+  "az": "qatlara bölmə",
+  "body": "kompüter qrafikasında: şəklin məntiqi bağlı elementlərdən ibarət qruplara bölünməsi. <i>Qatlara bölmə</i> işi dayandırmadan obyektlərin bir hissəsinə bütöv şəkildə baxmağa imkan verir.",
+  "page": 445,
+  "pdf_page": 446,
+  "head": "layering ~ разбиение на слои ~ kat kat yapma ~ qatlara bölmə"
+ },
+ {
+  "id": "layout",
+  "term": "layout",
+  "ru": "размещение, компоновка",
+  "tr": "yerleşim, düzen",
+  "az": "yerləşim, düzən",
+  "body": "qrafikada, mətn emalında, nəşriyyat sistemlərində səhifənin parametrlərinin kompleksi: sahələrin ölçüləri, mətnin, başlıqların, qrafiklərin yerləşməsi, səhifənin yönü. <i>Bax</i>: <sc>PAGE LAYOUT</sc>. Proqramlaşdırmada: giriş və çıxış qaydası və ardıcıllığı. Kompüterlərin layihələndirilməsində: mikrosxemlərin və sistemin başqa elementlərinin yerləşməsi.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PAGE LAYOUT",
+    "id": "page-layout"
+   }
+  ],
+  "figures": [
+   "p446-2"
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "layout ~ размещение, компоновка ~ yerleşim, düzen ~ yerləşim, düzən"
+ },
+ {
+  "id": "lazarus",
+  "term": "Lazarus",
+  "body": "Free Pascal kompilyatoru üçün proqram təminatı hazırlamaq məqsədilə havayı yayılan proqramlaşdırma mühiti. Qrafik interfeysli Delphi-proqramlarını Linux, FreeBSD, Mac OS X, Microsoft Windows əməliyyat sistemlərinə asanca keçirməyə imkan verir. Veb ünvanı: <i>http://www.lazarus.freepascal.org</i>. <i>Bax</i>: <sc>FREE PASCAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FREE PASCAL"
+   }
+  ],
+  "figures": [
+   "L-07"
+  ],
+  "page": 445,
+  "pdf_page": 446,
+  "head": "Lazarus"
+ },
+ {
+  "id": "lazy-evaluation",
+  "term": "lazy evaluation",
+  "ru": "“ленивое” вычисление",
+  "tr": "tenbel değerlendirme",
+  "az": "“astagəl” qiymətləndirmə",
+  "body": "qiymətləndirmə əməlini yalnız gərəkli olduqda və yalnız müəyyən həddə kimi yerinə yetirməyə imkan verən proqramlaşdırma metodikası. <i>Astagəl qiymətləndirmə</i> çox böyük cədvəlləri və siyahıları kifayət qədər tez və səmərəli emal etməyə imkan verir; məsələn, əgər proqram A cədvəlinin 2 sütunu ilə B cədvəlinin 4 sütununun nə dərəcədə eyni olub-olma- dığını müəyyənləşdirməlidirsə, <i>astagəl qiymətləndirmə</i> sütunları, uyğunsuzluğu aşkarlayanadək və ya sütunlardan birinin sonuna varanadək element-element tutuşduran proqram kimi gerçəkləşdirilir (əks halda əgər proqram hər iki sütunu tam emal etməli olsaydı, bu, artıq vaxt alardı).",
+  "page": 446,
+  "pdf_page": 447,
+  "head": "lazy evaluation ~ “ленивое” вычисление ~ tenbel değerlendirme ~ “astagəl” qiymətləndirmə"
+ },
+ {
+  "id": "lcc",
+  "term": "LCC",
+  "body": "<i>Bax</i>: <sc>LEADERLESS CHIP CARRIER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEADERLESS CHIP CARRIER"
+   }
+  ],
+  "page": 446,
+  "pdf_page": 447,
+  "head": "LCC"
+ },
+ {
+  "id": "lcd",
+  "term": "LCD",
+  "pron": "el-si-di",
+  "body": "<i>Bax</i>: <sc>LIQUID CRYSTAL DISPLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIQUID CRYSTAL DISPLAY",
+    "id": "liquid-crystal-display"
+   }
+  ],
+  "page": 446,
+  "pdf_page": 447,
+  "head": "LCD <el-si-di>"
+ },
+ {
+  "id": "lcd-printer",
+  "term": "LCD printer",
+  "ru": "LCD-принтер",
+  "tr": "SKG yazıcı",
+  "az": "LCD-printer",
+  "body": "maye-kristal elementlər əsasında olan printer. Lazerli printer (<sc>LASER PRINTER</sc>) kimi bu printer də elektrofotoqrafiya texnologiyasına əsaslanır. <i>LCD-printerdə</i> boyaq maddəsini (toneri) kağızda qeyd etmək üçün elektrostatik yüklənmiş barabandan istifadə olunur. <i>LCD-printerlərlə</i> lazerli printerlər arasında önəmli fərq işıq mənbəyindən ibarətdir. <i>LCD-printerlərdə</i> daha parlaq işıq mənbəyindən, adətən, halogen lampadan istifadə edilir ki, maye-kristal sürgülər matrisindən keçən işıq barabana düşür və beləliklə, çap ediləsi görüntünü formalaşdırır. <i>Tut</i>: <sc>ELECTROPHOTOGRAPHIC PRINTERS, NON IMPACT PRINTER, PAGE PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ELECTROPHOTOGRAPHIC PRINTERS",
+    "id": "electrophotographic-printers"
+   },
+   {
+    "type": "compare",
+    "text": "NON IMPACT PRINTER",
+    "match": "fuzzy",
+    "id": "nonimpact-printer"
+   },
+   {
+    "type": "compare",
+    "text": "PAGE PRINTER",
+    "id": "page-printer"
+   }
+  ],
+  "page": 446,
+  "pdf_page": 447,
+  "head": "LCD printer ~ LCD-принтер ~ SKG yazıcı ~ LCD-printer"
+ },
+ {
+  "id": "lead",
+  "term": "lead",
+  "ru": "Контакт, провод, вывод",
+  "tr": "kablo damarı, iletken",
+  "az": "kontakt, naqil, çıxış",
+  "head_sense": 1,
+  "body": "elektronikada: bəzi elementlərin, məsələn, rezistorların və kondensatorların metal birləşdiricisi. Bu kontekstdə termin “lid” kimi tələffüz olunur. <i>Kontaktlar</i> elementlərin bir və ya bir neçə qırağından çıxan izolə edilməmiş kiçik tel kimi olur və elementi ya sxem lövhəsi ilə (kontaktları lazım olan deşiklərə taxmaqla) birləşdirmək üçün istifadə edilir, ya da birbaşa başqa elementlərlə (məsələn, ölçü cihazlarının sıxacları – klemmaları ilə) birləşir. <i>Bax</i>: <sc>PIN.</sc> <b>2.</b> Poliqrafiyada: mətnin iki sətri arasında olan şaquli boşluğun ölçüsü. Bu kontekstdə o, “led” kimi tələffüz olunur. <i>Bax</i>: <sc>LEADING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PIN",
+    "id": "pin"
+   },
+   {
+    "type": "see",
+    "text": "LEADING",
+    "id": "leading"
+   }
+  ],
+  "page": 447,
+  "pdf_page": 448,
+  "head": "lead ~ 1. Контакт, провод, вывод ~ kablo damarı, iletken ~ kontakt, naqil, çıxış"
+ },
+ {
+  "id": "leader",
+  "term": "leader",
+  "ru": "Пунктир",
+  "tr": "iz",
+  "az": "punktir",
+  "head_sense": 1,
+  "body": "sənədin bir-biri ilə əlaqəli olan elementlərini (məsələn, fəsillərin başlıqları ilə mündəricatdakı səhifə nömrələrini) göstərmək üçün istifadə olunan nöqtələr, defislər və ya başqa oxşar simvollar sətri. <b>2. Заголовок</b> ~ <b>öncü</b> ~ <b>öncü</b> – hesablama texnikasında: başlanğıc sahə, başlıq, yəni ardıcıllığın başlanğıcında duran verilənlər.",
+  "figures": [
+   "L-08"
+  ],
+  "page": 447,
+  "pdf_page": 448,
+  "head": "leader ~ 1. Пунктир ~ iz ~ punktir"
+ },
+ {
+  "id": "leadless-chip-carrier",
+  "term": "leadless chip carrier",
+  "expansion": "LCC",
+  "ru": "безвыводной кристаллодержатель",
+  "tr": "iğnesiz yonga taşıyıcısı",
+  "az": "iynəsiz mikrosxem daşıyıcısı",
+  "body": "mikrosxemlərin lövhələrdə quraşdırılması üsulu. <i>İynəsiz mikrosxem daşıyıcısının</i> lövhə ilə birləşmək üçün kontaktları olur, mikrosxem isə, sadəcə, yuvaya salınır. Kompüter istehsalçıları bu üsuldan istifadə edirlər, çünki bu üsul IBM və Compaq şirkətlərinin istifadə etdiyi millər sırası vasitəsilə bərkitmək üsulundan daha ucuzdur. <i>Tut</i>: <sc>DUAL IN-LINE PACKAGE, PIN GRID ARRAY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DUAL IN-LINE PACKAGE",
+    "id": "dip"
+   },
+   {
+    "type": "compare",
+    "text": "PIN GRID ARRAY"
+   }
+  ],
+  "figures": [
+   "L-09"
+  ],
+  "page": 447,
+  "pdf_page": 448,
+  "head": "leadless chip carrier (LCC) ~ безвыводной кристаллодержатель ~ iğnesiz yonga taşıyıcısı ~ iynəsiz mikrosxem daşıyıcısı"
+ },
+ {
+  "id": "leading",
+  "term": "leading",
+  "pron": "led-inq",
+  "ru": "межстрочный интервал",
+  "tr": "satırlar arası boşluk",
+  "az": "sətirlərarası boşluq",
+  "body": "mətnin sətirləri arasındakı punktla (<sc>POINT</sc>) göstərilən boşluq; bir sətrin oturacağından (təməl xəttindən) növbəti sətrin oturacağına kimi götürülür. Ənənəvi mətbəə təcrübəsindən yaranıb, belə ki, o zamanlar mətnin metal literlərinin arasına nazik qurğuşun (ingiliscə “<i>lead</i>” – “<i>qurğuşun</i>”) zolaq qoyulurdu. Adətən, çap olunan mətnin sətirləri arasındakı məsafə şriftin ölçüsündən bir və ya iki punkt böyük olur. <i>Bax</i>: <sc>BASELINE, FONT, KERNING, TRACKING (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BASELINE",
+    "id": "baseline"
+   },
+   {
+    "type": "see",
+    "text": "FONT",
+    "id": "font"
+   },
+   {
+    "type": "see",
+    "text": "KERNING",
+    "id": "kerning"
+   },
+   {
+    "type": "see",
+    "text": "TRACKING (2)",
+    "id": "letter-spacing"
+   }
+  ],
+  "page": 447,
+  "pdf_page": 448,
+  "head": "leading <led-inq> ~ межстрочный интервал ~ satırlar arası boşluk ~ sətirlərarası boşluq"
+ },
+ {
+  "id": "leading-edge",
+  "term": "leading edge",
+  "ru": "передний край",
+  "tr": "öncü kenar",
+  "az": "ön qıraq",
+  "body": "elektrik siqnalının başlanğıc hissəsi. Əgər siqnalın rəqəmli çevirgəcləri ayrılma vəziyyətindən qoşulma vəziyyətinə keçirilirsə, bu keçid siqnalın <i>ön qırağını</i> verir, qoşulma vəziyyətindən ayrılma vəziyyətinə keçid isə siqnalın son qırağını (düşməsini) verir.",
+  "page": 447,
+  "pdf_page": 448,
+  "head": "leading edge ~ передний край ~ öncü kenar ~ ön qıraq"
+ },
+ {
+  "id": "leading-zero",
+  "term": "leading zero",
+  "ru": "ведущий нуль",
+  "tr": "öncü sıfır",
+  "az": "öndə gələn sıfır",
+  "body": "ədədin ən yüksək (sol uc) rəqəmindən qabaqda duran qiymətsiz (əhəmiyyətsiz) sıfır. Bir və ya daha artıq <i>öndə gələn sıfırdan</i> cədvəlin ədədi sahələrində doldurucu simvollar kimi istifadə edilə bilər. <i>Öndə gələn sıfırlar</i> ədədin qiymətinə təsir etmir; məsələn, 1234 və 00001234 eyni ədədlərdir.",
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leading zero ~ ведущий нуль ~ öncü sıfır ~ öndə gələn sıfır"
+ },
+ {
+  "id": "leaf",
+  "term": "leaf",
+  "ru": "лист",
+  "tr": "yaprak",
+  "az": "yarpaq",
+  "body": "ağacşəkilli strukturda (məsələn, kataloqlarda): yoldan asılı olmayaraq kökdən (ilk elementdən) ən uzaq hər hansı element. İstənilən ağacşəkilli sxemdə <i>yarpaq</i> budağın ən son bəndidir. <i>Bax</i>: <sc>ROOT, SUBTREE, TREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROOT",
+    "id": "root"
+   },
+   {
+    "type": "see",
+    "text": "SUBTREE",
+    "id": "subtree"
+   },
+   {
+    "type": "see",
+    "text": "TREE",
+    "id": "tree"
+   }
+  ],
+  "figures": [
+   "L-10"
+  ],
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leaf ~ лист ~ yaprak ~ yarpaq"
+ },
+ {
+  "id": "leak",
+  "term": "leak",
+  "ru": "утечка (информации)",
+  "tr": "sızıntı",
+  "az": "sızıntı",
+  "body": "böyük həcmli yaddaşın sonradan boşaldılmadan dinamik ayrılması ilə bağlı olan vəziyyət; məsələn, C++ dilində göstəricinin uzaqlaşdırılması zamanı onun adından sonra massivin bütünlüklə uzaqlaşdırılmasını göstərən kvadrat mötərizələr ([]) qoymadıqda belə xəta yaranır. <i>Sızıntı</i> sistem xətalarına səbəb ola bilər. <i>Bax</i>: <sc>GARBAGE COLLECTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GARBAGE COLLECTION",
+    "id": "garbage-collection"
+   }
+  ],
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leak ~ утечка (информации) ~ sızıntı ~ sızıntı"
+ },
+ {
+  "id": "leapfrog-test",
+  "term": "leapfrog test",
+  "ru": "тест “чехарда”",
+  "tr": "atlayarak sınama",
+  "az": "“atlanbac” sınağı",
+  "body": "özünü təkrar-təkrar yaddaş daşıyıcısına köçürən diaqnostik altproqram; diskdə və ya lentdə yaddaşı sınaqdan keçirmək üçün istifadə olunur.",
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leapfrog test ~ тест “чехарда” ~ atlayarak sınama ~ “atlanbac” sınağı"
+ },
+ {
+  "id": "leap-year",
+  "term": "leap year",
+  "ru": "високосный год",
+  "tr": "artıkyıl",
+  "az": "uzun il",
+  "body": "366 gündən ibarət olan təqvim ili; <i>uzun ilin</i> fevral ayında əlavə 29-cu gün (<sc>LEAP DAY</sc>, artıq gün) olur və bu, dörd ildən bir (ilin ədədi 4-ə bölündükdə) baş verir. Günəş ilinin müddəti 365.2422 gün olduğundan orta təqvim ilinin ona daha yaxşı uyğun gəlməsi üçün <i>uzun illərin</i> müəyyən olunması qaydasında istisna var: əgər il 100-ə bölünürsə, o, <i>uzun il</i> olmur, ancaq 400-ə bölünürsə, <i>uzun il</i> olur; məsələn, 1900-cü il <i>uzun il</i> deyildi, 2000-ci il isə <i>uzun il</i> idi.",
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leap year ~ високосный год ~ artıkyıl ~ uzun il"
+ },
+ {
+  "id": "learning-curve",
+  "term": "learning curve",
+  "ru": "кривая обучаемости",
+  "tr": "öğrenme eğrisi",
+  "az": "öyrənmə əyrisi",
+  "body": "müəyyən biliklərin, yaxud fəaliyyət növünün öyrənilməsi tezliyinin dəyişilməsini göstərən qrafik. Adətən, yeni informasiyanın yadda saxlanılması bacarığı verilmiş fəaliyyətin mənimsənilməsinin ilk çağlarında maksimal olur. Sonra isə öyrənmə sürəti tədricən azalır ki, bu da materialın mənimsənilməsi üçün daha çox təkrarlamalara ehtiyac olduğunu göstərir.",
+  "figures": [
+   "L-11"
+  ],
+  "page": 448,
+  "pdf_page": 449,
+  "head": "learning curve ~ кривая обучаемости ~ öğrenme eğrisi ~ öyrənmə əyrisi"
+ },
+ {
+  "id": "lease",
+  "term": "lease",
+  "ru": "аренда",
+  "tr": "kiralama",
+  "az": "icarə",
+  "body": "DHCP tərəfindən müvəqqəti olaraq ayrılmış IP-ünvanından istifadə hüququ. Əgər <i>icarə</i> müddəti kompüter şəbəkəyə bağlı olan zaman bitərsə, DHCP avtomatik olaraq onu yeniləyir, yaxud yeni ünvan təyin edir. <i>Bax</i>: <sc>DHCP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DHCP",
+    "id": "dhcp"
+   }
+  ],
+  "page": 448,
+  "pdf_page": 449,
+  "head": "lease ~ аренда ~ kiralama ~ icarə"
+ },
+ {
+  "id": "leased-line",
+  "term": "leased line",
+  "ru": "арендуемая линия (связи)",
+  "tr": "kiralık hat",
+  "az": "icarəlik xətt",
+  "body": "ümumi rabitə şəbəkəsində özəl istifadə üçün icarəyə götürülmüş telefon kanalı. <i>İcarəlik xətt</i> kommutasiya olunan telefon şəbəkəsinin adi rabitə xəttindən azca daha geniş buraxılış tezlikləri zolağına malikdir və verilənlər kommutasiya avadanlığından istiqamətləndirilmədiyindən siqnalın təhrif olunması minimallaşdırılır. <i>İcarəlik xətt</i> sürətlə işlənir, maneələrdən daha yaxşı qorunur, ancaq adi telefon kanalından baha başa gəlir. <i>Sin</i>: <sc>DEDICATED LINE</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "DEDICATED LINE",
+    "id": "dedicated-line"
+   }
+  ],
+  "page": 448,
+  "pdf_page": 449,
+  "head": "leased line ~ арендуемая линия (связи) ~ kiralık hat ~ icarəlik xətt"
+ },
+ {
+  "id": "least-significant-bit",
+  "term": "least significant bit",
+  "expansion": "LSB",
+  "ru": "наименьший значащий бит",
+  "tr": "en önemsiz bit",
+  "az": "ən kiçik qiymətli bit",
+  "body": "ikilik ədədin aşağı mərtəbə (adətən, ən sağdakı) biti. <i>Tut</i>: <sc>MOST SIGNIFICANT BIT</sc>; <i>Bax</i>: <sc>LOW-ORDER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MOST SIGNIFICANT BIT",
+    "id": "most-significant-bit"
+   },
+   {
+    "type": "see",
+    "text": "LOW-ORDER",
+    "id": "low-order"
+   }
+  ],
+  "figures": [
+   "L-12"
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "least significant bit (LSB) ~ наименьший значащий бит ~ en önemsiz bit ~ ən kiçik qiymətli bit"
+ },
+ {
+  "id": "least-significant-character",
+  "term": "least significant character",
+  "expansion": "LSC",
+  "ru": "наименьший значимый знак",
+  "tr": "en önemsiz damga, en sağdaki damga",
+  "az": "ən kiçik qiymətli simvol",
+  "body": "sətirdə aşağı mərtəbədəki və ya sağdakı simvol. <i>Tut</i>: <sc>MOST SIGNIFICANT CHARACTER</sc>; <i>Bax</i>: <sc>LOW-ORDER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MOST SIGNIFICANT CHARACTER",
+    "id": "most-significant-character"
+   },
+   {
+    "type": "see",
+    "text": "LOW-ORDER",
+    "id": "low-order"
+   }
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "least significant character (LSC) ~ наименьший значимый знак ~ en önemsiz damga, en sağdaki damga ~ ən kiçik qiymətli simvol"
+ },
+ {
+  "id": "least-significant-digit",
+  "term": "least significant digit",
+  "expansion": "LSD",
+  "ru": "цифра самого младшего разряда",
+  "tr": "en sağdaki basamak",
+  "az": "ən kiçik qiymətli rəqəm",
+  "body": "ədədin normal təsvirində aşağı mərtəbə və ya ən sağdakı rəqəm. <i>Tut</i>: <sc>MOST SIGNIFICANT DIGIT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "MOST SIGNIFICANT DIGIT",
+    "id": "most-significant-digit"
+   }
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "least significant digit (LSD) ~ цифра самого младшего разряда ~ en sağdaki basamak ~ ən kiçik qiymətli rəqəm"
+ },
+ {
+  "id": "led",
+  "term": "LED",
+  "body": "<i>Bax</i>: <sc>LIGHT-EMITTING DIODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIGHT-EMITTING DIODE",
+    "id": "light-emitting-diode"
+   }
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "LED"
+ },
+ {
+  "id": "led-printer",
+  "term": "LED printer",
+  "expansion": "Light-Emitting diode printer",
+  "ru": "светодиодный принтер",
+  "tr": "LED yazıcı",
+  "az": "LED printer",
+  "body": "LCD- və lazerli printerlərə bənzəyən elektrofotoqrafik printer; onda da tozşəkilli boyaq maddəsinin (tonerin) köməyi ilə görüntünü formalaşdırmaq üçün elektrostatik yüklənmiş barabandan istifadə olunur. Baraban görüntüyə uyğun olaraq şüa ilə işıqlandırma yoluyla yüklənir. Buna görə də <i>LED-printerləri</i> çox zaman yanlış olaraq lazerli printerlər adlandırırlar, ancaq onlar işıq mənbələrinə görə fərqlənir. <i>LED-printerlərdə</i> istifadə olunan işıq-diodları massivi baraban fırlandıqca yanıb-sönməklə görüntünü onun üzərinə vurur. İşıq mənbələri massivindən istifadə olunduğundan <i>LED-printerlər</i> bir işıq mənbəyindən istifadə edən lazerli printerlərə nisbətən daha çox elektrik enerjisi sərf edir. <i>Tut</i>: <sc>IONDE-POSITION PRINTER, LASER PRINTER, LCD PRINTER</sc>; <i>Bax</i>: <sc>ELECTROPHOTOGRAPHIC PRINTERS, NONIMPACT PRINTER, PAGE PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "IONDE-POSITION PRINTER",
+    "match": "fuzzy",
+    "id": "ion-deposition-printer"
+   },
+   {
+    "type": "compare",
+    "text": "LASER PRINTER",
+    "id": "laser-printer"
+   },
+   {
+    "type": "compare",
+    "text": "LCD PRINTER",
+    "id": "lcd-printer"
+   },
+   {
+    "type": "see",
+    "text": "ELECTROPHOTOGRAPHIC PRINTERS",
+    "id": "electrophotographic-printers"
+   },
+   {
+    "type": "see",
+    "text": "NONIMPACT PRINTER",
+    "id": "nonimpact-printer"
+   },
+   {
+    "type": "see",
+    "text": "PAGE PRINTER",
+    "id": "page-printer"
+   }
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "LED printer (Light-Emitting diode printer) ~ светодиодный принтер ~ LED yazıcı ~ LED printer"
+ },
+ {
+  "id": "leetspeak",
+  "term": "leetspeak",
+  "body": "(“elite speak” – “elit danışıq”) ingilis dilinin İnternetdə geniş yayılmış istifadə üslubu. Bu üslubda latın hərfləri bənzər rəqəmlər və simvollarla əvəzlənir, sürətli yazı zamanı xarakterik səhvlər, haker və geymerlərin jarqonu yamsılanır, sözlərə <i>z0r</i> şəkilçisi əlavə olunur. Əsasən, yazılı şəkildə istifadə olunur, bəzi sözlərin (məsələn: <i>pwn</i>) müəyyən tələffüzü yoxdur.",
+  "page": 449,
+  "pdf_page": 450,
+  "head": "leetspeak"
+ },
+ {
+  "id": "left-click",
+  "term": "left-click",
+  "ru": "левый щелчок",
+  "tr": "sol tıkırtı",
+  "az": "sol çıqqıltı",
+  "body": "siçanın sol düyməsinin çıqqıldadılması. Adətən, çıqqıltı (<sc>CLICK</sc>) dedikdə siçanın sol düyməsinin basılıb buraxılması nəzərdə tutulduğundan <i>sol çıqqıltı</i> terminindən nadir hallarda istifadə olunur. <i>Bax</i>: <sc>CLICK</sc>; <i>Tut</i>: <sc>DOUBLE-CLICK, RIGHT-CLICK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLICK",
+    "id": "click"
+   },
+   {
+    "type": "compare",
+    "text": "DOUBLE-CLICK",
+    "id": "double-click"
+   },
+   {
+    "type": "compare",
+    "text": "RIGHT-CLICK",
+    "id": "right-click"
+   }
+  ],
+  "figures": [
+   "L-13"
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "left-click ~ левый щелчок ~ sol tıkırtı ~ sol çıqqıltı"
+ },
+ {
+  "id": "left-justify",
+  "term": "left-justify",
+  "body": "<i>Bax</i>: <sc>JUSTIFY, RAG</sc>; <i>Tut</i>: <sc>ALIGN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "JUSTIFY",
+    "id": "justify"
+   },
+   {
+    "type": "see",
+    "text": "RAG",
+    "id": "rag"
+   },
+   {
+    "type": "compare",
+    "text": "ALIGN",
+    "id": "align"
+   }
+  ],
+  "page": 449,
+  "pdf_page": 450,
+  "head": "left-justify"
+ },
+ {
+  "id": "legacy",
+  "term": "legacy",
+  "ru": "унаследованный",
+  "tr": "miras",
+  "az": "miras",
+  "body": "proqram və ya aparat təminatının öncəki versiyasından qalan nəsə; məsələn, <i>miras proqramlar</i> (<sc>LEGACY APPLICATION</sc>) DOS və ya Windows əməliyyat sisteminin əski versiyalarından qalan proqramlardır; <i>miras aparat təminatı</i> tax və çalışdır (<sc>PLUG AND PLAY</sc>) prinsipini dəstəkləməyən aparat təminatıdır.",
+  "page": 449,
+  "pdf_page": 450,
+  "head": "legacy ~ унаследованный ~ miras ~ miras"
+ },
+ {
+  "id": "legal-size",
+  "term": "legal size",
+  "aliases": [
+   "legal",
+   "LGL"
+  ],
+  "ru": "формат бумаги “стандарт”",
+  "tr": "legal (kağıt boyutu için)",
+  "az": "leqal ölçü",
+  "body": "ABŞ-da standart kağız ölçüsü: 8.5×14 düymə (216×355 mm) bərabərdir. <i>Bax</i>: <sc>EXECUTIVE, LEDGER, LETTER, PAPER SIZES, TABLOID</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXECUTIVE",
+    "id": "executive"
+   },
+   {
+    "type": "see",
+    "text": "LEDGER"
+   },
+   {
+    "type": "see",
+    "text": "LETTER"
+   },
+   {
+    "type": "see",
+    "text": "PAPER SIZES",
+    "id": "paper-sizes"
+   },
+   {
+    "type": "see",
+    "text": "TABLOID"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "legal size (= legal, = LGL) ~ формат бумаги “стандарт” ~ legal (kağıt boyutu için) ~ leqal ölçü"
+ },
+ {
+  "id": "legend",
+  "term": "legend",
+  "ru": "легенда",
+  "tr": "gösterge",
+  "az": "legenda",
+  "body": "qrafik obyekti təsvir edən və adətən, rəsmin altında və ya böyründə yerləşdirilən mətn. Qrafikdə və ya xəritədə <i>legenda</i> şərti işarələrin siyahısıdır.",
+  "figures": [
+   "L-14"
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "legend ~ легенда ~ gösterge ~ legenda"
+ },
+ {
+  "id": "length",
+  "term": "length",
+  "ru": "длина",
+  "tr": "uzunluk",
+  "az": "uzunluq",
+  "body": "obyektin (məsələn, diskdə faylın və ya proqramda verilənlər strukturunun) tutduğu yaddaşın xətti bloklarının sayı; adətən, bitlə, baytla və ya blokla ölçülür.",
+  "page": 450,
+  "pdf_page": 451,
+  "head": "length ~ длина ~ uzunluk ~ uzunluq"
+ },
+ {
+  "id": "less-than",
+  "term": "less than",
+  "ru": "меньше",
+  "tr": "küçüktür",
+  "az": "kiçikdir",
+  "body": "<i>Bax</i>: <sc>RELATIONAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL OPERATOR",
+    "id": "relational-operator"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "less than ~ меньше ~ küçüktür ~ kiçikdir"
+ },
+ {
+  "id": "less-than-or-equal-to",
+  "term": "less than or equal to",
+  "ru": "меньше или равно",
+  "tr": "küçük-eşittir",
+  "az": "kiçikdir və ya bərabərdir",
+  "body": "<i>Bax</i>: <sc>RELATIONAL OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RELATIONAL OPERATOR",
+    "id": "relational-operator"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "less than or equal to ~ меньше или равно ~ küçük-eşittir ~ kiçikdir və ya bərabərdir"
+ },
+ {
+  "id": "letter-quality",
+  "term": "letter quality",
+  "expansion": "LQ",
+  "ru": "высококачественная печать",
+  "tr": "kaliteli baskı",
+  "az": "yüksəkkeyfiyyətli çap",
+  "body": "matrisli printerdəki çapın yazı makinasında yazılmış mətnin keyfiyyətindən geri qalmayan keyfiyyəti. Adından göründüyü kimi (ingiliscə “<i>letter</i>” – “<i>məktub</i>”), belə çap keyfiyyəti işgüzar yazışmalara qoyulan tələblərə uyğun olur. Termin bir qədər köhnəlib, çünki lazerli və şırnaqlı printerlər daha yüksək keyfiyyətli çap təmin edir. <i>Sin</i>: <sc>CORRESPONDENCE QUALITY</sc>; <i>Tut</i>: <sc>DRAFT QUALITY, NEAR-LETTER-QUALITY</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "CORRESPONDENCE QUALITY",
+    "id": "correspondence-quality"
+   },
+   {
+    "type": "compare",
+    "text": "DRAFT QUALITY",
+    "id": "draft-quality"
+   },
+   {
+    "type": "compare",
+    "text": "NEAR-LETTER-QUALITY",
+    "id": "near-letter-quality"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "letter quality (LQ) ~ высококачественная печать ~ kaliteli baskı ~ yüksəkkeyfiyyətli çap"
+ },
+ {
+  "id": "letter-quality-printer",
+  "term": "letter-quality printer",
+  "ru": "принтер с машинописным качеством печати",
+  "tr": "net baskılı yazıcı",
+  "az": "yüksəkkeyfiyyətli printer",
+  "body": "işgüzar yazışmalar üçün məqbul çap keyfiyyətini (<sc>NEAR-LETTER-QUALITY</sc>) təmin edən hər hansı bir printer. Bu sıraya lazerli, kontakt (adətən, ləçəkli) printerlər, eləcə də tam formalaşdırılmış simvollardan istifadə edən bəzi matrisli printerlər aiddir. Yaxşı matrisli printerlər <i>yüksək keyfiyyət</i> almaq üçün hər bir sətri ikiqat çap edir. <i>Bax</i>: <sc>DAISY-WHEEL PRINTER, LASER PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DAISY-WHEEL PRINTER",
+    "id": "daisy-wheel-printer"
+   },
+   {
+    "type": "see",
+    "text": "LASER PRINTER",
+    "id": "laser-printer"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "letter-quality printer ~ принтер с машинописным качеством печати ~ net baskılı yazıcı ~ yüksəkkeyfiyyətli printer"
+ },
+ {
+  "id": "letter-size",
+  "term": "letter size",
+  "ru": "формат бумаги “письмо”",
+  "tr": "mektupluk (kağıt boyutu için)",
+  "az": "“məktub” ölçüsü",
+  "body": "ABŞ, Kanada, Meksika və bəzi başqa ölkələrdə istifadə olunan standart kağız ölçüsü: 8.5×11 düymə (216×279 mm) bərabərdir. Şimali Amerikadan kənarda istifadə olunan və beynəlxalq standart olan A4 formatına (210×297 mm) yaxındır. <i>Bax</i>: <sc>EXECUTIVE, LEDGER, LEGAL, PAPER SIZES</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EXECUTIVE",
+    "id": "executive"
+   },
+   {
+    "type": "see",
+    "text": "LEDGER"
+   },
+   {
+    "type": "see",
+    "text": "LEGAL",
+    "id": "legal-size"
+   },
+   {
+    "type": "see",
+    "text": "PAPER SIZES",
+    "id": "paper-sizes"
+   }
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "letter size ~ формат бумаги “письмо” ~ mektupluk (kağıt boyutu için) ~ “məktub” ölçüsü"
+ },
+ {
+  "id": "letter-spacing",
+  "term": "letter-spacing",
+  "aliases": [
+   "tracking"
+  ],
+  "ru": "межбуквенная разрядка",
+  "tr": "harf aralığı",
+  "az": "hərf aralığı",
+  "body": "hərflər (simvollar) arasındakı boşluqların dəyişdirilməsi. Müəyyən hərf cütlükləri (AV, TA və s.) arasındakı məsafəni tənzimləyən kerninqdən fərqli olaraq, <i>hərf aralığı</i> simvollar qrupuna (sözə, sətrə, abzasa) tətbiq edilir. <i>Hərf aralığının</i> artırılması yazını daha seyrək və açıq, azaldılması isə daha sıx və tünd edir. <i>Tut</i>: <sc>KERNING</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "KERNING",
+    "id": "kerning"
+   }
+  ],
+  "figures": [
+   "L-15"
+  ],
+  "page": 450,
+  "pdf_page": 451,
+  "head": "letter-spacing (= tracking) ~ межбуквенная разрядка ~ harf aralığı ~ hərf aralığı"
+ },
+ {
+  "id": "lexeme",
+  "term": "lexeme",
+  "ru": "лексема",
+  "tr": "sözlükbirim",
+  "az": "leksem",
+  "body": "dilin mənası olan ən kiçik vahidi; məsələn, BASIC dilindəki sətrində on <i>leksem</i> var. (Bəziləri boşluq simvolunu leksem hesab etmir.) Proqramın translyasiya fazalarından biri onun leksik təhlilidir. Bu zaman mətndən dilin <i>leksemləri</i> (açar sözlər, identifikatorlar, literallar və s.) ayrılır, sonra isə onlar sintaktik analizatora ötürülür. <i>Sin</i>: <sc>TOKEN (3)</sc>; <i>Bax</i>: <sc>GRAPHEME, IDENTIFIER, KEYWORD, LITERAL, PARSER</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "TOKEN (3)",
+    "id": "token"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHEME"
+   },
+   {
+    "type": "see",
+    "text": "IDENTIFIER",
+    "id": "identifier"
+   },
+   {
+    "type": "see",
+    "text": "KEYWORD",
+    "id": "keyword"
+   },
+   {
+    "type": "see",
+    "text": "LITERAL",
+    "id": "literal"
+   },
+   {
+    "type": "see",
+    "text": "PARSER"
+   }
+  ],
+  "figures": [
+   "p452-2",
+   "p452-4"
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "lexeme ~ лексема ~ sözlükbirim ~ leksem"
+ },
+ {
+  "id": "lexicographic-sort",
+  "term": "lexicographic sort",
+  "ru": "лексикографическая сортировка",
+  "tr": "sözlük sıralaması",
+  "az": "leksikoqrafik çeşidləmə",
+  "body": "hərflərin əlifbadakı ardıcıllığına görə sıralama. <i>Leksikoqrafik çeşidləmədə</i> ədədlər onların sözlə yazılışında hərflərin əlifbadakı yerinə uyğun olaraq düzülür; məsələn, 567 ədədi B hərfinə uyğun bölmədə yerləşir (B – “beş”). <i>Tut</i>: <sc>ALPHANUMERIC SORT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ALPHANUMERIC SORT",
+    "id": "alphanumeric-sort"
+   }
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "lexicographic sort ~ лексикографическая сортировка ~ sözlük sıralaması ~ leksikoqrafik çeşidləmə"
+ },
+ {
+  "id": "lexicon",
+  "term": "lexicon",
+  "ru": "лексикон, словарь",
+  "tr": "sözlük",
+  "az": "leksikon, sözlük",
+  "body": "dildə olan sözlərin toplusu. Proqramlaşdırma dillərinin <i>leksikonunu</i> identifikatorlar, açar sözlər, sabitlər (konstantlar) və s. təşkil edir; <i>leksikonun</i> bu elementlərinin birləşəbilmə üsulları dilin sintaksisini əmələ gətirir. <i>Tut</i>: <sc>SYNTAX</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SYNTAX",
+    "id": "syntax"
+   }
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "lexicon ~ лексикон, словарь ~ sözlük ~ leksikon, sözlük"
+ },
+ {
+  "id": "lf",
+  "term": "LF",
+  "body": "<i>Bax</i>: <sc>LINEFEED</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINEFEED",
+    "match": "fuzzy",
+    "id": "line-feed"
+   }
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "LF"
+ },
+ {
+  "id": "lharc",
+  "term": "LHARC",
+  "body": "faylların sıxlaşdırılması üçün sadə utilit; 1988-ci ildə Haruyasu Yoshizaki tərəfindən işlənib hazırlanmışdır. <i>LHARC</i> utuliti özünü arxivdən çıxaran icra faylları yarada bilir, yəni bir və ya daha artıq faylların tərkibini sıxlaşdırmaqla yanaşı, arxivə kiçik arxivaçma proqramı da əlavə olunur, bütün arxiv isə uzantısı EXE olan bir fayldan ibarət olur. Arxivi açmaqdan ötrü, sadəcə, arxivin adını yığmaq və onu çalışdırmaq yetərlidir; sıxlaşdırılmış fayllar avtomatik olaraq arxivdən çıxarılacaq və diskdə ilkin vəziyyətləri və ilkin adları ilə yerləşdiriləcək, yəni sıxlaşdırılmış faylı alana arxivi açmaq üçün ayrıca proqram lazım olmayacaq. <i>Bax</i>: <sc>SHAREWARE, UTILITY PROGRAM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SHAREWARE",
+    "id": "shareware"
+   },
+   {
+    "type": "see",
+    "text": "UTILITY PROGRAM",
+    "id": "utility-program"
+   }
+  ],
+  "figures": [
+   "p452-3"
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "LHARC"
+ },
+ {
+  "id": "library",
+  "term": "library",
+  "ru": "библиотека",
+  "tr": "kitaplık",
+  "az": "kitabxana",
+  "body": "<b>1.</b> Proqramlaşdırmada: bir faylda saxlanılan prosedurlar toplusu (yığını). <i>Kitabxanada</i> olan hər bir prosedurlar dəstinin adı olur və çeşidli, çox zaman çox spesifik məsələləri yerinə yetirir; məsələn, C dilinin standart <i>kitabxanasında</i> olan <code>printf()</code>funksiyası simvolları ekranda əks etdirir. Belə prosedurlar dəstləri işi asanlaşdırır və tezləşdirir. Proqramçı <i>kitabxananı</i> öz proqramında elan edə və proqramın yerinə yetirilməsi gedişində onun prosedurlarına müraciət edə bilər, yəni lazım olduqda həmin prosedurları yenidən yazmağa gərək yoxdur. <i>Kitabxanalar</i> müəyyən proqramlaşdırma dilinin standart altproqramlarından və ya xüsusi altproqramlardan ibarət ola bilər. <i>Bax</i>: <sc>DDL, LIBRARY ROUTINE</sc>. <b>2.</b> Ənənəvi anlamda: bəzən proqram təminatına və ya verilənlər fayllarına müraciət etmək üçün hər hansı informasiya yığını.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DDL",
+    "id": "data-definition-language"
+   },
+   {
+    "type": "see",
+    "text": "LIBRARY ROUTINE",
+    "id": "library-routine"
+   }
+  ],
+  "page": 451,
+  "pdf_page": 452,
+  "head": "library ~ библиотека ~ kitaplık ~ kitabxana"
+ },
+ {
+  "id": "library-routine",
+  "term": "library routine",
+  "ru": "библиотечная программа",
+  "tr": "kitaplık yordamı",
+  "az": "kitabxana proqramı",
+  "body": "proqramlaşdırmada: proqramlar kitabxanasında saxlanılan və kitabxanaya müraciət edə bilən istənilən proqram tərəfindən istifadə olunan proqram. <i>Bax</i>: <sc>FUNCTION LIBRARY, LIBRARY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FUNCTION LIBRARY",
+    "id": "function-library"
+   },
+   {
+    "type": "see",
+    "text": "LIBRARY",
+    "id": "library"
+   }
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "library routine ~ библиотечная программа ~ kitaplık yordamı ~ kitabxana proqramı"
+ },
+ {
+  "id": "licence",
+  "term": "licence",
+  "ru": "лицензия",
+  "tr": "lisans",
+  "az": "lisenziya",
+  "body": "zehni mülkiyyət obyekti (patent, nouhau və s.) sahibinin başqa şəxsə verdiyi yazılı səlahiyyət. Bu səlahiyyəti (<i>lisenziyanı</i>) alan şəxs məhdud zaman ərzində və (və ya) məhdud ərazidə patentləşdirilmiş məhsulu, yaxud texnologiyanı hazırlamaq və ya istifadə etmək hüququna sahib olur. <i>Bax</i>: <sc>PER SEAT, SHRINKWRAP LICENSE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PER SEAT"
+   },
+   {
+    "type": "see",
+    "text": "SHRINKWRAP LICENSE",
+    "id": "shrinkwrap-license"
+   }
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "licence ~ лицензия ~ lisans ~ lisenziya"
+ },
+ {
+  "id": "lifo",
+  "term": "LIFO",
+  "body": "<i>Bax</i>: <sc>LAST IN, FIRST OUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAST IN, FIRST OUT",
+    "id": "last-in-first-out"
+   }
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "LIFO"
+ },
+ {
+  "id": "ligature",
+  "term": "ligature",
+  "ru": "лигатура",
+  "tr": "ligatür",
+  "az": "liqatura",
+  "body": "iki, yaxud üç simvolun kombinasiyasından ibarət çap işarəsi; məsələn, ümumi şaquli cizgisi olan iki <i>f</i> hərfinin əmələ gətirdiyi işarə. Bəzi mətn emalı proqramları (məsələn: TeX) hərflər cütünü avtomatik olaraq <i>liqaturalara</i> çevirir.",
+  "figures": [
+   "L-16"
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "ligature ~ лигатура ~ ligatür ~ liqatura"
+ },
+ {
+  "id": "light",
+  "term": "light",
+  "ru": "Свет",
+  "tr": "ışık",
+  "az": "işıq",
+  "head_sense": 1,
+  "body": "insan gözünün görə bildiyi elektromaqnit şüalanması. <b>2. Тонкий</b> ~ <b>hafif</b> ~ <b>incə</b> – çox incə cizgi ilə çəkilmiş simvol; qalının (<sc>BOLD</sc>) əksi. <b>3. Свет</b> ~ <b>ışık</b> ~ <b>işıq</b> – 3D və animasiya proqramlarında: kompüterin generasiya etdiyi səhnəyə düşən gerçək işığı imitasiya edən virtual qurğu. Gerçək işıqlar kimi kompüter <i>işıqlarının</i> da müxtəlif parametrlərini – intensivliyini, mövqeyini, istiqamətini və rəngini tənzimləmək olur. <i>Bax</i>: <sc>AMBIENT LIGHTING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AMBIENT LIGHTING",
+    "id": "ambient-lighting"
+   }
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "light ~ 1. Свет ~ ışık ~ işıq"
+ },
+ {
+  "id": "light-emitting-diode",
+  "term": "light-emitting diode",
+  "expansion": "LED",
+  "ru": "светодиод, светоизлучающий диод",
+  "tr": "ışık yayan diyot",
+  "az": "işıqsaçan diod",
+  "body": "elektrik enerjisini işığa çevirən yarımkeçirici qurğu. <i>İşıqsaçan diodlar</i> elektrolüminessensiya prinsipi ilə işləyir və öz işıq intensivlikləri ilə müqayisədə nisbətən az istilik verməklə çox yüksək səmərəliliyə malikdir. Sarı, yaşıl və göy işıq şüalandıranlar daha çoxdur; məsələn, kompüterlərin disksürənlərinin işıq indikatorları <i>işıqsaçan diodlardır</i>.",
+  "page": 452,
+  "pdf_page": 453,
+  "head": "light-emitting diode (LED) ~ светодиод, светоизлучающий диод ~ ışık yayan diyot ~ işıqsaçan diod"
+ },
+ {
+  "id": "light-guide",
+  "term": "light guide",
+  "ru": "световод",
+  "tr": "ışık çubuğu",
+  "az": "işıqötürücü",
+  "body": "işığı uzaq məsafəyə minimal zəifləmə və ya itki ilə vermək üçün işlənib hazırlamış material (məsələn, fiber-optik xətdə).",
+  "page": 452,
+  "pdf_page": 453,
+  "head": "light guide ~ световод ~ ışık çubuğu ~ işıqötürücü"
+ },
+ {
+  "id": "light-pen",
+  "term": "light pen",
+  "ru": "световое перо",
+  "tr": "ışık kalem",
+  "az": "işıq qələm",
+  "body": "karandaş və ya qələm şəklində düzəldilmiş və kompüterlə elastik kabel vasitəsilə bağlanmış göstərici, koordinat qurğu. Onun köməyi ilə ekranda lazım olan elementləri və komandaları göstərmək, yaxud seçmək olar. Seçim, ya <i>işıq qələmin</i> böyründə olan düyməni basmaqla, ya da qələmin ucunu ekranın səthinə sıxmaqla (“sıçanın” çıqqıltısının ekvivalenti) gerçəkləşdirilir. Qələmin işıq vericiləri var və hər dəfə onlara işıq düşdükdə (məsələn, ekranla yaxın kontakt zamanı işıqlı piksellər qələmin ucunun altına düşdükdə) onlar kompüterə siqnal göndərir. Elektron şüa ekranı sətir-sətir keçərək ekranın bütün piksellərini 1/60 saniyədə işıqlandırır, buna görə də <i>qələmin</i> göstərdiyi anı və yeri dəqiq qeyd etmək olar. Sensor ekranda olduğu kimi, <i>işıq qələm</i> də xüsusi ekran və ya onun örtüyünü tələb etmir, lakin onunla uzun müddət işləmək üçün əlverişsizdir. <i>Tut</i>: <sc>TOUCH SCREEN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "TOUCH SCREEN",
+    "id": "touch-screen"
+   }
+  ],
+  "figures": [
+   "L-17"
+  ],
+  "page": 452,
+  "pdf_page": 453,
+  "head": "light pen ~ световое перо ~ ışık kalem ~ işıq qələm"
+ },
+ {
+  "id": "lightwave-system",
+  "term": "lightwave system",
+  "ru": "система оптической связи",
+  "tr": "ışık dalgası sistemi",
+  "az": "işıq dalğası sistemi",
+  "body": "informasiyanın işığın köməyi ilə ötürüldüyü (məsələn, fiber-optik işıqötürücülərdə) sistem.",
+  "page": 453,
+  "pdf_page": 454,
+  "head": "lightwave system ~ система оптической связи ~ ışık dalgası sistemi ~ işıq dalğası sistemi"
+ },
+ {
+  "id": "lim-ems",
+  "term": "LIM EMS",
+  "body": "<i>Bax</i>: <sc>EMS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EMS",
+    "id": "ems"
+   }
+  ],
+  "page": 453,
+  "pdf_page": 454,
+  "head": "LIM EMS"
+ },
+ {
+  "id": "limit-check",
+  "term": "limit check",
+  "ru": "проверка ограничения",
+  "tr": "sınır denetimi",
+  "az": "məhdudiyyət yoxlaması",
+  "body": "proqramlaşdırmada: müəyyən informasiyanın məqbul məhdudiyyətlərə uyğunluğunu yoxlamaq üçün test; məsələn, verilmiş massivin elementlərindən savayı bütün yaddaşı yeniləyən (yenidən yazan) proqram bu massivə daxil olmayan bütün verilənləri silir. Buna görə də <i>məhdudiyyət yoxlaması</i> proqramlarda tez-tez istifadə olunur. <i>Bax</i>: <sc>ARRAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARRAY",
+    "id": "array"
+   }
+  ],
+  "page": 453,
+  "pdf_page": 454,
+  "head": "limit check ~ проверка ограничения ~ sınır denetimi ~ məhdudiyyət yoxlaması"
+ },
+ {
+  "id": "limiting-operation",
+  "term": "limiting operation",
+  "ru": "ограничивающая операция",
+  "tr": "sınırlayıcı işlem",
+  "az": "məhdudlaşdırıcı əməl",
+  "body": "daxil edildiyi prosesin səmərəliliyinin qarşısını alan hər hansı prosedur və əməl.",
+  "page": 453,
+  "pdf_page": 454,
+  "head": "limiting operation ~ ограничивающая операция ~ sınırlayıcı işlem ~ məhdudlaşdırıcı əməl"
+ },
+ {
+  "id": "lindows",
+  "term": "Lindows",
+  "expansion": "Lindows OS",
+  "body": "Linspire əməliyyat siteminin ilkin adı; Windows əməliyyat sisteminin adı ilə həmahəng səsləndiyinə görə Microsoft şirkətinin qaldırdığı məhkəmə iddiasından sonra dəyişdirilib. <i>Bax</i>: <sc>LINSPIRE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINSPIRE",
+    "id": "linspire"
+   }
+  ],
+  "page": 453,
+  "pdf_page": 454,
+  "head": "Lindows (Lindows OS)"
+ },
+ {
+  "id": "line",
+  "term": "line",
+  "ru": "Линия",
+  "tr": "çizgi",
+  "az": "cizgi, xətt",
+  "head_sense": 1,
+  "body": "həndəsədə: iki nöqtəni birləşdirən ən qısa yol. Həndəsi <i>cizgi</i> tamamilə düzdür və eni yoxdur. <b>2. Линия</b> ~ <b>hat</b> ~ <b>xətt</b> – elektrik enerjisini və ya informasiyanı ötürmək üçün istifadə olunan istənilən naqil (məsələn, qüvvət və ya telefon xətləri). Kommunikasiyada: telefonlar, kompüterlər və terminallar da daxil olmaqla göndərən və alan (çağıran və ya çağrılan) qurğular arasındakı bağlantı. Bu anlamda <i>xətt</i> iki qurğunu birləşdirən fiziki naqil və ya başqa bir kabeldir. <b>3. Строка</b> ~ <b>satır</b> ~ <b>sətir</b> – mətn emalında: bir üfüqi sətirdə əks edilmiş və ya çap olunmuş simvollar sətri. Belə <i>sətirlər</i> karetin dönüşü simvolu və ya sətirsonu simvolu ilə bitir ki, həmin simvol ekranda görsənməyə də bilər. Proqramlaşdırmada: bir sətri tutan deyim (komanda). Bu kontekstdə <i>sətir</i> termini proqram sətrinə (<sc>PROGRAM LINE</sc>) və ya kod sətrinə (<sc>LINE OF CODE</sc>) aid olur.",
+  "page": 453,
+  "pdf_page": 454,
+  "head": "line ~ 1. Линия ~ çizgi ~ cizgi, xətt"
+ },
+ {
+  "id": "line-adapter",
+  "term": "line adapter",
+  "ru": "адаптер линии",
+  "tr": "hat bağdaştırıcısı",
+  "az": "xətt adapteri",
+  "body": "kompüteri rabitə xətti ilə birləşdirən, verilənləri ötürmək üçün məqbul formaya çevirən qurğu. Məsələn, modem rəqəmsal siqnalları standart telefon xətləri ilə ötürmək üçün onları analoq siqnallara çevirir. <i>Bax</i>: <sc>MODEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MODEM",
+    "id": "modem"
+   }
+  ],
+  "page": 453,
+  "pdf_page": 454,
+  "head": "line adapter ~ адаптер линии ~ hat bağdaştırıcısı ~ xətt adapteri"
+ },
+ {
+  "id": "line-analyzer",
+  "term": "line analyzer",
+  "ru": "анализатор линии",
+  "tr": "hat çözümleyicisi",
+  "az": "xətt analizatoru",
+  "body": "konkret rabitə xəttinin veriliş parametrlərinə nəzarət edən və onları yoxlayan idarəedici qurğu. <i>Bax</i>: <sc>LINE (2)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE (2)",
+    "id": "line"
+   }
+  ],
+  "page": 453,
+  "pdf_page": 454,
+  "head": "line analyzer ~ анализатор линии ~ hat çözümleyicisi ~ xətt analizatoru"
+ },
+ {
+  "id": "linear",
+  "term": "linear",
+  "ru": "линейный",
+  "tr": "doğrusal",
+  "az": "xətti",
+  "body": "adətən, “<i>xətti”</i> termini ardıcıl baş verənləri göstərir; məsələn, ardıcıl olaraq A elementindən B-yə, sonra isə C-yə qədər axtarış. Riyaziyyatda və elektronikada: “<i>xətti</i>” termini birbaşa və proporsional əlaqəli parametrləri və ya dəyişənləri təsvir edir; məsələn, <i>xətti</i> gücləndiricinin çıxışındakı siqnal giriş siqnalına proporsionaldır (mütənasibdir). <i>Xətti</i> tənlik heç bir dəyişəninin qüvvəti 1-dən böyük olmayan tənlikdir; məsələn, 2<i>x</i> + <i>y</i> = <i>z</i> tənliyi <i>xəttidir</i>, 2<i>x</i><sup>2</sup> + <i>y</i> = <i>z</i> isə yox.",
+  "page": 453,
+  "pdf_page": 454,
+  "head": "linear ~ линейный ~ doğrusal ~ xətti"
+ },
+ {
+  "id": "linear-fill",
+  "term": "linear fill",
+  "ru": "линейное заполнение",
+  "tr": "doğrusal doldurma",
+  "az": "xətti doldurma",
+  "body": "obyektin bir tərəfindən bir rənglə başlayaraq, başqa tərəfində başqa rəngə rəvan keçidlə doldurulması üsulu. <i>Xətti doldurma</i> bucağını istifadəçi özü müəyyən edə bilər. <i>Tut</i>: <sc>RADIAL FILL</sc>; <i>Bax</i>: <sc>FOUNTAIN FILL, UNIFORM FILL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RADIAL FILL",
+    "id": "radial-fill"
+   },
+   {
+    "type": "see",
+    "text": "FOUNTAIN FILL",
+    "id": "fountain-fill"
+   },
+   {
+    "type": "see",
+    "text": "UNIFORM FILL",
+    "id": "uniform-fill"
+   }
+  ],
+  "figures": [
+   "L-18"
+  ],
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linear fill ~ линейное заполнение ~ doğrusal doldurma ~ xətti doldurma"
+ },
+ {
+  "id": "linerar-inferences-per-second",
+  "term": "linerar inferences per second",
+  "body": "<i>Bax</i>: <sc>LIPS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIPS",
+    "id": "lips"
+   }
+  ],
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linerar inferences per second"
+ },
+ {
+  "id": "linear-list",
+  "term": "linear list",
+  "ru": "линейный список",
+  "tr": "doğrusal liste",
+  "az": "xətti siyahı",
+  "body": "birinci elementindən savayı hər bir elementi bilavasitə başqa elementdən sonra gələn və axırıncıdan savayı hər bir elementi bilavasitə başqa elementdən öndə gələn sadə nizamlanmış siyahı. <i>Tut</i>: <sc>LINKED LIST</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LINKED LIST",
+    "id": "linked-list"
+   }
+  ],
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linear list ~ линейный список ~ doğrusal liste ~ xətti siyahı"
+ },
+ {
+  "id": "linear-programming",
+  "term": "linear programming",
+  "ru": "линейное программирование",
+  "tr": "doğrusal programlama",
+  "az": "xətti proqramlaşdırma",
+  "body": "xətti funksiyadan təşkil olunmuş və birbaşa, birqiymətli həll üçün yetərli şərtləri olmayan tənliklər sisteminin optimal həllini tapan proqramların yaradılması texnologiyası. <i>Xətti proqramlaşdırma</i> metodlarının köməyi ilə iqtisadiyyatla bağlı çoxlu sayda ekstremal məsələ həll edilir. Bu məsələlərdə funksiyaların sərhəd qiymətləri (maksimum, yaxud minimumları) axtarılır. <i>Xətti proqramlaşdırma</i> metodları iqtisadiyyatla yanaşı, texnikada və hərbi sahədə də geniş tətbiq olunur.",
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linear programming ~ линейное программирование ~ doğrusal programlama ~ xətti proqramlaşdırma"
+ },
+ {
+  "id": "linear-search",
+  "term": "linear search",
+  "ru": "линейный поиск",
+  "tr": "doğrusal arama",
+  "az": "xətti arama",
+  "body": "sadə, lakin çox da səmərəli olmayan arama alqoritmi; axtarılan element tapılana qədər və ya siyahı sona kimi emal olunanadək siyahının hər bir elementi araşdırılır. <i>Xətti arama</i> alqoritmindən, əsasən, çox qısa siyahılarda istifadə olunur. <i>Tut</i>: <sc>BINARY SEARCH, HASH SEARCH;</sc> <i>Bax</i>: <sc>SEARCH ALGORITHM</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BINARY SEARCH",
+    "id": "binary-search"
+   },
+   {
+    "type": "compare",
+    "text": "HASH SEARCH",
+    "id": "hash-search"
+   },
+   {
+    "type": "see",
+    "text": "SEARCH ALGORITHM",
+    "id": "search-algorithm"
+   }
+  ],
+  "figures": [
+   "L-20"
+  ],
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linear search ~ линейный поиск ~ doğrusal arama ~ xətti arama"
+ },
+ {
+  "id": "linear-structure",
+  "term": "linear structure",
+  "ru": "линейная структура",
+  "tr": "doğrusal yapı",
+  "az": "xətti struktur",
+  "body": "elementləri ciddi olaraq böyüklük qaydalarına uyğun şəkildə təşkil edilmiş struktur. <i>Xətti strukturda</i> iki şərt tətbiq olunur: 1) Əgər X Y-dən öndə gəlirsə və Y Z-dən öndə gəlirsə, onda X Z-dən öndə gəlir. 2) Əgər X Y-dən öndə gəlirsə və X Z-dən öndə gəlirsə, onda ya Y Z-dən öndə gəlir, ya da Z Y-dən öndə gəlir. Bu tərifə görə, ağacşəkilli struktur <i>xətti</i> deyil, çünki o, birinci şərti ödəsə də, ikinci şərti ödəmir (Y və Z X-in törəmələri ola bilər və buna görə də onlardan heç biri digərindən öndə gəlməyəcək). <i>Tut</i>: <sc>HIERARCHICAL STRUCTURE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HIERARCHICAL STRUCTURE",
+    "id": "hierarchical-structure"
+   }
+  ],
+  "figures": [
+   "L-21"
+  ],
+  "page": 454,
+  "pdf_page": 455,
+  "head": "linear structure ~ линейная структура ~ doğrusal yapı ~ xətti struktur"
+ },
+ {
+  "id": "line-cap",
+  "term": "line cap",
+  "ru": "кончик линии",
+  "tr": "çizgi ucu",
+  "az": "xətt ucluğu",
+  "body": "xətt seqmentinin sonluqlarının çapda görünüşü; xüsusən də Post Script-uyumlu printerlər üçün aktualdır. <i>Xətt ucluğunun</i> bir neçə növünü fərqləndirirlər: kəsilmiş (<sc>BUTT</sc>), yuvarlaq (<sc>ROUNDED</sc>) və kvadrat (<sc>SQUARE</sc>). <i>Bax</i>: <sc>LINE JOIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE JOIN",
+    "id": "line-join"
+   }
+  ],
+  "figures": [
+   "L-22"
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line cap ~ кончик линии ~ çizgi ucu ~ xətt ucluğu"
+ },
+ {
+  "id": "line-chart",
+  "term": "line chart",
+  "ru": "линейный график",
+  "tr": "çizgi çizgesi",
+  "az": "xətti qrafik",
+  "body": "dəyişənlərin necə dəyişməsini göstərmək üçün verilənlərin qiymətlərinin (<sc>DATA POINTS</sc>) düz xətlərlə birləşdirildiyi qrafik tipi. <i>Bax</i>: <sc>AREA CHART, BAR CHART, BAR GRAPH, DATA POINT, HISTOGRAM, PIE CHART, PRESENTATION GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AREA CHART",
+    "id": "area-chart"
+   },
+   {
+    "type": "see",
+    "text": "BAR CHART",
+    "id": "bar-chart"
+   },
+   {
+    "type": "see",
+    "text": "BAR GRAPH",
+    "id": "bar-graph"
+   },
+   {
+    "type": "see",
+    "text": "DATA POINT",
+    "id": "data-point"
+   },
+   {
+    "type": "see",
+    "text": "HISTOGRAM",
+    "id": "histogram"
+   },
+   {
+    "type": "see",
+    "text": "PIE CHART",
+    "id": "pie-chart"
+   },
+   {
+    "type": "see",
+    "text": "PRESENTATION GRAPHICS",
+    "id": "presentation-graphics"
+   }
+  ],
+  "figures": [
+   "L-19",
+   "L-23"
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line chart ~ линейный график ~ çizgi çizgesi ~ xətti qrafik"
+ },
+ {
+  "id": "line-concentration",
+  "term": "line concentration",
+  "ru": "концентрация линии",
+  "tr": "hat konsantrasyonu",
+  "az": "xətt konsentrasiyası",
+  "body": "informasiyanın bir neçə giriş kanalının az sayda çıxış kanalına qovuşdurulması. <i>Bax</i>: <sc>CONCENTRATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONCENTRATOR",
+    "id": "concentrator"
+   }
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line concentration ~ концентрация линии ~ hat konsantrasyonu ~ xətt konsentrasiyası"
+ },
+ {
+  "id": "line-conditioning",
+  "term": "line conditioning",
+  "body": "<i>Bax</i>: <sc>CONDITIONING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONDITIONING",
+    "id": "conditioning"
+   }
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line conditioning"
+ },
+ {
+  "id": "line-driver",
+  "term": "line driver",
+  "ru": "драйвер линии",
+  "tr": "hat sürücüsü",
+  "az": "xətt drayveri",
+  "body": "siqnalı göndərməzdən öncə və ya xətdən keçərkən gücləndirməklə onun veriliş məsafəsini artırmaq üçün istifadə olunan qurğu.",
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line driver ~ драйвер линии ~ hat sürücüsü ~ xətt drayveri"
+ },
+ {
+  "id": "line-editor",
+  "term": "line editor",
+  "ru": "построчный редактор",
+  "tr": "satır editörü",
+  "az": "sətir redaktoru",
+  "body": "eyni zamanda sənədin yalnız bir sətri ilə işləməyə imkan verən primitiv mətn redaktoru. İndi, demək olar ki, istifadə olunmur. <i>Bax</i>: <sc>EDITOR, WORD PROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "EDITOR",
+    "id": "editor"
+   },
+   {
+    "type": "see",
+    "text": "WORD PROCESSOR",
+    "id": "word-processor"
+   }
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line editor ~ построчный редактор ~ satır editörü ~ sətir redaktoru"
+ },
+ {
+  "id": "line-feed",
+  "term": "line feed",
+  "expansion": "LF",
+  "ru": "перевод строки",
+  "tr": "satır besleme",
+  "az": "sətir keçirmə",
+  "body": "kursorun və ya çap başcığının yerini dəyişmədən kompüterə və ya printerə informasiyanı cari sətirdən bir sətir aşağıda çıxarmaq komandasını verən idarəedici simvol.\nMəsələn,\n<code>Bu, mətnin bir sətridir.</code>\ncümləsinin sonunda qoyulmuş <i>sətir keçirmə</i> simvolu kursoru və ya printerin çap başcığını bir sətir aşağı, nöqtənin altına hərəkət etdirəcək. Kursoru və ya printerin çap başcığını yeni sətrin başlanğıcına hərəkət etdirmək üçün <i>sətir keçirmə</i> simvolu karetin dönüşü simvolu ilə (<sc>CARRIAGE-RETURN CHARACTER</sc>) müşayiət olunmalıdır. ASCII yığınında <i>sətir keçirmə</i> simvolunun onluq qiyməti 10-dur (onaltılıq 0Ah). Adətən, <i>sətir keçirmə</i> və karetin dönüşü (onluq qiyməti 13, onaltılıq qiyməti 0Dh) simvolları bir-birinin ardınca gəlir və bu kombinasiya çox zaman <i>sətir keçirmə</i>-karetin dönüşü kimi qeyd olunur. <i>Bax</i>: <sc>CARRIAGE RETURN, CONTROL CHARACTER, FORM FEED, NEWLINE CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CARRIAGE RETURN",
+    "id": "carriage-return"
+   },
+   {
+    "type": "see",
+    "text": "CONTROL CHARACTER",
+    "id": "control-character"
+   },
+   {
+    "type": "see",
+    "text": "FORM FEED",
+    "id": "form-feed"
+   },
+   {
+    "type": "see",
+    "text": "NEWLINE CHARACTER",
+    "id": "newline-character"
+   }
+  ],
+  "page": 455,
+  "pdf_page": 456,
+  "head": "line feed (LF) ~ перевод строки ~ satır besleme ~ sətir keçirmə"
+ },
+ {
+  "id": "line-in",
+  "term": "line in",
+  "body": "səs kartında: xətti audio giriş. <i>Bax</i>: <sc>LINE LEVEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE LEVEL",
+    "id": "line-level"
+   }
+  ],
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line in"
+ },
+ {
+  "id": "line-join",
+  "term": "line join",
+  "ru": "соединение линий",
+  "tr": "çizgi birleşmesi",
+  "az": "xətlərin birləşməsi",
+  "body": "iki xətt seqmentinin çapda (əsasən, PostScript-printerlərində) birləşməsi üsulu. <i>Xətlərin birləşməsinin</i> bir neçə növünü fərqləndirirlər: künc birləşməsi (<sc>MITER JOIN</sc>), yuvarlaq birləşmə (<sc>ROUND JOIN</sc>), kəsilmiş birləşmə (<sc>BEVEL JOIN</sc>). <i>Bax</i>: <sc>LINE CAP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE CAP",
+    "id": "line-cap"
+   }
+  ],
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line join ~ соединение линий ~ çizgi birleşmesi ~ xətlərin birləşməsi"
+ },
+ {
+  "id": "line-level",
+  "term": "line level",
+  "ru": "уровень линии",
+  "tr": "hat düzeyi",
+  "az": "xəttin səviyyəsi",
+  "body": "rabitə xəttinin verilmiş nöqtəsində siqnalın kəmiyyəti; desibel (iki kəmiyyətin nisbətinin onluq loqarifminin misli olan kəmiyyət) və ya neper (iki kəmiyyətin nisbətinin natural loqarifmi) ilə ölçülür.",
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line level ~ уровень линии ~ hat düzeyi ~ xəttin səviyyəsi"
+ },
+ {
+  "id": "line-load",
+  "term": "line load",
+  "ru": "загрузка линии",
+  "tr": "hat yükü",
+  "az": "xəttin yüklənməsi",
+  "body": "rabitə sahəsində: rabitə xəttinin istifadə olunma ölçüsü; qurğunun maksimal buraxma imkanının faizi kimi ifadə edilir. Elektronikada: naqildə cərəyanın şiddəti.",
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line load ~ загрузка линии ~ hat yükü ~ xəttin yüklənməsi"
+ },
+ {
+  "id": "line-number",
+  "term": "line number",
+  "ru": "номер строки",
+  "tr": "satır numarası",
+  "az": "sətrin nömrəsi",
+  "body": "mətn emalı proqramı tərəfindən sətrə verilən və həmin sətrə baxış, onun redaktəsi və ya çapı zamanı istifadə olunan ardıcıl nömrə. Bəzi mətn redaktorları və ya prosessorları sənədlərdə sətirlərə nömrələri avtomatik olaraq verilmiş addımla qoya bilir. BASIC dilində yazılmış proqramlarda <i>sətir nömrəsi</i> hər bir sətrə verilir, sətirlərin nömrələnməsi, adətən, 10-un misilləri olur ki, yazılmış sətirlər arasına yeni sətirlər artırmaq imkanı olsun.",
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line number ~ номер строки ~ satır numarası ~ sətrin nömrəsi"
+ },
+ {
+  "id": "line-out",
+  "term": "line out",
+  "body": "səs kartında: xətti audio çıxış. <i>Bax</i>: <sc>LINE IN, LINE LEVEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINE IN",
+    "id": "line-in"
+   },
+   {
+    "type": "see",
+    "text": "LINE LEVEL",
+    "id": "line-level"
+   }
+  ],
+  "figures": [
+   "L-24"
+  ],
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line out"
+ },
+ {
+  "id": "lines-of-code",
+  "term": "lines of code",
+  "aliases": [
+   "LOC"
+  ],
+  "ru": "строк программы",
+  "tr": "kod satırları",
+  "az": "kod sətirləri",
+  "body": "proqramın uzunluq ölçüsü. Şəraitdən asılı olaraq, proqramda koddan ibarət hər bir sətir (boş sətirlər və şərhlər də daxil olmaqla), yaxud hər bir deyim (<sc>STATEMENT</sc>) <i>kod sətri</i> ola bilər. <i>Bax</i>: <sc>SOURCE CODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SOURCE CODE",
+    "id": "source-code"
+   }
+  ],
+  "page": 456,
+  "pdf_page": 457,
+  "head": "lines of code (= LOC) ~ строк программы ~ kod satırları ~ kod sətirləri"
+ },
+ {
+  "id": "line-printer",
+  "term": "line printer",
+  "ru": "построчный принтер",
+  "tr": "satır yazıcı",
+  "az": "sətir printeri",
+  "body": "adi matrisli printerdə olduğu kimi, birdəfəyə bir simvolu deyil, bir sətri və ya lazerli printerlər kimi bir səhifəni çap edən hər hansı printer. <i>Sətir printerləri</i>, adətən, 11×17 düymlük vərəqlərə çap edir. Bu sürətli qurğulardan (dəqiqədə təxminən 3000 sətir) çox zaman təkistifadəçi sistemlərində deyil, meynfreymlərdə, mini-kompüterlərdə və ya hesablama şəbəkələrində istifadə edilir. Belə qurğuların iki növü vardır: zəncirvarı printerlər (<sc>CHAIN PRINTER</sc>) və daha müasir lentli printerlər (<sc>BAND PRINTER</sc>). Məşhur LPT abreviaturası (MS-DOS-da kompüterin paralel çıxış portunu göstərir) ilkin olaraq məhz <i>sətir printerlərini</i> bildirirdi. <i>Tut</i>: <sc>PAGE PRINTER</sc>; <i>Bax</i>: <sc>IMPACT PRINTER, LASER PRINTER, MAINFRAME</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "PAGE PRINTER",
+    "id": "page-printer"
+   },
+   {
+    "type": "see",
+    "text": "IMPACT PRINTER",
+    "id": "impact-printer"
+   },
+   {
+    "type": "see",
+    "text": "LASER PRINTER",
+    "id": "laser-printer"
+   },
+   {
+    "type": "see",
+    "text": "MAINFRAME",
+    "id": "mainframe-computer"
+   }
+  ],
+  "page": 456,
+  "pdf_page": 457,
+  "head": "line printer ~ построчный принтер ~ satır yazıcı ~ sətir printeri"
+ },
+ {
+  "id": "line-regulator",
+  "term": "line regulator",
+  "body": "<i>Bax</i>: <sc>VOLTAGE REGULATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLTAGE REGULATOR",
+    "id": "voltage-regulator"
+   }
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line regulator"
+ },
+ {
+  "id": "line-segment",
+  "term": "line segment",
+  "ru": "отрезок прямой",
+  "tr": "çizgi parçası",
+  "az": "xətt seqmenti",
+  "body": "xəttin başlanğıcını və sonunu bildirən nişanlarla məhdudlaşdırılmış hissəsi.",
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line segment ~ отрезок прямой ~ çizgi parçası ~ xətt seqmenti"
+ },
+ {
+  "id": "line-spacing",
+  "term": "line spacing",
+  "ru": "межстрочный интервал",
+  "tr": "satır aralığı",
+  "az": "sətirlərarası boşluq",
+  "body": "çap zamanı mətnin iki qonşu sətri arasındakı məsafə. <i>Bax</i>: <sc>DOUBLE SPACING, VERTICAL SPACING</sc>; <i>Sin</i>: <sc>LEADING, LINE INTERVAL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOUBLE SPACING"
+   },
+   {
+    "type": "see",
+    "text": "VERTICAL SPACING"
+   },
+   {
+    "type": "synonym",
+    "text": "LEADING",
+    "id": "leading"
+   },
+   {
+    "type": "synonym",
+    "text": "LINE INTERVAL"
+   }
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line spacing ~ межстрочный интервал ~ satır aralığı ~ sətirlərarası boşluq"
+ },
+ {
+  "id": "line-speed",
+  "term": "line speed",
+  "body": "<i>Bax</i>: <sc>BAUD RATE, DATA RATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BAUD RATE",
+    "id": "baud-rate"
+   },
+   {
+    "type": "see",
+    "text": "DATA RATE",
+    "id": "data-rate"
+   }
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line speed"
+ },
+ {
+  "id": "lines-per-minute",
+  "term": "lines per minute",
+  "expansion": "LPM",
+  "ru": "количество строк в минуту",
+  "tr": "dakika başına satırlar",
+  "az": "bir dəqiqədə sətirlərin sayı",
+  "body": "printerin sürətinin ölçüsü; bir dəqiqədə çap olunan simvollu sətirlərin sayı. <i>Bir dəqiqədə sətirlərin sayı</i>, adətən, sətir printerlərini (<sc>LINE PRINTER</sc>) xarakterizə edir, çünki onlarda istənilən məzmunlu sətirlər eyni müddətdə çap olunur. Başqa sürət ölçüləri bunlardır: bir saniyədə simvolların sayı (<sc>CHARACTER PER SECOND, CPS</sc>), adətən, matrisli printerlərin xarakteristikası kimi istifadə olunur; bir dəqiqədə səhifələrin sayı (<sc>PAGES PER MINUTE, PPM</sc>) səhifə printerlərinin (<sc>PAGE PRINTER</sc>), məsələn, lazerli printerlərin xarakteristikasıdır.",
+  "page": 457,
+  "pdf_page": 458,
+  "head": "lines per minute (LPM) ~ количество строк в минуту ~ dakika başına satırlar ~ bir dəqiqədə sətirlərin sayı"
+ },
+ {
+  "id": "line-style",
+  "term": "line style",
+  "ru": "стиль линии",
+  "tr": "çizgi stili",
+  "az": "xətt üslubu",
+  "body": "masaüstü nəşriyyat sistemlərində, çap texnologiyalarında və yüksəkkeyfiyyətli sənədlərin hazırlanmasında: xəttin forması və keyfiyyəti, məsələn, nöqtələrdən ibarət ardıcıllıqlar, ikiqat qalınlıqlı xətlər və ya “tük” (minimal qalınlıqlı) xətlər. <i>Bax</i>: <sc>HAIRLINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HAIRLINE",
+    "id": "hairline"
+   }
+  ],
+  "figures": [
+   "L-25"
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line style ~ стиль линии ~ çizgi stili ~ xətt üslubu"
+ },
+ {
+  "id": "line-surge",
+  "term": "line surge",
+  "ru": "всплеск на линии",
+  "tr": "hatta darbe gerilimi",
+  "az": "xətt sıçrayışı",
+  "body": "elektrik veriliş xəttində gərginliyin və ya cərəyan şiddətinin ansız (qəflətən), qeyri-bərabər artması; məsələn, ildırımın yaxından vurması, çox güman ki, elektrik qüvvəsi <i>xətlərində sıçrayışa</i> səbəb olacaq və bu da elektrik cihazlarını (avadanlıqlarını) sıradan çıxara bilər. Buna görə də mürəkkəb və həssas avadanlıqlar (məsələn: kompüterlər), adətən, qidalanma xəttinə qoşulan xüsusi qurğuların köməyi ilə <i>sıçrayışdan</i> qorunur.",
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line surge ~ всплеск на линии ~ hatta darbe gerilimi ~ xətt sıçrayışı"
+ },
+ {
+  "id": "line-voltage",
+  "term": "line voltage",
+  "ru": "напряжение линии",
+  "tr": "hat gerilimi",
+  "az": "xəttin gərginliyi",
+  "body": "verilmiş qüvvət xəttinin elektrik gərginliyi. Azərbaycanda məişətdə istifadə olunan dəyişən cərəyanlı (<sc>ALTERNATING CURRENT, AC</sc>) elektrik şəbəkəsində gərginlik təxminən 220 V olur. <i>Bax</i>: <sc>VOLTAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "VOLTAGE",
+    "id": "voltage"
+   }
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line voltage ~ напряжение линии ~ hat gerilimi ~ xəttin gərginliyi"
+ },
+ {
+  "id": "line-width",
+  "term": "line width",
+  "ru": "ширина строки",
+  "tr": "satır genişliği",
+  "az": "sətrin eni",
+  "body": "sətrin, kağızın və ya ekranın sol qırağından sağ qırağına qədər ölçülən uzunluğu. Yazı makinasında (eləcə də bərabər enli simvollarla yığıldıqda kompüterin displeyində) <i>sətrin eni</i>, adətən, sətirdə yerləşdirilə bilən biryerli hərf-rəqəm simvollarının miqdarı ilə ölçülür; kompüterin printerində və ya displeyində <i>sətrin eni</i>, adətən, düymlə, santimetrlə, nöqtələr və ya piksellərlə ölçülür.",
+  "page": 457,
+  "pdf_page": 458,
+  "head": "line width ~ ширина строки ~ satır genişliği ~ sətrin eni"
+ },
+ {
+  "id": "linguistics",
+  "term": "linguistics",
+  "ru": "лингвистика",
+  "tr": "dilbilim",
+  "az": "linqvistika",
+  "body": "dil haqqında elm, “dilçilik”, “dilşünaslıq”. <i>Linqvistika</i> və informatika arasında qarşılıqlı sıx bağlılıq var, çünki çox vaxt onların hər ikisində qrammatikanın, sintaksisin, semantikanın, dilin formal nəzəriyyəsinin və təbii dilin emalının eyni məsələləri araşdırılır.",
+  "page": 457,
+  "pdf_page": 458,
+  "head": "linguistics ~ лингвистика ~ dilbilim ~ linqvistika"
+ },
+ {
+  "id": "link",
+  "term": "link",
+  "ru": "Связь",
+  "tr": "bağlantı",
+  "az": "bağlantı",
+  "head_sense": 1,
+  "body": "iki kompüter arasında əlaqənin hər hansı növü. <b>2. Компоновка</b> ~ <b>bağlamak</b> ~ <b>bağlamaq</b> – kompilyasiya olunan (obyekt) modullardan (proqramlardan, altproqramlardan, kitabxana prosedurlarından) proqramların obyekt kodlarını qurmaq və xarici istinadları göstərmək (məsələn, kitabxana proqramına müraciət etmək) yolu ilə icra proqramının yaradılması prosesi. <i>Bax</i>: <sc>COMPILE.</sc> <b>3. Связывание</b> ~ <b>bağlamak</b> ~ <b>bağlamaq</b> – indeks dəyişənlərdən və ya dəyişən-göstəricilərdən istifadə olunmaqla verilənlər strukturunda iki elementin birləşdirilməsi əməli. <i>Bax</i>: <sc>INDEX, LINKER, POINTER</sc>. <b>4. Ссылка</b> ~ <b>bağlantı</b> ~ <b>istinad</b> – başqa bir veb-səhifə, fayl, İnternet-resursu ilə aktiv bağlantı. <i>İstinadın</i> seçilməsi nəticəsində verilmiş saytın başqa bir yerinə, yaxud başqa resursa keçilir. <i>Bax</i>: <sc>HTML, HYPERLINK, URL</sc>. <b>5. Ссылка</b> ~ <b>bağlantı</b> ~ <b>bağlantı</b> – bağlantılı siyahılarda (<sc>LINKED LIST</sc>) və ya ağacda (<sc>TREE</sc>) göstərici.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMPILE",
+    "id": "compile"
+   },
+   {
+    "type": "see",
+    "text": "INDEX",
+    "id": "index"
+   },
+   {
+    "type": "see",
+    "text": "LINKER",
+    "id": "linker"
+   },
+   {
+    "type": "see",
+    "text": "POINTER",
+    "id": "pointer"
+   },
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   },
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   },
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 457,
+  "pdf_page": 458,
+  "head": "link ~ 1. Связь ~ bağlantı ~ bağlantı"
+ },
+ {
+  "id": "linkage-editor",
+  "term": "linkage editor",
+  "body": "<i>Bax</i>: <sc>LINKER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINKER",
+    "id": "linker"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "linkage editor"
+ },
+ {
+  "id": "link-checker",
+  "term": "link checker",
+  "ru": "контролер гиперссылок",
+  "tr": "bağlantı denetleyicisi",
+  "az": "hiperistinad yoxlayıcısı",
+  "body": "veb-də: istinadların erişilən olub-olmadığına əmin olmaq üçün saytdakı bütün hiperistinadları yoxlayan utilit. <i>Bax</i>: <sc>DEAD LINK, HYPERLINK, LINK ROT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEAD LINK",
+    "id": "dead-link"
+   },
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   },
+   {
+    "type": "see",
+    "text": "LINK ROT",
+    "id": "link-rot"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "link checker ~ контролер гиперссылок ~ bağlantı denetleyicisi ~ hiperistinad yoxlayıcısı"
+ },
+ {
+  "id": "link-dead",
+  "term": "link, dead",
+  "body": "<i>Bax</i>: <sc>DEAD LINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEAD LINK",
+    "id": "dead-link"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "link, dead"
+ },
+ {
+  "id": "linked-list",
+  "term": "linked list",
+  "ru": "связанный список",
+  "tr": "bağlantılı liste",
+  "az": "bağlantılı siyahı, əlaqəli siyahı",
+  "body": "proqramlaşdırmada: verilənlər strukturunun göstəricilərlə (<sc>POINTER</sc>) bir-birinə bağlanmış bəndlərinin və ya elementlərinin siyahısı. Sadə <i>bağlantılı siyahının</i> hər bir bəndində bir göstərici var ki, həmin göstərici siyahının növbəti bəndinə göndərir (müraciət etdirir); ikiqat <i>bağlantılı siyahının</i> (<sc>DOUBLE-LINKED LIST</sc>) hər bir bəndində iki göstərici var ki, onlardan biri növbəti, o biri isə əvvəlki bəndə göndərir; dairəvi siyahıda birinci və axırıncı bəndlər əlaqəlidir. <i>Bağlantılı siyahılardan</i> da massivlər kimi tez-tez siyahıların, steklərin və verilənlər növbələrinin yaradılmasında istifadə olunur. <i>Bağlantılı siyahılar</i> daha əlverişlidir, çünki onlarda bəndlər dinamik paylanır və bütün bəndlərin eyni tipdən olması tələb olunmur; massivlər isə verilmiş bəndə birbaşa erişməyə imkan verir. <i>Tut</i>: <sc>DOUBLE-LINKED LIST, LINEAR LIST</sc>; <i>Bax</i>: <sc>ARRAY, KEY, LIST, NODE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DOUBLE-LINKED LIST",
+    "id": "double-linked-list"
+   },
+   {
+    "type": "compare",
+    "text": "LINEAR LIST",
+    "id": "linear-list"
+   },
+   {
+    "type": "see",
+    "text": "ARRAY",
+    "id": "array"
+   },
+   {
+    "type": "see",
+    "text": "KEY",
+    "id": "key"
+   },
+   {
+    "type": "see",
+    "text": "LIST",
+    "id": "list"
+   },
+   {
+    "type": "see",
+    "text": "NODE",
+    "id": "node"
+   }
+  ],
+  "figures": [
+   "L-26"
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "linked list ~ связанный список ~ bağlantılı liste ~ bağlantılı siyahı, əlaqəli siyahı"
+ },
+ {
+  "id": "linker",
+  "term": "linker",
+  "ru": "компоновщик",
+  "tr": "bağlayıcı",
+  "az": "bağlayıcı",
+  "body": "obyekt modullardan (<sc>OBJECT MODULE</sc>) və verilənlər fayllarından icra modulu (<sc>EXECUTABLE MODULE</sc>) quraşdıran proqram. <i>Bağlayıcı</i> başqa funksiyalara da malik ola bilər, məsələn, kitabxana yarada bilər. <i>Bax</i>: <sc>LIBRARY, LINK.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIBRARY",
+    "id": "library"
+   },
+   {
+    "type": "see",
+    "text": "LINK",
+    "id": "link"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "linker ~ компоновщик ~ bağlayıcı ~ bağlayıcı"
+ },
+ {
+  "id": "link-rot",
+  "term": "link rot",
+  "ru": "потеря ссылок",
+  "tr": "bağlantı kaybı",
+  "az": "istinadların itməsi",
+  "body": "veb-də: hiperistinadların işləməməsi halı. Bu hal istinad edilən saytın adının və ya yerinin dəyişdirilməsi, yaxud Şəbəkədən uzaqlaşdırılması səbəbindən ola bilər. Bu vəziyyətin olmaması üçün istinadları dönəmli olaraq yoxlamaq lazımdır. <i>Bax</i>: <sc>HYPERLINK, LINK CHECKER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HYPERLINK",
+    "id": "hyperlink"
+   },
+   {
+    "type": "see",
+    "text": "LINK CHECKER",
+    "id": "link-checker"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "link rot ~ потеря ссылок ~ bağlantı kaybı ~ istinadların itməsi"
+ },
+ {
+  "id": "link-time",
+  "term": "link time",
+  "ru": "время компоновки",
+  "tr": "bağlantı zamanı",
+  "az": "bağlantı zamanı",
+  "body": "proqramın bağlanması (<i>Bax</i>: <sc>LINK (2)</sc>) üçün gərəkli olan zaman (statik bağlanma <i>bağlantı zamanı</i>, dinamik bağlanma isə çalışma zamanı baş verir). <i>Bax</i>: <sc>COMPILE TIME, RUN TIME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINK (2)",
+    "id": "link"
+   },
+   {
+    "type": "see",
+    "text": "COMPILE TIME",
+    "id": "compile-time"
+   },
+   {
+    "type": "see",
+    "text": "RUN TIME",
+    "id": "run-time"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "link time ~ время компоновки ~ bağlantı zamanı ~ bağlantı zamanı"
+ },
+ {
+  "id": "linpack",
+  "term": "Linpack",
+  "body": "sürüşkən nöqtəli əməllərin yerinə yetirilməsi və mərkəzi prosessorun yaddaşına erişmənin sürətini sınaqdan keçirmək üçün etalon testləmə proqramları paketi; FORTRAN dilində yazılmış bu proqramlar eyni zamanda 100 eynitipli tənliyi başladır və həll edir. Etalon testlərin əksəriyyətində olduğu kimi, translyasiya əməllərinin yerinə yetirilməsinin səmərəliliyi testləmənin nəticələrinə həlledici təsir göstərir. <i>Bax</i>: <sc>BENCHMARK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BENCHMARK",
+    "id": "benchmark"
+   }
+  ],
+  "page": 458,
+  "pdf_page": 459,
+  "head": "Linpack"
+ },
+ {
+  "id": "linspire",
+  "term": "Linspire",
+  "body": "əməliyyat sistemi, Linux'un kommersiya distriburivi. Debian Linux, sonra isə Ubuntu Linux əsasında işlənib hazırlanıb. Linspire, Inc şirkəti tərəfindən yayılıb və 2008-ci ildə bu şirkət Xandros şirkəti tərəfindən alındıqdan sonra Linspire brendinin mövcudluğuna son qoyulub.",
+  "figures": [
+   "p460-1",
+   "p460-2"
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "Linspire"
+ },
+ {
+  "id": "linux",
+  "term": "Linux",
+  "pron": "linuks",
+  "body": "Unix'əbənzər əməliyyat sistemlərinin ümumi adı. Adətən, “<b>Lin</b>us' <b>U</b>ni<b>x</b>” (“Linus'un Unix'i”) ifadəsindən yarandığı güman edilir. Linus Torvalds və başqaları tərəfindən işlənib hazırlanıb. <i>Linux</i> nüvəsi sərbəst və açıq yayılan proqram təminatının işlənib hazırlanması modelinə uyğun olaraq yaradılır və yayılır. Ona görə də ümumi ad hər hansı vahid “rəsmi” <i>Linux</i> komplektinin olmasını nəzərdə tutmur; onlar, əsasən, öz tətbiqi proqram topluları olan və istifadəçinin konkret ehtiyaclarına köklənmiş müxtəlif hazır distributivlər şəklində havayı yayılır. Veb ünvanı: <i>www.linux.org</i>. <i>Bax</i>: <sc>LINSPIRE, UNIX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINSPIRE",
+    "id": "linspire"
+   },
+   {
+    "type": "see",
+    "text": "UNIX",
+    "id": "unix"
+   }
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "Linux <linuks>"
+ },
+ {
+  "id": "linux-box",
+  "term": "Linux box",
+  "body": "(<i>slenq</i>) Linux əməliyyat sistemi ilə işləyən kiçik kompüter.",
+  "page": 459,
+  "pdf_page": 460,
+  "head": "Linux box"
+ },
+ {
+  "id": "lips",
+  "term": "LIPS",
+  "expansion": "logical inferences per second",
+  "ru": "(число) логических выводов в секунду",
+  "tr": "saniye başına mantıksal çıkarımlar",
+  "az": "bir saniyədəki məntiqi nəticələrin sayı",
+  "body": "süni intellekt sistemlərində: məntiqi nəticəçıxarma sisteminin məhsuldarlığının ölçü vahidi. Bir <i>lipsə</i>, adətən, 100-dən 1000-dək maşın komandası sərf olunur. <i>Bax</i>: <sc>ARTIFICIAL INTELLIGENCE.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICIAL INTELLIGENCE",
+    "id": "artificial-intelligence"
+   }
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "LIPS (logical inferences per second ~ (число) логических выводов в секунду ~ saniye başına mantıksal çıkarımlar ~ bir saniyədəki məntiqi nəticələrin sayı)"
+ },
+ {
+  "id": "liquid-crystal-display",
+  "term": "liquid crystal display",
+  "expansion": "LCD",
+  "ru": "жидкокристаллический дисплей",
+  "tr": "sıvı kristal ekran",
+  "az": "maye-kristal displey",
+  "body": "polyarlaşmış molekulyar struktura malik maye qarışıqlı iki şəffaf elektrod arasında yerləşdirilmiş oyuqların istifadə olunduğu displey tipi. Elektrik sahəsi mayenin molekullarını öz qüvvə xətləri üzrə nizamlamaqla ondan keçən işıq vasitəsilə polyarlaşan matris formalaşdırır. Elektrodların üstündə yerləşdirilmiş polyarlaşdırıcı süzgəc təkcə polyarlaşmış işığı buraxır, buna görə də elektrodlar toru adda-buda seçilmiş maye kristallı oyuqları (pikselləri) tünd etməklə onların “yanmasını” (ON) təmin edir. Bəzi tip <i>LCD-</i>displeylərdə elektrolüminessent panel <i>LCD</i>-ekranı işıqlandırmaqdan ötrü onun arxasında yerləşdirilir. Rəngli <i>LCD</i>-displeylər də vardır.",
+  "page": 459,
+  "pdf_page": 460,
+  "head": "liquid crystal display (LCD) ~ жидкокристаллический дисплей ~ sıvı kristal ekran ~ maye-kristal displey"
+ },
+ {
+  "id": "liquid-crystal-display-printer",
+  "term": "liquid crystal display printer",
+  "body": "<i>Bax</i>: <sc>LCD PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LCD PRINTER",
+    "id": "lcd-printer"
+   }
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "liquid crystal display printer"
+ },
+ {
+  "id": "liquid-crystal-shutter-printer",
+  "term": "liquid crystal shutter printer",
+  "body": "<i>Bax</i>: <sc>LCD PRINTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LCD PRINTER",
+    "id": "lcd-printer"
+   }
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "liquid crystal shutter printer"
+ },
+ {
+  "id": "lisp",
+  "term": "Lisp",
+  "body": "(<b>Lis</b>t <b>P</b>rocessing) siyahıların emalına yönəldilmiş proqramlaşdırma dili. 1959–60-cı illərdə Massaçusets Texnologiya İnstitutunda (MIT) Con Makkarti (John Mc Carthy) tərəfindən işlənib hazırlanıb. <i>Lisp</i> həmin dönəmdə hazırlanan prosedur dillərdən (<sc>FORTRAN, ALGOL</sc>) kəskin inkişafı ilə seçilir. <i>Lisp</i> interpretasiya olunan dildir ki, onun hər bir ifadəsi funksiyalara müraciətlərin siyahısıdır. <i>Lisp</i> indi də araşdırmalarda və akademik dairələrdə aktiv istifadə olunur, həm də uzun müddət süni intellekt sahəsində standart proqramlaşdırma dilinə namizəd kimi baxılıb, ancaq sonra Prolog ona rəqib olub. Fərdi kompüterlər üçün bir sıra dialektləri vardır: MuLISP, INTERLISP, Common Lisp, MacLisp. <i>Bax</i>: <sc>ARTIFICAL INTELLEGENCE, EXPERT SYSTEM, PROLOG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ARTIFICAL INTELLEGENCE"
+   },
+   {
+    "type": "see",
+    "text": "EXPERT SYSTEM",
+    "id": "expert-system"
+   },
+   {
+    "type": "see",
+    "text": "PROLOG",
+    "id": "prolog"
+   }
+  ],
+  "figures": [
+   "L-27"
+  ],
+  "page": 459,
+  "pdf_page": 460,
+  "head": "Lisp"
+ },
+ {
+  "id": "list",
+  "term": "list",
+  "ru": "список",
+  "tr": "liste",
+  "az": "siyahı",
+  "body": "<b>1.</b> Xətti ardıcıl quruluşa (birinci, ikinci, üçüncü, ...) malik olan, ancaq elementləri istənilən ardıcıllıqla artırmağa və uzaqlaşdırmağa imkan verən çoxelementli verilənlər strukturu. Növbələr, ikiuclu növbələr və steklər elementləri müəyyən məhdudiyyətlərlə artırılan və uzaqlaşdırılan sadə siyahılardır. <i>Tut</i>: <sc>ARRAY</sc>; <i>Bax</i>: <sc>DEQUE, ELEMENT, LINKED LIST, QUEUE, STACK</sc>. <b>2.</b> Proqramlaşdırmada: müxtəlif tipli elementləri özündə birləşdirən və ixtiyari uzunluğa malik olan (yalnız kompüterin yaddaşının həcmi ilə məhdudlaşan) verilənlər strukturu. Sıfır uzunluqlu siyahı boş <i>siyahı</i> adlandırılır. <i>Siyahının</i> çatışmazlığı onun elemetlərinə (massivdə olduğu kimi) durduğu mövqeyə görə birbaşa müraciətin mümkün olmamasındadır.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ARRAY",
+    "id": "array"
+   },
+   {
+    "type": "see",
+    "text": "DEQUE",
+    "id": "deque"
+   },
+   {
+    "type": "see",
+    "text": "ELEMENT",
+    "id": "element"
+   },
+   {
+    "type": "see",
+    "text": "LINKED LIST",
+    "id": "linked-list"
+   },
+   {
+    "type": "see",
+    "text": "QUEUE",
+    "id": "queue"
+   },
+   {
+    "type": "see",
+    "text": "STACK",
+    "id": "stack"
+   }
+  ],
+  "page": 460,
+  "pdf_page": 461,
+  "head": "list ~ список ~ liste ~ siyahı"
+ },
+ {
+  "id": "list-box",
+  "term": "list box",
+  "ru": "окно списка",
+  "tr": "liste kutusu",
+  "az": "siyahı boksu",
+  "body": "qrafik istifadəçi interfeysində (<sc>GUI</sc>) siyahıları əks etdirmək üçün element, vicet (<sc>WIDGET</sc>). Siyahıdakı elementlərin sayı çox olduqda, təbii ki, onların hamısı görünməyə bilər. Bu hal üçün siyahını yuxarı-aşağı hərəkət etdirən fırlatma zolağı nəzərdə tutulub. Lift şaxtasına bənzəyən belə zolaq pəncərənin sağ qırağı boyunca yerləşir. Siyahıya sətir-sətir baxmaq üçün üzərində ox işarəsi olan fırlatma düymələrindən istifadə edilir. Birbaşa siyahının müəyyən hissəsinə keçmək üçün sürüngəcdən “yapışıb” onu zolağın içərisində hərəkət etdirmək lazımdır. Siyahının elementlərinin sayından asılı olaraq zolağın içərisində hərəkət edən sürüngəcin ölçüsü dəyişir, yəni elementlərin sayı artdıqca sürüngəcin ölçüsü kiçilir. Siyahıdan istər bir elementi, istərsə də bir neçə elementi eyni zamanda seçmək olar. Çoxlu elementin eyni zamanda seçilməsi halında, adətən, &lt;Ctrl&gt; və ya &lt;Shift&gt; klavişi basılıb saxlanılır. <i>Tut</i>: <sc>COMBO BOX;</sc> <i>Bax</i>: <sc>LIST</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "COMBO BOX",
+    "id": "combo-box"
+   },
+   {
+    "type": "see",
+    "text": "LIST",
+    "id": "list"
+   }
+  ],
+  "figures": [
+   "L-28"
+  ],
+  "page": 460,
+  "pdf_page": 461,
+  "head": "list box ~ окно списка ~ liste kutusu ~ siyahı boksu"
+ },
+ {
+  "id": "listing",
+  "term": "listing",
+  "ru": "листинг, распечатка",
+  "tr": "liste",
+  "az": "listinq",
+  "body": "proqramın ilkin mətninin çap olunmuş surəti. Bəzi translyatorlar və assembler proqramın translyasiyası və ya bağlantı (<sc>LINK</sc>) zamanı <i>listinq</i> verə bilər; belə <i>listinqlərdə</i> çox zaman əlavə informasiya olur: sətirlərin nömrəsi, blokların iç-içə yerləşmə dərinliyinin göstəricisi və çarpaz istinadlar cədvəlləri. Ümumi anlamda: çap qurğusunda alınan hər hansı sənəd. <i>Bax</i>: <sc>ASSEMBLY LISTING, PROGRAM LISTING</sc>; <i>Sin</i>: <sc>PRINTOUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSEMBLY LISTING",
+    "id": "assembly-listing"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAM LISTING",
+    "id": "program-listing"
+   },
+   {
+    "type": "synonym",
+    "text": "PRINTOUT",
+    "id": "printout"
+   }
+  ],
+  "page": 460,
+  "pdf_page": 461,
+  "head": "listing ~ листинг, распечатка ~ liste ~ listinq"
+ },
+ {
+  "id": "list-processing",
+  "term": "list processing",
+  "ru": "обработка списков",
+  "tr": "liste işleme",
+  "az": "siyahıların emalı",
+  "body": "çoxelementli verilənlər strukturunun idarə- olunması, məsələn, elementlərin artırılması və uzaqlaşdırılması, verilənlərin elementlərə yazılması və siyahılarda dəyişmə. <i>Siyahıların emalı</i> süni intellekt üçün proqramlaşdırma dili olan LISP-də əsas prosedurdur. <i>Bax</i>: <sc>LINKED LIST, LISP, LIST, NODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINKED LIST",
+    "id": "linked-list"
+   },
+   {
+    "type": "see",
+    "text": "LISP",
+    "id": "lisp"
+   },
+   {
+    "type": "see",
+    "text": "LIST",
+    "id": "list"
+   },
+   {
+    "type": "see",
+    "text": "NODE",
+    "id": "node"
+   }
+  ],
+  "page": 460,
+  "pdf_page": 461,
+  "head": "list processing ~ обработка списков ~ liste işleme ~ siyahıların emalı"
+ },
+ {
+  "id": "literal",
+  "term": "literal",
+  "ru": "литерал",
+  "tr": "literal",
+  "az": "literal",
+  "body": "dəyişənin qiyməti və ya ifadənin nəticəsi deyil, proqramın müstəqil kəmiyyət olan qiyməti, məsələn: 25 və 32.1 ədədləri, “a” simvolu, “Hello” sətri və ya TRUE (doğru) Bul qiyməti. <i>Bax</i>: <sc>CONSTANT, VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONSTANT",
+    "id": "constant"
+   },
+   {
+    "type": "see",
+    "text": "VARIABLE",
+    "id": "variable"
+   }
+  ],
+  "page": 460,
+  "pdf_page": 461,
+  "head": "literal ~ литерал ~ literal ~ literal"
+ },
+ {
+  "id": "literate-programming",
+  "term": "literate programming",
+  "ru": "грамотное программирование",
+  "tr": "okuryazar programlama",
+  "az": "savadlı proqramlaşdırma",
+  "body": "proqramlaşdırma və sənədləşmənin konsepsiyası, metodologiyası. Termin və konsepsiya 1981-ci ildə TeX səhifələmə sisteminin gəlişdirilməsi zamanı Donald Knut (Donald Knuth) tərəfindən işlənib hazırlanıb. Müəyyən mənada <i>savadlı proqramlaşdırma</i> proqramların “adam dilində” “psevdokod”la yazılmasını nəzərdə tutur. Proqramlaşdırma kurslarında tez-tez bu metodologiyadan istifadə olunur. Belə ki, proqramlaşdırma dilinin deyimləri ilə çətin anlaşılan hər hansı proqram kodu adi dildə verilmiş bir ifadə – “deyim” vasitəsilə gizlədilir. Belə yazılmış proqramlar başqaları tərəfindən də asan başa düşülür; məsələn, C++ dilində olan\n<code>for(ic=0, ic&lt;MaxCusts, ic++)</code>\n<code>if (Cust[ic].age &gt; 18)</code>\n<code>itc_drupal_</code>\nfraqmenti <i>savadlı proqramlaşdırma</i> üslubunda aşağıdakı kimi yazmaq olar:\n<code>@&lt;Qeydiyyatdan keçmiş hər bir</code>\n<code>yetkinlik yaşına çatmış</code>\n<code>istehlakçı üçün&gt;@</code>",
+  "page": 460,
+  "pdf_page": 461,
+  "head": "literate programming ~ грамотное программирование ~ okuryazar programlama ~ savadlı proqramlaşdırma"
+ },
+ {
+  "id": "little-endian",
+  "term": "little-endian",
+  "ru": "метод “остроконечников”",
+  "tr": "“sivri uçlular” usulü",
+  "az": "“sivriuclular” üsulu",
+  "body": "ədədin yaddaşda saxlanma üsulu; bu halda ən kiçik bayt ədəddə birinci gəlir; məsələn, onaltılıq A02Bh ədədini <i>“sivriuclular” üsulu</i> ilə göstərmək üçün bu ədədi 2BA0 kimi, “kütuclular” üsulu ilə göstərmək üçün isə A02B kimi saxlamaq lazımdır. <i>“Sivriuclular” üsulu</i> Intel firmasının mikroprosessorlarında istifadə olunur, Motorola firmasının mikroprosessorlarında isə “kütuclular” üsulu tətbiq olunur. <i>Tut</i>: <sc>BIG-ENDIAN</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BIG-ENDIAN",
+    "id": "big-endian"
+   }
+  ],
+  "figures": [
+   "p462-1"
+  ],
+  "page": 461,
+  "pdf_page": 462,
+  "head": "little-endian ~ метод “остроконечников” ~ “sivri uçlular” usulü ~ “sivriuclular” üsulu"
+ },
+ {
+  "id": "livejournal",
+  "term": "LiveJournal",
+  "body": "“Canlı Jurnal”; onlayn-gündəliklər (bloqlar) aparmaq üçün platforma; eləcə də bu platformada yerləşdirilmiş ayrıca şəxsi bloq. Öz yazılarını dərc etməyə və başqalarının yazılarını şərh etməyə, kollektiv bloqlar (“cəmiyyətlər”) aparmağa, başqa istifadəçiləri dostluğa qəbul etməyə <sc>FRIENDING</sc>) və onların yazılarını “dostlar lentində” (“frendlent”) izləməyə imkan verir. <i>LiveJournal</i> sisteminin sahibi Rusiya şirkəti (SUP Media) olsa da, ABŞ qanunlarına tabedir, çünki onun serverləri ABŞ-da yerləşir və sistem LiveJournal, Inc. şirkətinə məxsusdur.",
+  "page": 461,
+  "pdf_page": 462,
+  "head": "LiveJournal"
+ },
+ {
+  "id": "liveware",
+  "term": "liveware",
+  "ru": "эксплуатационный персонал",
+  "tr": "bilgisayar personeli",
+  "az": "istismar heyəti",
+  "body": "kompüter sisteminə xidmət göstərən insanları bildirən slenq ifadəsi; bəzən onları aparat vasitələrinin (<sc>HARDWARE</sc>; “hard” – “sərt”), proqram təminatının (<sc>SOFTWARE</sc>; “soft” – “yumşaq”) və proqramlaşdırılabilən avadanlığın (<sc>FIRMWARE</sc>; “firm” – “bərk”) əksinə olaraq, <sc>WETWARE</sc> (“wet” – “yaş”) və ya <sc>JELLYWARE</sc> (“jelly” – “jele”) də adlandırırlar.",
+  "page": 461,
+  "pdf_page": 462,
+  "head": "liveware ~ эксплуатационный персонал ~ bilgisayar personeli ~ istismar heyəti"
+ },
+ {
+  "id": "llc",
+  "term": "LLC",
+  "expansion": "logical link control",
+  "body": "<i>Bax</i>: <sc>IEEE 802 STANDARDS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "IEEE 802 STANDARDS"
+   }
+  ],
+  "page": 461,
+  "pdf_page": 462,
+  "head": "LLC (logical link control)"
+ },
+ {
+  "id": "ln",
+  "term": "ln",
+  "body": "bir sıra proqramlaşdırma dillərində natural (<i>e</i> əsaslı) loqarifmi hesablamaq üçün funksiya; məsələn, <code>ln(X)</code> funksiyası <code>X</code> ədədinin natural loqarifmini tapır. <i>Bax</i>: <sc>LOGARITHM, E</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGARITHM",
+    "id": "logarithm"
+   },
+   {
+    "type": "see",
+    "text": "E",
+    "id": "e"
+   }
+  ],
+  "page": 461,
+  "pdf_page": 462,
+  "head": "ln"
+ },
+ {
+  "id": "ln-2",
+  "term": "LN",
+  "body": "“<b>l</b>ike <b>n</b>ew” (“yeni kimidir”) ifadəsinin abreviaturası. Satlıq malları təsvir etmək üçün istifadə olunur. <i>Bax</i>: <sc>MIB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MIB"
+   }
+  ],
+  "page": 461,
+  "pdf_page": 462,
+  "head": "LN"
+ },
+ {
+  "id": "ln-3",
+  "term": "LN-",
+  "body": "“<b>l</b>ike <b>n</b>ew minus” (“yeni kimidir”) ifadəsinin abreviaturası; yəni, demək olar ki, təzədir, demək olar, istifadə olunmayıb. Satlıq malları təsvir etmək üçün istifadə olunur. <i>Tut</i>: EX+.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "EX+",
+    "id": "ex+"
+   }
+  ],
+  "page": 461,
+  "pdf_page": 462,
+  "head": "LN-"
+ },
+ {
+  "id": "lnib",
+  "term": "LNIB",
+  "body": "“<b>l</b>ike <b>n</b>ew, <b>i</b>n <b>b</b>ox” ifadəsinin abreviaturası, yəni “azacıq istifadə olunub, ancaq orijinal qabında satılır”. Satlıq malları təsvir etmək üçün istifadə olunur.",
+  "page": 461,
+  "pdf_page": 462,
+  "head": "LNIB"
+ },
+ {
+  "id": "load",
+  "term": "load",
+  "ru": "загрузка, загрузить",
+  "tr": "yük, yüklemek",
+  "az": "yük, yükləmək",
+  "body": "<b>1.</b> İnformasiyanın emal (əgər verilənlərdirsə) və ya çalışdırma (əgər proqram kodudursa) məqsədilə daşıyıcıdan yaddaşa keçirilməsi. <b>2.</b> Verilmiş anda sistemin yerinə yetirdiyi hesablamaların ümumi miqdarı. <b>3.</b> Elektronikada: qurğudan axan cərəyan. <b>4.</b> Rabitədə: xətdəki informasiya axınının (<sc>TRAFFIC</sc>) intensivliyi.",
+  "page": 461,
+  "pdf_page": 462,
+  "head": "load ~ загрузка, загрузить ~ yük, yüklemek ~ yük, yükləmək"
+ },
+ {
+  "id": "load-and-go",
+  "term": "load-and-go",
+  "ru": "загрузка с последующим выполнением",
+  "tr": "yükle ve yürüt",
+  "az": "yüklə və çalışdır",
+  "body": "yükləndiyi anda çalışmağa başlayan altproqram. Bu termin, adətən, kompilyatorun generasiya etdiyi maşın koduna aid işlədilir.",
+  "page": 462,
+  "pdf_page": 463,
+  "head": "load-and-go ~ загрузка с последующим выполнением ~ yükle ve yürüt ~ yüklə və çalışdır"
+ },
+ {
+  "id": "loaded-line",
+  "term": "loaded line",
+  "ru": "нагруженная линия",
+  "tr": "yüklü hat",
+  "az": "yüklənmiş xətt",
+  "body": "adətən, 1.5–2 km məsafəyə paylaşdırılmış və siqnalın amplitudasını azaltmaqla xəttin induktivliyini artıran yük sarğacları (drossellər) ilə təchiz edilmiş ötürücü kabel. <i>Yüklənmiş xətlər</i> yük sarğaclarının tezliklərinin işçi diapazonunun təhrifini minimallaşdırır, sarğaclar isə ancaq veriliş tezlikləri zolağının enini azaldır. Telefon şirkətləri abunəçilərini mərkəzi telefon stansiyası ilə bağlamaq üçün tez-tez <i>yüklənmiş xətlərdən</i> istifadə edirlər.",
+  "page": 462,
+  "pdf_page": 463,
+  "head": "loaded line ~ нагруженная линия ~ yüklü hat ~ yüklənmiş xətt"
+ },
+ {
+  "id": "loader",
+  "term": "loader",
+  "ru": "загрузчик",
+  "tr": "yükleyici",
+  "az": "yükləyici",
+  "body": "proqramın icra kodunu çalışdırmaq üçün yaddaşa yükləyən utilit. Kompüterlərin əksəriyyətində <i>yükləyici</i> əməliyyat sisteminin görünməyən (istifadəçi üçün şəffaf) və proqramın çalışdırılması zamanı avtomatik çağırılan hissəsidir. <i>Bax</i>: <sc>LOAD MODULE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOAD MODULE",
+    "id": "load-module"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "loader ~ загрузчик ~ yükleyici ~ yükləyici"
+ },
+ {
+  "id": "loader-routine",
+  "term": "loader routine",
+  "ru": "подпрограммазагрузчик",
+  "tr": "yükleyici yordam",
+  "az": "yükləyici proqram",
+  "body": "icra kodunu yaddaşa yükləyən və onu çalışdıran proqram. <i>Yükləyici proqram</i> əməliyyat sisteminin və ya proqramın özünün bir hissəsi ola bilər. <i>Bax</i>: <sc>LOADER, OVERLAY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOADER",
+    "id": "loader"
+   },
+   {
+    "type": "see",
+    "text": "OVERLAY",
+    "id": "overlay"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "loader routine ~ подпрограммазагрузчик ~ yükleyici yordam ~ yükləyici proqram"
+ },
+ {
+  "id": "load-module",
+  "term": "load module",
+  "ru": "загрузочный модуль",
+  "tr": "yükleme birimi",
+  "az": "yüklənən modul",
+  "body": "proqram kodunun yükləyici vasitəsilə yaddaşa yüklənən icra modulu. Proqramların, adətən, bir və ya bir neçə <i>yüklənən modulu</i> olur ki, onların da hər biri sərbəst (asılı olmadan) yüklənə və çalışa bilər. <i>Bax</i>: <sc>LOADER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOADER",
+    "id": "loader"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "load module ~ загрузочный модуль ~ yükleme birimi ~ yüklənən modul"
+ },
+ {
+  "id": "load-point",
+  "term": "load point",
+  "ru": "точка загрузки",
+  "tr": "yükleme noktası",
+  "az": "yükləmə nöqtəsi",
+  "body": "maqnit lentində (<sc>TAPE</sc>) verilənlər zonasının başlanğıcı.",
+  "page": 462,
+  "pdf_page": 463,
+  "head": "load point ~ точка загрузки ~ yükleme noktası ~ yükləmə nöqtəsi"
+ },
+ {
+  "id": "load-sharing",
+  "term": "load sharing",
+  "ru": "разделение нагрузки",
+  "tr": "yük paylaşımı",
+  "az": "yükün paylanması",
+  "body": "bir və ya bir neçə məsələnin, əməliyyatın və ya prosesin ayrı-ayrı hissələrini planlaşdırıb eyni vaxtda iki və ya daha artıq mikroprosessorda çalışdırmaqdan ibarət idarəetmə üsulu.",
+  "page": 462,
+  "pdf_page": 463,
+  "head": "load sharing ~ разделение нагрузки ~ yük paylaşımı ~ yükün paylanması"
+ },
+ {
+  "id": "local",
+  "term": "local",
+  "ru": "локальный",
+  "tr": "yerel",
+  "az": "yerli, lokal",
+  "body": "bilavasitə yaxınlıqda və ya müəyyən ərazidə yerləşən qurğunu və ya əməliyyatı göstərmək üçün sifət. Kommunikasiya sahəsində: uzaqda yerləşən qurğunun əksinə olaraq, rabitə xətti ilə deyil, birbaşa müraciət edilə bilən qurğu. İnformasiyanın emalında: yerinə yetirilmək üçün uzaqdakı kompüterə ötürülməyən və verilmiş kompüterdə yerinə yetirilən əməliyyat. Proqramlaşdırmada: proqramın yalnız bir hissəsində (altproqramda, prosedurda və ya funksiyada) istifadə olunan dəyişən. <i>Tut</i>: <sc>REMOTE.</sc>",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "REMOTE",
+    "id": "remote"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "local ~ локальный ~ yerel ~ yerli, lokal"
+ },
+ {
+  "id": "local-area-network",
+  "term": "local-area network",
+  "body": "<i>Bax</i>: <sc>LAN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LAN",
+    "id": "lan"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "local-area network"
+ },
+ {
+  "id": "local-bus",
+  "term": "local bus",
+  "ru": "локальная шина",
+  "tr": "yerel veri yolu",
+  "az": "lokal şin",
+  "body": "kompüterdə xüsusi qurğuların (məsələn, videokartların) mərkəzi prosessora (<sc>CPU</sc>) yüksək sürətlə erişimini təmin etmək üçün nəzərdə tutulmuş ayrıca şin. <i>Bax</i>: <sc>AGP</sc>, <sc>BUS</sc>, <sc>PCI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "AGP",
+    "id": "agp"
+   },
+   {
+    "type": "see",
+    "text": "BUS",
+    "id": "bus"
+   },
+   {
+    "type": "see",
+    "text": "PCI",
+    "id": "pci"
+   }
+  ],
+  "page": 462,
+  "pdf_page": 463,
+  "head": "local bus ~ локальная шина ~ yerel veri yolu ~ lokal şin"
+ },
+ {
+  "id": "local-bypass",
+  "term": "local bypass",
+  "ru": "обходное соединение",
+  "tr": "dolaylı bağlantı",
+  "az": "dolayı bağlantı",
+  "body": "ayrı-ayrı binaları ənənəvi telefon şəbəkəsindən istifadə etmədən bir-birinə bağlayan korporativ telefon bağlantısı.",
+  "page": 462,
+  "pdf_page": 463,
+  "head": "local bypass ~ обходное соединение ~ dolaylı bağlantı ~ dolayı bağlantı"
+ },
+ {
+  "id": "localization",
+  "term": "localization",
+  "aliases": [
+   "l10n"
+  ],
+  "ru": "локализация",
+  "tr": "yerelleştirme",
+  "az": "lokallaşdırma",
+  "body": "proqram məhsulunun istifadə olunduğu ölkənin və ya coğrafi bölgənin (regionun) milli xüsusiyyətlərinə uyğunlaşdırılması; məsələn, mətn emalı proqramlarının gəlişdiriciləri siyahıların çeşidlənməsi alqoritmlərini müxtəlif əlifbalar üçün <i>lokallaşdırmalıdır</i>. <i>Lokallaşdırma</i> üçün bəzən ingilis dilində “<i>l10n</i>” qısaltmasından istifadə olunur: burada “<i>l</i>” və “<i>n</i>” hərfləri <i>l</i>ocalizatio<i>n</i> sözünün birinci və sonuncu hərflərini, 10 ədədi isə onlar arasındakı hərflərin sayını göstərir.",
+  "page": 463,
+  "pdf_page": 464,
+  "head": "localization (= l10n) ~ локализация ~ yerelleştirme ~ lokallaşdırma"
+ },
+ {
+  "id": "local-loop",
+  "term": "local loop",
+  "ru": "местная линия, абонентская линия",
+  "tr": "yerel telefon hattı",
+  "az": "yerli xətt, abunəçi xətti",
+  "body": "telefon abunəçisini yerli rabitə qovşağı ilə birləşdirən telefon xətti. Belə xətləri çox zaman “sonuncu mil” (<sc>LAST MILE</sc>) də adlandırırlar.",
+  "page": 463,
+  "pdf_page": 464,
+  "head": "local loop ~ местная линия, абонентская линия ~ yerel telefon hattı ~ yerli xətt, abunəçi xətti"
+ },
+ {
+  "id": "local-memory",
+  "term": "local memory",
+  "ru": "локальная память",
+  "tr": "yerel bellek",
+  "az": "lokal yaddaş",
+  "body": "çoxprosessorlu sistemdə: verilmiş mikroprosessor ilə eyni bir lövhədə və ya yüksək- sürətli şində olan yaddaş. Adətən, bir mikroprosessorun <i>lokal yaddaşı</i> xüsusi icazə ilə başqasının ixtiyarına verilir.",
+  "page": 463,
+  "pdf_page": 464,
+  "head": "local memory ~ локальная память ~ yerel bellek ~ lokal yaddaş"
+ },
+ {
+  "id": "local-variable",
+  "term": "local variable",
+  "ru": "локальная переменная",
+  "tr": "yerel değişken",
+  "az": "lokal dəyişən",
+  "body": "proqramda təyin olunduğu sahənin verilmiş modulla (adətən, altproqramla, prosedurla və ya funksiya ilə) məhdudlaşdırıldığl dəyişən. <i>Lokal dəyişənlərdən</i> istifadə olunması kənar effektlər (<sc>SIDE EFFECT</sc>) adlandırılan halları azaltmağa imkan verir. <i>Tut</i>: <sc>GLOBAL VARIABLE</sc>; <i>Bax</i>: <sc>SCOPE, SIDE EFFECT, VARIABLE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "GLOBAL VARIABLE",
+    "id": "global-variable"
+   },
+   {
+    "type": "see",
+    "text": "SCOPE",
+    "id": "scope"
+   },
+   {
+    "type": "see",
+    "text": "SIDE EFFECT",
+    "id": "side-effect"
+   },
+   {
+    "type": "see",
+    "text": "VARIABLE",
+    "id": "variable"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "local variable ~ локальная переменная ~ yerel değişken ~ lokal dəyişən"
+ },
+ {
+  "id": "location",
+  "term": "location",
+  "body": "<i>Bax</i>: <sc>ADDRESS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ADDRESS",
+    "id": "address"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "location"
+ },
+ {
+  "id": "lock",
+  "term": "lock",
+  "ru": "блокировать",
+  "tr": "kilitlemek",
+  "az": "kilidləmək",
+  "body": "<i>Bax</i>: <sc>LOCKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOCKING",
+    "id": "locking"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "lock ~ блокировать ~ kilitlemek ~ kilidləmək"
+ },
+ {
+  "id": "locked-file",
+  "term": "locked file",
+  "ru": "заблокированный файл",
+  "tr": "kilitli dosya",
+  "az": "kilidlənmiş fayl",
+  "body": "üzərində bəzi adi əməliyyatların, məsələn, verilənlərin artırılması və ya uzaqlaşdırılması əməllərinin yerinə yetirilməsi mümkün olmayan fayl. Bu termin bəzən silinməsi, yerinin və ya adının dəyişdirilməsi mümkün olmayan fayla aid də işlədilir. <i>Bax</i>: <sc>FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILE",
+    "id": "file"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "locked file ~ заблокированный файл ~ kilitli dosya ~ kilidlənmiş fayl"
+ },
+ {
+  "id": "locking",
+  "term": "locking",
+  "ru": "блокировка",
+  "tr": "kilitleme",
+  "az": "kilidləmə",
+  "body": "fayldan və ya verilənlər bazasının yazılarından istifadənin qadağan olunması. Bir neçə insanın eyni zamanda eyni bir fayldan istifadə edə biləcəyi və ya verilənlər bazasında eyni bir yazını dəyişdirə biləcəyi şəbəkələrdə və ya başqa hallarda <i>kilidləmədən</i> istifadə edilir. Faylı və ya yazını <i>kilidləməklə</i> verilənlərin ayrı-ayrılıqda (zamana görə) dəyişdirilməsinə təminat verilir. Adətən, ilk olaraq dəyişiklik etmək hüququ olan istifadəçiyə işləməyə icazə verilir, qalan istifadəçilərə həmin verilənlərin kilidi açılanadək onlarla manipulyasiya etmək qadağan olunur, ancaq buna baxmayaraq dəyişiklik edilən müddətdə qalan istifadəçilərə baxmaq icazəsi verilə bilər. <i>Bax</i>: <sc>FILE LOCKING, MULTIUSER SYSTEM, RECORD LOCKING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILE LOCKING",
+    "id": "file-locking"
+   },
+   {
+    "type": "see",
+    "text": "MULTIUSER SYSTEM",
+    "id": "multiuser-system"
+   },
+   {
+    "type": "see",
+    "text": "RECORD LOCKING",
+    "id": "record-locking"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "locking ~ блокировка ~ kilitleme ~ kilidləmə"
+ },
+ {
+  "id": "lockout",
+  "term": "lockout",
+  "ru": "блокировка",
+  "tr": "kilitleme",
+  "az": "kilidləmə",
+  "body": "verilmiş resursdan (fayldan, yaddaş sahəsindən, giriş-çıxış portundan) verilmiş anda təkcə bir proqramın istifadəsini təmin etmək məqsədilə həmin resursa erişmənin qadağan olunması.",
+  "page": 463,
+  "pdf_page": 464,
+  "head": "lockout ~ блокировка ~ kilitleme ~ kilidləmə"
+ },
+ {
+  "id": "lock-up",
+  "term": "lock up",
+  "ru": "запирать",
+  "tr": "kilitlenmek",
+  "az": "kilidlənmək",
+  "body": "sistemin işinin tamamilə dayanması, onun idarə etdiyi proqramın isə daxil olunan heç bir komandanı qəbul etməməsi halı. <i>Bax</i>: <sc>CRASH</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CRASH",
+    "id": "crash"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "lock up ~ запирать ~ kilitlenmek ~ kilidlənmək"
+ },
+ {
+  "id": "log",
+  "term": "log",
+  "ru": "Журнал регистрации",
+  "tr": "günlük",
+  "az": "qeydiyyat jurnalı",
+  "head_sense": 1,
+  "body": "sistemdə baş verən tranzaksiyalar və ya əməliyyatlar haqqında yazı (məsələn, gəminin bort jurnalında olduğu kimi). <b>2.</b> “Logarithm” termininin qısaltması. <i>Bax</i>: <sc>LOGARITHM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGARITHM",
+    "id": "logarithm"
+   }
+  ],
+  "page": 463,
+  "pdf_page": 464,
+  "head": "log ~ 1. Журнал регистрации ~ günlük ~ qeydiyyat jurnalı"
+ },
+ {
+  "id": "logarithm",
+  "term": "logarithm",
+  "expansion": "log",
+  "ru": "логарифм",
+  "tr": "logaritma",
+  "az": "loqarifm",
+  "body": "riyaziyyatda: verilmiş işarədən (<code>log</code> işarəsindən) sonra göstərilmiş ədədi almaq üçün əsası yüksəltməyin gərək olduğu qüvvət. Başqa sözlə, əgər <i>y</i> = <i>a</i><sup><i>x</i></sup>, onda <i>x</i> ədədi <i>y</i> ədədinin <i>a</i> əsasında <i>loqarifmidir</i> (və <i>x</i> = log<sub><i>a</i></sub> <i>y</i> kimi yazılır); məsələn, 10 əsasında 16-nın <i>loqarifmi</i> 1.2041-ə bərabərdir, çünki 10<sup>1.2041</sup> (təxminən) 16-ya bərabərdir. Natural (əsası “e” ədədi olan, e = 2.71828) və onluq (əsası 10 olan) <i>loqarifmlərdən</i> proqramlaşdırmada tez-tez istifadə olunur; məsələn, C və BASIC proqramlaşdırma dillərində natural <i>loqarifmləri</i> hesablamaq üçün funksiyalar vardır.",
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logarithm (log) ~ логарифм ~ logaritma ~ loqarifm"
+ },
+ {
+  "id": "logged-drive",
+  "term": "logged drive",
+  "body": "<i>Bax</i>: <sc>CURRENT DRIVE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CURRENT DRIVE",
+    "id": "current-drive"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logged drive"
+ },
+ {
+  "id": "logic",
+  "term": "logic",
+  "ru": "логика",
+  "tr": "mantık",
+  "az": "məntiq",
+  "body": "proqramlaşdırmada: proqramın alqoritmini müəyyənləşdirən mühakimələr, fərziyyələr və əməliyyatlar. Proqramın məntiqinin qurulması, adətən, onun işlənib hazırlanmasının birinci (ilk) addımıdır. <i>Bax</i>: <sc>FORMAL LOGIC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FORMAL LOGIC",
+    "id": "formal-logic"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logic ~ логика ~ mantık ~ məntiq"
+ },
+ {
+  "id": "logical",
+  "term": "logical",
+  "ru": "логический",
+  "tr": "mantıksal",
+  "az": "məntiqi",
+  "body": "ədədi qiymətin riyazi hesablanmasının əksinə olaraq, doğru və yalan alternativlərlə işləməyə əsaslanan əməliyyatı və ya başqa hesablama prosesini təsvir edın sifət; məsələn, <i>məntiqi</i> ifadənin yeganə nəticəsi olur (ya doğru, ya da yalan): “Əgər A doğrudursa və B doğrudursa, onda C doğrudur”. <i>Bax</i>: <sc>BOOLEAN ALGEBRA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN ALGEBRA",
+    "id": "boolean-algebra"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical ~ логический ~ mantıksal ~ məntiqi"
+ },
+ {
+  "id": "logical-decision",
+  "term": "logical decision",
+  "ru": "логическое решение",
+  "tr": "mantıksal karar",
+  "az": "məntiqi qərar",
+  "body": "qabaqcadan müəyyən olunmuş iki nəticədən (doğru–yalan, hə–yox və s.) birinin ola bildiyi hər hansı həll.",
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical decision ~ логическое решение ~ mantıksal karar ~ məntiqi qərar"
+ },
+ {
+  "id": "logical-device",
+  "term": "logical device",
+  "ru": "логическое устройство",
+  "tr": "mantıksal aygıt",
+  "az": "məntiqi qurğu",
+  "body": "sistemin aparat təminatı ilə bağlılığından asılı olmayaraq, onun proqram təminatının məntiqinə uyğun olaraq adı olan qurğu; məsələn, MS-DOS əməliyyat sistemində eyni bir əyilgən disk qurğusu həm A, həm də B kimi adlandırıla bilər.",
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical device ~ логическое устройство ~ mantıksal aygıt ~ məntiqi qurğu"
+ },
+ {
+  "id": "logical-driver",
+  "term": "logical driver",
+  "body": "<i>Bax</i>: <sc>LOGICAL DEVICE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGICAL DEVICE",
+    "id": "logical-device"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical driver"
+ },
+ {
+  "id": "logical-error",
+  "term": "logical error",
+  "body": "<i>Bax</i>: <sc>LOGIC ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC ERROR",
+    "id": "logic-error"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical error"
+ },
+ {
+  "id": "logical-expression",
+  "term": "logical expression",
+  "body": "<i>Bax</i>: <sc>BOOLEAN EXPRESSION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN EXPRESSION",
+    "id": "boolean-expression"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical expression"
+ },
+ {
+  "id": "logical-file",
+  "term": "logical file",
+  "ru": "логический файл",
+  "tr": "mantıksal dosya",
+  "az": "məntiqi fayl",
+  "body": "konseptual baxımdan: yaddaşda və ya saxlama qurğusunda fiziki gerçəkləşdirilməsindən asılı olmayan fayl; məsələn, <i>məntiqi fayl</i> yazıların kəsilməz sırasından ibarət ola bilər, baxmayaraq ki fiziki olaraq o, disk boyunca və ya hətta bir neçə diskə paylanmış ayrı-ayrı kiçik fraqmentlərdə saxlanıla bilər. Eləcə də <i>məntiqi fayl</i> verilənlər bazasından götürülmüş sütunların (sahələrin) və sətirlərin (yazıların) müəyyən altçoxluğundan ibarət ola bilər. Bu halda <i>məntiqi fayl</i> (baxılan verilənlər), yalnız müəyyən tətbiqi proqrama və ya istifadəçiyə gərəkli olan informasiyadır.",
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical file ~ логический файл ~ mantıksal dosya ~ məntiqi fayl"
+ },
+ {
+  "id": "logical-operator",
+  "term": "logical operator",
+  "ru": "логический оператор",
+  "tr": "mantıksal işleç",
+  "az": "məntiqi operator",
+  "body": "ikilik qiymətlərlə mərtəbə səviyyəsində manipulyasiya edən operator. Bəzi proqramlaşdırma dillərində <i>məntiqi operatorlar</i> doğru və yalan qiymətlərlə manipulyasiya edən Bul operatorları ilə eynidir. <i>Bax</i>: <sc>BOOLEAN OPERATOR, MASK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   },
+   {
+    "type": "see",
+    "text": "MASK",
+    "id": "mask"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical operator ~ логический оператор ~ mantıksal işleç ~ məntiqi operator"
+ },
+ {
+  "id": "logical-record",
+  "term": "logical record",
+  "ru": "логическая запись",
+  "tr": "mantıksal kayıt",
+  "az": "məntiqi yazı",
+  "body": "tətbiqi proqramın emal etdiyi hər hansı informasiya bloku. Verilənlər bazası faylının ayrı-ayrı sahələrinin və ya sütunlarının yığını və ya mətn faylının ayrıca sətri <i>məntiqi yazı</i> ola bilər. Diskdə yerə qənaət etmək üçün çoxlu sayda <i>məntiqi yazılar</i> bir fiziki blokda və ya klasterdə saxlanıla bilər (adətən, yazıların başlanğıcı və sonu göstərilmədən). <i>Bax</i>: <sc>LOGICAL FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGICAL FILE",
+    "id": "logical-file"
+   }
+  ],
+  "page": 464,
+  "pdf_page": 465,
+  "head": "logical record ~ логическая запись ~ mantıksal kayıt ~ məntiqi yazı"
+ },
+ {
+  "id": "logical-schema",
+  "term": "logical schema",
+  "body": "<i>Bax</i>: <sc>CONCEPTUAL SCHEMA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CONCEPTUAL SCHEMA",
+    "id": "conceptual-schema"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logical schema"
+ },
+ {
+  "id": "logic-analyzer",
+  "term": "logic analyzer",
+  "ru": "логический анализатор",
+  "tr": "mantıksal çözümleyici",
+  "az": "məntiqi analizator",
+  "body": "aşağı səviyyəli proqramlaşdırma dilində yazılmış proqramın çox çətin sazlanmasını asanlaşdıran qurğu. <i>Məntiqi analizatorun</i> səciyyəvi xüsusiyyətləri: çalışma zamanı şinin siqnallarına nəzarət, yaddaşın verilmiş sahəsinə oxuma və yazma zamanı çalışmanın durdurulması, çalışmanın istənilən durdurulması zamanı bir neçə komandanın geriyə izlənməsi (<sc>TRACE BACK</sc>). <i>Bax</i>: <sc>DEBUG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEBUG",
+    "id": "debug"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic analyzer ~ логический анализатор ~ mantıksal çözümleyici ~ məntiqi analizator"
+ },
+ {
+  "id": "logic-bomb",
+  "term": "logic bomb",
+  "ru": "логическая бомба",
+  "tr": "mantıksal bomba",
+  "az": "məntiqi bomba",
+  "body": "proqramda olan və yalnız xüsusi şəraitdə (adətən, ən arzuolunmaz anda) işə düşən məntiqi xəta; buna görə də bu termin özlüyündə sistemin açıq-açığına davranışını təsvir edir. <i>Bax</i>: <sc>LOGIC ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC ERROR",
+    "id": "logic-error"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic bomb ~ логическая бомба ~ mantıksal bomba ~ məntiqi bomba"
+ },
+ {
+  "id": "logical-chip",
+  "term": "logical chip",
+  "ru": "логическая микросхема",
+  "tr": "mantıksal yonga",
+  "az": "məntiqi mikrosxem",
+  "body": "təkcə informasiyanı saxlamayan, həm də onu emal edən məntiqi sxemlərdən ibarət mikroprosessor. <i>Bax</i>: <sc>LOGIC CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC CIRCUIT",
+    "id": "logic-circuit"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logical chip ~ логическая микросхема ~ mantıksal yonga ~ məntiqi mikrosxem"
+ },
+ {
+  "id": "logic-circuit",
+  "term": "logic circuit",
+  "ru": "логическая схема",
+  "tr": "mantıksal devre",
+  "az": "məntiqi dövrə, məntiqi sxem",
+  "body": "məntiqi əməliyyatları yerinə yetirməklə informasiyanı emal edən elektron sxem. <i>Məntiqi sxem</i> məntiqi qapıların (<sc>GATES</sc>) kombinasiyasıdır və o, girişdə aldığı elektrik siqnalları ilə əməliyyat aparmaqla onda gerçəkləşdirilmiş məntiq qaydalarına əsaslanan nəticələr verir. <i>Bax</i>: <sc>GATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GATE",
+    "id": "gate"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic circuit ~ логическая схема ~ mantıksal devre ~ məntiqi dövrə, məntiqi sxem"
+ },
+ {
+  "id": "logic-diagram",
+  "term": "logic diagram",
+  "ru": "логическая диаграмма",
+  "tr": "mantıksal diyagram",
+  "az": "məntiqi diaqram",
+  "body": "kompüterin girişinə spesifik giriş siqnalları dəsti verdikdə çıxışda müəyyən siqnallar hasil edən məntiqi sxemlər arasında birləşmələri əks etdirən diaqram.",
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic diagram ~ логическая диаграмма ~ mantıksal diyagram ~ məntiqi diaqram"
+ },
+ {
+  "id": "logic-error",
+  "term": "logic error",
+  "ru": "логическая ошибка",
+  "tr": "mantıksal hata",
+  "az": "məntiqi xəta",
+  "body": "proqramın məntiqində, məsələn, nöqsanlı alqoritmdə olan xəta. <i>Məntiqi xəta</i> proqramın düzgün olmayan nəticələr verməsinə səbəb olur, ancaq proqramın çalışmasını dayandırmır, buna görə də <i>məntiqi xətanı</i> tapmaq, adətən, çox çətin olur. <i>Bax</i>: <sc>LOGIC SEMANTICS, SYNTAX</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGIC SEMANTICS"
+   },
+   {
+    "type": "see",
+    "text": "SYNTAX",
+    "id": "syntax"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic error ~ логическая ошибка ~ mantıksal hata ~ məntiqi xəta"
+ },
+ {
+  "id": "logic-gate",
+  "term": "logic gate",
+  "ru": "логический вентиль",
+  "tr": "mantıksal kapı",
+  "az": "məntiqi qapı",
+  "body": "<i>Bax</i>: <sc>GATE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GATE",
+    "id": "gate"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic gate ~ логический вентиль ~ mantıksal kapı ~ məntiqi qapı"
+ },
+ {
+  "id": "logic-operation",
+  "term": "logic operation",
+  "ru": "логическая операция",
+  "tr": "mantıksal işlem",
+  "az": "məntiqi əməl",
+  "body": "məntiqi qiymətlərin və operatorların istifadə olunduğu ifadə. Bu termin çox zaman (vacib olmasa da) Bul əməli ilə sinonimdir, ancaq, əslində, <i>məntiqi əməl</i> verilənlər biti (ikilik qiymətlər) səviyyəsində, Bul əməli isə doğru və yalan qiymətlərlə manipulyasiyadır. <i>Bax</i>: <sc>BOOLEAN OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BOOLEAN OPERATOR",
+    "id": "boolean-operator"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic operation ~ логическая операция ~ mantıksal işlem ~ məntiqi əməl"
+ },
+ {
+  "id": "logic-programming",
+  "term": "logic programming",
+  "ru": "логическое программирование",
+  "tr": "mantıksal programlama",
+  "az": "məntiqi proqramlaşdırma",
+  "body": "proqramların faktlardan və əlaqələrdən ibarət olduğu və onlardan nəticələrin çıxarıldığı proqramlaşdırma üslubu. İlk <i>məntiqi proqramlaşdırma</i> dili Planner dili olub. Ən məşhur <i>məntiqi proqramlaşdırma</i> dili isə Prolog dilidir. <i>Bax</i>: <sc>PROLOG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PROLOG",
+    "id": "prolog"
+   }
+  ],
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic programming ~ логическое программирование ~ mantıksal programlama ~ məntiqi proqramlaşdırma"
+ },
+ {
+  "id": "logic-seeking-printer",
+  "term": "logic-seeking printer",
+  "ru": "логический принтер",
+  "tr": "mantık arayan yazıcı",
+  "az": "məntiqi arama printeri",
+  "body": "“intellektual bacarığı” sayəsində çap mövqeyini qabaqcadan görən və çap başcığını növbəti çap zonasına hərəkət etdirən hər hansı printer. Əgər <i>məntiqi arama printeri</i> boş sətri, yəni 80 boşluqdan ibarət sətri emal edirsə, onda o, sadəcə, həmin sətri buraxır. “Məntiqi” olmayan printer hər bir boşluğun “çapına” vaxt sərf edərək başcığı boş sətir boyunca hərəkət etdirir. Müasir printerlərin əksəriyyəti <i>məntiqlidir</i>, çünki bu xüsusiyyət vaxta qənaət etdirir. Ancaq tipik mətnlərin çapı zamanı məntiqi imkanlar printerin işini çox da sürətləndirmir.",
+  "page": 465,
+  "pdf_page": 466,
+  "head": "logic-seeking printer ~ логический принтер ~ mantık arayan yazıcı ~ məntiqi arama printeri"
+ },
+ {
+  "id": "logic-symbol",
+  "term": "logic symbol",
+  "ru": "логический символ",
+  "tr": "mantıksal sembol",
+  "az": "məntiqi simvol",
+  "body": "məntiqi operatoru, məsələn, VƏ (AND), yaxud VƏYA-nı (OR) təmsil edən simvol. “+” simvolu Bul cəbrində məntiqi VƏYA-nı ifadə edir, yəni “A+B” ifadəsi “A plyus B” kimi yox, “A VƏYA B ” kimi oxunur.",
+  "page": 466,
+  "pdf_page": 467,
+  "head": "logic symbol ~ логический символ ~ mantıksal sembol ~ məntiqi simvol"
+ },
+ {
+  "id": "login",
+  "term": "login",
+  "aliases": [
+   "log in"
+  ],
+  "body": "<i>Bax</i>: <sc>LOGON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGON",
+    "id": "logon"
+   }
+  ],
+  "page": 466,
+  "pdf_page": 467,
+  "head": "login (= log in)"
+ },
+ {
+  "id": "logo",
+  "term": "LOGO",
+  "body": "çox zaman uşaqlara proqramlaşdırmanı öyrətmək üçün isitifadə edilən, ilkin olaraq 1968-ci ildə Massaçusets Texnologiya İnstitutunda (ABŞ) Seymur Papert (Seymour Papert) tərəfindən işlənib hazırlanmış proqramlaşdırma dili. <i>LOGO</i>-da xüsusi komandalar icraçısı – Bağa nəzərdə tutulub. Canlı tısbağa qum üzərində hərəkət edərkən iz qoyduğu kimi, Bağa da yerini dəyişən zaman iz qoya bilər; onun bu bacarığından ekranda fiqurlar çəkmək üçün istifadə olunur. Bağanın davranışını müşahidə etməklə verilən hər bir komandanın mənasını asanca görmək olar. Bununla da təkcə proqramlaşdırma dilinin vasitələrini deyil, həm də alqoritmləşdirməni asanca öyrənmək olar. Bağa “obyekt-fikir” əlaqəsini təmin edir ki (əvvəlcə döşəmədə sürünən mexaniki tısbağa, sonra isə kompüterin ekranında onun şərti görüntüsündən istifadə olunurdu), bu da <i>LOGO</i> dilinə gözəllik və cazibədarlıq verir. Bağa çox mühüm keyfiyyətə malikdir: onun “istiqaməti” var ki, bu da özünü onunla eyniləşdirməyə və proqramın işinin əsas məntiqini asanca başa düşməyə imkan verir. İlkin komandalar çox sadədir: onlar Bağanın neçə addım və məhz hansı istiqamətə (irəli, sağa, sola, geri) yerini dəyişməyi göstərir. Bağaya “hərəkət etməyi”, yaxud “düşünməyi” öyrətmək öz hərəkət və fikirlərini anlamağa vadar edir, buna görə də proqramlaşdırmanı öyrənmə prosesi daha səmərəli olur. <i>LOGO</i> genişlənəbilən dildir; yəni proqramlar mövcud deyimlərə əsaslanaraq təyin olunmuş deyimlərdən qurulur; məsələn, aşağıdakı prosedur kvadrat çəkir:\n<code>TO SQUARE</code>\n<code>CLEARSCREEN</code>\n<code>FORWARD 50</code>\n<code>RIGHT 90</code>\n<code>FORWARD 50</code>\n<code>RIGHT 90</code>\n<code>FORWARD 50</code>\n<code>RIGHT 90</code>\n<code>FORWARD 50</code>\n<code>END</code>\nYəni: “Ekranı təmizlə (və Bağanı mərkəzə yerləşdir), 50 addım (vahid) irəli (yuxarı) get, 90 dərəcə dön, 50 addım irəli get, 90 dərəcə dön və s.”. <i>LOGO</i> tədris dili hesab olunsa da, bəzi firmalar onu daha geniş yaymağa çalışmışdır. <i>Bax</i>: <sc>ALPLOGO, HIGH-LEVEL LANGUAGE, INTERPRETIVE LANGUAGE, PROGRAMMING LANGUAGE, SCRATCH, TURTLE, TURTLE GRAPHICS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ALPLOGO",
+    "id": "alplogo"
+   },
+   {
+    "type": "see",
+    "text": "HIGH-LEVEL LANGUAGE",
+    "id": "high-level-language"
+   },
+   {
+    "type": "see",
+    "text": "INTERPRETIVE LANGUAGE"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMING LANGUAGE",
+    "id": "programming-language"
+   },
+   {
+    "type": "see",
+    "text": "SCRATCH",
+    "id": "scratch"
+   },
+   {
+    "type": "see",
+    "text": "TURTLE",
+    "id": "turtle"
+   },
+   {
+    "type": "see",
+    "text": "TURTLE GRAPHICS",
+    "id": "turtle-graphics"
+   }
+  ],
+  "figures": [
+   "L-29",
+   "p467-2"
+  ],
+  "page": 466,
+  "pdf_page": 467,
+  "head": "LOGO"
+ },
+ {
+  "id": "logoff",
+  "term": "logoff",
+  "aliases": [
+   "logout"
+  ],
+  "ru": "конец сеанса, выход из системы",
+  "tr": "oturumu kapatmak",
+  "az": "seansı qapatmaq, sistemdən çıxış",
+  "body": "kompüterdə iş seansının rabitə xətti ilə yerinə yetirilən başaçatma prosesi. Adətən, <i>çıxış</i> çoxlu sayda istifadəçiyə açıq olan uzaq kompüterdən həyata keçirilir. <i>Sistemdən çıxış</i> kompüterə belə bir göstərişi vermək üsuludur: “Mən işimi bitirdim; sən də kəsil”, ancaq bu hələ kompüterin söndürülməsi demək deyil. <i>Tut</i>: <sc>LOGON</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOGON",
+    "id": "logon"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "logoff (= logout) ~ конец сеанса, выход из системы ~ oturumu kapatmak ~ seansı qapatmaq, sistemdən çıxış"
+ },
+ {
+  "id": "logon",
+  "term": "logon",
+  "aliases": [
+   "login"
+  ],
+  "ru": "начало сеанса, вход в систему",
+  "tr": "oturum açmak",
+  "az": "seans açmaq, sistemə giriş",
+  "body": "kompüterə rabitə xətti ilə qoşulduqdan sonra iş seansının başlanğıcında istifadəçinin tanınması (identifikasiya) prosesi. <i>Sistemə giriş</i> prosedurunun gedişində kompüter, adətən, istifadəçinin adını və onun parolunu soruşur. Adətən, çoxlu sayda insanın istifadə etdiyi kompüterdə bu prosedur sistemə buraxılan istifadəçilərin tanınması – onların işləmə vaxtının izlənməsini və müdafiənin saxlanmasını təmin etməklə vacib informasiyalara yalnız buna hüququ çatanların erişməsinə imkan verir. <i>Tut</i>: <sc>LOGOFF</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOGOFF",
+    "id": "logoff"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "logon (= login) ~ начало сеанса, вход в систему ~ oturum açmak ~ seans açmaq, sistemə giriş"
+ },
+ {
+  "id": "logout",
+  "term": "logout",
+  "body": "<i>Bax</i>: <sc>LOGOFF</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOGOFF",
+    "id": "logoff"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "logout"
+ },
+ {
+  "id": "lol",
+  "term": "lol",
+  "expansion": "LOL",
+  "body": "“<b>l</b>aughing <b>o</b>ut <b>l</b>oud” (“qəhqəhə çəkmək”, “gülməkdən ölmək”) onlayn yazışmalarda istifadə olunan abreviatura. <i>Bax</i>: <sc>DIGISPEAK, FYA, ROTFL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DIGISPEAK",
+    "id": "digispeak"
+   },
+   {
+    "type": "see",
+    "text": "FYA"
+   },
+   {
+    "type": "see",
+    "text": "ROTFL",
+    "id": "rotfl"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "lol (LOL)"
+ },
+ {
+  "id": "long",
+  "term": "long",
+  "body": "normal uzunluqlu tam ədəddən daha çox bit saxlayan tam ədəd; məsələn, Java dilində <code>int</code> tipli dəyişən 32 bit tutur; <code>long</code> tipli dəyişən isə 64 bit tutur (–2<sup>63</sup> və 2<sup>63</sup> – 1 aralığında yerləşən 2<sup>64</sup> müxtəlif qiymət).",
+  "page": 467,
+  "pdf_page": 468,
+  "head": "long"
+ },
+ {
+  "id": "long-cross",
+  "term": "long cross",
+  "ru": "длинный крест",
+  "tr": "uzun çapraz",
+  "az": "uzun xaç",
+  "body": "† simvolu; haşiyəni (səhifənin aşağısında, xətt altında yazılan mətni, qeydi, izahatı) göstərmək üçün istifadə olunur. Başqa adları: “xəncər” (<sc>DAGGER</sc>), yaxud “obelisk” (<sc>OBELISK</sc>). <i>Bax</i>: <sc>FOOTNOTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FOOTNOTE",
+    "id": "footnote"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "long cross ~ длинный крест ~ uzun çapraz ~ uzun xaç"
+ },
+ {
+  "id": "long-filename",
+  "term": "long filename",
+  "ru": "длинное имя",
+  "tr": "uzun dosya adı",
+  "az": "uzun fayl adı",
+  "body": "uzunluğu 11 simvoldan (DOS əməliyyat sistemində olduğu kimi) çox olan fayl adı. <i>Uzun fayl adları</i> OS/2, Windows, Macintosh, UNIX əməliyyat sistemlərində dəstəklənir. Windows 95 və sonrakı versiyalarda fayl adının uzunluğu 255 simvoladək ola bilər. Fayl adlarında həm kiçik, həm də böyük hərflərdən, eləcə də boşluq somvolundan istifadə etmək olar. Komandada istifadə olunduqda adında boşluq simvolu olan <i>uzun fayl adlarını</i> dırnaq arasında göstərmək lazımdır. Məsələn:\n<code>C:\\&gt; dir “My Program Files”</code>\nDOS və Windows 3 əməliyyat sistemlərində <i>uzun fayl adları</i> avtomatik olaraq qısa fayl adlarına çevrilir (məsələn, <code>MYPROG</code> kimi). <i>Bax</i>: <sc>FILENAME</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FILENAME",
+    "id": "filename"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "long filename ~ длинное имя ~ uzun dosya adı ~ uzun fayl adı"
+ },
+ {
+  "id": "long-haul",
+  "term": "long-haul",
+  "ru": "дальняя связь",
+  "tr": "uzak mesafeli",
+  "az": "“uzaqvuran”, uzaq məsafəli",
+  "body": "verilənləri böyük məsafələrə ötürən modem və ya başqa rabitə qurğuları tiplərini təsvir edən sifət. <i>Tut</i>: <sc>SHORT-HAUL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "SHORT-HAUL",
+    "id": "short-haul"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "long-haul ~ дальняя связь ~ uzak mesafeli ~ “uzaqvuran”, uzaq məsafəli"
+ },
+ {
+  "id": "longhorn",
+  "term": "Longhorn",
+  "body": "Windows Vista (Windows 6.0) əməliyyat sisteminin işlənib hazırlanma mərhələsində daxili kod adı. <i>Bax</i>: <sc>WINDOWS</sc>; <i>Tut</i>: <sc>BLACKCOMB, CAIRO, CHICAGO, MEMPHIS, WHISTLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "WINDOWS",
+    "id": "windows"
+   },
+   {
+    "type": "compare",
+    "text": "BLACKCOMB",
+    "id": "blackcomb"
+   },
+   {
+    "type": "compare",
+    "text": "CAIRO",
+    "id": "cairo"
+   },
+   {
+    "type": "compare",
+    "text": "CHICAGO",
+    "id": "chicago"
+   },
+   {
+    "type": "compare",
+    "text": "MEMPHIS",
+    "id": "memphis"
+   },
+   {
+    "type": "compare",
+    "text": "WHISTLER",
+    "id": "whistler"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "Longhorn"
+ },
+ {
+  "id": "longitudinal-redundancy-check",
+  "term": "longitudinal redundancy check",
+  "body": "<i>Bax</i>: <sc>LRC</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LRC",
+    "id": "lrc"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "longitudinal redundancy check"
+ },
+ {
+  "id": "long-persistence-phosphor",
+  "term": "long-persistence phosphor",
+  "body": "<i>Bax</i>: <sc>HIGH-PERSISTENCE PHOSPHOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HIGH-PERSISTENCE PHOSPHOR",
+    "id": "high-persistence-phosphor"
+   }
+  ],
+  "page": 467,
+  "pdf_page": 468,
+  "head": "long-persistence phosphor"
+ },
+ {
+  "id": "look-and-feel",
+  "term": "look and feel",
+  "ru": "впечатление и ощущение",
+  "tr": "görünüm ve his",
+  "az": "görünüş və hiss",
+  "body": "proqramların orijinallıq dərəcəsinin qiymətləndirilməsi prinsiplərindən biri. Qrafik istifadəçi interfeysinə (<sc>GUI</sc>) aid işlədilir və rəng, forma, maket, şrift (“görünüş”) kimi elementlər də daxil olmaqla onun dizaynına, eləcə də düymələr, sahələr, menyular (“hiss”) kimi dinamik elementlərin hərəkətinə baxışı əks etdirir. <i>Görünüş və hiss</i> başqa məhsullara da aiddir; məsələn, sənədlərdə o, qrafik düzənə (<sc>LAYOUT</sc>) (sənədin ölçülərinə, rənginə, şriftinə və s.) və yazı üslubuna aiddir. Əməliyyat sisteminin istifadəçi interfeysində <i>görünüş və hiss</i> iki başlıca məqsədə xidmət edir. Birincisi, o, brendinqi təmin edir, yəni bir şirkətin məhsullarını müəyyənləşdirməyə kömək göstərir. İkincisi, istifadənin asanlığını təmin edir, çünki bir məhsulun iş prinsipi (görünüşü, oxunuşu və s.) ilə tanış olan istifadəçilər öz təcrübələrini eyni <i>görünüş və hissə</i> malik başqa məhsullarda da istifadə edə bilərlər.",
+  "page": 468,
+  "pdf_page": 469,
+  "head": "look and feel ~ впечатление и ощущение ~ görünüm ve his ~ görünüş və hiss"
+ },
+ {
+  "id": "lookup",
+  "term": "lookup",
+  "ru": "поиск",
+  "tr": "arama",
+  "az": "axtarış",
+  "body": "çox zaman elektron cədvəllərdə qurulan və qabaqcadan yaradılmış axtarış cədvəli adlandırılan cədvələ uyğun olaraq lazım olan informasiya fraqmentini verilənlər cədvəlində axtaran funksiya. <i>Axtarış</i> funksiyası cədvəli həm üfüqi, həm də şaquli istiqamətdə araşdırır və axtarış funksiyasının bir hissəsi kimi təyin olunmuş parametrlərə (məsələn, uşaqların olması, əməkhaqqının 500 manatdan artıq olması) uyğun olan verilənləri (məsələn, gəlir vergisini) axtarıb tapır.",
+  "page": 468,
+  "pdf_page": 469,
+  "head": "lookup ~ поиск ~ arama ~ axtarış"
+ },
+ {
+  "id": "loop",
+  "term": "loop",
+  "ru": "Цикл",
+  "tr": "döngü",
+  "az": "dövr",
+  "head_sense": 1,
+  "body": "proqramın ya çoxlu sayda, ya müəyyən sayda, ya da müəyyən şərt ödənilədək yerinə yetirilən deyimləri çoxluğu. <i>Bax</i>: <sc>DO LOOP, INFINITE LOOP, FOR LOOP, ITERATIVE STATEMENT, WHILE</sc>; <i>Tut</i>: <sc>RECURSION</sc>. <b>2. Замкнутая цепь</b> ~ <b>kapalı devre</b> ~ <b>qapalı dövrə</b> – elektrik enerjisini qidalanma mənbəyindən (<sc>POWER SUPPLY</sc>) alan hər hansı bir şey. <b>3.</b> (daha dəqiqi: <b>feedback loop</b> – <b>əks- əlaqə dövrəsi</b>) kibernetikada: sistemin xarici mühitlə öz qarşılıqlı əlaqəsini tənzimləməyə kömək edən mexanizm. <i>Bax</i>: <sc>FEEDBACK, IN T HE LOOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DO LOOP",
+    "id": "do-loop"
+   },
+   {
+    "type": "see",
+    "text": "INFINITE LOOP",
+    "id": "infinite-loop"
+   },
+   {
+    "type": "see",
+    "text": "FOR LOOP",
+    "id": "for-loop"
+   },
+   {
+    "type": "see",
+    "text": "ITERATIVE STATEMENT",
+    "id": "iterative-statement"
+   },
+   {
+    "type": "see",
+    "text": "WHILE"
+   },
+   {
+    "type": "compare",
+    "text": "RECURSION",
+    "id": "recursion"
+   },
+   {
+    "type": "see",
+    "text": "FEEDBACK",
+    "id": "feedback"
+   },
+   {
+    "type": "see",
+    "text": "IN T HE LOOP",
+    "match": "fuzzy",
+    "id": "in-the-loop"
+   }
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loop ~ 1. Цикл ~ döngü ~ dövr"
+ },
+ {
+  "id": "loop-check",
+  "term": "loop check",
+  "body": "<i>Bax</i>: <sc>ECHO CHECK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ECHO CHECK",
+    "id": "echo-check"
+   }
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loop check"
+ },
+ {
+  "id": "loop-configuration",
+  "term": "loop configuration",
+  "ru": "кольцевая конфигурация",
+  "tr": "halka yapılandırma",
+  "az": "halqa konfiqurasiyası",
+  "body": "qapalı dövrə şəklində qurulmuş rabitə xətti. Adətən, bir stansiya tərəfindən göndərilən verilənləri hər bir stansiya öz növbəsində qəbul edib ötürür və bu proses verilənlər son adresata çatanadək davam edir. <i>Bax</i>: <sc>RING NETWORK</sc>.\n<sc>S</sc>tansiya <sc>S</sc>tansiya <sc>5 1</sc>\n<sc>S</sc>tansiya <sc>S</sc>tansiya <sc>4 2</sc>\n<sc>S</sc>tansiya <sc>3</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "RING NETWORK",
+    "id": "ring-network"
+   }
+  ],
+  "figures": [
+   "p469-1",
+   "p469-2",
+   "p469-3",
+   "L-30",
+   "p469-5"
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loop configuration ~ кольцевая конфигурация ~ halka yapılandırma ~ halqa konfiqurasiyası"
+ },
+ {
+  "id": "loophole",
+  "term": "loophole",
+  "ru": "лазейка",
+  "tr": "kaçamak",
+  "az": "deşik",
+  "body": "proqramlaşdırmada: adətən, baş verə biləcək bütün halların qabaqcadan nəzərə alına bilməməsi səbəbindən yaranan və eyni bir hərəkətin sonsuz dəfə təkrarlanmasına aparıb çıxaran məntiqi uğursuzluq. <i>Bax</i>: <sc>BUG, LOGIC ERROR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUG",
+    "id": "bug"
+   },
+   {
+    "type": "see",
+    "text": "LOGIC ERROR",
+    "id": "logic-error"
+   }
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loophole ~ лазейка ~ kaçamak ~ deşik"
+ },
+ {
+  "id": "loop-invariant",
+  "term": "loop invariant",
+  "ru": "инвариант цикла",
+  "tr": "döngü sabiti",
+  "az": "dövrə invariantı",
+  "body": "dövrün iterasiyaları yerinə yetirilərkən doğru qalan şərt. <i>Bax</i>: <sc>LOOP (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOOP (1)",
+    "id": "loop"
+   }
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loop invariant ~ инвариант цикла ~ döngü sabiti ~ dövrə invariantı"
+ },
+ {
+  "id": "loop-structure",
+  "term": "loop structure",
+  "body": "<i>Bax</i>: <sc>ITERATIVE STATEMENT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ITERATIVE STATEMENT",
+    "id": "iterative-statement"
+   }
+  ],
+  "page": 468,
+  "pdf_page": 469,
+  "head": "loop structure"
+ },
+ {
+  "id": "lo-res",
+  "term": "lo-res",
+  "body": "<i>Bax</i>: <sc>LOW RESOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LOW RESOLUTION",
+    "id": "low-resolution"
+   }
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "lo-res"
+ },
+ {
+  "id": "lossless",
+  "term": "lossless",
+  "ru": "без потерь",
+  "tr": "kayıpsız",
+  "az": "itkisiz",
+  "body": "adətən, verilənlərin sıxılması alqoritmi haqqında işlədilən termin; bu zaman ilkin verilənlər itirilmədən faylın həcmi kiçilir.",
+  "page": 469,
+  "pdf_page": 470,
+  "head": "lossless ~ без потерь ~ kayıpsız ~ itkisiz"
+ },
+ {
+  "id": "lost-cluster",
+  "term": "lost cluster",
+  "ru": "потерянный кластер",
+  "tr": "kayıp küme",
+  "az": "itirilmiş klaster",
+  "body": "əməliyyat sistemi tərəfindən istifadədə olan kimi qeyd olunmuş, ancaq heç bir faylın yerləşmədiyi klaster (diskdə yaddaş fraqmenti). <i>İtirilmiş klaster</i>, adətən, xidməti əməliyyatların düzgün olmayan sonuclanması nəticəsində (məsələn, sistemdən “kobud” surətdə çıxılması, tətbiqi proqramın asılıb qalması və ya yarıda kəsilməsi) yaranan verilənlər “qırıqlarından” ibarət olur. <i>İtirilmiş klasterlər</i> istifadə olunası disk yaddaşının həcmini azaldır. Belə klasterləri aşkarlamaq və onların istifadəsiz olduğunu qeyd etmək üçün Norton Utilities paketinə daxil olan Disk Doctor, Windows əməliyyat sisteminin xidməti utilitlərindən olan SCANDISK kimi proqramlardan istifadə olunur. <i>Bax</i>: <sc>CLUSTER (2</sc>).",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CLUSTER (2)",
+    "id": "cluster"
+   }
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "lost cluster ~ потерянный кластер ~ kayıp küme ~ itirilmiş klaster"
+ },
+ {
+  "id": "lotus-1-2-3",
+  "term": "Lotus 1-2-3",
+  "body": "Lotus Software şirkəti tərəfindən işlənib hazırlanmış cədvəl prosessoru. 1-2-3 adlandırılmasına səbəb onun 3 elementi – cədvəlləri, qrafikləri və verilənlər bazasının əsas funksional imkanlarını özündə birləşdirməsi idi. İlk versiyası 26 yanvar 1983-cü ildə təqdim olunub və bir il ərzində satış həcminə görə ən populyar cədvəl proqramı olan VisiCalc proqramını ötüb-keçib. Populyarlığının başlıca səbəbi səhvsiz və yüksək sürətlə işləməsi olub. Lotus şirkəti 1995-ci ildə IBM tərəfindən alınıb. Bundan sonra <i>Lotus 1-2-3</i> proqramı Lotus Smart Suite ofis paketinin bir hissəsi kimi inkişaf edib. Rəqibi olan Microsoft Excel proqramı tərəfindən yavaş-yavaş bazardan sıxışdırılıb çıxarılıb. <i>Bax</i>: <sc>SPREADSHEET</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SPREADSHEET",
+    "id": "spreadsheet"
+   }
+  ],
+  "figures": [
+   "L-31"
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "Lotus 1-2-3"
+ },
+ {
+  "id": "lowercase",
+  "term": "lowercase",
+  "ru": "нижний регистр",
+  "tr": "küçük harf",
+  "az": "altregistr, aşağı registr",
+  "body": "kiçik hərflər, məsələn: a, b, c və s.; bu termin ənənəvi mətbəə təcrübəsindən qalıb, belə ki, kiçik hərflər literlərin (metal hərflərin) yığım (nabor) cütünün aşağı hissəsində yerləşdirilirdi. <i>Bax</i>: <sc>UPPERCASE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UPPERCASE",
+    "id": "uppercase"
+   }
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "lowercase ~ нижний регистр ~ küçük harf ~ altregistr, aşağı registr"
+ },
+ {
+  "id": "low-frequency",
+  "term": "low frequency",
+  "ru": "низкая частота",
+  "tr": "alçak frekans",
+  "az": "alçaq tezlik",
+  "body": "elektromaqnit spektrinin 30 və 300 kHs arasındakı hissəsi. Uzundalğalı veriliş zolağı da daxil olmaqla bu tezlik diapazonu Avropada və Asiyada bir neçə radiorabitə növündə istifadə olunur.",
+  "page": 469,
+  "pdf_page": 470,
+  "head": "low frequency ~ низкая частота ~ alçak frekans ~ alçaq tezlik"
+ },
+ {
+  "id": "low-level-language",
+  "term": "low-level language",
+  "ru": "язык низкого уровня",
+  "tr": "alt düzey dil",
+  "az": "aşağı səviyyəli dil",
+  "body": "adətən, az sayda idarəetmə komandaları və verilənlər tipləri olan maşından-asılı proqramlaşdırma dili. <i>Aşağı səviyyəli dildə</i> (məsələn, assemblerdə) yazılmış proqramın hər bir deyimi, adətən, bir maşın komandasına uyğun olur. <i>Bax</i>: <sc>ASSEMBLY LANGUAGE</sc>; <i>Tut</i>: <sc>HIGH-LEVEL LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASSEMBLY LANGUAGE",
+    "id": "assembly-language"
+   },
+   {
+    "type": "compare",
+    "text": "HIGH-LEVEL LANGUAGE",
+    "id": "high-level-language"
+   }
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "low-level language ~ язык низкого уровня ~ alt düzey dil ~ aşağı səviyyəli dil"
+ },
+ {
+  "id": "low-memory",
+  "term": "low-memory",
+  "ru": "низкая память",
+  "tr": "alt bellek",
+  "az": "altyaddaş",
+  "body": "ən aşağı ünvanlama nömrələri olan yaddaş oyuqları. Ünvan fəzası 0-dan 1 Mbaytadək olan IBM PC-uyumlu kompüterlərdə 0-640 Kbayt oyuqları <i>alt yaddaş</i> hesab olunur ki, onlar da operativ yaddaşın həm MS-DOS, həm də tətbiqi proqramlar tərəfindən birgə istifadə olunan sahəsi üçün ehtiyatda saxlanılır. (640 Kbaytdan “yüksəkdə” yerləşən) üst yaddaş (<sc>HIGH MEMORY</sc>) başqa məqsədlər üçün ehtiyatda saxlanılır (ayrılır). <i>Tut</i>: <sc>HIGH MEMORY</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HIGH MEMORY",
+    "id": "high-memory"
+   }
+  ],
+  "page": 469,
+  "pdf_page": 470,
+  "head": "low-memory ~ низкая память ~ alt bellek ~ altyaddaş"
+ },
+ {
+  "id": "low-order",
+  "term": "low-order",
+  "ru": "младший разряд",
+  "tr": "sağdaki (basamak)",
+  "az": "aşağı mərtəbə",
+  "body": "adətən, qrupda kiçik mərtəbədə duran, yəni aşağı çəkisi və ya dəyəri olan elementə aid işlədilən termin; məsələn, bitlər qrupunun kiçik biti, ədədin aşağı mərtəbəsindəki rəqəm, baytlar və ya sözlər cütündə aşağı bayt və ya söz. <i>Tut</i>: <sc>HIGH-ORDER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HIGH-ORDER",
+    "id": "high-order"
+   }
+  ],
+  "figures": [
+   "L-32"
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "low-order ~ младший разряд ~ sağdaki (basamak) ~ aşağı mərtəbə"
+ },
+ {
+  "id": "low-pass-filter",
+  "term": "low-pass filter",
+  "ru": "фильтр нижних частот",
+  "tr": "alçak geçiren süzgeç",
+  "az": "aşağı tezliklər süzgəci",
+  "body": "müəyyən tezlikdən aşağı bütün tezlikləri buraxan elektron sxem. <i>Tut</i>: <sc>BANDPASS FILTER, HIGHPASS FILTER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BANDPASS FILTER",
+    "id": "bandpass-filter"
+   },
+   {
+    "type": "compare",
+    "text": "HIGHPASS FILTER",
+    "id": "highpass-filter"
+   }
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "low-pass filter ~ фильтр нижних частот ~ alçak geçiren süzgeç ~ aşağı tezliklər süzgəci"
+ },
+ {
+  "id": "low-resolution",
+  "term": "low resolution",
+  "expansion": "lo-res",
+  "ru": "низкое разрешение",
+  "tr": "düşük çözünürlük",
+  "az": "aşağı çözümlülük",
+  "body": "rastrlı kompüter displeyində və çap qurğularında: mətnin və qrafikanın nisbətən “kobud”, aşağı keyfiyyətlə verildiyi ekran və ya görüntü. <i>Çözümlülük</i> görüntünü yaratmaq üçün istifadə olunan piksellərin (nöqtələrin) sayı ilə müəyyən olunur: piksellərin sayı nə qədər az olarsa, <i>çözümlülük</i> də bir o qədər aşağı (pis) olur. <i>Aşağı çözmlülük</i> altında çap dedikdə, adətən, 1 düymə (25.4 mm) 125 və ya daha az nöqtə nəzərdə tutulur. <i>Tut</i>: <sc>HIGH RESOLUTION</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "HIGH RESOLUTION",
+    "id": "high-resolution"
+   }
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "low resolution (lo-res) ~ низкое разрешение ~ düşük çözünürlük ~ aşağı çözümlülük"
+ },
+ {
+  "id": "lmp",
+  "term": "LMP",
+  "body": "<i>Bax</i>: <sc>LINES PER MINUTE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LINES PER MINUTE",
+    "id": "lines-per-minute"
+   }
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "LMP"
+ },
+ {
+  "id": "lpt",
+  "term": "LPT",
+  "body": "sətir-sətir çap qurğusunun məntiqi adı; MS-DOS əməliyyat sistemində printerin paralel portları üçün ayrılmış şərti ad, məsələn: LPT1, LPT2 və LPT3. Birinci paralel port (LPT1), adətən, MSDOS'da həm də “möhkəm” kopiyanın ilkin çıxış qurğusudur (PRN).\n<code>mode lpt1:=com1:</code>\nDOS komandası <code>lpt1</code>-i yenidən təyin edərək <code>com1</code>-ə (birinci ardıcıl porta) bərabər edir.",
+  "page": 470,
+  "pdf_page": 471,
+  "head": "LPT"
+ },
+ {
+  "id": "lq",
+  "term": "LQ",
+  "body": "<i>Bax</i>: <sc>LETTER QUALITY.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LETTER QUALITY",
+    "id": "letter-quality"
+   }
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "LQ"
+ },
+ {
+  "id": "lrc",
+  "term": "LRC",
+  "expansion": "Longitudinal Redundancy Check",
+  "ru": "продольный контроль по избыточности",
+  "tr": "boyuna artıklık denetimi",
+  "az": "uzununa artıqlıq yoxlaması",
+  "body": "maqnit lentində saxlanılan və ya rabitə xətti ilə ötürülən verilənlərin düzgünlüyünün yoxlanılması proseduru. Lentdə müəyyən sayda mərtəbədən ibarət olan hər bir sətir üçün yardımçı bitdən (cütlük üzrə nəzarət biti) istifadə etməklə lentin hər bir çığırı üzrə uzununa istiqamətdə yazılmış verilənlərin dəqiqliyinə nəzarət olunur. Cütlük üzrə nəzarət bitinin qiyməti uyğun sətrin düzgün yazılıbyazılmadığını göstərir. Rabitədə bu nəzarət üsulunun yerinə yetirilməsi zamanı hesablanılan qiymət ötürülən məlumatı təmsil edən verilənlər blokuna artırılır, bu qiymət məlumatın verilənlərinə əsaslanır və həm verilişdən qabaq, həm də sonra hesablanır və beləliklə, əgər qiymətlər üst-üstə düşərsə, deməli, verilənlərin ötürülməsi dəqiq yerinə yetirilib, yox, əgər qiymətlər fərqlənərsə, onda, adətən, həmin blok təkrar göndərilir. <i>Tut</i>: <sc>VRC</sc>; <i>Bax</i>: <sc>PARITY BIT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "VRC",
+    "id": "vrc"
+   },
+   {
+    "type": "see",
+    "text": "PARITY BIT",
+    "id": "parity-bit"
+   }
+  ],
+  "page": 470,
+  "pdf_page": 471,
+  "head": "LRC (Longitudinal Redundancy Check ~ продольный контроль по избыточности ~ boyuna artıklık denetimi ~ uzununa artıqlıq yoxlaması)"
+ },
+ {
+  "id": "lsb",
+  "term": "LSB",
+  "body": "<i>Bax</i>: <sc>LEAST SIGNIFICANT BIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEAST SIGNIFICANT BIT",
+    "id": "least-significant-bit"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "LSB"
+ },
+ {
+  "id": "lsc",
+  "term": "LSC",
+  "body": "<i>Bax</i>: <sc>LEAST SIGNIFICANT CHARACTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEAST SIGNIFICANT CHARACTER",
+    "id": "least-significant-character"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "LSC"
+ },
+ {
+  "id": "lsd",
+  "term": "LSD",
+  "body": "<i>Bax</i>: <sc>LEAST SIGNIFICANT DIGIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEAST SIGNIFICANT DIGIT",
+    "id": "least-significant-digit"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "LSD"
+ },
+ {
+  "id": "lsi",
+  "term": "LSI",
+  "body": "<i>Bax</i>: <sc>LARGE-SCALE INTEGRATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LARGE-SCALE INTEGRATION",
+    "id": "large-scale-integration"
+   }
+  ],
+  "figures": [
+   "p472-1"
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "LSI"
+ },
+ {
+  "id": "lua",
+  "term": "Lua",
+  "body": "interpretasiya olunan proqramlaşdırma dili; 1993-cü ildə Rio-de-Janeyro Katolik Universitetinin Tecgraf bölməsində (Computer Graphics Technology Group of Pontifical Catholic University of Rio de Janeiro in Brazil) Roberto Yerusəlimski (Roberto Ierusalimschy), Luiş Henrike di Figeyredo (Luiz Henrique de Figueiredo) və Valdemar Seliş (Waldemar Celes) tərəfindən işlənib hazırlanıb. İlkin mətnləri C dilində açıq olan <i>Lua</i> sərbəst yayılır. İmkan, ideologiya və reallaşma baxımından bu dil daha çox JavaScript ilə yaxındır, ancaq <i>Lua</i> daha güclü və yetərincə daha çevik konstruksiyaları ilə fərqlənir. <i>Lua</i> dilində sinif və obyekt anlayışları aşkar şəkildə olmasa da, bu dildə metacədvəllərin köməyi ilə obyekt-yönlü proqramlaşdırma mexanizmləri asanlıqla gerçəkləşdirilir. Bir sıra oyunlar (məsələn: World of Warcraft) bu dildə yazılıb. <i>Bax</i>: <sc>INTERPRETED LANGUAGE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTERPRETED LANGUAGE",
+    "id": "interpreted-language"
+   }
+  ],
+  "figures": [
+   "p472-2"
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "Lua"
+ },
+ {
+  "id": "luggable-computer",
+  "term": "luggable computer",
+  "ru": "дорожный компьютер",
+  "tr": "taşınabilir bilgisayar",
+  "az": "daşınabilən kompüter",
+  "body": "1980-ci illərin birinci yarısında buraxılmış ilk daşına- bilən kompüterlərin tipi, məsələn, Osborne I, kaypro portable və Compaq firmasının ilk portativ kompüterləri. Bu modellərin hamısının özəl elektron-şüa (<sc>CRT</sc>) displeyləri var idi, çəkiləri 8 kqdan artıq idi və orta çamadan ölçüsündə idi. <i>Bax</i>: <sc>PORTABLE COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTABLE COMPUTER",
+    "id": "portable-computer"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "luggable computer ~ дорожный компьютер ~ taşınabilir bilgisayar ~ daşınabilən kompüter"
+ },
+ {
+  "id": "luminance",
+  "term": "luminance",
+  "body": "<i>Bax</i>: <sc>LUMINOSITY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LUMINOSITY",
+    "id": "luminosity"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "luminance"
+ },
+ {
+  "id": "luminance-decay",
+  "term": "luminance decay",
+  "body": "<i>Bax</i>: <sc>PERSISTANCE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PERSISTANCE"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "luminance decay"
+ },
+ {
+  "id": "luminosity",
+  "term": "luminosity",
+  "ru": "яркость",
+  "tr": "parlaklık",
+  "az": "parlaqlıq",
+  "body": "<b>1.</b> Verilmiş mənbənin, məsələn, kompüter displeyinin ekranının şüalandırdığı işıq miqdarının ölçüsü. <b>2.</b> Verilmiş rəngin çalarının və ya doymasının deyil, parlaqlığının qəbul edilməsi. <i>Tut</i>: <sc>ILLUMINANCE</sc>; <i>Bax</i>: <sc>HSB</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "ILLUMINANCE",
+    "id": "illuminance"
+   },
+   {
+    "type": "see",
+    "text": "HSB",
+    "id": "hsb"
+   }
+  ],
+  "page": 471,
+  "pdf_page": 472,
+  "head": "luminosity ~ яркость ~ parlaklık ~ parlaqlıq"
+ },
+ {
+  "id": "lurk",
+  "term": "lurk",
+  "ru": "прятаться",
+  "tr": "gizlenmek",
+  "az": "gizlənmək",
+  "body": "(<i>slenq</i>) özü heç bir məlumat göndərmədən xəbər qrupunu (<sc>NEWSGROUP</sc>) müntəzəm oxumaq. Ümumiyyətlə, xəbər qrupunda müzakirələrin məqsədini və xarakterini anladığına əmin olanadək ora hər hansı məlumat göndərməmək və “<i>gizlənmək</i>” məsləhətdir. Xəbər qruplarının əksəriyyətində “<i>gizlənənlərin</i>” sayı aktiv iştirakçıların sayından çox olur.",
+  "page": 471,
+  "pdf_page": 472,
+  "head": "lurk ~ прятаться ~ gizlenmek ~ gizlənmək"
+ }
+]

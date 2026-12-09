@@ -1,0 +1,1824 @@
+[
+ {
+  "id": "u",
+  "term": "u",
+  "body": "“mikro” sözünü bildirən və ölçülərdə milyonda biri, yəni 10<sup>-6</sup>-nı işarə edən “μ” yunan hərfini əvəzləyən simvol; məsələn, bəzən “μa” əvəzinə “ua” yazırlar ki, bu da mikroamper (10<sup>-6</sup> amper) deməkdir.",
+  "page": 764,
+  "pdf_page": 765,
+  "head": "u"
+ },
+ {
+  "id": "uart",
+  "term": "UART",
+  "expansion": "Universal Asynchronous Receiver/Transmitter",
+  "ru": "универсальный асинхронный приёмопередатчик, УАПП",
+  "tr": "evrensel eşzamansız alıcı-verici",
+  "az": "universal asinxron qəbuledici/verici",
+  "body": "kompüterdə paralel verilənlər selini ardıcıl verilənlər seliylə (və əksinə) əvəz edən qurğu (daha dəqiqi: inteqral sxem). Bu qurğu səkkiz bitdən ibarət cərgələrlə hərəkət edən bitləri götürüb bir sıraya düzür və onlar ardıcıl porta daxil olur. Verici və qəbuledicinin işi sinxronlaşdırılmadığından verilənlər selində baytın başlanğıcını və sonunu bildirən siqnallar – <i>başlanğıc və sonluq bitləri</i> olmalıdır. <i>Bax</i>: <sc>ASYNCHRONOUS TRANSMISSION, RS-232, START BIT, STOP BIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ASYNCHRONOUS TRANSMISSION",
+    "id": "asynchronous-transmission"
+   },
+   {
+    "type": "see",
+    "text": "RS-232"
+   },
+   {
+    "type": "see",
+    "text": "START BIT",
+    "id": "start-bit"
+   },
+   {
+    "type": "see",
+    "text": "STOP BIT",
+    "id": "stop-bit"
+   }
+  ],
+  "figures": [
+   "p765-3"
+  ],
+  "page": 764,
+  "pdf_page": 765,
+  "head": "UART (Universal Asynchronous Receiver/Transmitter ~ универсальный асинхронный приёмопередатчик, УАПП ~ evrensel eşzamansız alıcı-verici ~ universal asinxron qəbuledici/verici)"
+ },
+ {
+  "id": "uav",
+  "term": "UAV",
+  "expansion": "Unmanned Aerial Vehicle",
+  "ru": "беспилотный летательный аппарат, БПЛА",
+  "tr": "insansız hava aracı, İHA",
+  "az": "pilotsuz uçan aparat",
+  "body": "hazırda aktiv inkişaf edən və əsasən hərbi məqsədlər üçün istifadə olunan robotlar sinfi.",
+  "figures": [
+   "U-01"
+  ],
+  "page": 764,
+  "pdf_page": 765,
+  "head": "UAV (Unmanned Aerial Vehicle ~ беспилотный летательный аппарат, БПЛА ~ insansız hava aracı, İHA ~ pilotsuz uçan aparat)"
+ },
+ {
+  "id": "ubiquitous",
+  "term": "ubiquitous",
+  "body": "(<i>ing</i>. “hər yerdə olan”) hər yerdə istifadə olunan; məsələn, “ubiquitous web protocols” ifadəsi, demək olar ki, bütün kompüter istifadəçilərinin istifadə edə bildiyi HTTP və FTP kimi protokollara aid işlədilir.",
+  "figures": [
+   "p765-2"
+  ],
+  "page": 764,
+  "pdf_page": 765,
+  "head": "ubiquitous"
+ },
+ {
+  "id": "ubuntu",
+  "term": "Ubuntu",
+  "body": "Linux əməliyyat sisteminin nüvəsindən istifadə edən və Debian əməliyyat sisteminə əsaslanan əməliyyat sistemi. “Ubuntu” sözü zulu dilindən (əsasən Cənubi Afrika Respublikasında geniş yayılmış dil) tərcümədə “insanlıq” anlamını verir. Başlıca gəlişdiricisi və sponsoru Canonical şirkətidir. Hazırda sərbəst şəkildə inkişaf etdirilir və dəstəklənir. 2009–2011-ci illərdə Beynəlxalq İnformatika Olimpiadasında (International Olympiad in Informatics, IOI) yarış iştirakçılarının kompüterində <i>Ubuntu</i> əməliyyat sistemi quraşdırılmışdı. <i>Bax</i>: <sc>DEBIAN, FEDORA, INTERNATIONAL OLYMPIAD IN INFORMATICS.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEBIAN",
+    "id": "debian"
+   },
+   {
+    "type": "see",
+    "text": "FEDORA",
+    "id": "fedora"
+   },
+   {
+    "type": "see",
+    "text": "INTERNATIONAL OLYMPIAD IN INFORMATICS",
+    "id": "international-olympiad-in-informatics"
+   }
+  ],
+  "figures": [
+   "U-02"
+  ],
+  "page": 764,
+  "pdf_page": 765,
+  "head": "Ubuntu"
+ },
+ {
+  "id": "uc",
+  "term": "uC",
+  "body": "(daha doğrusu, <b>C</b>) mikrokontroller üçün abreviatura. <i>Bax</i>: <sc>MICROCONTROLLER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROCONTROLLER",
+    "id": "microcontroller"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "uC"
+ },
+ {
+  "id": "ucsd-p-system",
+  "term": "UCSD p-System",
+  "body": "San-Diyeqodakı Kaliforniya Universitetində (University of California at San Diego) Kennet Bouls (Kenneth Bowles) tərəfindən yaradılmış əməliyyat sistemi və gəlişdirmə mühiti. Gəlişdirmə mühitinə mətn redaktoru, FORTRAN və Pascal kimi bir neçə dil üçün translyatorlar daxildir. Bu sistem üçün yazılmış proqramlar maşın dilinə kompilyasiya edilən proqramlara nisbətən daha yığcam olur.",
+  "figures": [
+   "U-03"
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "UCSD p-System"
+ },
+ {
+  "id": "uddi",
+  "term": "UDDI",
+  "expansion": "Universal Description, Discovery and Integration",
+  "ru": "универсальное описание, поиск и взаимодействие",
+  "tr": "Evrensel açıklama, keşif ve entegrasyon",
+  "az": "universal təsvir, kəşf və inteqrasiya",
+  "body": "platformadan asılı olmayan açıq infrastruktur. Şirkətlər tərəfindən təqdim olunan İnternet servislərini və onların interfeyslərini təsvir edir və həmin servislərin biznes sahəsi üçün tətbiqi proqramlara inteqrasiyasına imkan verir. Qlobal (ümumdünya) registrləri HP, SAP, Microsoft və IBM şirkətləri tərəfindən aparılır. Milli və regional registrlər (məsələn: Asiya registri) mövcuddur. Veb-ünvanı: <i>www.uddi.org/</i>. <i>Bax</i>: <sc>OASIS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OASIS",
+    "id": "oasis"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "UDDI (Universal Description, Discovery and Integration ~ универсальное описание, поиск и взаимодействие ~ Evrensel açıklama, keşif ve entegrasyon ~ universal təsvir, kəşf və inteqrasiya)"
+ },
+ {
+  "id": "udrp",
+  "term": "UDRP",
+  "expansion": "Uniform Domain Name Dispute Resolution Policy",
+  "body": "domen adları ilə bağlı mübahisələrin həlli üçün məhkəmədənxaric prosedur və siyasət. Bəzi yuxarı səviyyəli domen zonası – bütün ümumi domenlər (.biz, .com, .info, .name, .net, .org və s.), eləcə də bəzi milli domenlər (.hk, .in və s.) üçün tətbiq olunur. Bu prosedur 1999-cu ildə ICANN tərəfindən qəbul olunub. Uyğun qaydalar müəyyən olunan yuxarı səviyyəli domenlərin bütün qeydiyyatçıları və onların bütün müştəriləri müqavilələrində mübahisələri həll etmək üçün mütləq <i>UDRP</i>-dən istifadə etmək öhdəliyi götürürlər; başqa sözlə, <i>UDRP</i> domen adlarının qeydiyyat müqaviləsinin bir hissəsi olur. <i>Bax</i>: <sc>CYBERSQUATTING, DNS, ICANN, TOP-LEVEL DOMAIN, URL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CYBERSQUATTING",
+    "id": "cybersquatting"
+   },
+   {
+    "type": "see",
+    "text": "DNS",
+    "id": "dns"
+   },
+   {
+    "type": "see",
+    "text": "ICANN",
+    "id": "icann"
+   },
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   },
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "UDRP (Uniform Domain Name Dispute Resolution Policy)"
+ },
+ {
+  "id": "ug",
+  "term": "UG",
+  "body": "<i>Bax</i>: <sc>USER GROUP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER GROUP",
+    "id": "user-group"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "UG"
+ },
+ {
+  "id": "ui",
+  "term": "UI",
+  "body": "<i>Bax</i>: <sc>USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER INTERFACE",
+    "id": "user-interface"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": "UI"
+ },
+ {
+  "id": "uk",
+  "term": ".uk",
+  "body": "Birləşmiş Krallıqda (İngiltərə, Şotlandiya, Uels və Şimali İrlandiya) qeydiyyatdan keçmiş e-poçt, yaxud veb-ünvanı göstərən suffiks. <i>Bax</i>: <sc>TOP-LEVEL DOMAIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   }
+  ],
+  "page": 765,
+  "pdf_page": 766,
+  "head": ".uk"
+ },
+ {
+  "id": "ul",
+  "term": "UL",
+  "body": "HTML dilində nömrələnməmiş siyahını göstərən teq. <i>Bax</i>: <sc>HTML</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "HTML",
+    "id": "html"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "UL"
+ },
+ {
+  "id": "ulc",
+  "term": "U/lc",
+  "expansion": "upper and lowercase",
+  "body": "<i>c/lc</i> (<b>c</b>aps and <b>l</b>ower<b>c</b>ase) kimi də yazılır. Yuxarı və aşağı registr (böyük və kiçik hərflər) üçün abreviatura. İşgüzar yazışmalarda (ümumiyyətlə, yazıda) <i>U/lc</i> istifadəsi yaxşı qrammatika və peşəkarlığın əlaməti kimi qəbul olunur. <i>Bax</i>: <sc>MIXED CASE</sc>; <i>Tut</i>: <sc>CAPS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MIXED CASE",
+    "id": "mixed-case"
+   },
+   {
+    "type": "compare",
+    "text": "CAPS",
+    "id": "caps"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "U/lc (upper and lowercase)"
+ },
+ {
+  "id": "ulimitcheck",
+  "term": "ulimitcheck",
+  "body": "<i>Bax</i>: <sc>LIMITCHECK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LIMITCHECK"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "ulimitcheck"
+ },
+ {
+  "id": "ulsi",
+  "term": "ULSI",
+  "body": "<i>Bax</i>: <sc>ULTRA-LARGE-SCALE INTEGRATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ULTRA-LARGE-SCALE INTEGRATION",
+    "id": "ultra-large-scale-integration"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "ULSI"
+ },
+ {
+  "id": "ultra-ata",
+  "term": "Ultra-ATA",
+  "body": "yaddasaxlama qurğuları üçün interfeys standartı olan ATA interfeysinin növbəti versiyası. <i>Bax</i>: <sc>ATA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ATA",
+    "id": "ata"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "Ultra-ATA"
+ },
+ {
+  "id": "ultrafiche",
+  "term": "ultrafiche",
+  "ru": "ультрафиша",
+  "tr": "ultrafiş",
+  "az": "ultrafiş",
+  "body": "çox yüksək sıxlıqlı yazısı olan mikrofiş. <i>Ultrafişdə</i> görüntü öz ilkin ölçülərinə nisbətən azı 90 dəfə kiçilir. <i>Bax</i>: <sc>MICROFICHE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROFICHE",
+    "id": "microfiche"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "ultrafiche ~ ультрафиша ~ ultrafiş ~ ultrafiş"
+ },
+ {
+  "id": "ultra-large-scale-integration",
+  "term": "ultra-large-scale integration",
+  "expansion": "ULSI",
+  "ru": "ультра-большая интеграция",
+  "tr": "ultra-büyük çapta tümleşim",
+  "az": "ultra-böyük miqyaslı inteqrasiya",
+  "body": "inteqral sxemdə komponentlərin (tranzistorların və başqa elementlərin) yerləşmə sıxlığı və onlar arasındakı birləşmələrin keyfiyyəti. <i>ULSI</i> dəqiq təyin olunmayıb, ancaq belə inteqral sxemdə komponentlərinin sıxlığı 100 000 komponentdən çoxdur. <i>Bax</i>: <sc>INTEGRATED CIRCUIT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "INTEGRATED CIRCUIT",
+    "id": "integrated-circuit"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "ultra-large-scale integration (ULSI) ~ ультра-большая интеграция ~ ultra-büyük çapta tümleşim ~ ultra-böyük miqyaslı inteqrasiya"
+ },
+ {
+  "id": "ultralight-computer",
+  "term": "ultralight computer",
+  "body": "<i>Bax</i>: <sc>PORTABLE COMPUTER</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PORTABLE COMPUTER",
+    "id": "portable-computer"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "ultralight computer"
+ },
+ {
+  "id": "ultra-scsi",
+  "term": "Ultra-SCSI",
+  "body": "SCSI standartının Fast-SCSI-dən iki dəfə sürətli versiyası. <i>Bax</i>: <sc>SCSI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SCSI",
+    "id": "scsi"
+   }
+  ],
+  "figures": [
+   "p767-4"
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "Ultra-SCSI"
+ },
+ {
+  "id": "uml",
+  "term": "UML",
+  "expansion": "Unified Modeling Language",
+  "body": "obyektlərin yaradılması və modelləşdirilməsi üçün geniş istifadə olunan obyekt-yönlü proqramlaşdırma dili. 1994-cü ildə Qradi Buç (Grady Booch), Cim Rumbax (Jim Rumbaugh) və İvar Yakobson (Ivar Jacobcon) metodlarının birləşdirilməsi nəticəsində yaradılıb. 1997-ci ildə OMG tərəfindən vizual modelləşdirmənin standart yazılışı (notasiyası) kimi qəbul olunub. <i>Bax</i>: <sc>CASE, OMG, OOP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CASE",
+    "id": "case"
+   },
+   {
+    "type": "see",
+    "text": "OMG",
+    "id": "omg"
+   },
+   {
+    "type": "see",
+    "text": "OOP",
+    "id": "object-oriented-programming"
+   }
+  ],
+  "figures": [
+   "p767-1",
+   "p767-2",
+   "p767-3"
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "UML (Unified Modeling Language)"
+ },
+ {
+  "id": "unary",
+  "term": "unary",
+  "ru": "одноместный, унарный",
+  "tr": "birli",
+  "az": "biryerli, unar",
+  "body": "bir operandlı (obyektli) riyazi əməl; məsələn, hesabda biryerli operator müsbət ədədi mənfiyə dəyişir. <i>Sin</i>: <sc>MONADIC</sc>; <i>Tut</i>: <sc>DYADIC</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "MONADIC",
+    "id": "monadic"
+   },
+   {
+    "type": "compare",
+    "text": "DYADIC",
+    "id": "dyadic"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "unary ~ одноместный, унарный ~ birli ~ biryerli, unar"
+ },
+ {
+  "id": "unary-operator",
+  "term": "unary operator",
+  "ru": "одноместный оператор",
+  "tr": "birli işleç",
+  "az": "biryerli operator",
+  "body": "yalnız bir operandı olan operator, məsələn, <i>biryerli</i> minus: -2.5. Toplama əməli <i>biryerli</i> deyil, çünki cəmləmək üçün ona iki ədəd lazımdır. <i>Bax</i>: <sc>OPERATOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "OPERATOR",
+    "id": "operator"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "unary operator ~ одноместный оператор ~ birli işleç ~ biryerli operator"
+ },
+ {
+  "id": "unbundled",
+  "term": "unbundled",
+  "body": "“bənd edilməmiş”; aparat, yaxud proqram vasitələrinin tam paketinə daxil edilməmiş. Mətn prosessoru kompüter sisteminin qiymətinə daxil edilirsə, “bənd edilmiş”, ayrıca alınırsa isə <i>“bənd edilməmiş”</i> hesab olunur. <i>“Bənd edilməmiş”</i> terminindən xüsusən o halda istifadə olunur ki, həmin məhsul qabaqlar həmişə “bənd edilmiş” olub, ayrı satılmayıb. <i>Bax</i>: <sc>BUNDLED SOFTWARE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUNDLED SOFTWARE",
+    "id": "bundled-software"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "unbundled"
+ },
+ {
+  "id": "unc",
+  "term": "UNC",
+  "expansion": "Universal Naming Convention",
+  "body": "universal adlandırma razılaşması; Microsoft şəbəkələrində ortaq resursları (diskləri, kataloqları, yaxud printerləri) identifikasiya etmək üçün standart üsul. <i>UNC</i> adları aşağıdakı şəkildə olur: \\\\<i>computer</i>\\<i>resource</i> və ya \\\\<i>computer</i>\\<i>resource</i>\\<i>path;</i>\nməsələn, <code>zeta</code> kompüteri özünün C diskini <code>cdrive</code> adı altında paylaşırsa, onda bu kompüterdə olan <code>c:\\MyDoc\\</code>\n<code>letter.doc</code> faylına şəbəkədən <code>\\\\zeta\\cdrive\\MyDoc\\letter.doc</code> kimi müraciət etmək olar. Windows 2000 və sonrakı versiyalarda <i>UNC</i> yollarına alternativ olaraq URL (Uniform Resource Locator) ünvanlarından istifadə etmək olar. Bu halda yuxarıdakı nümunənin URL forması <i>file://zeta/cdrive/ MyDoc/letter.doc</i> olacaq. <i>Bax</i>: <sc>SHARED RESOURCE, URL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SHARED RESOURCE",
+    "id": "shared-resource"
+   },
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 766,
+  "pdf_page": 767,
+  "head": "UNC (Universal Naming Convention)"
+ },
+ {
+  "id": "unconditional-branch",
+  "term": "unconditional branch",
+  "ru": "безусловный переход",
+  "tr": "koşulsuz dallanma",
+  "az": "şərtsiz budaqlanma, şərtsiz keçid",
+  "body": "proqramın müəyyən sətrinə mütləq, yəni nəticəsi doğru, yaxud yalan olan hər hansı şərtdən asılı olmadan keçid. Proqramlaşdırma dillərinin bir çoxunda (Fortran, Algol, Cobol, Basic, C və C++, C#, D, Pascal, Perl, Аda, PHP) <code>goto</code> adlı <i>şərtsiz keçid</i> deyimi olur. Bəzi dillərdə <i>şərtsiz keçid</i> deyiminin adı başqa ola bilər (məsələn, assembler dilində <code>jmp</code>). <i>Tut</i>: <sc>CONDITIONAL BRANCH</sc>; <i>Bax</i>: <sc>BRANCH</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "CONDITIONAL BRANCH",
+    "id": "conditional-branch"
+   },
+   {
+    "type": "see",
+    "text": "BRANCH"
+   }
+  ],
+  "page": 767,
+  "pdf_page": 768,
+  "head": "unconditional branch ~ безусловный переход ~ koşulsuz dallanma ~ şərtsiz budaqlanma, şərtsiz keçid"
+ },
+ {
+  "id": "undelete",
+  "term": "undelete",
+  "ru": "восстановление",
+  "tr": "silmeyi geri almak",
+  "az": "bərpa etmə(k)",
+  "body": "uzaqlaşdırılmış informasiyanın, adətən, sonuncu uzaqlaşdırılmış elementin bərpası əməliyyatı. <i>Bərpa etmə</i> “undo” (geri almaq) komandası ilə müqayisə oluna bilər; ancaq o daha məhduddur, belə ki, UNDO komandası sistemi sonuncu əməliyyatdan qabaqkı vəziyyətə qaytarır, <i>bərpa etmə</i> isə yalnız silinməni bərpa edir. Ümumiyyətlə, <i>bərpa etmə</i> kəsilib götürülmüş mətnə aid olur. <i>Bax</i>: <sc>UNDO</sc>. Fayla aid işlədildikdə: <i>bərpa etmə</i> informasiyanın yaddaşda bərpasını bildirir. Adətən, fayl silinərkən onun tutduğu yaddaş sahəsinin nişanı götürüldüyündən, yəni həmin sahə yeni verilənlər üçün açıldığından <i>bərpa etmə</i> asanca gerçəkləşdirilir, bir şərtlə ki, bu məqsəd üçün xidməti proqramlardan istifadə olunsun. Yox, əgər yeni faylın bir hissəsi silinmiş faylın üzərinə yazılıbsa, əlbəttə, <i>bərpa etmə</i> daha mümkün olmayacaq. <i>Bax</i>: <sc>FILE RECOVERY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNDO",
+    "id": "undo"
+   },
+   {
+    "type": "see",
+    "text": "FILE RECOVERY",
+    "id": "file-recovery"
+   }
+  ],
+  "page": 767,
+  "pdf_page": 768,
+  "head": "undelete ~ восстановление ~ silmeyi geri almak ~ bərpa etmə(k)"
+ },
+ {
+  "id": "undercolor-seperation",
+  "term": "undercolor seperation",
+  "ru": "тоновое деление",
+  "tr": "alt renklerin ayrımı",
+  "az": "alt rənglərin ayrımı",
+  "body": "CMYK rəng modelində: abı, sırğaçiçəyi və sarı rənglərin dərəcələrinin qara mürəkkəblə çap olunan boz rəngin ekvivalent dərəcələrinə çevrilməsi prosesi. Bu, rəngli mürəkkəbləri qarışdırmağa nisbətən daha dəqiq və daha kontrastlı olan boz rəng çalarlarını verir. <i>Bax</i>: <sc>CMY, CMYK, COLOR MODEL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "CMY",
+    "id": "cmy"
+   },
+   {
+    "type": "see",
+    "text": "CMYK",
+    "id": "cmyk"
+   },
+   {
+    "type": "see",
+    "text": "COLOR MODEL",
+    "id": "color-model"
+   }
+  ],
+  "page": 767,
+  "pdf_page": 768,
+  "head": "undercolor seperation ~ тоновое деление ~ alt renklerin ayrımı ~ alt rənglərin ayrımı"
+ },
+ {
+  "id": "underflow",
+  "term": "underflow",
+  "ru": "потеря значимости, отрицательное переполнение",
+  "tr": "aşağı taşma",
+  "az": "aşağı daşma",
+  "body": "sürüşkən nöqtə ilə əməliyyat zamanı yaranan xətalardan biri; belə ki, nəticə o qədər kiçik ola bilir ki, kompüterin mövcud mərtəbə şəbəkəsində onu təqdim etmək mümkün olmur; məsələn, birqat dəqiqlikli hesabda (ən kiçik ədədi 1.2·10<sup>–38</sup> olan) 10<sup>−20</sup>·10<sup>−30</sup> = 10<sup>−50</sup> əməli mərtəbənin itməsinə səbəb olur. Əlbəttə, belə əməlin nəticəsini 0 hesab etmək olar, ancaq bu arzuolunmaz hallar, məsələn, sıfıra bölmə ilə nəticələnə bilər. Köklənmədən asılı olaraq sistem belə halda ya xəta haqqında məlumat verə bilər, ya da <i>aşağı daşmaya</i> məhəl qoymadan nəticə olaraq 0 qaytara bilər. <i>Tut</i>: <sc>OVERFLOW</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "OVERFLOW"
+   }
+  ],
+  "page": 767,
+  "pdf_page": 768,
+  "head": "underflow ~ потеря значимости, отрицательное переполнение ~ aşağı taşma ~ aşağı daşma"
+ },
+ {
+  "id": "underflowing",
+  "term": "underflowing",
+  "ru": "опустошение",
+  "tr": "boşalma",
+  "az": "boşalma",
+  "body": "iki qurğu, yaxud proses arasında informasiya mübadiləsi zamanı buferə verilənlərin daxilolma sürətinin onların oradan oxunma sürətindən az olması nəticəsində yaranan hal; məsələn, CD-R və ya DVD-R diskinə yazılış zamanı qurğu bütün yazma prosesi boyunca eyni bir sürətlə fırlanmalıdır. Əgər kompüter hər hansı səbəbdən (şəbəkədə olan problem, yaxud verilənlərin götürüldüyü qurğunun yavaş sürətli olması səbəbindən) verilənləri qurğuya tələb olunan sürətlə çatdıra bilmirsə, onda buferin <i>boşalması</i> baş verir və nəticədə diskin yazılışı uğurlu olmur. Bunun aradan qaldırılması üçün müxtəlif vasitələrdən istifadə etmək olar: hazırda çalışan başqa proqramlar olub-olmadığına əmin olmaq, yazılışı aşağı sürətlə aparmaq, kompüteri müvəqqəti olaraq şəbəkədən ayırmaq. <i>Sin</i>: <sc>UNDERRUN</sc>.",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "UNDERRUN",
+    "id": "underrun"
+   }
+  ],
+  "page": 767,
+  "pdf_page": 768,
+  "head": "underflowing ~ опустошение ~ boşalma ~ boşalma"
+ },
+ {
+  "id": "underline",
+  "term": "underline",
+  "ru": "подчеркивание",
+  "tr": "altını çizmek",
+  "az": "altını cızmaq",
+  "body": "mətnin altına cizginin artırılması əməliyyatı. Bəzi mətn prosessorları birqat, ikiqat, yaxud qırıq-qırıq xətlərlə mətnin <i>altını cızmağa</i> imkan verir.",
+  "figures": [
+   "U-04"
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "underline ~ подчеркивание ~ altını çizmek ~ altını cızmaq"
+ },
+ {
+  "id": "underrun",
+  "term": "underrun",
+  "body": "<i>Bax</i>: <sc>UNDERFLOWING</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNDERFLOWING",
+    "id": "underflowing"
+   }
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "underrun"
+ },
+ {
+  "id": "underscore",
+  "term": "underscore",
+  "ru": "подчерк",
+  "tr": "altçizgi",
+  "az": "altcizgi",
+  "body": "“_” simvolu, yaxud sözü seçdirmək üçün tez-tez istifadə olunan simvol. Qrafik olmayan displeylərdə kursiv simvolları qeyd etmək üçün istifadə olunur. <i>Bax</i>: <sc>UNDERLINE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNDERLINE",
+    "id": "underline"
+   }
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "underscore ~ подчерк ~ altçizgi ~ altcizgi"
+ },
+ {
+  "id": "undo",
+  "term": "undo",
+  "ru": "отменять, аннулировать",
+  "tr": "geri almak",
+  "az": "geri almaq",
+  "body": "son əməliyyatın ləğv olunması, məsələn, silinmənin <i>geri alınması</i>, yəni sənəddən təzəcə pozulmuş mətnin bərpası. Tətbiqi proqramların əksəriyyətində həm əməliyyatın <i>geri alınması</i>, həm də “<i>geri alınmanın geri alınması</i>” var. <i>Bax</i>: <sc>UNDELETE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNDELETE",
+    "id": "undelete"
+   }
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "undo ~ отменять, аннулировать ~ geri almak ~ geri almaq"
+ },
+ {
+  "id": "undocumented-features",
+  "term": "undocumented features",
+  "ru": "недокументированные возможности",
+  "tr": "belgesiz özellikler",
+  "az": "sənədləşdirilməmiş imkanlar",
+  "body": "texniki qurğular və proqram təminatında rast gəlinən, ancaq sənədlərdə göstərilməmiş özəlliklər. Onların bəzilərinin sənədlərdə təsvir olunmaması, sadəcə, diqqətsizlik səbəbindən ola bilir. Başqa bir qismi isə onların son istifadəçilər üçün deyil, texniki dəstək mütəxəssisləri, yaxud gəlişdiricilər üçün nəzərdə tutulmasıdır. <i>Bax</i>: <sc>BUG, DOCUMENTATION, EASTER EGG.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUG",
+    "id": "bug"
+   },
+   {
+    "type": "see",
+    "text": "DOCUMENTATION",
+    "id": "documentation"
+   },
+   {
+    "type": "see",
+    "text": "EASTER EGG",
+    "id": "easter-egg"
+   }
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "undocumented features ~ недокументированные возможности ~ belgesiz özellikler ~ sənədləşdirilməmiş imkanlar"
+ },
+ {
+  "id": "unerase",
+  "term": "unerase",
+  "body": "<i>Bax</i>: <sc>UNDELETE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UNDELETE",
+    "id": "undelete"
+   }
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "unerase"
+ },
+ {
+  "id": "ungroup",
+  "term": "ungroup",
+  "ru": "разгруппировать",
+  "tr": "grubu çözme",
+  "az": "qrupu açmaq",
+  "body": "vektor qrafikasında: qruplaşdırılmış obyektləri ayrı-ayrı komponentlərə (obyektlərə) ayırmaq. Bir neçə obyektin ayrı-ayrılıqda atributlarını (məsələn, formalarını) dəyişməkdənsə, onları qruplaşdırıb tək obyektin atributlarını dəyişmək daha əlverişlidir. <i>Bax</i>: <sc>GROUP (1)</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GROUP (1)",
+    "id": "group"
+   }
+  ],
+  "figures": [
+   "p769-1"
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "ungroup ~ разгруппировать ~ grubu çözme ~ qrupu açmaq"
+ },
+ {
+  "id": "unicode",
+  "term": "UNICODE",
+  "pron": "yunikod",
+  "body": "bütün milli əlifbaların simvollarını kodlaşdırmaq üçün ISO 10646 standartı. Bu kodda hər bir simvolu göstərmək üçün 16-bitlik (2-baytlıq) bənzərsiz kombinasiyadan istifadə olunur. Standartların təsdiq edilməsi ilə Unicode konsorsiumu məşğul olur. <i>Yunikod</i>da simvolları kodlaşdırmaq üçün 1112064 (= 2<sup>20</sup> + 2<sup>16</sup> − 2<sup>11</sup>) yer ayrılıb ki, hazırda onlardan 100 mindən çoxu istifadə olunur. Kod fəzası hər birində 65536 (= 2<sup>16</sup>) simvol olmaqla 17 “müstəviyə” bölünüb:\n• 0 müstəvisi (0000–FFFF): <b>Təməl çoxdilli müstəvi</b> (Basic Multilingual Plane, BMP)\n• 1 müstəvisi (10000–1FFFF): <b>Əlavə çoxdilli müstəvi</b> (Supplementary Multilingual Plane, SMP)\n• 2 müstəvisi (20000–2FFFF): <b>Əlavə heroqlif müstəvisi</b> (Supplementary Ideographic Plane, SIP)\n• 3 müstəvisi (30000–3FFFF): <b>Üçüncü heroqlif müstəvisi</b> (Tertiary Ideographic Plane, TIP)\n• 4–13 müstəviləri (40000–DFFFF) istifadə olunmur\n• 14 müstəvisi (E0000–EFFFF): <b>Xüsusi təyinatlı əlavə müstəvi</b> (Supplementary Special-purpose Plane, SSP)\n• 15 müstəvisi (F0000–FFFFF) <b>Xüsusi istifadəli əlavə A-sahəsi</b> (Supplementary Private Use Area-A, SPUA-A)\n• 16 müstəvisi (100000–10FFFF): <b>Xüsusi istifadəli əlavə B-sahəsi</b> (Supplementary Private Use Area-B, SPUA-B)\n0 müstəvisində hazırda istifadə olunan bütün əlifbaların simvolları və çoxlu sayda xüsusi simvollar yerləşir. Cədvəlin böyük bir hissəsini Çin-yapon heroqlifləri və Koreya hərfləri tutur. Azərbaycan (türk) əlifbasının özəl simvollarının <i>Unicode</i> qarşılıqları bunlardır:\nğ U+011f Ğ U+011e ı U+0131 I U+0130 ö U+00f6 Ö U+00d6 ü U+00fc Ü U+00dc ş U+015f Ş U+015e ç U+00e7 Ç U+00c7 ə U+0259 Ə U+018F\nVeb-ünvanı: <i>http://www.unicode.org</i>. <i>Bax</i>: <sc>DOUBLE-BYTE FONT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOUBLE-BYTE FONT",
+    "id": "double-byte-font"
+   }
+  ],
+  "figures": [
+   "U-05"
+  ],
+  "page": 768,
+  "pdf_page": 769,
+  "head": "UNICODE <yunikod>"
+ },
+ {
+  "id": "unicon",
+  "term": "Unicon",
+  "body": "<i>Bax</i>: <sc>ICON</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ICON",
+    "id": "icon"
+   }
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "Unicon"
+ },
+ {
+  "id": "uniform-fill",
+  "term": "uniform fill",
+  "ru": "равномерная заливка",
+  "tr": "birörnek doldurma",
+  "az": "bərabər doldurma",
+  "body": "qrafik obyektin bir rənglə, yaxud rəng çaları ilə tam doldurulması. <i>Tut</i>: <sc>FOUNTAIN FILL, RADIAL FILL</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FOUNTAIN FILL",
+    "id": "fountain-fill"
+   },
+   {
+    "type": "compare",
+    "text": "RADIAL FILL",
+    "id": "radial-fill"
+   }
+  ],
+  "figures": [
+   "U-06"
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "uniform fill ~ равномерная заливка ~ birörnek doldurma ~ bərabər doldurma"
+ },
+ {
+  "id": "uniform-resource-locator",
+  "term": "Uniform Resource Locator",
+  "ru": "единый указатель ресурсов",
+  "tr": "birörnek kaynak konumlayıcı, tekdüzen kaynak bulucu",
+  "az": "vahid resurs göstəricisi",
+  "body": "<i>Bax</i>: <sc>URL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "URL",
+    "id": "url"
+   }
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "Uniform Resource Locator ~ единый указатель ресурсов ~ birörnek kaynak konumlayıcı, tekdüzen kaynak bulucu ~ vahid resurs göstəricisi"
+ },
+ {
+  "id": "uninitialized-variable",
+  "term": "uninitialized variable",
+  "ru": "неинициализированная переменная",
+  "tr": "başlatılmamış değişken",
+  "az": "başladılmamış dəyişən",
+  "body": "proqramlaşdırmada: elan olunmuş, ancaq istifadə edilənədək heç bir qiymət mənimsədilməmiş dəyişən. Doğrudur, belə dəyişən istifadə anında müəyyən qiymətə malik olacaq, ancaq həmin qiyməti öncədən bilmək olmur. Proqram təminatında xətaya səbəb olan belə hallar proqramlaşdırmada geniş yayılıb. Aşağıdakı proqram nümunəsində <code>k</code> dəyişəninə başlanğıc qiymət mənimsədilmədiyindən onun dövrdən sonra hansı qiyməti alacağını bilmək mümkün deyil. <i>Bax</i>: <sc>BUG</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BUG",
+    "id": "bug"
+   }
+  ],
+  "figures": [
+   "p770-2"
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "uninitialized variable ~ неинициализированная переменная ~ başlatılmamış değişken ~ başladılmamış dəyişən"
+ },
+ {
+  "id": "uninstall",
+  "term": "uninstall",
+  "body": "<i>Bax</i>: <sc>DEINSTALL</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DEINSTALL",
+    "id": "deinstall"
+   }
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "uninstall"
+ },
+ {
+  "id": "uninterruptible-power-supply",
+  "term": "uninterruptible power supply",
+  "body": "<i>Bax</i>: <sc>UPS</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UPS",
+    "id": "ups"
+   }
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "uninterruptible power supply"
+ },
+ {
+  "id": "union",
+  "term": "union",
+  "ru": "объединение",
+  "tr": "bileşim",
+  "az": "birlik",
+  "body": "<b>1.</b> Sıralar nəzəriyyəsində: iki sıranın bütün elementlərindən ibarət ən kiçik kombinasiya; məsələn, <b>A</b> sırası 1, 2, 3 və 4 elementlərindən, <b>B</b> sırası isə 2, 4, 6 və 8 elementlərindən ibarətdirsə, hər iki sıradan ibarət <i>birlik</i> 1, 2, 3, 4, 6 və 8 olacaq. <b>2.</b> Məntiqdə: “inklüziv VƏYA” əməli, yəni <b>A</b> və <b>B</b> elementlərinin istənilən birləşməsinin nəticəsi (aşağıdakı doğruluq cədvəlində göstərilmiş):\n<code><b>A VƏYA B = C</b></code>\n<code>1 1 1</code>\n<code>1 0 1</code>\n<code>0 1 1</code>\n<code>0 0 1</code>\n<b>3.</b> Proqramlaşdırmada: eyni tipə (tam ədəd, simvol və ya Bul kəmiyyəti) malik olan (yaxud olmayan) dəyişənlərin istifadə edə biləcəyi struktur. C dilində <i>birliyin</i> ehtiyat üçün ayırdığı yaddaş zonasında <i>birliyin</i> “üzvləri” kimi təyin olunmuş müxtəlif dəyişənləri təmsil edən bir neçə verilən tipindən ixtiyarisi yerləşə bilər; məsələn, <i>birlik</i> tam qiymətləri A dəyişənindən və simvol qiymətlərini B dəyişənindən ala bilər. Analoji olaraq Pascal dilində <i>birlik</i> hər biri müxtəlif verilən tipinə aid olan müxtəlif komponentlərdən ibarət ola bilən yazıdır; məsələn, “ölçü” adlandırılmış yazının “yumurta” variantı üçün (S, M, L) simvol qiymətləri və “ət” adlandırılan variant üçün (8, 16, 32) ədədi qiymətləri ola bilər. <b>4.</b> Verilənlər bazasının idarəolunmasında: <i>birlik</i> relyasiyalı operatordur. İki A və B münasibətinin (cədvəlinin) <i>birliyi</i> <code>A UNION B</code> ya A-da, ya B-də, ya da onların hər ikisində rast gəlinən kortejlərdən (yazılardan) ibarət yeni münasibət əmələ gətirir. <i>Tut</i>: <sc>DIFFERENCE, INTERSECT</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DIFFERENCE",
+    "id": "difference"
+   },
+   {
+    "type": "compare",
+    "text": "INTERSECT",
+    "id": "intersect"
+   }
+  ],
+  "page": 769,
+  "pdf_page": 770,
+  "head": "union ~ объединение ~ bileşim ~ birlik"
+ },
+ {
+  "id": "unipolar",
+  "term": "unipolar",
+  "ru": "униполярный [сигнал]",
+  "tr": "tek kutuplu",
+  "az": "təkqütblü",
+  "body": "elektronikada: ikilik vəziyyətləri (“ON–OFF”, yaxud “doğru–yalan”) təqdim etmək üçün gərginliyin eyni polyarlığından istifadə edən qurğu və ya siqnal; məsələn, 0 volt – “yalan”, -5 volt isə “doğru”. <i>Tut</i>: <sc>BIPOLAR</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "BIPOLAR",
+    "id": "bipolar"
+   }
+  ],
+  "page": 770,
+  "pdf_page": 771,
+  "head": "unipolar ~ униполярный [сигнал] ~ tek kutuplu ~ təkqütblü"
+ },
+ {
+  "id": "uniprocessor-free",
+  "term": "uniprocessor free",
+  "body": "<i>Bax</i>: <sc>FREE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FREE"
+   }
+  ],
+  "page": 770,
+  "pdf_page": 771,
+  "head": "uniprocessor free"
+ },
+ {
+  "id": "unit-position",
+  "term": "unit position",
+  "ru": "единичный разряд",
+  "tr": "birim pozisyonu",
+  "az": "təklik mərtəbəsi",
+  "body": "çoxmərtəbəli ədəddə təklik mərtəbəsinin yeri, məsələn, 123 ədədində 3.",
+  "page": 770,
+  "pdf_page": 771,
+  "head": "unit position ~ единичный разряд ~ birim pozisyonu ~ təklik mərtəbəsi"
+ },
+ {
+  "id": "univac-i",
+  "term": "UNIVAC I",
+  "body": "Con Presper Ekkert (John Prespert Eckert) və Con Moçli (John Mauchly) tərəfindən işlənib hazırlanmış və satış üçün nəzərdə tutulmuş ilk elektron kompüter (onlar həm də ilk tam elektron kompüter hesab olunan ENIAC-ın yaradıcılarıdır). <i>UNIVAC I</i> həm ədədi, həm də mətn informasiyasını emal etmək üçün ilk kompüter idi. 1951-ci ildə onlara məxsus Eckert-Mauchly Computer Corporation firmasının idarəolunması Remington Rand şirkətinə keçib.",
+  "figures": [
+   "p771-1",
+   "p771-2",
+   "U-07"
+  ],
+  "page": 770,
+  "pdf_page": 771,
+  "head": "UNIVAC I"
+ },
+ {
+  "id": "universal-serial-bus",
+  "term": "universal serial bus",
+  "body": "<i>Bax</i>: <sc>USB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USB",
+    "id": "usb"
+   }
+  ],
+  "page": 770,
+  "pdf_page": 771,
+  "head": "universal serial bus"
+ },
+ {
+  "id": "unix",
+  "term": "UNIX",
+  "pron": "yuniks",
+  "body": "ilk variantı 1969-cu ildə AT&amp;T Bell Laboratory şirkətində Ken Tompson (Ken Thompson) və Denis Riçi (Dennis Ritchie) tərəfindən minikompüterlərdə istifadə edilmək üçün yaradılmış çoxistifadəçili, çoxtapşırıqlı əməliyyat sisteminin adı. UNIX-in müxtəlif formaları və reallaşmaları mövcuddur; onların içərisində Berklidəki Kaliforniya Universitetində hazırlanmış versiyalar (BSD-buraxılışlar kimi tanınan) və AT&amp;T firmasının buraxdığı versiyalar (məsələn: AT&amp;T System V) daha məşhurdur. <i>UNIX</i> əməliyyat sistemi C dilində yazıldığından və başqa əməliyyat sistemlərinə nisbətən daha köçürüləbilən, yəni maşından daha az asılı olduğundan güclü hesab edilir. Veb saytı: <i>www. www.unix.org</i>; <i>Bax</i>: <sc>GNU, K&amp;R, LINUX, OPERATING SYSTEM, POSIX.</sc>",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GNU",
+    "id": "gnu"
+   },
+   {
+    "type": "see",
+    "text": "K&R",
+    "id": "kr"
+   },
+   {
+    "type": "see",
+    "text": "LINUX",
+    "id": "linux"
+   },
+   {
+    "type": "see",
+    "text": "OPERATING SYSTEM",
+    "id": "operating-system"
+   },
+   {
+    "type": "see",
+    "text": "POSIX",
+    "id": "posix"
+   }
+  ],
+  "page": 770,
+  "pdf_page": 771,
+  "head": "UNIX <yuniks>"
+ },
+ {
+  "id": "unix-millennium-bug",
+  "term": "Unix Millennium Bug",
+  "body": "<i>Bax</i>: <sc>YEAR 2038 PROBLEM</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "YEAR 2038 PROBLEM",
+    "id": "year-2038-problem"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "Unix Millennium Bug"
+ },
+ {
+  "id": "unix-to-unix-copy",
+  "term": "UNIX-to-UNIX Copy",
+  "body": "<i>Bax</i>: <sc>UUCP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UUCP",
+    "id": "uucp"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "UNIX-to-UNIX Copy"
+ },
+ {
+  "id": "unmount",
+  "term": "unmount",
+  "ru": "демонтаж",
+  "tr": "çıkarmak (devreden)",
+  "az": "demontaj",
+  "body": "diskin, yaxud lentin aktiv istifadədən çıxarılması. Bu termin böyük maşınlarda informasiyanı saxlamaq üçün istifadə olunan maqnit lent çarxlarının quraşdırılması və çıxarılması praktikasından yaranıb. <i>Bax</i>: <sc>MOUNT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MOUNT",
+    "id": "mount"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "unmount ~ демонтаж ~ çıkarmak (devreden) ~ demontaj"
+ },
+ {
+  "id": "unpack",
+  "term": "unpack",
+  "ru": "распаковывать",
+  "tr": "(sıkıştırmanı) açmak",
+  "az": "sıxlaşdırmanı açmaq",
+  "body": "verilənlərin sıxlaşdırılmasının tərs əməli, yəni sıxlaşdırılmış verilənlərin ilkin formatına qaytarılması. <i>Bax</i>: <sc>PACK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "PACK",
+    "id": "pack"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "unpack ~ распаковывать ~ (sıkıştırmanı) açmak ~ sıxlaşdırmanı açmaq"
+ },
+ {
+  "id": "unpopulated-board",
+  "term": "unpopulated board",
+  "ru": "незаполненная плата",
+  "tr": "doldurulmamış kart",
+  "az": "doldurulmamış lövhə",
+  "body": "üzərindəki mikrosxem yuvalarının doldurulmamış olduğu elektron lövhə. <i>Tut</i>: <sc>FULLY POPULATED BOARD</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "FULLY POPULATED BOARD",
+    "id": "fully-populated-board"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "unpopulated board ~ незаполненная плата ~ doldurulmamış kart ~ doldurulmamış lövhə"
+ },
+ {
+  "id": "unset",
+  "term": "unset",
+  "ru": "обнулить",
+  "tr": "sıfırlamak, boşaltmak",
+  "az": "sıfırlamaq, boşaltmaq",
+  "body": "bitə 0 (sıfır) qiymətinin mənimsədilməsi; bitə 1 qiymətinin mənimsədilməsini bildirən “<sc>SET</sc>” (“qoymaq”) termininin əksi.",
+  "page": 771,
+  "pdf_page": 772,
+  "head": "unset ~ обнулить ~ sıfırlamak, boşaltmak ~ sıfırlamaq, boşaltmaq"
+ },
+ {
+  "id": "unsharp-masking",
+  "term": "unsharp masking",
+  "ru": "нерезкое маскирование",
+  "tr": "keskin olmayan maskeleme",
+  "az": "kəskin olmayan maskalama",
+  "body": "tonal keçidlərin kontrastlığını gücləndirmək hesabına böyük kəskinliyə nail olmaq üçün fotoqrafik görüntünün işlənməsi üsulu. Professional iş üçün nəzərdə tutulmuş proqram məhsullarının əksəriyyətində bu texnika gerçəkləşdirilib. Bu üsuldan lentli fotoqrafiyada da istifadə olunurdu. Ancaq XX əsrin başlanğıcında böyük zəhmət tələb edən bu işin nəticəsi görüntülərin emalının müasir üsullarından istifadənin nəticələri ilə müqayisə oluna bilməz. Doğrusu, <i>kəskin olmayan maskalama</i> görüntünün kəskinlik dərəcəsini yüksəltmir. O, görüntünün yaradılması prosesinin müxtəlif mərhələlərində (çəkiliş, darama, ölçünün dəyişdirilməsi, poliqrafik canlandırma) itirilmiş detalları bərpa etmir. <i>Kəskin olmayan maskalama</i> görüntünün elə hissələrində lokal kontrastlığı gücləndirir ki, həmin hissələrdə əvvəldən rəngin dərəcələrinin kəskin dəyişiklikləri var idi. Bunun nəticəsində görüntü vizual olaraq daha kəskin qəbul olunur.",
+  "figures": [
+   "U-08"
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "unsharp masking ~ нерезкое маскирование ~ keskin olmayan maskeleme ~ kəskin olmayan maskalama"
+ },
+ {
+  "id": "up",
+  "term": "up",
+  "ru": "функционирующий, готовый к использованию",
+  "tr": "kullanıma hazır",
+  "az": "işlək, istifadəyə hazır",
+  "body": "kompüterlərə, printerlərə, şəbəkələrdə rabitə xətlərinə və oxşar aparat vasitələrinə aid işlədilir.",
+  "page": 771,
+  "pdf_page": 772,
+  "head": "up ~ функционирующий, готовый к использованию ~ kullanıma hazır ~ işlək, istifadəyə hazır"
+ },
+ {
+  "id": "up-2",
+  "term": "uP",
+  "body": "(daha doğrusu, <b>P</b>) mikroprosessor üçün abreviatura. <i>Bax</i>: <sc>MICROPROCESSOR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "MICROPROCESSOR",
+    "id": "microprocessor"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "uP"
+ },
+ {
+  "id": "update",
+  "term": "update",
+  "ru": "обновление, модификация",
+  "tr": "güncelleme",
+  "az": "yeniləmə",
+  "body": "<b>1.</b> Sistemi, yaxud verilənlər faylını daha çağdaş etmək üçün onun dəyişdirilməsi. <b>2.</b> Mövcud proqram məhsulunun yeni modeli. Proqram təminatının <i>yenilənməsi</i>, adətən, proqramın buraxılışından sonra tapılmış yanlışlıqların düzəldilməsini, yaxud ona bəzi yeni imkanların artırılmasını nəzərdə tutur. <i>Yenilənmə</i> zamanı, adətən, proqram təminatının versiyasının nömrələrində kiçik dəyişikliklər edilir, məsələn, 4.01-in əvəzinə 4.02 gəlir. <i>Tut</i>: <sc>RELEASE, VERSION NUMBER</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "RELEASE",
+    "id": "release"
+   },
+   {
+    "type": "compare",
+    "text": "VERSION NUMBER",
+    "id": "version-number"
+   }
+  ],
+  "page": 771,
+  "pdf_page": 772,
+  "head": "update ~ обновление, модификация ~ güncelleme ~ yeniləmə"
+ },
+ {
+  "id": "upgrade",
+  "term": "upgrade",
+  "pron": "apqreyd",
+  "ru": "усовершенствование, обновление",
+  "tr": "yükseltme",
+  "az": "təkmilləşdirmə, yeniləmə",
+  "body": "<b>1</b>. Yeni, adətən, daha güclü versiya ilə əvəzləmə; məsələn, kompüter sisteminin hesablama imkanlarını daha sürətli və tutumlu sərt diskin hesabına yüksəltmək, yaxud hesablama imkanlarını daha yeni və ya daha mürəkkəb proqram məhsulunun hesabına artırmaq. <b>2</b>. Məhsulun yeni, yaxud genişləndirilmiş versiyası. Aparat vasitələrində yeni komponent artırılırsa, yaxud xüsusən bir, yaxud daha çox komponent əvəz edilirsə, <i>təkmilləşdirməyə</i> genişləndirmə dəsti deyilir.",
+  "page": 772,
+  "pdf_page": 773,
+  "head": "upgrade <apqreyd> ~ усовершенствование, обновление ~ yükseltme ~ təkmilləşdirmə, yeniləmə"
+ },
+ {
+  "id": "uplevel",
+  "term": "uplevel",
+  "body": "<b>yuxarı səviyyə</b>; məhsulun daha sonrakı versiyası haqqında işlədilən termin; məsələn, Windows 3.1 üçün olan proqramların çoxu Windows əməliyyat sisteminin daha <i>yuxarı səviyyəli</i> versiyalarında da (məsələn: Windows XP) işləyir.",
+  "page": 772,
+  "pdf_page": 773,
+  "head": "uplevel"
+ },
+ {
+  "id": "uplink",
+  "term": "uplink",
+  "body": "informasiyanın yerüstü stansiyadan rabitə peykinə, yaxud aşağı səviyyəli stansiyadan daha yüksək səviyyəli stansiyaya verilməsi. <i>Bax</i>: <sc>DOWNLINK</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DOWNLINK",
+    "id": "downlink"
+   }
+  ],
+  "page": 772,
+  "pdf_page": 773,
+  "head": "uplink"
+ },
+ {
+  "id": "upload",
+  "term": "upload",
+  "ru": "загрузка",
+  "tr": "yüklemek (yukarı)",
+  "az": "yükləmək (yuxarı)",
+  "body": "rabitədə: faylın üzünün lokal kompüterdən uzaq kompüterə modem, yaxud şəbəkə vasitəsilə göndərilməsi. <i>Tut</i>: <sc>DOWNLOAD</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DOWNLOAD",
+    "id": "download"
+   }
+  ],
+  "page": 772,
+  "pdf_page": 773,
+  "head": "upload ~ загрузка ~ yüklemek (yukarı) ~ yükləmək (yuxarı)"
+ },
+ {
+  "id": "uppercase",
+  "term": "uppercase",
+  "ru": "верхний регистр",
+  "tr": "büyük harf",
+  "az": "üst registr, yuxarı registr",
+  "body": "baş (böyük) hərflər, məsələn: A, B, C; bu termin yazı makinalarından qalıb, belə ki, yazı makinalarında baş hərflər çap elementinin yuxarı hissəsində yerləşirdi. <i>Tut</i>: <sc>LOWERCASE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "LOWERCASE",
+    "id": "lowercase"
+   }
+  ],
+  "page": 772,
+  "pdf_page": 773,
+  "head": "uppercase ~ верхний регистр ~ büyük harf ~ üst registr, yuxarı registr"
+ },
+ {
+  "id": "ups",
+  "term": "UPS",
+  "pron": "yu-pi-es",
+  "expansion": "Uninterruptible Power Supply",
+  "ru": "источник бесперебойного питания, ИБП",
+  "tr": "kesintisiz güç kaynağı",
+  "az": "kəsilməz enerji qaynağı",
+  "body": "kompüter (yaxud başqa elektron qurğu) ilə qidalanma mənbəyi (adətən, məişət elektrik şəbəkəsi) arasına qoşulan və elektrik enerjisinin kəsilməsi nəticəsində kompüterə daxil olan cərəyanın kəsilməməsinə, bununla da kompüterin mümkün zədələnmələrdən qorunmasına təminat verən qurğu. <i>UPS</i>-lərin müxtəlif modelləri müxtəlif müdafiə səviyyələri təklif edir. <i>UPS</i>-lərin hamısı batareya və cərəyanın itməsini bildirən indikatorla təchiz olunur; indikator işə düşəndə <i>UPS</i>-in gərginliyi dərhal onun batareyasına keçir ki, istifadəçi işinin nəticəsini saxlaya və kompüteri normal söndürə bilsin. Batareyanın cərəyanı saxlama müddəti <i>UPS</i>-in modelindən asılıdır. Daha mükəmməl modellərdə verilən elektrik enerjisinin süzgəcdən keçirilməsi, gərginliyin titrəyişindən mürəkkəb qorunma imkanları vardır. Bundan başqa, belə modellərdə əməliyyat sisteminin <i>UPS</i> ilə qarşılıqlı əlaqədə olması üçün ardıcıl port vardır ki, bu da xarici enerji təchizatı kəsildikdə sistemi avtomatik söndürməyə imkan verir. <i>Bax</i>: <sc>BLACKOUT, BROWNOUT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BLACKOUT",
+    "id": "blackout"
+   },
+   {
+    "type": "see",
+    "text": "BROWNOUT",
+    "id": "brownout"
+   }
+  ],
+  "figures": [
+   "U-09"
+  ],
+  "page": 772,
+  "pdf_page": 773,
+  "head": "UPS <yu-pi-es> (Uninterruptible Power Supply ~ источник бесперебойного питания, ИБП ~ kesintisiz güç kaynağı ~ kəsilməz enerji qaynağı)"
+ },
+ {
+  "id": "uptime",
+  "term": "uptime",
+  "ru": "период работоспособности, время безотказной работы",
+  "tr": "çalışabilirlik süresi",
+  "az": "işləmə müddəti",
+  "body": "kompüter sisteminin, yaxud onunla bağlı olan aparat vasitələrinin fəaliyyət göstərdiyi və istifadə üçün açıq olduğu zaman. Boşdayanma müddəti (<sc>DOWNTIME</sc>) termininin əksidir.",
+  "page": 772,
+  "pdf_page": 773,
+  "head": "uptime ~ период работоспособности, время безотказной работы ~ çalışabilirlik süresi ~ işləmə müddəti"
+ },
+ {
+  "id": "upward-compatibility",
+  "term": "upward compatibility",
+  "ru": "совместимость cнизу вверх",
+  "tr": "yukarıya doğru uyumluluk",
+  "az": "yuxarıya doğru uyumluluq",
+  "body": "gələcəkdə geniş istifadəsi gözlənilən başqa proqramlarla adekvat işləmək üçün hazırlanmış aparat və proqram vasitələri. Standartlardan və şərti işarələrdən istifadə olunması <i>yuxarıya doğru uyumluluğu</i> daha mümkün olan edir. <i>Tut</i>: <sc>DOWNWARD COMPATIBILITY</sc>; <i>Bax</i>: <sc>BACKWARD COMPATIBILE</sc>.",
+  "refs": [
+   {
+    "type": "compare",
+    "text": "DOWNWARD COMPATIBILITY",
+    "id": "downward-compatibility"
+   },
+   {
+    "type": "see",
+    "text": "BACKWARD COMPATIBILE",
+    "match": "fuzzy",
+    "id": "backward-compatible"
+   }
+  ],
+  "page": 772,
+  "pdf_page": 773,
+  "head": "upward compatibility ~ совместимость cнизу вверх ~ yukarıya doğru uyumluluk ~ yuxarıya doğru uyumluluq"
+ },
+ {
+  "id": "urban-legend",
+  "term": "urban legend",
+  "ru": "городская легенда",
+  "tr": "şehir efsanesi",
+  "az": "şəhər əfsanəsi",
+  "body": "çağdaş uydurma növü; ağızdan-ağıza yayılan və həqiqiliyi şübhə doğuran müasir əfsanələrə verilən ad. Belə hekayələrin həmişə uydurma (gerçəklikdən uzaq) olduğunu söyləmək olmaz, ancaq onlar təhrif edilmiş, şişirdilmiş, həyəcan qatılmış hekayələrdir. <i>Şəhər əfsanələrinin</i> həqiqətə bənzəməsinin başlıca səbəbi onların araşdırılması və yoxlanılması üçün xüsusi biliklərin tələb olunmasıdır. <i>Lətifələrdən</i> onunla fərqlənir ki, onlardakı yumor yükü (əgər varsa) hekayənin əsas məqsədi deyil. <i>Şayiələrdən</i> fərqi isə konkret insanlarla bağlı olmamasındadır. Adətən, hansısa şəxsin (nəql edənlə az əlaqəli olan kimsənin) “iş yoldaşının qohumunun tanışının” başına gəlmiş hadisə kimi nəql olunur. <i>Şəhər əfsanəsi</i> şifahi ünsiyyətlə, yaxud İnternetlə ötürülən müasir folklorun bir hissəsir. Onun yayılmasında başlıca məqsəd isə “dəhşətli təhlükə” haqqında insanları xəbərdar etməkdir.",
+  "page": 773,
+  "pdf_page": 774,
+  "head": "urban legend ~ городская легенда ~ şehir efsanesi ~ şəhər əfsanəsi"
+ },
+ {
+  "id": "url",
+  "term": "URL",
+  "pron": "yu-er-el",
+  "expansion": "Uniform Resource Locator",
+  "ru": "унифицированный указатель ресурса",
+  "tr": "birörnek kaynak konumlayıcı",
+  "az": "birformalı resurs göstəricisi",
+  "body": "İnternetdə resursu, sənədi, yaxud onun bir hissəsini axtarmaq üçün veb-brauzerin istifadə etdiyi ünvan. Tim Berners-Li (Tim Berners-Lee) tərəfindən təklif olunub. <i>URL</i> ünvanı, adətən, protokolun adının (məsələn, əgər sənəd FTP-serverdədirsə, <i>ftp:</i>, əgər o, veb-saytdadırsa, <i>http:</i>) göstərilməsi ilə başlayır. Sonra konkret informasiyanın identifikatoru, məsələn, serverin aid olduğu domenin adı, təşkilatın adı, yaxud bu serverdəki faylın adının yolu gəlir. Başqa sözlə, <i>URL</i>-ünvanı iki hissədən ibarətdir: birinci hissə istifadə olunan protokolu göstərir, ikinci hissə isə resursun yerləşdiyi IP-ünvanı, yaxud domen adını müəyyənləşdirir; məsələn, <i>http://www.bakineshr.az</i> URL-ünvanında <i>http://</i> protokoldur və resursun veb-səhifə olduğunu göstərir. Sonra gələn <i>www</i> hərfləri saytın Veb-də yerləşdirildiyini bildirir və onun domen adı <i>bakineshr.az-</i>dır. <i>Bax</i>: <sc>BROWSER, DOMAIN NAME, NAMESPACE, TLB, WWW</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BROWSER",
+    "id": "browser"
+   },
+   {
+    "type": "see",
+    "text": "DOMAIN NAME",
+    "id": "domain-name"
+   },
+   {
+    "type": "see",
+    "text": "NAMESPACE",
+    "id": "namespace"
+   },
+   {
+    "type": "see",
+    "text": "TLB"
+   },
+   {
+    "type": "see",
+    "text": "WWW",
+    "id": "world-wide-web"
+   }
+  ],
+  "page": 773,
+  "pdf_page": 774,
+  "head": "URL <yu-er-el> (Uniform Resource Locator ~ унифицированный указатель ресурса ~ birörnek kaynak konumlayıcı ~ birformalı resurs göstəricisi)"
+ },
+ {
+  "id": "us",
+  "term": ".us",
+  "body": "ABŞ-da qeydiyyatdan keçmiş e-poçt, yaxud veb-ünvanı göstərən suffiks. Bütün növ qurumlar üçün əldə edilə bilən olsa da, <i>.us</i> ünvanlarından əsasən yerli hökumət idarələri istifadə edir. <i>Bax</i>: <sc>TOP-LEVEL DOMAIN</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "TOP-LEVEL DOMAIN",
+    "id": "tld"
+   }
+  ],
+  "page": 773,
+  "pdf_page": 774,
+  "head": ".us"
+ },
+ {
+  "id": "usability",
+  "term": "usability",
+  "ru": "применимость",
+  "tr": "kullanılırlık",
+  "az": "istifadəlilik",
+  "body": "nəzərdə tutulduğu işdə səmərəli tətbiq oluna bilməsi üçün məhsulun (proqramın) asanlığı və uyğunlaşdırıla (adaptasiya oluna) bilməsi. <i>İstifadəliliyin</i> yüksək dərəcəsi öyrənmənin sadəliyini, çevikliyi, yanlışlıqların olmamasını və yaxşı dizaynın olmasını nəzərdə tutur.",
+  "figures": [
+   "p774-1"
+  ],
+  "page": 773,
+  "pdf_page": 774,
+  "head": "usability ~ применимость ~ kullanılırlık ~ istifadəlilik"
+ },
+ {
+  "id": "usb",
+  "term": "USB",
+  "pron": "yu-es-bi",
+  "expansion": "Universal Serial Bus",
+  "ru": "универсальная последовательная шина",
+  "tr": "evrensel seri veriyolu",
+  "az": "universal ardıcıl şin",
+  "body": "verilənlərin fərdi kompüterlə orta sürətli periferiya qurğuları arasında mübadiləsi üçün standart. 1995-ci ildə yeddi aparıcı kompüter və telekommunikasiya firması (Compaq, IBM, Intel, NEC, Microsoft, Digital, Northern Telecom) tərəfindən təklif olunub. Qurğunun qoşulmasından sonra kompüteri yenidən yükləməyə, sistemin konfiqurasiyasını dəyişməyə, yaxud interfeys kartını quraşdırmağa gərək yoxdur. Qurğunun tanınması və uyğun drayverin quraşdırılması insan müdaxiləsi olmadan avtomatik yerinə yetirilir. Bir <i>USB</i> portuna ardıcıl şəkildə 127-dək qurğu qoşmaq olar, kabelin uzunluğu isə 5 metrədək ola bilər. <i>USB</i>-kabeli dörd naqildən ibarətdir: iki sarınmış cütlük, 5V qida və ümumi naqil. Beləliklə, bu kabellə gücü az olan qurğuları qidalandırmaq da olar. 1999-cu ildə Intel tərəfindən işlənib hazırlanmış USB 2.0 standartı verilənləri 480 Kbayt/ san-dək sürətlə ötürməyə imkan verir. Veb-ünvanı: <i>http://www.usb.org</i>. <i>Bax</i>: <sc>A-B CABLE, FIREWIRE, IRQ, PARALLEL PORT, SCSI, SERIAL PORT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "A-B CABLE",
+    "id": "a-b-cable"
+   },
+   {
+    "type": "see",
+    "text": "FIREWIRE",
+    "id": "firewire"
+   },
+   {
+    "type": "see",
+    "text": "IRQ",
+    "id": "interrupt-request-lines"
+   },
+   {
+    "type": "see",
+    "text": "PARALLEL PORT",
+    "id": "parallel-port"
+   },
+   {
+    "type": "see",
+    "text": "SCSI",
+    "id": "scsi"
+   },
+   {
+    "type": "see",
+    "text": "SERIAL PORT",
+    "id": "serial-port"
+   }
+  ],
+  "figures": [
+   "U-10",
+   "U-11"
+  ],
+  "page": 773,
+  "pdf_page": 774,
+  "head": "USB <yu-es-bi> (Universal Serial Bus ~ универсальная последовательная шина ~ evrensel seri veriyolu ~ universal ardıcıl şin)"
+ },
+ {
+  "id": "usb-flash-drive",
+  "term": "USB flash drive",
+  "ru": "USB-флеш-накопитель",
+  "tr": "USB flaş sürücü",
+  "az": "USB fləş daşıyıcısı",
+  "body": "daşıyıcı olaraq fləş-yaddaşdan istifadə edən və kompüterə, yaxud başqa oxuyucu qurğuya USB interfeysi vasitəsilə qoşulan yaddasaxlama qurğusu. Tutumu, adətən, bir neçə giqabayt olur. Yığcam olduğundan informasiyanı saxlamaq və ya fiziki olaraq daşımaq üçün, disket və CD-ROM diskləri ilə müqayisədə <i>fləş-daşıyıcılar</i> daha əlverişlidir. <i>Bax</i>: <sc>FLASH MEMORY, USB</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FLASH MEMORY",
+    "id": "flash-memory"
+   },
+   {
+    "type": "see",
+    "text": "USB",
+    "id": "usb"
+   }
+  ],
+  "page": 774,
+  "pdf_page": 775,
+  "head": "USB flash drive ~ USB-флеш-накопитель ~ USB flaş sürücü ~ USB fləş daşıyıcısı"
+ },
+ {
+  "id": "usc",
+  "term": "USC",
+  "expansion": "United States Code",
+  "body": "Amerika Birləşmiş Ştatlarının qanunlar toplusu. Altı ildən bir yenidən nəşr olunur, qalan illər isə illik əlavələri çıxır. 50 tematik bölümdən ibarətdir; onlardan ilk 6-sı ümumi xarakterli qanunlara həsr olunub, qalanlar isə əlifba sırası ilə dərc olunur. Veb ünvanı: <i>http://uscode.house.gov/</i>.",
+  "figures": [
+   "U-12"
+  ],
+  "page": 774,
+  "pdf_page": 775,
+  "head": "USC (United States Code)"
+ },
+ {
+  "id": "use-cases",
+  "term": "use cases",
+  "ru": "сценарий использования, прецедент",
+  "tr": "kullanım senaryoları",
+  "az": "istifadə ssenariləri",
+  "body": "proqram təminatının işlənib hazırlanmasında və sistem layihələndirilməsində sistemin xarici sorğulara cavab hərəkətlərinin təsviri. Başqa sözlə, <i>istifadə ssenariləri</i> nəzərdən keçirilən sistemlə “kimin” və “nə” edə bilməsini təsvir edir. <i>İstifadə ssenariləri</i> metodikası sistemin hərəkətlərinə olan tələblərin, yəni funksional tələblərin aşkarlanması üçün tətbiq edilir. 1986-cı ildə İsveç alimi İvar Yakobson (Ivar Jacobson) tərəfindən təklif olunub.",
+  "page": 774,
+  "pdf_page": 775,
+  "head": "use cases ~ сценарий использования, прецедент ~ kullanım senaryoları ~ istifadə ssenariləri"
+ },
+ {
+  "id": "usenet",
+  "term": "Usenet",
+  "pron": "yuznet",
+  "body": "“<b>Use</b>r <b>Net</b>work” (“istifadəçi şəbəkəsi”) ifadəsinin qısaltması. Ünsiyyət və faylları dərc etmək üçün istifadə olunan kompüter şəbəkəsi. <i>Usenet</i> istifadəçilərin də göndərə bildiyi xəbər qruplarından ibarətdir. Məlumatlar serverlərdə saxlanılır və onlar bu məlumatları öz aralarında mübadilə edir. <i>Usenet</i> müasir veb-mədəniyyətin inkişafına böyük təsir göstərib: ayama (<sc>NICKNAME</sc>), smaylik (<sc>SMILEY</sc>), imza (<sc>SIGNATURE</sc>), moderator, trollinq (<sc>TROLLING</sc>), flud (<sc>FLOOD</sc>), fleym (<sc>FLAME</sc>), <sc>BAN, FAQ</sc> və <sc>SPAM</sc> kimi anlayışların geniş yayılmasına təkan verib. <i>Usenet</i> bu gün də geniş istifadə olunan “qocaman” şəbəkələrdəndir. O, geniş ictimaiyyətin İnternetə çıxışının olmadığı vaxtda – 1980-ci ildə meydana çıxıb. Sistem Duke Universitetində işlənib hazırlanıb. Hazırda <i>Usenet</i> ayrıca şəbəkə olmayıb, İnternetin bir hissəsidir. Praktik olaraq <i>Usenet-</i>trafikin hamısı İnternet üzərindən ötürülür, məlumatların formatı və onların ötürülmə üsulu elektron poçta çox bənzəyir. Ancaq elektron poçtda ünsiyyət “təkbətək” aparılırsa, <i>Usenet</i> “bir nəfər hamı üçün” prinsipi ilə fəaliyyət göstərir. İstifadəçinin <i>Usenet</i>də dərc etdirdiyi (<sc>POST</sc>) məlumatlar xəbər qrupları (<sc>NEWSGROUPS</sc>), yaxud konfranslar adlandırılan mövzu kateqoriyaları üzrə təşkil olunur və onların strukturu domen adlarının strukturu kimidir; məsələn, <code>sci.math</code> və <code>sci.physics</code> qrupları <code>sci</code> iyerarxiyasının daxilində yerləşir. <i>Usenet</i> ilə işləmək üçün nəzərdə tutulmuş tətbiqi proqramların köməyi ilə istənilən konfransa yazılmaq olar. <i>Bax</i>: <sc>UUCP</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UUCP",
+    "id": "uucp"
+   }
+  ],
+  "figures": [
+   "U-13"
+  ],
+  "page": 774,
+  "pdf_page": 775,
+  "head": "Usenet <yuznet>"
+ },
+ {
+  "id": "user-account",
+  "term": "user account",
+  "ru": "бюджет пользователя",
+  "tr": "kullanıcı hesabı",
+  "az": "istifadəçinin hesabı",
+  "body": "mühafizə olunan, yaxud çoxistifadəçi kompüter sistemində: istifadəçinin sistemə və onun resurslarına müraciət etmə vasitələri. Adətən, sistem inzibatçısı tərəfindən yaradılan <i>istifadəçinin hesabı</i> istifadəçi haqqında informasiyadan (məsələn, adından və istifadəçinin tanınması və sistemə “daxil olması” üçün, eləcə də sistemdən və onun resurslarından istifadə edə bilməsi məqsədilə müəyyən hüquqları ona vermək üçün tələb olunan şəxsi paroldan) ibarət olur. <i>Bax</i>: <sc>GROUP, LOGON, USER PROFILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GROUP",
+    "id": "group"
+   },
+   {
+    "type": "see",
+    "text": "LOGON",
+    "id": "logon"
+   },
+   {
+    "type": "see",
+    "text": "USER PROFILE",
+    "id": "user-profile"
+   }
+  ],
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user account ~ бюджет пользователя ~ kullanıcı hesabı ~ istifadəçinin hesabı"
+ },
+ {
+  "id": "user-defined-data-type",
+  "term": "user-defined data type",
+  "ru": "определяемый пользователем тип данных",
+  "tr": "kullanıcı tanımlı veri türü",
+  "az": "istifadəçinin təyin etdiyi verilənlər tipi",
+  "body": "proqramda, adətən, verilmiş proqramlaşdırma dilində istifadə olunan verilənlər tiplərinin kombinasiyası kimi təyin olunan xüsusi verilənlər tipi. <i>Bax</i>: <sc>DATA STRUCTURE, DATA TYPE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "DATA STRUCTURE",
+    "id": "data-structure"
+   },
+   {
+    "type": "see",
+    "text": "DATA TYPE",
+    "id": "data-type"
+   }
+  ],
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user-defined data type ~ определяемый пользователем тип данных ~ kullanıcı tanımlı veri türü ~ istifadəçinin təyin etdiyi verilənlər tipi"
+ },
+ {
+  "id": "user-defined-function-key",
+  "term": "user-defined function key",
+  "body": "<i>Bax</i>: <sc>KEYBOARD ENHANCER, PROGRAMMABLE FUNCTION KEY</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "KEYBOARD ENHANCER",
+    "id": "keyboard-enhancer"
+   },
+   {
+    "type": "see",
+    "text": "PROGRAMMABLE FUNCTION KEY",
+    "id": "programmable-function-key"
+   }
+  ],
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user-defined function key"
+ },
+ {
+  "id": "user-friendly",
+  "term": "user-friendly",
+  "ru": "дружественный",
+  "tr": "kullanışlı",
+  "az": "istifadəçiyə münasib",
+  "body": "öyrənilməsi asan, istifadəsi rahat (yüngül) olan sistem haqqında işlədilən termin (<sc>USER-FRIENDLY COMPUTER, USER-FRIENDLY INTERFACE, USER-FRIENDLY MACHINE, USER-FRIENDLY SYSTEM</sc>). <i>Bax</i>: <sc>GUI</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "GUI",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user-friendly ~ дружественный ~ kullanışlı ~ istifadəçiyə münasib"
+ },
+ {
+  "id": "user-group",
+  "term": "user group",
+  "expansion": "UG",
+  "ru": "группа пользователей",
+  "tr": "kullanıcı grubu",
+  "az": "istifadəçilər qrupu",
+  "body": "eyni bir kompüter sisteminə, yaxud proqram təminatına maraqlarına görə birləşmiş insanlar qrupu. Bəzi üzvləri böyük və nüfuzlu qurumlar olan <i>istifadəçi qrupları</i> yeni başlayanları dəstəkləyir və üzvlərinin ideya, informasiya mübadiləsi etmələri üçün forumlar təşkil edir.",
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user group (UG) ~ группа пользователей ~ kullanıcı grubu ~ istifadəçilər qrupu"
+ },
+ {
+  "id": "user-guide",
+  "term": "user guide",
+  "ru": "руководство пользователя",
+  "tr": "kullanım kılavuzu",
+  "az": "istifadəçi qılavuzu",
+  "body": "hər hansı sistemdən istifadə edən insanlara yardım üçün nəzərdə tutulmuş sənəd. <i>İstifadəçi qılavuzu</i> sistemin texniki sənədlərinin tərkibinə daxil olur və adətən, texniki yazar tərəfindən hazırlanır. Onların əksəriyyətində təsvir xarakterli mətnlə yanaşı, görüntülər də olur. Proqram təminatının <i>istifadəçi qılavuzuna</i>, adətən, ekran görüntüləri (<sc>SCREENSHOT</sc>), avadanlıqlarla bağlı qılavuzlara isə sadə və anlaşıqlı rəsmlər, yaxud fotoqrafiyalar daxil edilir. <i>Sin</i>: <sc>USER MANUAL.</sc>",
+  "refs": [
+   {
+    "type": "synonym",
+    "text": "USER MANUAL",
+    "id": "user-manual"
+   }
+  ],
+  "page": 775,
+  "pdf_page": 776,
+  "head": "user guide ~ руководство пользователя ~ kullanım kılavuzu ~ istifadəçi qılavuzu"
+ },
+ {
+  "id": "user-interface",
+  "term": "user interface",
+  "ru": "пользовательский интерфейс",
+  "tr": "kullanıcı arabirimi",
+  "az": "istifadəçi interfeysi",
+  "body": "kompüter proqramının istifadəçi ilə qarşılıqlı əlaqədə olma üsulu. <i>İstifadəçi interfeysinin</i> 3 önəmli növü var: <i>1. Komanda dilləri</i>. İstifadəçi göstərişləri klaviatura vasitəsilə verirsə və proqram məlumat sətirləri ilə cavab verirsə, proqram <i>komanda sətri interfeysinə</i> malikdir; məsələn, DOS, OS/2, yaxud VAX/VMS sistemlərində istifadəçi klaviaturadan <code><b>dir</b></code> komandasını verməklə faylların siyahısını əldə edə bilər. <i>Bax</i>: <sc>COMMAND-LINE INTERFACE</sc>. <i>2. Menyular</i>. Proqrama komandalar menyu sistemi vasitəsilə verilirsə, proqram <i>menyu ilə idarəolunan interfeysə</i> malikdir. Menyular hərdənbir istifadə edilən proqramlar üçün ideal olur, ancaq təcrübəli istifadəçilər onu çox yavaş hesab edə bilər. <i>Bax</i>: <sc>MENU</sc>. <i>3. Qrafik mühitlər</i>. Proqram informasiyanı qrafik formada göstərirsə və istifadəçi ilə qarşılıqlı əlaqədə olmaq üçün göstərici qurğu (məsələn: siçan) tələb edirsə, o, <i>qrafik istifadəçi interfeysinə</i> malikdir. <i>Bax</i>: <sc>GRAPHICAL USER INTERFACE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "COMMAND-LINE INTERFACE",
+    "id": "command-line-interface"
+   },
+   {
+    "type": "see",
+    "text": "MENU",
+    "id": "menu"
+   },
+   {
+    "type": "see",
+    "text": "GRAPHICAL USER INTERFACE",
+    "id": "graphical-user-interface"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "user interface ~ пользовательский интерфейс ~ kullanıcı arabirimi ~ istifadəçi interfeysi"
+ },
+ {
+  "id": "user-manual",
+  "term": "user manual",
+  "ru": "руководство пользователя",
+  "tr": "kullanım kılavuzu",
+  "az": "istifadəçi qılavuzu",
+  "body": "<i>Bax</i>: <sc>USER GUIDE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "USER GUIDE",
+    "id": "user-guide"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "user manual ~ руководство пользователя ~ kullanım kılavuzu ~ istifadəçi qılavuzu"
+ },
+ {
+  "id": "user-name",
+  "term": "user name",
+  "ru": "имя пользователя",
+  "tr": "kullanıcı adı",
+  "az": "istifadəçi adı",
+  "body": "Windows NT sistemində istifadəçinin hesabını (<sc>USER ACCOUNT</sc>) identifikasiya edən unikal ad.",
+  "page": 776,
+  "pdf_page": 777,
+  "head": "user name ~ имя пользователя ~ kullanıcı adı ~ istifadəçi adı"
+ },
+ {
+  "id": "user-profile",
+  "term": "user profile",
+  "ru": "профиль пользователя",
+  "tr": "kullanıcı profili",
+  "az": "istifadəçi profili",
+  "body": "çoxistifadəçi kompüter sisteminə buraxılmış istifadəçilərin maşın tərəfindən dəstəklənən siyahısı; bu, mühafizə üçün zəruridir və icazə hüququnun məhdudlaşdırılması, poçt qurusunun yerləşməsi, terminalın tipi və s. informasiyaları özündə saxlayır. <i>Bax</i>: <sc>ROAMING USER PROFILE, USER ACCOUNT</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "ROAMING USER PROFILE",
+    "id": "roaming-user-profile"
+   },
+   {
+    "type": "see",
+    "text": "USER ACCOUNT",
+    "id": "user-account"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "user profile ~ профиль пользователя ~ kullanıcı profili ~ istifadəçi profili"
+ },
+ {
+  "id": "u.s.-legal",
+  "term": "U.S. legal",
+  "body": "<i>Bax</i>: <sc>LEGAL SIZE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LEGAL SIZE",
+    "id": "legal-size"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "U.S. legal"
+ },
+ {
+  "id": "u.s.-letter",
+  "term": "U.S. letter",
+  "body": "<i>Bax</i>: <sc>LETTER SIZE</sc>. <b>/usr</b> – UNIX əməliyyat sistemində: qabaqlar istifadəçinin fayllarının, indi isə quraşdırılmış proqramların və əməliyyat sisteminin hissələrinin saxlandığı kataloq. İndi istifadəçilərin faylları, adətən, <code>/home</code> kataloqunun alt kataloqlarında toplanır.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "LETTER SIZE",
+    "id": "letter-size"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "U.S. letter"
+ },
+ {
+  "id": "utility",
+  "term": "utility",
+  "ru": "утилита",
+  "tr": "yardımçı",
+  "az": "utilit",
+  "body": "müəyyən funksiyanı yerinə yetirmək üçün nəzərdə tutulmuş kiçik proqram, məsələn, redaktor və ya sazlayıcı. “<i>Utilit”</i> termini, adətən, dar problemləri, yaxud kompüter sisteminin idarəolunması ilə bağlı problemləri həll edən proqram təminatına aid olur. <i>Bax</i>: <sc>APPLICATION</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "APPLICATION",
+    "id": "application"
+   }
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "utility ~ утилита ~ yardımçı ~ utilit"
+ },
+ {
+  "id": "utility-program",
+  "term": "utility program",
+  "ru": "сервисная программа",
+  "tr": "yardımcı program",
+  "az": "yardımçı proqram, utilit proqramı",
+  "body": "sistemin, yaxud onun komponentlərinin müşayiəti üçün hazırlanmış proqram; məsələn: diskin, yaxud faylın verilənlərinin üzünün köçürülməsi, bərpası proqramı, resurs redaktoru.",
+  "page": 776,
+  "pdf_page": 777,
+  "head": "utility program ~ сервисная программа ~ yardımcı program ~ yardımçı proqram, utilit proqramı"
+ },
+ {
+  "id": "utp",
+  "term": "UTP",
+  "pron": "yu-ti-pi",
+  "expansion": "Unshielded Twisted Pair",
+  "ru": "неэкранированная витая пара",
+  "tr": "kaplamasız dolanmış çift",
+  "az": "ekranlanmamış sarınmış cütlük",
+  "body": "ekranlaşdırıcı metal hörgüsü olmayan plastik örtüyə salınmış bir neçə sarınmış cüt naqildən ibarət nazik elastik kabel növü. 10Base-T tipli lokal şəbəkələrin kabel sistemlərində istifadə olunur. <i>UTP</i> kabellərinin beş kateqoriyası mövcuddur: • Kateqoriya 1. Adi telefon kabeli; belə kabellə yalnız səs ötürmək olar. • Kateqoriya 2. Dörd sarınmış cütlükdən ibarət kabel; verilənləri 4 Mbit/san sürətlə ötürməyə imkan verir. • Kateqoriya 3. Hər metrində 9 burum olan dörd sarınmış cütlükdən ibarət kabel; verilənləri 10 Mbit/san sürətlə ötürməyə imkan verir. • Kateqoriya 4. Dörd sarınmış cütlükdən ibarət kabel; verilənləri 16 Mbit/san sürətlə ötürməyə imkan verir. • Kateqoriya 5. Dörd sarınmış cütlükdən ibarət kabel; verilənləri 100 Mbit/san sürətlə ötürməyə imkan verir. Bir düymdə çoxlu sayda buruma malikdir və teflon izolyasiya ilə təmin olunub.\n<i>Bax</i>: <sc>FTP (2), TWINAXIAL CABLE, TWISTED PAIR</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "FTP (2)",
+    "id": "ftp"
+   },
+   {
+    "type": "see",
+    "text": "TWINAXIAL CABLE"
+   },
+   {
+    "type": "see",
+    "text": "TWISTED PAIR"
+   }
+  ],
+  "figures": [
+   "U-14"
+  ],
+  "page": 776,
+  "pdf_page": 777,
+  "head": "UTP <yu-ti-pi> (Unshielded Twisted Pair ~ неэкранированная витая пара ~ kaplamasız dolanmış çift ~ ekranlanmamış sarınmış cütlük)"
+ },
+ {
+  "id": "uucp",
+  "term": "UUCP",
+  "expansion": "UNIX-to-UNIX Copy",
+  "body": "ardıcıl birləşmədən, ilk növbədə adi telefon şəbəkəsindən istifadə edən UNIX-sistemlər arasında informasiyanın ötürülməsini asanlaşdıran proqram təminatı.",
+  "page": 777,
+  "pdf_page": 778,
+  "head": "UUCP (UNIX-to-UNIX Copy)"
+ },
+ {
+  "id": "uudecode",
+  "term": "uudecode",
+  "body": "<i>Bax</i>: <sc>UUENCODE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "UUENCODE",
+    "id": "uuencode"
+   }
+  ],
+  "page": 777,
+  "pdf_page": 778,
+  "head": "uudecode"
+ },
+ {
+  "id": "uuencode",
+  "term": "uuencode",
+  "expansion": "UUE",
+  "body": "ikilik faylların göndərilməsi məqsədilə (adətən, elektron poçtla) onların kodlaşdırılması üçün nəzərdə tutulmuş proqram. Bu zaman məlumatın həcmi təxminən dörddə bir qədər artır. Orijinal ikilik faylı regenerasiya etmək üçün UUDECODE proqramından istifadə olunur. <i>Bax</i>: <sc>BINARY FILE, TEXT FILE</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "BINARY FILE",
+    "id": "binary-file"
+   },
+   {
+    "type": "see",
+    "text": "TEXT FILE",
+    "id": "text-file"
+   }
+  ],
+  "page": 777,
+  "pdf_page": 778,
+  "head": "uuencode (UUE)"
+ },
+ {
+  "id": "uxga",
+  "term": "UXGA",
+  "expansion": "Ultra XGA",
+  "body": "çözümlülüyü 1600×1200 piksel olan ekran üçün videoqrafik standart. <i>Bax</i>: <sc>SVGA, SXGA, XGA</sc>.",
+  "refs": [
+   {
+    "type": "see",
+    "text": "SVGA",
+    "id": "svga"
+   },
+   {
+    "type": "see",
+    "text": "SXGA"
+   },
+   {
+    "type": "see",
+    "text": "XGA",
+    "id": "xga"
+   }
+  ],
+  "page": 777,
+  "pdf_page": 778,
+  "head": "UXGA (Ultra XGA)"
+ }
+]
