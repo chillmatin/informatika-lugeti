@@ -2,7 +2,7 @@
 
 Searchable web edition of the EN–RU–TR–AZ computer-science dictionary: 6,112 terms, 1,282 figures.
 
-**Live:** https://chillmatin.github.io/info-dict/
+**Live:** https://chillmatin.github.io/informatika-lugeti/
 
 ## Run
 
