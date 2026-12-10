@@ -31,13 +31,15 @@ a:hover { text-decoration: underline; }
   outline: none;
 }
 #letters { margin: .4rem 0 1rem; font-size: .8rem; letter-spacing: .02em; }
-#letters a { color: var(--muted); margin-right: .55em; }
+#letters { display: flex; flex-wrap: wrap; column-gap: .55em; }
+#letters a { color: var(--muted); }
+@media (max-width: 30rem) { #letters { font-size: .95rem; column-gap: .75em; row-gap: .15em; } }
 #letters a.on { color: var(--ink); }
 
 #results { list-style: none; margin: 0; padding: 0; }
 #results li { padding: .18rem 0; display: flex; gap: .6em; align-items: baseline; cursor: pointer; }
-#results li .t { font-weight: 600; white-space: nowrap; }
-#results li .g { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#results li .t { font-weight: 600; flex: 0 1 auto; }
+#results li .g { color: var(--muted); flex: 1 1 0; min-width: 5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #results li[aria-selected="true"] .t { text-decoration: underline; }
 #results .more { color: var(--muted); font-size: .85rem; cursor: default; }
 
