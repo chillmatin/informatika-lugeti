@@ -66,3 +66,5 @@ main { width: 100%; }
 footer { margin-top: auto; padding: 1rem; text-align: center; color: var(--muted); font-size: .75rem; }
 footer .gh { color: var(--muted); margin-left: .5em; vertical-align: -2px; }
 footer .gh:hover { color: var(--ink); }
+footer .site { color: var(--muted); margin-left: .5em; }
+footer .site:hover { color: var(--ink); }
